@@ -1,0 +1,539 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "https://en.wikipedia.org/wiki/List_of_members_of_the_European_Parliament_for_Italy,_2024%E2%80%932029",
+  "note": "term snapshot from the Wikipedia delegation page",
+  "meps": [
+    {
+      "id": "carlo-fidanza",
+      "name": "Carlo Fidanza",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "mario-mantovani",
+      "name": "Mario Mantovani",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "giovanni-crosetto",
+      "name": "Giovanni Crosetto",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "lara-magoni",
+      "name": "Lara Magoni",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "pietro-fiocchi",
+      "name": "Pietro Fiocchi",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "mariateresa-vivaldini",
+      "name": "Mariateresa Vivaldini",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "paolo-inselvini",
+      "name": "Paolo Inselvini",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "elena-donazzan",
+      "name": "Elena Donazzan",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "stefano-cavedagna",
+      "name": "Stefano Cavedagna",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "sergio-berlato",
+      "name": "Sergio Berlato",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "alessandro-ciriani",
+      "name": "Alessandro Ciriani",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "daniele-polato",
+      "name": "Daniele Polato",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "nicola-procaccini",
+      "name": "Nicola Procaccini",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "marco-squarta",
+      "name": "Marco Squarta",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "carlo-ciccioli",
+      "name": "Carlo Ciccioli",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "antonella-sberna",
+      "name": "Antonella Sberna",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "francesco-torselli",
+      "name": "Francesco Torselli",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "alberico-gambino",
+      "name": "Alberico Gambino",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "francesco-ventola",
+      "name": "Francesco Ventola",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "denis-nesci",
+      "name": "Denis Nesci",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "michele-picaro",
+      "name": "Michele Picaro",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "chiara-maria-gemma",
+      "name": "Chiara Maria Gemma",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "giuseppe-milazzo",
+      "name": "Giuseppe Milazzo",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Italian Islands"
+    },
+    {
+      "id": "ruggero-razza",
+      "name": "Ruggero Razza",
+      "party": "FdI",
+      "epGroup": "ECR",
+      "constituency": "Italian Islands"
+    },
+    {
+      "id": "cecilia-strada",
+      "name": "Cecilia Strada",
+      "party": "PD (Ind.)",
+      "epGroup": "S&D",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "giorgio-gori",
+      "name": "Giorgio Gori",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "irene-tinagli",
+      "name": "Irene Tinagli",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "brando-benifei",
+      "name": "Brando Benifei",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "pierfrancesco-maran",
+      "name": "Pierfrancesco Maran",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "stefano-bonaccini",
+      "name": "Stefano Bonaccini",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "alessandro-zan",
+      "name": "Alessandro Zan",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "alessandra-moretti",
+      "name": "Alessandra Moretti",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "annalisa-corrado",
+      "name": "Annalisa Corrado",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "dario-nardella",
+      "name": "Dario Nardella",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "matteo-ricci",
+      "name": "Matteo Ricci",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "nicola-zingaretti",
+      "name": "Nicola Zingaretti",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "camilla-laureti",
+      "name": "Camilla Laureti",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "marco-tarquinio",
+      "name": "Marco Tarquinio",
+      "party": "PD (DemoS)",
+      "epGroup": "S&D",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "lucia-annunziata",
+      "name": "Lucia Annunziata",
+      "party": "PD (Ind.)",
+      "epGroup": "S&D",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "georgia-tramacere",
+      "name": "Georgia Tramacere",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "raffaele-topo",
+      "name": "Raffaele Topo",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "sandro-ruotolo",
+      "name": "Sandro Ruotolo",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "giuseppe-lupo",
+      "name": "Giuseppe Lupo",
+      "party": "PD",
+      "epGroup": "S&D",
+      "constituency": "Italian Islands"
+    },
+    {
+      "id": "gaetano-pedulla",
+      "name": "Gaetano Pedullà",
+      "party": "M5S (Ind.)",
+      "epGroup": "Left",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "carolina-morace",
+      "name": "Carolina Morace",
+      "party": "M5S (Ind.)",
+      "epGroup": "Left",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "dario-tamburrano",
+      "name": "Dario Tamburrano",
+      "party": "M5S",
+      "epGroup": "Left",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "pasquale-tridico",
+      "name": "Pasquale Tridico",
+      "party": "M5S (Ind.)",
+      "epGroup": "Left",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "valentina-palmisano",
+      "name": "Valentina Palmisano",
+      "party": "M5S",
+      "epGroup": "Left",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "mario-furore",
+      "name": "Mario Furore",
+      "party": "M5S",
+      "epGroup": "Left",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "danilo-della-valle",
+      "name": "Danilo Della Valle",
+      "party": "M5S",
+      "epGroup": "Left",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "giuseppe-antoci",
+      "name": "Giuseppe Antoci",
+      "party": "M5S",
+      "epGroup": "Left",
+      "constituency": "Italian Islands"
+    },
+    {
+      "id": "letizia-moratti",
+      "name": "Letizia Moratti",
+      "party": "FI",
+      "epGroup": "EPP",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "massimiliano-salini",
+      "name": "Massimiliano Salini",
+      "party": "FI",
+      "epGroup": "EPP",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "flavio-tosi",
+      "name": "Flavio Tosi",
+      "party": "FI",
+      "epGroup": "EPP",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "herbert-dorfmann",
+      "name": "Herbert Dorfmann",
+      "party": "FI (SVP)",
+      "epGroup": "EPP",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "salvatore-de-meo",
+      "name": "Salvatore De Meo",
+      "party": "FI",
+      "epGroup": "EPP",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "fulvio-martusciello",
+      "name": "Fulvio Martusciello",
+      "party": "FI",
+      "epGroup": "EPP",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "giuseppina-princi",
+      "name": "Giuseppina Princi",
+      "party": "FI",
+      "epGroup": "EPP",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "marco-falcone",
+      "name": "Marco Falcone",
+      "party": "FI",
+      "epGroup": "EPP",
+      "constituency": "Italian Islands"
+    },
+    {
+      "id": "caterina-chinnici",
+      "name": "Caterina Chinnici",
+      "party": "FI",
+      "epGroup": "EPP",
+      "constituency": "Italian Islands"
+    },
+    {
+      "id": "silvia-sardone",
+      "name": "Silvia Sardone",
+      "party": "Lega",
+      "epGroup": "PfE",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "isabella-tovaglieri",
+      "name": "Isabella Tovaglieri",
+      "party": "Lega",
+      "epGroup": "PfE",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "anna-maria-cisint",
+      "name": "Anna Maria Cisint",
+      "party": "Lega",
+      "epGroup": "PfE",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "paolo-borchia",
+      "name": "Paolo Borchia",
+      "party": "Lega",
+      "epGroup": "PfE",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "susanna-ceccardi",
+      "name": "Susanna Ceccardi",
+      "party": "Lega",
+      "epGroup": "PfE",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "aldo-patriciello",
+      "name": "Aldo Patriciello",
+      "party": "Lega",
+      "epGroup": "PfE",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "raffaele-stancanelli",
+      "name": "Raffaele Stancanelli",
+      "party": "Lega",
+      "epGroup": "PfE",
+      "constituency": "Italian Islands"
+    },
+    {
+      "id": "ilaria-salis",
+      "name": "Ilaria Salis",
+      "party": "AVS (SI, Ind.)",
+      "epGroup": "Left",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "benedetta-scuderi",
+      "name": "Benedetta Scuderi",
+      "party": "AVS (EV)",
+      "epGroup": "G/EFA",
+      "constituency": "North-West Italy"
+    },
+    {
+      "id": "cristina-guarda",
+      "name": "Cristina Guarda",
+      "party": "AVS (EV)",
+      "epGroup": "G/EFA",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "ignazio-marino",
+      "name": "Ignazio Marino",
+      "party": "AVS (EV, Ind.)",
+      "epGroup": "G/EFA",
+      "constituency": "Central Italy"
+    },
+    {
+      "id": "domenico-lucano",
+      "name": "Domenico Lucano",
+      "party": "AVS (SI, Ind.)",
+      "epGroup": "Left",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "leoluca-orlando",
+      "name": "Leoluca Orlando",
+      "party": "AVS (EV, Ind.)",
+      "epGroup": "G/EFA",
+      "constituency": "Italian Islands"
+    },
+    {
+      "id": "elisabetta-gualmini",
+      "name": "Elisabetta Gualmini",
+      "party": "Azione",
+      "epGroup": "RE",
+      "constituency": "North-East Italy"
+    },
+    {
+      "id": "pina-picierno",
+      "name": "Pina Picierno",
+      "party": "SP",
+      "epGroup": "RE",
+      "constituency": "Southern Italy"
+    },
+    {
+      "id": "roberto-vannacci",
+      "name": "Roberto Vannacci",
+      "party": "Ind. (FN)",
+      "epGroup": "ESN",
+      "constituency": "North-West Italy"
+    }
+  ]
+}

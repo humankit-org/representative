@@ -102,6 +102,40 @@ check(
   "FR: 75001 should span 18 Paris constituencies",
 );
 
+// --- Italy --------------------------------------------------------------------
+
+const IT = join(HERE, "..", "src", "countries", "it", "data");
+const itGeo = await read(IT, "geography.json");
+const itDeputies = await read(IT, "deputies.json");
+const itSenators = await read(IT, "senators.json");
+const itMayors = await read(IT, "mayors.json");
+const itMeps = await read(join(HERE, "..", "src", "countries", "eu", "data"), "meps-it.json");
+
+check(Object.keys(itGeo.postcodes).length > 4500, "IT: expected >4,500 CAPs");
+check(
+  Object.values(itDeputies.byRegion).flat().length > 380,
+  "IT: expected >380 deputies",
+);
+check(
+  Object.values(itSenators.byRegion).flat().length >= 200,
+  "IT: expected >=200 senators",
+);
+check(itMeps.meps.length === 76, `IT: expected 76 MEPs, got ${itMeps.meps.length}`);
+check(Object.keys(itMayors.byCode).length > 70, "IT: expected >70 mayors");
+
+const itKnown = {
+  "00184": "Lazio",
+  "20121": "Lombardia",
+  "80121": "Campania",
+  "10121": "Piemonte",
+};
+for (const [code, region] of Object.entries(itKnown)) {
+  check(
+    itGeo.postcodes[code]?.comuni?.[0]?.region === region,
+    `IT: CAP ${code} should be in ${region}`,
+  );
+}
+
 const deStates = new Set(
   Object.values(geo.postcodes)
     .map((entry) => entry.landtag?.state)
@@ -155,3 +189,4 @@ console.log("ok");
 console.log(`  DK: ${Object.keys(postcodes.postcodes).length} postcodes, ${kommuner.kommuner.length} kommuner, ${folketing.members.length} member records`);
 console.log(`  DE: ${Object.keys(geo.postcodes).length} postcodes, ${deStates.size} states, ${bundestag.members.length} Bundestag, ${landtag.members.length} Landtag, ${meps.meps.length} MEPs`);
 console.log(`  FR: ${Object.keys(frGeo.postcodes).length} postcodes, ${Object.keys(frDeputies.byCirco).length} deputies, ${Object.values(frSenators.byDepartment).flat().length} senators, ${Object.keys(frMayors.byCommune).length} mayors, ${frMeps.meps.length} MEPs`);
+console.log(`  IT: ${Object.keys(itGeo.postcodes).length} CAPs, ${Object.values(itDeputies.byRegion).flat().length} deputies, ${Object.values(itSenators.byRegion).flat().length} senators, ${Object.keys(itMayors.byCode).length} mayors, ${itMeps.meps.length} MEPs`);

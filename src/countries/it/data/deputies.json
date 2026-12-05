@@ -1,0 +1,3174 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Camera dei Deputati linked data (XIX legislature)",
+  "byRegion": {
+    "Liguria": [
+      {
+        "id": "d309220_19",
+        "name": "Alberto Pandolfo",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309220"
+      },
+      {
+        "id": "d304521_19",
+        "name": "Edoardo Rixi",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;304521"
+      },
+      {
+        "id": "d307762_19",
+        "name": "Francesco Bruzzone",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307762"
+      },
+      {
+        "id": "d308785_19",
+        "name": "Ilaria Cavo",
+        "party": "Noi Moderati",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308785"
+      },
+      {
+        "id": "d305733_19",
+        "name": "Luca Pastorino",
+        "party": "Misto",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305733"
+      },
+      {
+        "id": "d308870_19",
+        "name": "Maria Grazia Frijia",
+        "party": "Fratelli D'Italia",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308870"
+      },
+      {
+        "id": "d308868_19",
+        "name": "Matteo Rosso",
+        "party": "Fratelli D'Italia",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308868"
+      },
+      {
+        "id": "d307134_19",
+        "name": "Roberto Bagnasco",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307134"
+      },
+      {
+        "id": "d307132_19",
+        "name": "Roberto Traversi",
+        "party": "Misto",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307132"
+      },
+      {
+        "id": "d308871_19",
+        "name": "Valentina Ghio",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LIGURIA - P01",
+        "region": "Liguria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308871"
+      }
+    ],
+    "Abruzzo": [
+      {
+        "id": "d307234_19",
+        "name": "Daniela Torto",
+        "party": "Movimento 5 Stelle",
+        "coverage": "ABRUZZO - P01",
+        "region": "Abruzzo",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307234"
+      },
+      {
+        "id": "d308867_19",
+        "name": "Fabio Roscani",
+        "party": "Fratelli D'Italia",
+        "coverage": "ABRUZZO - P01",
+        "region": "Abruzzo",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308867"
+      },
+      {
+        "id": "d302103_19",
+        "name": "Giorgia Meloni",
+        "party": "Fratelli D'Italia",
+        "coverage": "ABRUZZO - P01",
+        "region": "Abruzzo",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302103"
+      },
+      {
+        "id": "d306064_19",
+        "name": "Giulio Cesare Sottanelli",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "ABRUZZO - P01",
+        "region": "Abruzzo",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306064"
+      },
+      {
+        "id": "d308866_19",
+        "name": "Guerino Testa",
+        "party": "Fratelli D'Italia",
+        "coverage": "ABRUZZO - P01",
+        "region": "Abruzzo",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308866"
+      },
+      {
+        "id": "d307782_19",
+        "name": "Luciano D'Alfonso",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "ABRUZZO - P01",
+        "region": "Abruzzo",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307782"
+      },
+      {
+        "id": "d309380_19",
+        "name": "Luciano D'Amico",
+        "party": "Misto",
+        "coverage": "ABRUZZO",
+        "region": "Abruzzo",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309380"
+      },
+      {
+        "id": "d307857_19",
+        "name": "Nazario Pagano",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "ABRUZZO - P01",
+        "region": "Abruzzo",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307857"
+      },
+      {
+        "id": "d307175_19",
+        "name": "Rachele Silvestri",
+        "party": "Fratelli D'Italia",
+        "coverage": "ABRUZZO - P01",
+        "region": "Abruzzo",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307175"
+      }
+    ],
+    "Emilia-Romagna": [
+      {
+        "id": "d308929_19",
+        "name": "Aboubakar Soumahoro",
+        "party": "Misto",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308929"
+      },
+      {
+        "id": "d308937_19",
+        "name": "Alice Buonguerrieri",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P03",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308937"
+      },
+      {
+        "id": "d305698_19",
+        "name": "Andrea De Maria",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305698"
+      },
+      {
+        "id": "d308932_19",
+        "name": "Andrea Gnassi",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "EMILIA-ROMAGNA - P03",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308932"
+      },
+      {
+        "id": "d307306_19",
+        "name": "Andrea Rossi",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "EMILIA-ROMAGNA - P01",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307306"
+      },
+      {
+        "id": "d302080_19",
+        "name": "Angelo Bonelli",
+        "party": "Alleanza Verdi E Sinistra",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302080"
+      },
+      {
+        "id": "d308926_19",
+        "name": "Beatriz Colombo",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308926"
+      },
+      {
+        "id": "d308935_19",
+        "name": "Daniela Dondi",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308935"
+      },
+      {
+        "id": "d308928_19",
+        "name": "Davide Bergamini",
+        "party": "Misto",
+        "coverage": "EMILIA-ROMAGNA - P03",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308928"
+      },
+      {
+        "id": "d308930_19",
+        "name": "Elena Ethel Schlein",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308930"
+      },
+      {
+        "id": "d308933_19",
+        "name": "Federico Cafiero De Raho",
+        "party": "Movimento 5 Stelle",
+        "coverage": "EMILIA-ROMAGNA - P03",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308933"
+      },
+      {
+        "id": "d308927_19",
+        "name": "Gaetana Russo",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P01",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308927"
+      },
+      {
+        "id": "d307298_19",
+        "name": "Galeazzo Bignami",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307298"
+      },
+      {
+        "id": "d307334_19",
+        "name": "Gianluca Vinci",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307334"
+      },
+      {
+        "id": "d307659_19",
+        "name": "Gloria Saccani",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "EMILIA-ROMAGNA - P03",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307659"
+      },
+      {
+        "id": "d308934_19",
+        "name": "Ilenia Malavasi",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "EMILIA-ROMAGNA - P01",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308934"
+      },
+      {
+        "id": "d307300_19",
+        "name": "Jacopo Morrone",
+        "party": "Lega - Salvini Premier",
+        "coverage": "EMILIA-ROMAGNA - P03",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307300"
+      },
+      {
+        "id": "d307285_19",
+        "name": "Laura Cavandoli",
+        "party": "Lega - Salvini Premier",
+        "coverage": "EMILIA-ROMAGNA - P01",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307285"
+      },
+      {
+        "id": "d305708_19",
+        "name": "Matteo Richetti",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "EMILIA-ROMAGNA - P01",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305708"
+      },
+      {
+        "id": "d308938_19",
+        "name": "Mauro Malaguti",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P03",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308938"
+      },
+      {
+        "id": "d308924_19",
+        "name": "Naike Gruppioni",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308924"
+      },
+      {
+        "id": "d308931_19",
+        "name": "Ouidad Bakkali",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "EMILIA-ROMAGNA - P03",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308931"
+      },
+      {
+        "id": "d302856_19",
+        "name": "Paola De Micheli",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "EMILIA-ROMAGNA - P01",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302856"
+      },
+      {
+        "id": "d308925_19",
+        "name": "Rosaria Tassinari",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "EMILIA-ROMAGNA - P03",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308925"
+      },
+      {
+        "id": "d307302_19",
+        "name": "Stefania Ascari",
+        "party": "Movimento 5 Stelle",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307302"
+      },
+      {
+        "id": "d306497_19",
+        "name": "Stefano Vaccari",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306497"
+      },
+      {
+        "id": "d50204_19",
+        "name": "Tommaso Foti",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P01",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;50204"
+      },
+      {
+        "id": "d308936_19",
+        "name": "Virginio Merola",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "EMILIA-ROMAGNA - P02",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308936"
+      },
+      {
+        "id": "d307340_19",
+        "name": "Ylenja Lucaselli",
+        "party": "Fratelli D'Italia",
+        "coverage": "EMILIA-ROMAGNA - P01",
+        "region": "Emilia-Romagna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307340"
+      }
+    ],
+    "Lazio": [
+      {
+        "id": "d307456_19",
+        "name": "Alessandro Battilocchio",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LAZIO 1 - P03",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307456"
+      },
+      {
+        "id": "d308839_19",
+        "name": "Alessandro Palombi",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 1 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308839"
+      },
+      {
+        "id": "d308841_19",
+        "name": "Alfonso Colucci",
+        "party": "Movimento 5 Stelle",
+        "coverage": "LAZIO 1 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308841"
+      },
+      {
+        "id": "d308600_19",
+        "name": "Andrea Casu",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LAZIO 1 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308600"
+      },
+      {
+        "id": "d308847_19",
+        "name": "Andrea Volpi",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 1 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308847"
+      },
+      {
+        "id": "d308848_19",
+        "name": "Angelo Rossi",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 1 - P03",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308848"
+      },
+      {
+        "id": "d302942_19",
+        "name": "Antonio Angelucci",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LAZIO 1 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302942"
+      },
+      {
+        "id": "d308838_19",
+        "name": "Antonio Tajani",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LAZIO 1 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308838"
+      },
+      {
+        "id": "d308917_19",
+        "name": "Chiara Colosimo",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 2 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308917"
+      },
+      {
+        "id": "d307481_19",
+        "name": "Claudio Mancini",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LAZIO 1 - P03",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307481"
+      },
+      {
+        "id": "d301436_19",
+        "name": "Fabio Rampelli",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 1 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;301436"
+      },
+      {
+        "id": "d308837_19",
+        "name": "Federico Freni",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LAZIO 1 - P03",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308837"
+      },
+      {
+        "id": "d307424_19",
+        "name": "Federico Mollicone",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 1 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307424"
+      },
+      {
+        "id": "d306521_19",
+        "name": "Filiberto Zaratti",
+        "party": "Misto",
+        "coverage": "LAZIO 1 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306521"
+      },
+      {
+        "id": "d307463_19",
+        "name": "Francesco Lollobrigida",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 2 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307463"
+      },
+      {
+        "id": "d307447_19",
+        "name": "Francesco Silvestri",
+        "party": "Movimento 5 Stelle",
+        "coverage": "LAZIO 1 - P03",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307447"
+      },
+      {
+        "id": "d308921_19",
+        "name": "Giovanna Miele",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LAZIO 2 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308921"
+      },
+      {
+        "id": "d307459_19",
+        "name": "Ilaria Fontana",
+        "party": "Movimento 5 Stelle",
+        "coverage": "LAZIO 2 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307459"
+      },
+      {
+        "id": "d35980_19",
+        "name": "Luciano Ciocchetti",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 1 - P03",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;35980"
+      },
+      {
+        "id": "d302789_19",
+        "name": "Maria Anna Madia",
+        "party": "Italia Viva-Il Centro-Renew Europe",
+        "coverage": "LAZIO 2 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302789"
+      },
+      {
+        "id": "d306160_19",
+        "name": "Maria Elena Boschi",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "LAZIO 1 - P03",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306160"
+      },
+      {
+        "id": "d307426_19",
+        "name": "Maria Teresa Bellucci",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 1 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307426"
+      },
+      {
+        "id": "d308922_19",
+        "name": "Massimo Milani",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 2 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308922"
+      },
+      {
+        "id": "d307889_19",
+        "name": "Massimo Ruspandini",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 2 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307889"
+      },
+      {
+        "id": "d305815_19",
+        "name": "Matteo Orfini",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LAZIO 2 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305815"
+      },
+      {
+        "id": "d307455_19",
+        "name": "Mauro Rotelli",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 2 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307455"
+      },
+      {
+        "id": "d308843_19",
+        "name": "Michela Di Biase",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LAZIO 1 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308843"
+      },
+      {
+        "id": "d308918_19",
+        "name": "Nicola Ottaviani",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LAZIO 2 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308918"
+      },
+      {
+        "id": "d300497_19",
+        "name": "Paolo Barelli",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LAZIO 1 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;300497"
+      },
+      {
+        "id": "d308835_19",
+        "name": "Paolo Ciani",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LAZIO 1 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308835"
+      },
+      {
+        "id": "d308923_19",
+        "name": "Paolo Pulciani",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 2 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308923"
+      },
+      {
+        "id": "d307457_19",
+        "name": "Paolo Trancassini",
+        "party": "Fratelli D'Italia",
+        "coverage": "LAZIO 2 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307457"
+      },
+      {
+        "id": "d307466_19",
+        "name": "Patrizia Marrocco",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LAZIO 2 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307466"
+      },
+      {
+        "id": "d307430_19",
+        "name": "Patrizia Prestipino",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LAZIO 1 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307430"
+      },
+      {
+        "id": "d300480_19",
+        "name": "Roberto Giachetti",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "LAZIO 1 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;300480"
+      },
+      {
+        "id": "d302794_19",
+        "name": "Roberto Morassut",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LAZIO 1 - P02",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302794"
+      },
+      {
+        "id": "d308836_19",
+        "name": "Simonetta Matone",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LAZIO 1 - P01",
+        "region": "Lazio",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308836"
+      }
+    ],
+    "Campania": [
+      {
+        "id": "d307892_19",
+        "name": "Agostino Santillo",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 2 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307892"
+      },
+      {
+        "id": "d308854_19",
+        "name": "Alessandro Caramiello",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308854"
+      },
+      {
+        "id": "d308852_19",
+        "name": "Annarita Patriarca",
+        "party": "Misto",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308852"
+      },
+      {
+        "id": "d308840_19",
+        "name": "Antonio Caso",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308840"
+      },
+      {
+        "id": "d308875_19",
+        "name": "Antonio D'Alessio",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308875"
+      },
+      {
+        "id": "d308791_19",
+        "name": "Attilio Pierro",
+        "party": "Misto",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308791"
+      },
+      {
+        "id": "d308846_19",
+        "name": "Carmela Auriemma",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308846"
+      },
+      {
+        "id": "d307210_19",
+        "name": "Carmela Di Lauro",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307210"
+      },
+      {
+        "id": "d308787_19",
+        "name": "Carmen Letizia Giorgianni",
+        "party": "Fratelli D'Italia",
+        "coverage": "CAMPANIA 2 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308787"
+      },
+      {
+        "id": "d308844_19",
+        "name": "Dario Carotenuto",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308844"
+      },
+      {
+        "id": "d300319_19",
+        "name": "Edmondo Cirielli",
+        "party": "Fratelli D'Italia",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;300319"
+      },
+      {
+        "id": "d308872_19",
+        "name": "Enrica Alifano",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 2 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308872"
+      },
+      {
+        "id": "d300674_19",
+        "name": "Ettore Rosato",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;300674"
+      },
+      {
+        "id": "d308857_19",
+        "name": "Francesco Emilio Borrelli",
+        "party": "Misto",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308857"
+      },
+      {
+        "id": "d308869_19",
+        "name": "Francesco Mari",
+        "party": "Alleanza Verdi E Sinistra",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308869"
+      },
+      {
+        "id": "d308788_19",
+        "name": "Francesco Maria Rubano",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "CAMPANIA 2 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308788"
+      },
+      {
+        "id": "d308849_19",
+        "name": "Gaetano Amato",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308849"
+      },
+      {
+        "id": "d308786_19",
+        "name": "Gerolamo Cangiano",
+        "party": "Fratelli D'Italia",
+        "coverage": "CAMPANIA 2 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308786"
+      },
+      {
+        "id": "d38560_19",
+        "name": "Gianfranco Rotondi",
+        "party": "Fratelli D'Italia",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;38560"
+      },
+      {
+        "id": "d308873_19",
+        "name": "Gianpiero Zinzi",
+        "party": "Lega - Salvini Premier",
+        "coverage": "CAMPANIA 2 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308873"
+      },
+      {
+        "id": "d307202_19",
+        "name": "Gilda Sportiello",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307202"
+      },
+      {
+        "id": "d308790_19",
+        "name": "Giuseppe Bicchielli",
+        "party": "Noi Moderati",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308790"
+      },
+      {
+        "id": "d308874_19",
+        "name": "Marco Cerreto",
+        "party": "Fratelli D'Italia",
+        "coverage": "CAMPANIA 2 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308874"
+      },
+      {
+        "id": "d308856_19",
+        "name": "Marco Sarracino",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308856"
+      },
+      {
+        "id": "d308789_19",
+        "name": "Maria Immacolata Vietri",
+        "party": "Fratelli D'Italia",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308789"
+      },
+      {
+        "id": "d308853_19",
+        "name": "Marianna Ricciardi",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308853"
+      },
+      {
+        "id": "d308851_19",
+        "name": "Marta Schifone",
+        "party": "Fratelli D'Italia",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308851"
+      },
+      {
+        "id": "d307531_19",
+        "name": "Michele Gubitosa",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307531"
+      },
+      {
+        "id": "d308850_19",
+        "name": "Michele Schiano Di Visconti",
+        "party": "Fratelli D'Italia",
+        "coverage": "CAMPANIA 1 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308850"
+      },
+      {
+        "id": "d308845_19",
+        "name": "Pasqualino Penza",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308845"
+      },
+      {
+        "id": "d307561_19",
+        "name": "Piero De Luca",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307561"
+      },
+      {
+        "id": "d307193_19",
+        "name": "Raffaele Bruno",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307193"
+      },
+      {
+        "id": "d305974_19",
+        "name": "Roberto Speranza",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "CAMPANIA 1 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305974"
+      },
+      {
+        "id": "d307922_19",
+        "name": "Sergio Costa",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CAMPANIA 1 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307922"
+      },
+      {
+        "id": "d302818_19",
+        "name": "Stefano Graziano",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "CAMPANIA 2 - P01",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302818"
+      },
+      {
+        "id": "d308876_19",
+        "name": "Tullio Ferrante",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "CAMPANIA 2 - P02",
+        "region": "Campania",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308876"
+      }
+    ],
+    "Puglia": [
+      {
+        "id": "d307603_19",
+        "name": "Alessandro Colucci",
+        "party": "Misto",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307603"
+      },
+      {
+        "id": "d308807_19",
+        "name": "Andrea Caroppo",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308807"
+      },
+      {
+        "id": "d309200_19",
+        "name": "Antonio Maria Gabellone",
+        "party": "Fratelli D'Italia",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309200"
+      },
+      {
+        "id": "d307370_19",
+        "name": "Carla Giuliano",
+        "party": "Movimento 5 Stelle",
+        "coverage": "PUGLIA - P01",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307370"
+      },
+      {
+        "id": "d308817_19",
+        "name": "Claudio Michele Stefanazzi",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308817"
+      },
+      {
+        "id": "d308831_19",
+        "name": "Dario Iaia",
+        "party": "Fratelli D'Italia",
+        "coverage": "PUGLIA - P03",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308831"
+      },
+      {
+        "id": "d308830_19",
+        "name": "Davide Bellomo",
+        "party": "Lega - Salvini Premier",
+        "coverage": "PUGLIA - P02",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308830"
+      },
+      {
+        "id": "d308816_19",
+        "name": "Elisabetta Piccolotti",
+        "party": "Misto",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308816"
+      },
+      {
+        "id": "d309280_19",
+        "name": "Francesca Viggiano",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "PUGLIA - P03",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309280"
+      },
+      {
+        "id": "d308827_19",
+        "name": "Giacomo Diego Gatta",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "PUGLIA - P01",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308827"
+      },
+      {
+        "id": "d308811_19",
+        "name": "Giandonato La Salandra",
+        "party": "Fratelli D'Italia",
+        "coverage": "PUGLIA - P01",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308811"
+      },
+      {
+        "id": "d307790_19",
+        "name": "Gianmauro Dell'Olio",
+        "party": "Movimento 5 Stelle",
+        "coverage": "PUGLIA - P02",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307790"
+      },
+      {
+        "id": "d307356_19",
+        "name": "Giorgio Lovecchio",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "PUGLIA - P01",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307356"
+      },
+      {
+        "id": "d307348_19",
+        "name": "Leonardo Donno",
+        "party": "Movimento 5 Stelle",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307348"
+      },
+      {
+        "id": "d308814_19",
+        "name": "Luigi Giovanni Maiorano",
+        "party": "Fratelli D'Italia",
+        "coverage": "PUGLIA - P03",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308814"
+      },
+      {
+        "id": "d307332_19",
+        "name": "Marcello Gemmato",
+        "party": "Fratelli D'Italia",
+        "coverage": "PUGLIA - P02",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307332"
+      },
+      {
+        "id": "d307308_19",
+        "name": "Marco Lacarra",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "PUGLIA - P02",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307308"
+      },
+      {
+        "id": "d307863_19",
+        "name": "Marco Pellegrini",
+        "party": "Movimento 5 Stelle",
+        "coverage": "PUGLIA - P01",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307863"
+      },
+      {
+        "id": "d301531_19",
+        "name": "Maria Rosaria Carfagna",
+        "party": "Misto",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;301531"
+      },
+      {
+        "id": "d308828_19",
+        "name": "Mariangela Matera",
+        "party": "Fratelli D'Italia",
+        "coverage": "PUGLIA - P01",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308828"
+      },
+      {
+        "id": "d307312_19",
+        "name": "Mauro D'Attis",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307312"
+      },
+      {
+        "id": "d307822_19",
+        "name": "Pasqua L'Abbate",
+        "party": "Movimento 5 Stelle",
+        "coverage": "PUGLIA - P03",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307822"
+      },
+      {
+        "id": "d308829_19",
+        "name": "Rita Dalla Chiesa",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "PUGLIA - P02",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308829"
+      },
+      {
+        "id": "d307360_19",
+        "name": "Rossano Sasso",
+        "party": "Misto",
+        "coverage": "PUGLIA - P03",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307360"
+      },
+      {
+        "id": "d308808_19",
+        "name": "Salvatore Marcello Di Mattina",
+        "party": "Lega - Salvini Premier",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308808"
+      },
+      {
+        "id": "d308833_19",
+        "name": "Saverio Congedo",
+        "party": "Fratelli D'Italia",
+        "coverage": "PUGLIA - P04",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308833"
+      },
+      {
+        "id": "d308806_19",
+        "name": "Vito De Palma",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "PUGLIA - P03",
+        "region": "Puglia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308806"
+      }
+    ],
+    "Lombardia": [
+      {
+        "id": "d307657_19",
+        "name": "Alessandro Cattaneo",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307657"
+      },
+      {
+        "id": "d307608_19",
+        "name": "Alessandro Sorte",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LOMBARDIA 3 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307608"
+      },
+      {
+        "id": "d307639_19",
+        "name": "Andrea Crippa",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307639"
+      },
+      {
+        "id": "d307683_19",
+        "name": "Andrea Dara",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307683"
+      },
+      {
+        "id": "d300299_19",
+        "name": "Andrea Giorgio Felice Maria Orsini",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;300299"
+      },
+      {
+        "id": "d308903_19",
+        "name": "Andrea Mascaretti",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 2 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308903"
+      },
+      {
+        "id": "d308792_19",
+        "name": "Andrea Pellicini",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 2 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308792"
+      },
+      {
+        "id": "d308907_19",
+        "name": "Andrea Tremaglia",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 3 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308907"
+      },
+      {
+        "id": "d308916_19",
+        "name": "Antonella Forattini",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308916"
+      },
+      {
+        "id": "d309140_19",
+        "name": "Antonio Ferrara",
+        "party": "Movimento 5 Stelle",
+        "coverage": "LOMBARDIA 2 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309140"
+      },
+      {
+        "id": "d301577_19",
+        "name": "Benedetto Della Vedova",
+        "party": "Misto",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;301577"
+      },
+      {
+        "id": "d34580_19",
+        "name": "Bruno Tabacci",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;34580"
+      },
+      {
+        "id": "d308914_19",
+        "name": "Carlo Maccari",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308914"
+      },
+      {
+        "id": "d308795_19",
+        "name": "Carmine Fabio Raimondo",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308795"
+      },
+      {
+        "id": "d302754_19",
+        "name": "Chiara Braga",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302754"
+      },
+      {
+        "id": "d308910_19",
+        "name": "Cristina Almici",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 3 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308910"
+      },
+      {
+        "id": "d307678_19",
+        "name": "Cristina Rossello",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307678"
+      },
+      {
+        "id": "d307634_19",
+        "name": "Devis Dori",
+        "party": "Alleanza Verdi E Sinistra",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307634"
+      },
+      {
+        "id": "d308893_19",
+        "name": "Eleonora Evi",
+        "party": "Misto",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308893"
+      },
+      {
+        "id": "d301541_19",
+        "name": "Enrico Costa",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;301541"
+      },
+      {
+        "id": "d307616_19",
+        "name": "Eugenio Zoffili",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307616"
+      },
+      {
+        "id": "d308889_19",
+        "name": "Fabio Pietrella",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308889"
+      },
+      {
+        "id": "d308913_19",
+        "name": "Fabrizio Benzoni",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "LOMBARDIA 3 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308913"
+      },
+      {
+        "id": "d307680_19",
+        "name": "Fabrizio Cecchetti",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307680"
+      },
+      {
+        "id": "d308882_19",
+        "name": "Fabrizio Sala",
+        "party": "Misto",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308882"
+      },
+      {
+        "id": "d308912_19",
+        "name": "Gian Antonio Girelli",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 3 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308912"
+      },
+      {
+        "id": "d50115_19",
+        "name": "Giancarlo Giorgetti",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;50115"
+      },
+      {
+        "id": "d308794_19",
+        "name": "Giangiacomo Calovini",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 3 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308794"
+      },
+      {
+        "id": "d302422_19",
+        "name": "Giovanni Cuperlo",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302422"
+      },
+      {
+        "id": "d308895_19",
+        "name": "Giulia Pastorella",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308895"
+      },
+      {
+        "id": "d39130_19",
+        "name": "Giulio Carlo Danilo Tremonti",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;39130"
+      },
+      {
+        "id": "d307926_19",
+        "name": "Giuseppe Conte",
+        "party": "Movimento 5 Stelle",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307926"
+      },
+      {
+        "id": "d308888_19",
+        "name": "Grazia Di Maggio",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308888"
+      },
+      {
+        "id": "d307641_19",
+        "name": "Igor Giancarlo Iezzi",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307641"
+      },
+      {
+        "id": "d301459_19",
+        "name": "Laura Ravetto",
+        "party": "Misto",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;301459"
+      },
+      {
+        "id": "d306189_19",
+        "name": "Lia Quartapelle Procopio",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306189"
+      },
+      {
+        "id": "d305624_19",
+        "name": "Lorenzo Guerini",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305624"
+      },
+      {
+        "id": "d308886_19",
+        "name": "Lorenzo Malagola",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308886"
+      },
+      {
+        "id": "d308908_19",
+        "name": "Luca Sbardella",
+        "party": "Misto",
+        "coverage": "LOMBARDIA 3 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308908"
+      },
+      {
+        "id": "d306214_19",
+        "name": "Luca Squeri",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LOMBARDIA 3 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306214"
+      },
+      {
+        "id": "d307983_19",
+        "name": "Luca Toccalini",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307983"
+      },
+      {
+        "id": "d308101_19",
+        "name": "Lucrezia Maria Benedetta Mantovani",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308101"
+      },
+      {
+        "id": "d309300_19",
+        "name": "Manuela Maffioli",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 2 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309300"
+      },
+      {
+        "id": "d307612_19",
+        "name": "Marco Osnato",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307612"
+      },
+      {
+        "id": "d305553_19",
+        "name": "Maria Chiara Gadda",
+        "party": "Italia Viva-Il Centro-Renew Europe",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305553"
+      },
+      {
+        "id": "d306176_19",
+        "name": "Matteo Mauri",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306176"
+      },
+      {
+        "id": "d308793_19",
+        "name": "Maurizio Casasco",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LOMBARDIA 3 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308793"
+      },
+      {
+        "id": "d300447_19",
+        "name": "Maurizio Enzo Lupi",
+        "party": "Misto",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;300447"
+      },
+      {
+        "id": "d306382_19",
+        "name": "Mauro Del Barba",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306382"
+      },
+      {
+        "id": "d302762_19",
+        "name": "Nicola Molteni",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302762"
+      },
+      {
+        "id": "d308905_19",
+        "name": "Novo Umberto Maerna",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308905"
+      },
+      {
+        "id": "d301457_19",
+        "name": "Paola Frassinetti",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;301457"
+      },
+      {
+        "id": "d308915_19",
+        "name": "Paola Maria Chiesa",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308915"
+      },
+      {
+        "id": "d307602_19",
+        "name": "Paolo Formentini",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 3 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307602"
+      },
+      {
+        "id": "d307630_19",
+        "name": "Rebecca Frassini",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 3 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307630"
+      },
+      {
+        "id": "d200291_19",
+        "name": "Riccardo De Corato",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;200291"
+      },
+      {
+        "id": "d308904_19",
+        "name": "Sara Kelany",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308904"
+      },
+      {
+        "id": "d302764_19",
+        "name": "Silvana Andreina Comaroli",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302764"
+      },
+      {
+        "id": "d308891_19",
+        "name": "Silvia Roggiani",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 1 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308891"
+      },
+      {
+        "id": "d307601_19",
+        "name": "Simona Bordonali",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 3 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307601"
+      },
+      {
+        "id": "d307604_19",
+        "name": "Stefano Benigni",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "LOMBARDIA 2 - P02",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307604"
+      },
+      {
+        "id": "d306349_19",
+        "name": "Stefano Candiani",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 2 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306349"
+      },
+      {
+        "id": "d308885_19",
+        "name": "Stefano Giovanni Maullu",
+        "party": "Fratelli D'Italia",
+        "coverage": "LOMBARDIA 1 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308885"
+      },
+      {
+        "id": "d309400_19",
+        "name": "Stefano Locatelli",
+        "party": "Lega - Salvini Premier",
+        "coverage": "LOMBARDIA 3 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309400"
+      },
+      {
+        "id": "d308001_19",
+        "name": "Valentina Barzotti",
+        "party": "Movimento 5 Stelle",
+        "coverage": "LOMBARDIA 4 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308001"
+      },
+      {
+        "id": "d302746_19",
+        "name": "Vinicio Giuseppe Guido Peluffo",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "LOMBARDIA 3 - P01",
+        "region": "Lombardia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302746"
+      }
+    ],
+    "Piemonte": [
+      {
+        "id": "d307475_19",
+        "name": "Alberto Luigi Gusmeroli",
+        "party": "Lega - Salvini Premier",
+        "coverage": "PIEMONTE 2 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307475"
+      },
+      {
+        "id": "d307502_19",
+        "name": "Alessandro Giglio Vigna",
+        "party": "Lega - Salvini Premier",
+        "coverage": "PIEMONTE 1 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307502"
+      },
+      {
+        "id": "d307471_19",
+        "name": "Alessandro Manuel Benvenuto",
+        "party": "Lega - Salvini Premier",
+        "coverage": "PIEMONTE 1 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307471"
+      },
+      {
+        "id": "d307479_19",
+        "name": "Andrea Delmastro Delle Vedove",
+        "party": "Fratelli D'Italia",
+        "coverage": "PIEMONTE 2 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307479"
+      },
+      {
+        "id": "d307508_19",
+        "name": "Andrea Giaccone",
+        "party": "Lega - Salvini Premier",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307508"
+      },
+      {
+        "id": "d308809_19",
+        "name": "Antonino Iaria",
+        "party": "Movimento 5 Stelle",
+        "coverage": "PIEMONTE 1 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308809"
+      },
+      {
+        "id": "d307464_19",
+        "name": "Augusta Montaruli",
+        "party": "Fratelli D'Italia",
+        "coverage": "PIEMONTE 1 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307464"
+      },
+      {
+        "id": "d308824_19",
+        "name": "Chiara Appendino",
+        "party": "Movimento 5 Stelle",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308824"
+      },
+      {
+        "id": "d306008_19",
+        "name": "Chiara Gribaudo",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306008"
+      },
+      {
+        "id": "d307478_19",
+        "name": "Daniela Ruffino",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "PIEMONTE 1 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307478"
+      },
+      {
+        "id": "d302980_19",
+        "name": "Elena Maccanti",
+        "party": "Lega - Salvini Premier",
+        "coverage": "PIEMONTE 1 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302980"
+      },
+      {
+        "id": "d308822_19",
+        "name": "Emanuele Pozzolo",
+        "party": "Misto",
+        "coverage": "PIEMONTE 2 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308822"
+      },
+      {
+        "id": "d308826_19",
+        "name": "Fabrizio Comba",
+        "party": "Fratelli D'Italia",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308826"
+      },
+      {
+        "id": "d306398_19",
+        "name": "Federico Fornaro",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "PIEMONTE 2 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306398"
+      },
+      {
+        "id": "d303089_19",
+        "name": "Gilberto Pichetto Fratin",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "PIEMONTE 1 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;303089"
+      },
+      {
+        "id": "d308813_19",
+        "name": "Immacolata Zurzolo",
+        "party": "Fratelli D'Italia",
+        "coverage": "PIEMONTE 1 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308813"
+      },
+      {
+        "id": "d307328_19",
+        "name": "Luigi Marattin",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307328"
+      },
+      {
+        "id": "d308796_19",
+        "name": "Marcello Coppo",
+        "party": "Fratelli D'Italia",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308796"
+      },
+      {
+        "id": "d308810_19",
+        "name": "Marco Grimaldi",
+        "party": "Misto",
+        "coverage": "PIEMONTE 1 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308810"
+      },
+      {
+        "id": "d308812_19",
+        "name": "Marco Perissa",
+        "party": "Fratelli D'Italia",
+        "coverage": "PIEMONTE 1 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308812"
+      },
+      {
+        "id": "d306412_19",
+        "name": "Maria Cecilia Guerra",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "PIEMONTE 1 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306412"
+      },
+      {
+        "id": "d307402_19",
+        "name": "Matilde Siracusano",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307402"
+      },
+      {
+        "id": "d307826_19",
+        "name": "Mauro Antonio Donato Laus",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "PIEMONTE 1 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307826"
+      },
+      {
+        "id": "d308815_19",
+        "name": "Mauro Berruto",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "PIEMONTE 1 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308815"
+      },
+      {
+        "id": "d307511_19",
+        "name": "Monica Ciaburro",
+        "party": "Fratelli D'Italia",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307511"
+      },
+      {
+        "id": "d307436_19",
+        "name": "Riccardo Magi",
+        "party": "Misto",
+        "coverage": "PIEMONTE 1 - P01",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307436"
+      },
+      {
+        "id": "d307507_19",
+        "name": "Riccardo Molinari",
+        "party": "Lega - Salvini Premier",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307507"
+      },
+      {
+        "id": "d307496_19",
+        "name": "Roberto Pella",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "PIEMONTE 1 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307496"
+      },
+      {
+        "id": "d308825_19",
+        "name": "Vincenzo Amich",
+        "party": "Fratelli D'Italia",
+        "coverage": "PIEMONTE 2 - P02",
+        "region": "Piemonte",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308825"
+      }
+    ],
+    "Sicilia": [
+      {
+        "id": "d308900_19",
+        "name": "Anastasio Carra'",
+        "party": "Lega - Salvini Premier",
+        "coverage": "SICILIA 2 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308900"
+      },
+      {
+        "id": "d307406_19",
+        "name": "Angela Raffa",
+        "party": "Movimento 5 Stelle",
+        "coverage": "SICILIA 2 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307406"
+      },
+      {
+        "id": "d308902_19",
+        "name": "Anthony Emanuele Barbagallo",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "SICILIA 2 - P03",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308902"
+      },
+      {
+        "id": "d302913_19",
+        "name": "Antonino Minardo",
+        "party": "Lega - Salvini Premier",
+        "coverage": "SICILIA 2 - P03",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302913"
+      },
+      {
+        "id": "d308823_19",
+        "name": "Antonio Giordano",
+        "party": "Fratelli D'Italia",
+        "coverage": "SICILIA 1 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308823"
+      },
+      {
+        "id": "d308761_19",
+        "name": "Calogero Pisano",
+        "party": "Misto",
+        "coverage": "SICILIA 1 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308761"
+      },
+      {
+        "id": "d308818_19",
+        "name": "Daniela Morfino",
+        "party": "Movimento 5 Stelle",
+        "coverage": "SICILIA 1 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308818"
+      },
+      {
+        "id": "d307394_19",
+        "name": "Davide Aiello",
+        "party": "Movimento 5 Stelle",
+        "coverage": "SICILIA 1 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307394"
+      },
+      {
+        "id": "d306005_19",
+        "name": "Davide Faraone",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "SICILIA 1 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306005"
+      },
+      {
+        "id": "d308898_19",
+        "name": "Eliana Longi",
+        "party": "Fratelli D'Italia",
+        "coverage": "SICILIA 2 - P03",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308898"
+      },
+      {
+        "id": "d307418_19",
+        "name": "Filippo Scerra",
+        "party": "Movimento 5 Stelle",
+        "coverage": "SICILIA 2 - P03",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307418"
+      },
+      {
+        "id": "d308767_19",
+        "name": "Francesco Gallo",
+        "party": "Misto",
+        "coverage": "SICILIA 2 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308767"
+      },
+      {
+        "id": "d308764_19",
+        "name": "Francesco Maria Salvatore Ciancitto",
+        "party": "Fratelli D'Italia",
+        "coverage": "SICILIA 2 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308764"
+      },
+      {
+        "id": "d300369_19",
+        "name": "Francesco Saverio Romano",
+        "party": "Misto",
+        "coverage": "SICILIA 1 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;300369"
+      },
+      {
+        "id": "d308819_19",
+        "name": "Gianluca Caramanna",
+        "party": "Fratelli D'Italia",
+        "coverage": "SICILIA 1 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308819"
+      },
+      {
+        "id": "d307130_19",
+        "name": "Giorgio Mule'",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "SICILIA 1 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307130"
+      },
+      {
+        "id": "d308821_19",
+        "name": "Giovanna Iacono",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "SICILIA 1 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308821"
+      },
+      {
+        "id": "d308765_19",
+        "name": "Giovanni Luca Cannata",
+        "party": "Fratelli D'Italia",
+        "coverage": "SICILIA 2 - P03",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308765"
+      },
+      {
+        "id": "d306158_19",
+        "name": "Giuseppe Castiglione",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "SICILIA 2 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306158"
+      },
+      {
+        "id": "d308243_19",
+        "name": "Giuseppe Luciano Calogero Provenzano",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "SICILIA 1 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308243"
+      },
+      {
+        "id": "d308820_19",
+        "name": "Ida Carmina",
+        "party": "Movimento 5 Stelle",
+        "coverage": "SICILIA 1 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308820"
+      },
+      {
+        "id": "d307416_19",
+        "name": "Luciano Cantone",
+        "party": "Movimento 5 Stelle",
+        "coverage": "SICILIA 2 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307416"
+      },
+      {
+        "id": "d308897_19",
+        "name": "Manlio Messina",
+        "party": "Misto",
+        "coverage": "SICILIA 2 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308897"
+      },
+      {
+        "id": "d307400_19",
+        "name": "Maria Carolina Varchi",
+        "party": "Fratelli D'Italia",
+        "coverage": "SICILIA 1 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307400"
+      },
+      {
+        "id": "d308901_19",
+        "name": "Maria Stefania Marino",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "SICILIA 2 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308901"
+      },
+      {
+        "id": "d307185_19",
+        "name": "Marta Antonia Fascina",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "SICILIA 1 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307185"
+      },
+      {
+        "id": "d300444_19",
+        "name": "Maurizio Leo",
+        "party": "Fratelli D'Italia",
+        "coverage": "SICILIA 2 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;300444"
+      },
+      {
+        "id": "d302838_19",
+        "name": "Michela Vittoria Brambilla",
+        "party": "Misto",
+        "coverage": "SICILIA 1 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302838"
+      },
+      {
+        "id": "d308899_19",
+        "name": "Paolo Emilio Russo",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "SICILIA 2 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308899"
+      },
+      {
+        "id": "d308766_19",
+        "name": "Tommaso Antonino Calderone",
+        "party": "Misto",
+        "coverage": "SICILIA 2 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308766"
+      },
+      {
+        "id": "d307388_19",
+        "name": "Valentina D'Orso",
+        "party": "Movimento 5 Stelle",
+        "coverage": "SICILIA 1 - P01",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307388"
+      },
+      {
+        "id": "d307903_19",
+        "name": "Valeria Carmela Maria Sudano",
+        "party": "Lega - Salvini Premier",
+        "coverage": "SICILIA 2 - P02",
+        "region": "Sicilia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307903"
+      }
+    ],
+    "Toscana": [
+      {
+        "id": "d308884_19",
+        "name": "Alessandro Amorese",
+        "party": "Fratelli D'Italia",
+        "coverage": "TOSCANA - P01",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308884"
+      },
+      {
+        "id": "d308890_19",
+        "name": "Andrea Barabotti",
+        "party": "Lega - Salvini Premier",
+        "coverage": "TOSCANA - P01",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308890"
+      },
+      {
+        "id": "d308896_19",
+        "name": "Andrea Quartini",
+        "party": "Movimento 5 Stelle",
+        "coverage": "TOSCANA - P03",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308896"
+      },
+      {
+        "id": "d302069_19",
+        "name": "Arturo Scotto",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "TOSCANA - P03",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302069"
+      },
+      {
+        "id": "d308879_19",
+        "name": "Chiara Tenerini",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "TOSCANA - P02",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308879"
+      },
+      {
+        "id": "d302867_19",
+        "name": "Deborah Bergamini",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "TOSCANA - P01",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302867"
+      },
+      {
+        "id": "d307143_19",
+        "name": "Edoardo Ziello",
+        "party": "Lega - Salvini Premier",
+        "coverage": "TOSCANA - P03",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307143"
+      },
+      {
+        "id": "d308878_19",
+        "name": "Elisa Montemagni",
+        "party": "Lega - Salvini Premier",
+        "coverage": "TOSCANA - P01",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308878"
+      },
+      {
+        "id": "d308881_19",
+        "name": "Emiliano Fossi",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "TOSCANA - P03",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308881"
+      },
+      {
+        "id": "d307248_19",
+        "name": "Erica Mazzetti",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "TOSCANA - P01",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307248"
+      },
+      {
+        "id": "d308877_19",
+        "name": "Fabrizio Rossi",
+        "party": "Fratelli D'Italia",
+        "coverage": "TOSCANA - P02",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308877"
+      },
+      {
+        "id": "d308880_19",
+        "name": "Federico Gianassi",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "TOSCANA - P03",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308880"
+      },
+      {
+        "id": "d306003_19",
+        "name": "Francesco Bonifazi",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "TOSCANA - P03",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306003"
+      },
+      {
+        "id": "d308887_19",
+        "name": "Francesco Michelotti",
+        "party": "Fratelli D'Italia",
+        "coverage": "TOSCANA - P02",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308887"
+      },
+      {
+        "id": "d307246_19",
+        "name": "Giovanni Donzelli",
+        "party": "Fratelli D'Italia",
+        "coverage": "TOSCANA - P03",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307246"
+      },
+      {
+        "id": "d309260_19",
+        "name": "Irene Gori",
+        "party": "Fratelli D'Italia",
+        "coverage": "TOSCANA - P01",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309260"
+      },
+      {
+        "id": "d305757_19",
+        "name": "Laura Boldrini",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "TOSCANA - P02",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305757"
+      },
+      {
+        "id": "d308892_19",
+        "name": "Marco Furfaro",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "TOSCANA - P01",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308892"
+      },
+      {
+        "id": "d308894_19",
+        "name": "Marco Simiani",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "TOSCANA - P02",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308894"
+      },
+      {
+        "id": "d305880_19",
+        "name": "Nicola Fratoianni",
+        "party": "Alleanza Verdi E Sinistra",
+        "coverage": "TOSCANA - P03",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305880"
+      },
+      {
+        "id": "d307250_19",
+        "name": "Riccardo Ricciardi",
+        "party": "Movimento 5 Stelle",
+        "coverage": "TOSCANA - P02",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307250"
+      },
+      {
+        "id": "d307142_19",
+        "name": "Riccardo Zucconi",
+        "party": "Fratelli D'Italia",
+        "coverage": "TOSCANA - P01",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307142"
+      },
+      {
+        "id": "d305549_19",
+        "name": "Simona Bonafe'",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "TOSCANA - P03",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305549"
+      },
+      {
+        "id": "d307851_19",
+        "name": "Tiziana Nisini",
+        "party": "Lega - Salvini Premier",
+        "coverage": "TOSCANA - P02",
+        "region": "Toscana",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307851"
+      }
+    ],
+    "Veneto": [
+      {
+        "id": "d309320_19",
+        "name": "Alberto Di Rubba",
+        "party": "Lega - Salvini Premier",
+        "coverage": "VENETO 2",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309320"
+      },
+      {
+        "id": "d308862_19",
+        "name": "Alessandro Urzi'",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 2 - P02",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308862"
+      },
+      {
+        "id": "d307570_19",
+        "name": "Arianna Lazzarini",
+        "party": "Lega - Salvini Premier",
+        "coverage": "VENETO 2 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307570"
+      },
+      {
+        "id": "d308798_19",
+        "name": "Carlo Nordio",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308798"
+      },
+      {
+        "id": "d307575_19",
+        "name": "Ciro Maschio",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 2 - P03",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307575"
+      },
+      {
+        "id": "d307688_19",
+        "name": "Dimitri Coin",
+        "party": "Lega - Salvini Premier",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307688"
+      },
+      {
+        "id": "d308244_19",
+        "name": "Elena Bonetti",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "VENETO 2 - P02",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308244"
+      },
+      {
+        "id": "d301558_19",
+        "name": "Elisabetta Gardini",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 2 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;301558"
+      },
+      {
+        "id": "d306352_19",
+        "name": "Enrico Cappelletti",
+        "party": "Movimento 5 Stelle",
+        "coverage": "VENETO 2 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306352"
+      },
+      {
+        "id": "d307585_19",
+        "name": "Erik Umberto Pretto",
+        "party": "Lega - Salvini Premier",
+        "coverage": "VENETO 2 - P02",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307585"
+      },
+      {
+        "id": "d308799_19",
+        "name": "Francesco Filini",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308799"
+      },
+      {
+        "id": "d308801_19",
+        "name": "Gianangelo Bof",
+        "party": "Misto",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308801"
+      },
+      {
+        "id": "d308860_19",
+        "name": "Gianmarco Mazzi",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 2 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308860"
+      },
+      {
+        "id": "d307686_19",
+        "name": "Giorgia Andreuzza",
+        "party": "Lega - Salvini Premier",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307686"
+      },
+      {
+        "id": "d309321_19",
+        "name": "Giulio Centenaro",
+        "party": "Lega - Salvini Premier",
+        "coverage": "VENETO 2",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309321"
+      },
+      {
+        "id": "d307689_19",
+        "name": "Ingrid Bisa",
+        "party": "Lega - Salvini Premier",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307689"
+      },
+      {
+        "id": "d307591_19",
+        "name": "Lorenzo Fontana",
+        "party": "Lega - Salvini Premier",
+        "coverage": "VENETO 2 - P03",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307591"
+      },
+      {
+        "id": "d300469_19",
+        "name": "Luana Zanella",
+        "party": "Alleanza Verdi E Sinistra",
+        "coverage": "VENETO 2 - P02",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;300469"
+      },
+      {
+        "id": "d308863_19",
+        "name": "Maddalena Morgante",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 2 - P03",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308863"
+      },
+      {
+        "id": "d308864_19",
+        "name": "Marco Padovani",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 2 - P03",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308864"
+      },
+      {
+        "id": "d307573_19",
+        "name": "Maria Cristina Caretta",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 2 - P02",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307573"
+      },
+      {
+        "id": "d309161_19",
+        "name": "Maria Paola Boscaini",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "VENETO 2 - P03",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309161"
+      },
+      {
+        "id": "d308800_19",
+        "name": "Marina Marchetto",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308800"
+      },
+      {
+        "id": "d308797_19",
+        "name": "Martina Semenzato",
+        "party": "Misto",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308797"
+      },
+      {
+        "id": "d309160_19",
+        "name": "Nadia Romeo",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "VENETO 2 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309160"
+      },
+      {
+        "id": "d307580_19",
+        "name": "Piergiorgio Cortelazzo",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307580"
+      },
+      {
+        "id": "d36500_19",
+        "name": "Piero Franco Fassino",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;36500"
+      },
+      {
+        "id": "d308803_19",
+        "name": "Rachele Scarpa",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308803"
+      },
+      {
+        "id": "d306395_19",
+        "name": "Rosanna Filippin",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "VENETO 2 - P02",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306395"
+      },
+      {
+        "id": "d308855_19",
+        "name": "Silvio Giovine",
+        "party": "Fratelli D'Italia",
+        "coverage": "VENETO 2 - P02",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308855"
+      },
+      {
+        "id": "d308802_19",
+        "name": "Valentina Grippo",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "VENETO 1 - P01",
+        "region": "Veneto",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308802"
+      }
+    ],
+    "Umbria": [
+      {
+        "id": "d305704_19",
+        "name": "Anna Ascani",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "UMBRIA - P01",
+        "region": "Umbria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305704"
+      },
+      {
+        "id": "d302968_19",
+        "name": "Catia Polidori",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "UMBRIA - P01",
+        "region": "Umbria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302968"
+      },
+      {
+        "id": "d307452_19",
+        "name": "Emanuele Prisco",
+        "party": "Fratelli D'Italia",
+        "coverage": "UMBRIA - P01",
+        "region": "Umbria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307452"
+      },
+      {
+        "id": "d308221_19",
+        "name": "Emma Pavanelli",
+        "party": "Movimento 5 Stelle",
+        "coverage": "UMBRIA - P01",
+        "region": "Umbria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308221"
+      },
+      {
+        "id": "d307454_19",
+        "name": "Raffaele Nevi",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "UMBRIA - P01",
+        "region": "Umbria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307454"
+      },
+      {
+        "id": "d307420_19",
+        "name": "Virginio Caparvi",
+        "party": "Lega - Salvini Premier",
+        "coverage": "UMBRIA - P01",
+        "region": "Umbria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307420"
+      }
+    ],
+    "Marche": [
+      {
+        "id": "d308805_19",
+        "name": "Antonio Baldelli",
+        "party": "Fratelli D'Italia",
+        "coverage": "MARCHE - P01",
+        "region": "Marche",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308805"
+      },
+      {
+        "id": "d308804_19",
+        "name": "Augusto Curti",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "MARCHE - P01",
+        "region": "Marche",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308804"
+      },
+      {
+        "id": "d307752_19",
+        "name": "Francesco Battistoni",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "MARCHE - P01",
+        "region": "Marche",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307752"
+      },
+      {
+        "id": "d307173_19",
+        "name": "Giorgia Latini",
+        "party": "Lega - Salvini Premier",
+        "coverage": "MARCHE - P01",
+        "region": "Marche",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307173"
+      },
+      {
+        "id": "d307803_19",
+        "name": "Giorgio Fede",
+        "party": "Movimento 5 Stelle",
+        "coverage": "MARCHE - P01",
+        "region": "Marche",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307803"
+      },
+      {
+        "id": "d305771_19",
+        "name": "Irene Manzi",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "MARCHE - P01",
+        "region": "Marche",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305771"
+      },
+      {
+        "id": "d308421_19",
+        "name": "Lucia Albano",
+        "party": "Fratelli D'Italia",
+        "coverage": "MARCHE - P01",
+        "region": "Marche",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308421"
+      },
+      {
+        "id": "d307453_19",
+        "name": "Riccardo Augusto Marchetti",
+        "party": "Lega - Salvini Premier",
+        "coverage": "MARCHE - P01",
+        "region": "Marche",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307453"
+      },
+      {
+        "id": "d308762_19",
+        "name": "Stefano Maria Benvenuti Gostoli",
+        "party": "Fratelli D'Italia",
+        "coverage": "MARCHE - P01",
+        "region": "Marche",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308762"
+      }
+    ],
+    "Calabria": [
+      {
+        "id": "d308909_19",
+        "name": "Alfredo Antoniozzi",
+        "party": "Fratelli D'Italia",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308909"
+      },
+      {
+        "id": "d308620_19",
+        "name": "Andrea Gentile",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308620"
+      },
+      {
+        "id": "d307564_19",
+        "name": "Anna Laura Orrico",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307564"
+      },
+      {
+        "id": "d307718_19",
+        "name": "Domenico Furgiuele",
+        "party": "Misto",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307718"
+      },
+      {
+        "id": "d302748_19",
+        "name": "Eugenia Maria Roccella",
+        "party": "Fratelli D'Italia",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;302748"
+      },
+      {
+        "id": "d309360_19",
+        "name": "Fabio Roscioli",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "CALABRIA",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;309360"
+      },
+      {
+        "id": "d308906_19",
+        "name": "Giovanni Arruzzolo",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308906"
+      },
+      {
+        "id": "d307837_19",
+        "name": "Giuseppe Tommaso Vincenzo Mangialavori",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307837"
+      },
+      {
+        "id": "d306139_19",
+        "name": "Nicola Stumpo",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306139"
+      },
+      {
+        "id": "d307726_19",
+        "name": "Riccardo Tucci",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307726"
+      },
+      {
+        "id": "d308911_19",
+        "name": "Simona Loizzo",
+        "party": "Lega - Salvini Premier",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308911"
+      },
+      {
+        "id": "d307435_19",
+        "name": "Vittoria Baldino",
+        "party": "Movimento 5 Stelle",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307435"
+      },
+      {
+        "id": "d307567_19",
+        "name": "Wanda Ferro",
+        "party": "Fratelli D'Italia",
+        "coverage": "CALABRIA - P01",
+        "region": "Calabria",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307567"
+      }
+    ],
+    "Trentino-Alto Adige/Südtirol": [
+      {
+        "id": "d308832_19",
+        "name": "Alessia Ambrosi",
+        "party": "Fratelli D'Italia",
+        "coverage": "TRENTINO-ALTO ADIGE/SÜDTIROL - P01",
+        "region": "Trentino-Alto Adige/Südtirol",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308832"
+      },
+      {
+        "id": "d307918_19",
+        "name": "Andrea De Bertoldi",
+        "party": "Misto",
+        "coverage": "TRENTINO-ALTO ADIGE/SÜDTIROL - P01",
+        "region": "Trentino-Alto Adige/Südtirol",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307918"
+      },
+      {
+        "id": "d307902_19",
+        "name": "Dieter Steger",
+        "party": "Misto",
+        "coverage": "TRENTINO-ALTO ADIGE/SÜDTIROL - P01",
+        "region": "Trentino-Alto Adige/Südtirol",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307902"
+      },
+      {
+        "id": "d305586_19",
+        "name": "Manfred Schullian",
+        "party": "Misto",
+        "coverage": "TRENTINO-ALTO ADIGE/SÜDTIROL - P01",
+        "region": "Trentino-Alto Adige/Südtirol",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305586"
+      },
+      {
+        "id": "d305580_19",
+        "name": "Renate Gebhard",
+        "party": "Misto",
+        "coverage": "TRENTINO-ALTO ADIGE/SÜDTIROL - P01",
+        "region": "Trentino-Alto Adige/Südtirol",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305580"
+      },
+      {
+        "id": "d308834_19",
+        "name": "Sara Ferrari",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "TRENTINO-ALTO ADIGE/SÜDTIROL - P01",
+        "region": "Trentino-Alto Adige/Südtirol",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308834"
+      },
+      {
+        "id": "d307716_19",
+        "name": "Vanessa Cattoi",
+        "party": "Lega - Salvini Premier",
+        "coverage": "TRENTINO-ALTO ADIGE/SÜDTIROL - P01",
+        "region": "Trentino-Alto Adige/Südtirol",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307716"
+      }
+    ],
+    "Sardegna": [
+      {
+        "id": "d306417_19",
+        "name": "Bachisio Silvio Lai",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306417"
+      },
+      {
+        "id": "d308769_19",
+        "name": "Barbara Polo",
+        "party": "Fratelli D'Italia",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308769"
+      },
+      {
+        "id": "d308770_19",
+        "name": "Dario Giagoni",
+        "party": "Lega - Salvini Premier",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308770"
+      },
+      {
+        "id": "d308861_19",
+        "name": "Francesca Ghirra",
+        "party": "Misto",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308861"
+      },
+      {
+        "id": "d308859_19",
+        "name": "Francesco Mura",
+        "party": "Fratelli D'Italia",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308859"
+      },
+      {
+        "id": "d308768_19",
+        "name": "Gianni Lampis",
+        "party": "Fratelli D'Italia",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308768"
+      },
+      {
+        "id": "d307109_19",
+        "name": "Mario Perantoni",
+        "party": "Movimento 5 Stelle",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307109"
+      },
+      {
+        "id": "d307223_19",
+        "name": "Pietro Pittalis",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307223"
+      },
+      {
+        "id": "d307219_19",
+        "name": "Salvatore Deidda",
+        "party": "Fratelli D'Italia",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307219"
+      },
+      {
+        "id": "d308858_19",
+        "name": "Susanna Cherchi",
+        "party": "Movimento 5 Stelle",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308858"
+      },
+      {
+        "id": "d307215_19",
+        "name": "Ugo Cappellacci",
+        "party": "Forza Italia - Berlusconi Presidente - Ppe",
+        "coverage": "SARDEGNA - P01",
+        "region": "Sardegna",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307215"
+      }
+    ],
+    "Friuli-Venezia Giulia": [
+      {
+        "id": "d307374_19",
+        "name": "Debora Serracchiani",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "FRIULI-VENEZIA GIULIA - P01",
+        "region": "Friuli-Venezia Giulia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307374"
+      },
+      {
+        "id": "d308940_19",
+        "name": "Emanuele Loperfido",
+        "party": "Fratelli D'Italia",
+        "coverage": "FRIULI-VENEZIA GIULIA - P01",
+        "region": "Friuli-Venezia Giulia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308940"
+      },
+      {
+        "id": "d308942_19",
+        "name": "Graziano Pizzimenti",
+        "party": "Lega - Salvini Premier",
+        "coverage": "FRIULI-VENEZIA GIULIA - P01",
+        "region": "Friuli-Venezia Giulia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308942"
+      },
+      {
+        "id": "d306379_19",
+        "name": "Isabella De Monte",
+        "party": "Azione - Italia Viva - Renew Europe",
+        "coverage": "FRIULI-VENEZIA GIULIA - P01",
+        "region": "Friuli-Venezia Giulia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;306379"
+      },
+      {
+        "id": "d307376_19",
+        "name": "Massimiliano Panizzut",
+        "party": "Lega - Salvini Premier",
+        "coverage": "FRIULI-VENEZIA GIULIA - P01",
+        "region": "Friuli-Venezia Giulia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307376"
+      },
+      {
+        "id": "d308941_19",
+        "name": "Nicole Matteoni",
+        "party": "Fratelli D'Italia",
+        "coverage": "FRIULI-VENEZIA GIULIA - P01",
+        "region": "Friuli-Venezia Giulia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308941"
+      },
+      {
+        "id": "d307138_19",
+        "name": "Vannia Gava",
+        "party": "Lega - Salvini Premier",
+        "coverage": "FRIULI-VENEZIA GIULIA - P01",
+        "region": "Friuli-Venezia Giulia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307138"
+      },
+      {
+        "id": "d305688_19",
+        "name": "Walter Rizzetto",
+        "party": "Fratelli D'Italia",
+        "coverage": "FRIULI-VENEZIA GIULIA - P01",
+        "region": "Friuli-Venezia Giulia",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305688"
+      }
+    ],
+    "Basilicata": [
+      {
+        "id": "d308939_19",
+        "name": "Aldo Mattia",
+        "party": "Fratelli D'Italia",
+        "coverage": "BASILICATA - P01",
+        "region": "Basilicata",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308939"
+      },
+      {
+        "id": "d307829_19",
+        "name": "Arnaldo Lomuti",
+        "party": "Movimento 5 Stelle",
+        "coverage": "BASILICATA - P01",
+        "region": "Basilicata",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307829"
+      },
+      {
+        "id": "d307162_19",
+        "name": "Salvatore Caiata",
+        "party": "Fratelli D'Italia",
+        "coverage": "BASILICATA - P01",
+        "region": "Basilicata",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;307162"
+      },
+      {
+        "id": "d305931_19",
+        "name": "Vincenzo Amendola",
+        "party": "Partito Democratico - Italia Democratica E Progressista",
+        "coverage": "BASILICATA - P01",
+        "region": "Basilicata",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;305931"
+      }
+    ],
+    "Molise": [
+      {
+        "id": "d308920_19",
+        "name": "Elisabetta Christiana Lancellotta",
+        "party": "Fratelli D'Italia",
+        "coverage": "MOLISE - P01",
+        "region": "Molise",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308920"
+      },
+      {
+        "id": "d301439_19",
+        "name": "Lorenzo Cesa",
+        "party": "Misto",
+        "coverage": "MOLISE - P01",
+        "region": "Molise",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;301439"
+      }
+    ],
+    "Valle d'Aosta/Vallée d'Aoste": [
+      {
+        "id": "d308760_19",
+        "name": "Franco Manes",
+        "party": "Misto",
+        "coverage": "VALLE D'AOSTA",
+        "region": "Valle d'Aosta/Vallée d'Aoste",
+        "sourceUrl": "http://www.camera.it/uri-res/N2Ls?urn:camera-it:parlamento:scheda.personale:camera;19.legislatura;308760"
+      }
+    ]
+  }
+}

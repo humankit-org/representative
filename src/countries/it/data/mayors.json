@@ -1,0 +1,644 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata P6 on Italian comuni (best effort)",
+  "byCode": {
+    "108012": {
+      "name": "Antonio Marco Troiano",
+      "wikidataId": "Q21600100"
+    },
+    "108033": {
+      "name": "Paolo Pilotto",
+      "wikidataId": "Q112733381"
+    },
+    "112001": {
+      "name": "Raimondo Cacciotto",
+      "wikidataId": "Q126487294"
+    },
+    "058091": {
+      "name": "Roberto Gualtieri",
+      "wikidataId": "Q948169"
+    },
+    "015146": {
+      "name": "Giuseppe Sala",
+      "wikidataId": "Q17146774"
+    },
+    "001272": {
+      "name": "Chiara Appendino",
+      "wikidataId": "Q24701812"
+    },
+    "015046": {
+      "name": "Matteo Modica",
+      "wikidataId": "Q112686906"
+    },
+    "016024": {
+      "name": "Elena Carnevali",
+      "wikidataId": "Q15961974"
+    },
+    "027042": {
+      "name": "Simone Venturini",
+      "wikidataId": "Q139920779"
+    },
+    "012026": {
+      "name": "Emanuele Antonelli",
+      "wikidataId": "Q24343738"
+    },
+    "013075": {
+      "name": "Alessandro Rapinese",
+      "wikidataId": "Q112628488"
+    },
+    "010025": {
+      "name": "Silvia Salis",
+      "wikidataId": "Q1464665"
+    },
+    "037006": {
+      "name": "Matteo Lepore",
+      "wikidataId": "Q108805189"
+    },
+    "092009": {
+      "name": "Paolo Truzzu",
+      "wikidataId": "Q64686767"
+    },
+    "087015": {
+      "name": "Enrico Trantino",
+      "wikidataId": "Q119101885"
+    },
+    "023091": {
+      "name": "Damiano Tommasi",
+      "wikidataId": "Q350271"
+    },
+    "048017": {
+      "name": "Sara Funaro",
+      "wikidataId": "Q123753241"
+    },
+    "063049": {
+      "name": "Gaetano Manfredi",
+      "wikidataId": "Q45359418"
+    },
+    "082053": {
+      "name": "Roberto Lagalla",
+      "wikidataId": "Q111307351"
+    },
+    "068028": {
+      "name": "Marco Alessandrini",
+      "wikidataId": "Q17423961"
+    },
+    "007003": {
+      "name": "Raffaele Rocco",
+      "wikidataId": "Q136497702"
+    },
+    "022205": {
+      "name": "Alessandro Andreatta",
+      "wikidataId": "Q3609808"
+    },
+    "042002": {
+      "name": "Daniele Silvetti",
+      "wikidataId": "Q118869666"
+    },
+    "072006": {
+      "name": "Vito Leccese",
+      "wikidataId": "Q17399556"
+    },
+    "026086": {
+      "name": "Mario Conte",
+      "wikidataId": "Q54977540"
+    },
+    "006003": {
+      "name": "Giorgio Abonante",
+      "wikidataId": "Q112628481"
+    },
+    "017029": {
+      "name": "Laura Castelletti",
+      "wikidataId": "Q118398893"
+    },
+    "097042": {
+      "name": "Mauro Gattinoni",
+      "wikidataId": "Q99980585"
+    },
+    "098031": {
+      "name": "Andrea Furegato",
+      "wikidataId": "Q112567631"
+    },
+    "012133": {
+      "name": "Davide Galimberti",
+      "wikidataId": "Q24717797"
+    },
+    "021008": {
+      "name": "Claudio Corrarati",
+      "wikidataId": "Q134511435"
+    },
+    "040007": {
+      "name": "Enzo Lattuca",
+      "wikidataId": "Q8220408"
+    },
+    "049009": {
+      "name": "Luca Salvetti",
+      "wikidataId": "Q64576513"
+    },
+    "069022": {
+      "name": "Diego Ferrara",
+      "wikidataId": "Q99980586"
+    },
+    "008031": {
+      "name": "Carlo Capacci",
+      "wikidataId": "Q19402397"
+    },
+    "039014": {
+      "name": "Alessandro Barattoni",
+      "wikidataId": "Q134668761"
+    },
+    "040012": {
+      "name": "Gian Luca Zattini",
+      "wikidataId": "Q64591377"
+    },
+    "099014": {
+      "name": "Andrea Gnassi",
+      "wikidataId": "Q3615767"
+    },
+    "046017": {
+      "name": "Mario Pardini",
+      "wikidataId": "Q112733254"
+    },
+    "050026": {
+      "name": "Michele Conti",
+      "wikidataId": "Q55832570"
+    },
+    "075035": {
+      "name": "Mauro Gattinoni",
+      "wikidataId": "Q99980585"
+    },
+    "062008": {
+      "name": "Clemente Mastella",
+      "wikidataId": "Q1394911"
+    },
+    "090064": {
+      "name": "Nicola Sanna",
+      "wikidataId": "Q22946356"
+    },
+    "089017": {
+      "name": "Francesco Italia",
+      "wikidataId": "Q55196057"
+    },
+    "028001": {
+      "name": "Federico Barbierato",
+      "wikidataId": "Q127600739"
+    },
+    "011015": {
+      "name": "Pierluigi Peracchini",
+      "wikidataId": "Q39522860"
+    },
+    "055032": {
+      "name": "Leopoldo Di Girolamo",
+      "wikidataId": "Q3830689"
+    },
+    "001031": {
+      "name": "Gianfranco Bellardi",
+      "wikidataId": "Q57700904"
+    },
+    "001143": {
+      "name": "Pier Franco Causone",
+      "wikidataId": "Q28381357"
+    },
+    "006026": {
+      "name": "Claudio Scagliotti",
+      "wikidataId": "Q137177119"
+    },
+    "003068": {
+      "name": "Davide Ferrari",
+      "wikidataId": "Q65681309"
+    },
+    "012108": {
+      "name": "Giovanni Montano",
+      "wikidataId": "Q99688894"
+    },
+    "023052": {
+      "name": "Giorgio Dal Negro",
+      "wikidataId": "Q125483247"
+    },
+    "023035": {
+      "name": "Mirco Corrado Frapporti",
+      "wikidataId": "Q22336436"
+    },
+    "024008": {
+      "name": "Alessia Bevilacqua",
+      "wikidataId": "Q137667838"
+    },
+    "023078": {
+      "name": "Raffallo Campostrini",
+      "wikidataId": "Q22334551"
+    },
+    "023077": {
+      "name": "Roberto Albino Zorzi",
+      "wikidataId": "Q22335433"
+    },
+    "023076": {
+      "name": "Gerardo Zantedeschi",
+      "wikidataId": "Q78470151"
+    },
+    "023058": {
+      "name": "Gabriella Mucci",
+      "wikidataId": "Q125704414"
+    },
+    "023086": {
+      "name": "Giampaolo Bertera",
+      "wikidataId": "Q94782209"
+    },
+    "066026": {
+      "name": "Luciano Mucciante",
+      "wikidataId": "Q70746579"
+    },
+    "074003": {
+      "name": "Angelo Palmisano",
+      "wikidataId": "Q123554546"
+    },
+    "074005": {
+      "name": "Lorenzo Perrini",
+      "wikidataId": "Q123739683"
+    },
+    "012078": {
+      "name": "Giampiero Mari",
+      "wikidataId": "Q105421950"
+    },
+    "012046": {
+      "name": "Giancarlo Frigeri",
+      "wikidataId": "Q105828594"
+    },
+    "015213": {
+      "name": "Nilde Moretti",
+      "wikidataId": "Q95358577"
+    },
+    "019076": {
+      "name": "Marchesino Stanga",
+      "wikidataId": "Q131870455"
+    },
+    "015118": {
+      "name": "Cristiana Cirelli",
+      "wikidataId": "Q63882467"
+    },
+    "097035": {
+      "name": "Pietro Pensa",
+      "wikidataId": "Q20022418"
+    },
+    "063065": {
+      "name": "Raffaele De Simone",
+      "wikidataId": "Q26857631"
+    },
+    "036022": {
+      "name": "Nino Lolli",
+      "wikidataId": "Q22069456"
+    },
+    "017069": {
+      "name": "Ilario Cavalleri",
+      "wikidataId": "Q26869658"
+    },
+    "023046": {
+      "name": "Giovanni Viviani",
+      "wikidataId": "Q22341071"
+    },
+    "061079": {
+      "name": "Antonio Vacca",
+      "wikidataId": "Q94899472"
+    },
+    "060046": {
+      "name": "Domenico Alfieri",
+      "wikidataId": "Q64897961"
+    },
+    "049017": {
+      "name": "Demiro Marchi",
+      "wikidataId": "Q118732660"
+    },
+    "046030": {
+      "name": "Maurizio Verona",
+      "wikidataId": "Q47013438"
+    },
+    "021035": {
+      "name": "Armin Gorfer",
+      "wikidataId": "Q113650861"
+    },
+    "084032": {
+      "name": "Calogero Zicari",
+      "wikidataId": "Q70717268"
+    }
+  },
+  "byName": {
+    "roma": {
+      "name": "Roberto Gualtieri",
+      "wikidataId": "Q948169"
+    },
+    "milano": {
+      "name": "Giuseppe Sala",
+      "wikidataId": "Q17146774"
+    },
+    "torino": {
+      "name": "Chiara Appendino",
+      "wikidataId": "Q24701812"
+    },
+    "canegrate": {
+      "name": "Matteo Modica",
+      "wikidataId": "Q112686906"
+    },
+    "bergamo": {
+      "name": "Elena Carnevali",
+      "wikidataId": "Q15961974"
+    },
+    "venezia": {
+      "name": "Simone Venturini",
+      "wikidataId": "Q139920779"
+    },
+    "bustoarsizio": {
+      "name": "Emanuele Antonelli",
+      "wikidataId": "Q24343738"
+    },
+    "como": {
+      "name": "Alessandro Rapinese",
+      "wikidataId": "Q112628488"
+    },
+    "genova": {
+      "name": "Silvia Salis",
+      "wikidataId": "Q1464665"
+    },
+    "bologna": {
+      "name": "Matteo Lepore",
+      "wikidataId": "Q108805189"
+    },
+    "cagliari": {
+      "name": "Paolo Truzzu",
+      "wikidataId": "Q64686767"
+    },
+    "catania": {
+      "name": "Enrico Trantino",
+      "wikidataId": "Q119101885"
+    },
+    "verona": {
+      "name": "Damiano Tommasi",
+      "wikidataId": "Q350271"
+    },
+    "firenze": {
+      "name": "Sara Funaro",
+      "wikidataId": "Q123753241"
+    },
+    "napoli": {
+      "name": "Gaetano Manfredi",
+      "wikidataId": "Q45359418"
+    },
+    "palermo": {
+      "name": "Roberto Lagalla",
+      "wikidataId": "Q111307351"
+    },
+    "pescara": {
+      "name": "Marco Alessandrini",
+      "wikidataId": "Q17423961"
+    },
+    "aosta": {
+      "name": "Raffaele Rocco",
+      "wikidataId": "Q136497702"
+    },
+    "trento": {
+      "name": "Alessandro Andreatta",
+      "wikidataId": "Q3609808"
+    },
+    "ancona": {
+      "name": "Daniele Silvetti",
+      "wikidataId": "Q118869666"
+    },
+    "bari": {
+      "name": "Vito Leccese",
+      "wikidataId": "Q17399556"
+    },
+    "treviso": {
+      "name": "Mario Conte",
+      "wikidataId": "Q54977540"
+    },
+    "alessandria": {
+      "name": "Giorgio Abonante",
+      "wikidataId": "Q112628481"
+    },
+    "brescia": {
+      "name": "Laura Castelletti",
+      "wikidataId": "Q118398893"
+    },
+    "lecco": {
+      "name": "Mauro Gattinoni",
+      "wikidataId": "Q99980585"
+    },
+    "lodi": {
+      "name": "Andrea Furegato",
+      "wikidataId": "Q112567631"
+    },
+    "monza": {
+      "name": "Paolo Pilotto",
+      "wikidataId": "Q112733381"
+    },
+    "varese": {
+      "name": "Davide Galimberti",
+      "wikidataId": "Q24717797"
+    },
+    "bolzano": {
+      "name": "Claudio Corrarati",
+      "wikidataId": "Q134511435"
+    },
+    "cesena": {
+      "name": "Enzo Lattuca",
+      "wikidataId": "Q8220408"
+    },
+    "livorno": {
+      "name": "Luca Salvetti",
+      "wikidataId": "Q64576513"
+    },
+    "chieti": {
+      "name": "Diego Ferrara",
+      "wikidataId": "Q99980586"
+    },
+    "imperia": {
+      "name": "Carlo Capacci",
+      "wikidataId": "Q19402397"
+    },
+    "ravenna": {
+      "name": "Alessandro Barattoni",
+      "wikidataId": "Q134668761"
+    },
+    "forli": {
+      "name": "Gian Luca Zattini",
+      "wikidataId": "Q64591377"
+    },
+    "rimini": {
+      "name": "Andrea Gnassi",
+      "wikidataId": "Q3615767"
+    },
+    "lucca": {
+      "name": "Mario Pardini",
+      "wikidataId": "Q112733254"
+    },
+    "pisa": {
+      "name": "Michele Conti",
+      "wikidataId": "Q55832570"
+    },
+    "lecce": {
+      "name": "Mauro Gattinoni",
+      "wikidataId": "Q99980585"
+    },
+    "benevento": {
+      "name": "Clemente Mastella",
+      "wikidataId": "Q1394911"
+    },
+    "sassari": {
+      "name": "Nicola Sanna",
+      "wikidataId": "Q22946356"
+    },
+    "siracusa": {
+      "name": "Francesco Italia",
+      "wikidataId": "Q55196057"
+    },
+    "abanoterme": {
+      "name": "Federico Barbierato",
+      "wikidataId": "Q127600739"
+    },
+    "laspezia": {
+      "name": "Pierluigi Peracchini",
+      "wikidataId": "Q39522860"
+    },
+    "terni": {
+      "name": "Leopoldo Di Girolamo",
+      "wikidataId": "Q3830689"
+    },
+    "borgomasino": {
+      "name": "Gianfranco Bellardi",
+      "wikidataId": "Q57700904"
+    },
+    "maglione": {
+      "name": "Pier Franco Causone",
+      "wikidataId": "Q28381357"
+    },
+    "camagnamonferrato": {
+      "name": "Claudio Scagliotti",
+      "wikidataId": "Q137177119"
+    },
+    "galliate": {
+      "name": "Davide Ferrari",
+      "wikidataId": "Q65681309"
+    },
+    "olgiateolona": {
+      "name": "Giovanni Montano",
+      "wikidataId": "Q99688894"
+    },
+    "negrardivalpolicella": {
+      "name": "Giorgio Dal Negro",
+      "wikidataId": "Q125483247"
+    },
+    "fumane": {
+      "name": "Mirco Corrado Frapporti",
+      "wikidataId": "Q22336436"
+    },
+    "arzignano": {
+      "name": "Alessia Bevilacqua",
+      "wikidataId": "Q137667838"
+    },
+    "santannadalfaedo": {
+      "name": "Raffallo Campostrini",
+      "wikidataId": "Q22334551"
+    },
+    "santambrogiodivalpolicella": {
+      "name": "Roberto Albino Zorzi",
+      "wikidataId": "Q22335433"
+    },
+    "sanpietroincariano": {
+      "name": "Gerardo Zantedeschi",
+      "wikidataId": "Q78470151"
+    },
+    "pescantina": {
+      "name": "Gabriella Mucci",
+      "wikidataId": "Q125704414"
+    },
+    "torridelbenaco": {
+      "name": "Giampaolo Bertera",
+      "wikidataId": "Q94782209"
+    },
+    "casteldelmonte": {
+      "name": "Luciano Mucciante",
+      "wikidataId": "Q70746579"
+    },
+    "cegliemessapica": {
+      "name": "Angelo Palmisano",
+      "wikidataId": "Q123554546"
+    },
+    "cisternino": {
+      "name": "Lorenzo Perrini",
+      "wikidataId": "Q123739683"
+    },
+    "gorlamaggiore": {
+      "name": "Giampiero Mari",
+      "wikidataId": "Q105421950"
+    },
+    "brugherio": {
+      "name": "Antonio Marco Troiano",
+      "wikidataId": "Q21600100"
+    },
+    "castiglioneolona": {
+      "name": "Giancarlo Frigeri",
+      "wikidataId": "Q105828594"
+    },
+    "solaro": {
+      "name": "Nilde Moretti",
+      "wikidataId": "Q95358577"
+    },
+    "pizzighettone": {
+      "name": "Marchesino Stanga",
+      "wikidataId": "Q131870455"
+    },
+    "legnano": {
+      "name": "Cristiana Cirelli",
+      "wikidataId": "Q63882467"
+    },
+    "esinolario": {
+      "name": "Pietro Pensa",
+      "wikidataId": "Q20022418"
+    },
+    "roccarainola": {
+      "name": "Raffaele De Simone",
+      "wikidataId": "Q26857631"
+    },
+    "mirandola": {
+      "name": "Nino Lolli",
+      "wikidataId": "Q22069456"
+    },
+    "erbusco": {
+      "name": "Ilario Cavalleri",
+      "wikidataId": "Q26869658"
+    },
+    "maranodivalpolicella": {
+      "name": "Giovanni Viviani",
+      "wikidataId": "Q22341071"
+    },
+    "sanpietroinfine": {
+      "name": "Antonio Vacca",
+      "wikidataId": "Q94899472"
+    },
+    "paliano": {
+      "name": "Domenico Alfieri",
+      "wikidataId": "Q64897961"
+    },
+    "rosignanomarittimo": {
+      "name": "Demiro Marchi",
+      "wikidataId": "Q118732660"
+    },
+    "alghero": {
+      "name": "Raimondo Cacciotto",
+      "wikidataId": "Q126487294"
+    },
+    "stazzema": {
+      "name": "Maurizio Verona",
+      "wikidataId": "Q47013438"
+    },
+    "gargazzone": {
+      "name": "Armin Gorfer",
+      "wikidataId": "Q113650861"
+    },
+    "realmonte": {
+      "name": "Calogero Zicari",
+      "wikidataId": "Q70717268"
+    },
+    "veccana": {
+      "name": "Giuseppe Tomasina",
+      "wikidataId": "Q98594912"
+    }
+  }
+}

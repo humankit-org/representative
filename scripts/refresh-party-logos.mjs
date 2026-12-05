@@ -63,6 +63,32 @@ const PARTIES = {
       url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/a/af/Logo_Parti_Socialiste_-_2024.svg/langfr-330px-Logo_Parti_Socialiste_-_2024.svg.png",
     },
   },
+  it: {
+    "Partito Democratico": {
+      url: "https://thumb.wikimedia.org/wikipedia/it/thumb/4/4a/Logo_Partito_Democratico.svg/langit-120px-Logo_Partito_Democratico.svg.png",
+    },
+    "Movimento 5 Stelle": {
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/M5S_logo_2050.svg/langit-960px-M5S_logo_2050.svg.png",
+    },
+    "Forza Italia": {
+      url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Logo_Forza_Italia.svg/langit-960px-Logo_Forza_Italia.svg.png",
+    },
+    "Lega per Salvini Premier": {
+      url: "https://upload.wikimedia.org/wikipedia/it/0/0c/LEGA_Salvini_Premier.png",
+    },
+    Azione: {
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Azione%20-%20logo%20%28Italy%2C%202021-%29.svg?width=64",
+    },
+    "Italia Viva": {
+      url: "https://thumb.wikimedia.org/wikipedia/it/thumb/9/9d/Italia_Viva_logo_elettorale.svg/langit-330px-Italia_Viva_logo_elettorale.svg.png",
+    },
+    "Südtiroler Volkspartei": {
+      url: "https://upload.wikimedia.org/wikipedia/it/6/60/S%C3%BCdtiroler_Volkspartei_-_Logo_%28Italia%2C_1999%29.png",
+    },
+    "Noi Moderati": {
+      url: "https://upload.wikimedia.org/wikipedia/it/d/d0/Noi_Moderati_-_logo_%28Italy%2C_2022-2023%29.png",
+    },
+  },
 };
 
 // observed label -> canonical label
@@ -119,6 +145,7 @@ const ALIASES = {
     "Horizons (HOR)": "Horizons",
     "Communist Party (PCF)": "Parti communiste français",
   },
+  it: {},
 };
 
 function url(file) {
@@ -137,7 +164,12 @@ for (const [country, parties] of Object.entries(PARTIES)) {
   for (const [party, file] of Object.entries(parties)) {
     const candidate = typeof file === "string" ? url(file) : file.url;
     try {
-      const res = await fetch(candidate, { signal: AbortSignal.timeout(30_000) });
+      let res;
+      for (let attempt = 1; attempt <= 3; attempt += 1) {
+        res = await fetch(candidate, { signal: AbortSignal.timeout(30_000) });
+        if (res.status !== 429) break;
+        await new Promise((resolve) => setTimeout(resolve, 2000 * attempt));
+      }
       const type = res.headers.get("content-type") ?? "";
       if (res.ok && type.startsWith("image/")) {
         logos[party] = candidate;

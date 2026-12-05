@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata (P35 President, P6 Prime Minister)",
+  "president": {
+    "name": "Sergio Mattarella",
+    "wikidataId": "Q3956186"
+  },
+  "primeMinister": {
+    "name": "Giorgia Meloni",
+    "wikidataId": "Q451791"
+  }
+}

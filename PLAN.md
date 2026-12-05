@@ -176,21 +176,25 @@ included. Government is President + Prime Minister (cabinet not listed).
 ### 2. Italy
 - [x] Research and verify sources live
 - [x] Attempt single-member college mapping
-- [ ] CAP → comune / regione
-- [ ] Camera dei Deputati
-- [ ] Senato
-- [ ] Government
-- [ ] European Parliament (76)
-- [ ] Party logos
-- [ ] Register, tests
-- [ ] Verify, build
+- [x] CAP → comune / regione
+- [x] Camera dei Deputati
+- [x] Senato
+- [x] Government
+- [x] European Parliament (76)
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
+
+Done: 4,678 CAPs, 7,904 comuni, 399 deputies (391 with a region), 206 senators,
+79 mayors (Wikidata best-effort), 76 MEPs, 8 party logos.
 
 College mapping outcome: the Interior Ministry's 2024 `collegi-comuni-camera`
 dataset exists but its download endpoint returns the site shell, and the Camera
 linked data exposes only the circoscrizione for proportional seats. Per the
-agreed fallback, Italy will use **circoscrizione-level** listing (every deputy
-elected there), like the France approach. Mayors will be a Wikidata best-effort,
-as chosen.
+agreed fallback, Italy uses **circoscrizione-level** listing (every deputy
+elected in the region), like France. Mayors are a Wikidata best-effort, as
+chosen. Senate party labels come from the election list on the Wikipedia
+membership table.
 
 ### 3. Spain
 - [ ] Research and verify sources live

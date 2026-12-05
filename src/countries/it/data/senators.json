@@ -1,0 +1,1286 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "it.wikipedia.org — Senatori della XIX legislatura",
+  "byRegion": {
+    "Basilicata": [
+      {
+        "id": "basilicata:giannirosa",
+        "name": "Gianni Rosa",
+        "party": "FDI",
+        "region": "Basilicata"
+      },
+      {
+        "id": "basilicata:mariaelisabettaalberticasellati",
+        "name": "Maria Elisabetta Alberti Casellati",
+        "party": "FI-BP-PPE",
+        "region": "Basilicata"
+      },
+      {
+        "id": "basilicata:marioturco",
+        "name": "Mario Turco",
+        "party": "M5S",
+        "region": "Basilicata"
+      }
+    ],
+    "Lombardia": [
+      {
+        "id": "lombardia:adrianoparoli",
+        "name": "Adriano Paroli",
+        "party": "FI-BP-PPE",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:albertobarachini",
+        "name": "Alberto Barachini",
+        "party": "FI-BP-PPE",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:alessandroalfieri",
+        "name": "Alessandro Alfieri",
+        "party": "PD-IDP",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:alessandromorelli",
+        "name": "Alessandro Morelli",
+        "party": "LSP-PSd'Az",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:alessiobutti",
+        "name": "Alessio Butti",
+        "party": "FDI",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:alfredobazoli",
+        "name": "Alfredo Bazoli",
+        "party": "PD-IDP",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:antoniomisiani",
+        "name": "Antonio Misiani",
+        "party": "PD-IDP",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:brunomarton",
+        "name": "Bruno Marton",
+        "party": "M5S",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:carlocottarelli",
+        "name": "Carlo Cottarelli",
+        "party": "PD-IDP",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:daisypirovano",
+        "name": "Daisy Pirovano",
+        "party": "LSP-PSd'Az",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:danielasantanche",
+        "name": "Daniela Santanchè",
+        "party": "FDI",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:elenasironi",
+        "name": "Elena Sironi",
+        "party": "M5S",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:francomirabelli",
+        "name": "Franco Mirabelli",
+        "party": "PD-IDP",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:gianmarcocentinaio",
+        "name": "Gian Marco Centinaio",
+        "party": "LSP-PSd'Az",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:gianpietromaffoni",
+        "name": "Gianpietro Maffoni",
+        "party": "FDI",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:giulioterzidisantagata",
+        "name": "Giulio Terzi Di Sant'Agata",
+        "party": "FDI",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:giusyversace",
+        "name": "Giusy Versace",
+        "party": "Az-IV-RE (Az)",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:ignaziolarussa",
+        "name": "Ignazio La Russa",
+        "party": "FDI",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:isabellarauti",
+        "name": "Isabella Rauti",
+        "party": "FDI",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:liciaronzulli",
+        "name": "Licia Ronzulli",
+        "party": "FI-BP-PPE",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:marcolombardo",
+        "name": "Marco Lombardo",
+        "party": "Az-IV-RE (Az)",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:mariacristinacantu",
+        "name": "Maria Cristina Cantù",
+        "party": "LSP-PSd'Az",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:massimilianoromeo",
+        "name": "Massimiliano Romeo",
+        "party": "LSP-PSd'Az",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:paolamancini",
+        "name": "Paola Mancini",
+        "party": "FDI",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:renatoancorotti",
+        "name": "Renato Ancorotti",
+        "party": "FDI",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:robertocalderoli",
+        "name": "Roberto Calderoli",
+        "party": "LSP-PSd'Az",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:sandrosisler",
+        "name": "Sandro Sisler",
+        "party": "FDI",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:silvioberlusconi",
+        "name": "Silvio Berlusconi",
+        "party": "FI-BP-PPE",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:simonamalpezzi",
+        "name": "Simona Malpezzi",
+        "party": "PD-IDP",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:stefanoborghesi",
+        "name": "Stefano Borghesi",
+        "party": "LSP-PSd'Az",
+        "region": "Lombardia"
+      },
+      {
+        "id": "lombardia:tinomagni",
+        "name": "Tino Magni",
+        "party": "Misto/AVS (SI)",
+        "region": "Lombardia"
+      }
+    ],
+    "Campania": [
+      {
+        "id": "campania:adalopreiato",
+        "name": "Ada Lopreiato",
+        "party": "M5S",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:annabilotti",
+        "name": "Anna Bilotti",
+        "party": "M5S",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:antonioiannone",
+        "name": "Antonio Iannone",
+        "party": "FDI",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:dariofranceschini",
+        "name": "Dario Franceschini",
+        "party": "PD-IDP",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:domenicomatera",
+        "name": "Domenico Matera",
+        "party": "FDI",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:francescocastiello",
+        "name": "Francesco Castiello",
+        "party": "M5S",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:francescosilvestro",
+        "name": "Francesco Silvestro",
+        "party": "FI-BP-PPE",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:gianlucacantalamessa",
+        "name": "Gianluca Cantalamessa",
+        "party": "LSP-PSd'Az",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:giovannapetrenga",
+        "name": "Giovanna Petrenga",
+        "party": "CdI-NM (UdC-CI-NcI-IaC)-MAIE (FdI)",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:giuliacosenza",
+        "name": "Giulia Cosenza",
+        "party": "FDI",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:luiginave",
+        "name": "Luigi Nave",
+        "party": "M5S",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:mariadomenicacastellone",
+        "name": "Maria Domenica Castellone",
+        "party": "M5S",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:matteorenzi",
+        "name": "Matteo Renzi",
+        "party": "Az-IV-RE (IV)",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:orfeomazzella",
+        "name": "Orfeo Mazzella",
+        "party": "M5S",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:raffaelederosa",
+        "name": "Raffaele De Rosa",
+        "party": "M5S",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:sergiorastrelli",
+        "name": "Sergio Rastrelli",
+        "party": "FDI",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:susannacamusso",
+        "name": "Susanna Camusso",
+        "party": "PD-IDP",
+        "region": "Campania"
+      },
+      {
+        "id": "campania:vincenzaaloisio",
+        "name": "Vincenza Aloisio",
+        "party": "M5S",
+        "region": "Campania"
+      }
+    ],
+    "Piemonte": [
+      {
+        "id": "piemonte:andreagiorgis",
+        "name": "Andrea Giorgis",
+        "party": "PD-IDP",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:annarossomando",
+        "name": "Anna Rossomando",
+        "party": "PD-IDP",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:elisapirro",
+        "name": "Elisa Pirro",
+        "party": "M5S",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:enricoborghi",
+        "name": "Enrico Borghi",
+        "party": "PD-IDP",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:francescoverducci",
+        "name": "Francesco Verducci",
+        "party": "PD-IDP",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:gaetanonastri",
+        "name": "Gaetano Nastri",
+        "party": "FDI",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:giorgiomariabergesio",
+        "name": "Giorgio Maria Bergesio",
+        "party": "LSP-PSd'Az",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:giorgiosalvitti",
+        "name": "Giorgio Salvitti",
+        "party": "CdI-NM (UdC-CI-NcI-IaC)-MAIE (FdI)",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:ivanscalfarotto",
+        "name": "Ivan Scalfarotto",
+        "party": "Az-IV-RE (IV)",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:luciomalan",
+        "name": "Lucio Malan",
+        "party": "FDI",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:massimogaravaglia",
+        "name": "Massimo Garavaglia",
+        "party": "LSP-PSd'Az",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:paolaambrogio",
+        "name": "Paola Ambrogio",
+        "party": "FDI",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:paolozangrillo",
+        "name": "Paolo Zangrillo",
+        "party": "FI-BP-PPE",
+        "region": "Piemonte"
+      },
+      {
+        "id": "piemonte:robertorosso",
+        "name": "Roberto Rosso",
+        "party": "FI-BP-PPE",
+        "region": "Piemonte"
+      }
+    ],
+    "Veneto": [
+      {
+        "id": "veneto:adolfourso",
+        "name": "Adolfo Urso",
+        "party": "FDI",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:andreamartella",
+        "name": "Andrea Martella",
+        "party": "PD-IDP",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:andreaostellari",
+        "name": "Andrea Ostellari",
+        "party": "LSP-PSd'Az",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:annamariabernini",
+        "name": "Anna Maria Bernini",
+        "party": "FI-BP-PPE",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:aurorafloridia",
+        "name": "Aurora Floridia",
+        "party": "Misto/AVS (EV)",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:barbaraguidolin",
+        "name": "Barbara Guidolin",
+        "party": "M5S",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:bartolomeoamidei",
+        "name": "Bartolomeo Amidei",
+        "party": "FDI",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:beatricelorenzin",
+        "name": "Beatrice Lorenzin",
+        "party": "PD-IDP",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:danielasbrollini",
+        "name": "Daniela Sbrollini",
+        "party": "Az-IV-RE (IV)",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:erikastefani",
+        "name": "Erika Stefani",
+        "party": "LSP-PSd'Az",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:lucadecarlo",
+        "name": "Luca De Carlo",
+        "party": "FDI",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:marabizzotto",
+        "name": "Mara Bizzotto",
+        "party": "LSP-PSd'Az",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:matteogelmetti",
+        "name": "Matteo Gelmetti",
+        "party": "FDI",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:paolotosato",
+        "name": "Paolo Tosato",
+        "party": "LSP-PSd'Az",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:pierantoniozanettin",
+        "name": "Pierantonio Zanettin",
+        "party": "FI-BP-PPE",
+        "region": "Veneto"
+      },
+      {
+        "id": "veneto:raffaelesperanzon",
+        "name": "Raffaele Speranzon",
+        "party": "FDI",
+        "region": "Veneto"
+      }
+    ],
+    "Lazio": [
+      {
+        "id": "lazio:alessandramaiorino",
+        "name": "Alessandra Maiorino",
+        "party": "M5S",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:andreaaugello",
+        "name": "Andrea Augello",
+        "party": "FDI",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:andreadepriamo",
+        "name": "Andrea De Priamo",
+        "party": "FDI",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:andreapaganella",
+        "name": "Andrea Paganella",
+        "party": "LSP-PSd'Az",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:brunoastorre",
+        "name": "Bruno Astorre",
+        "party": "PD-IDP",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:ceciliadelia",
+        "name": "Cecilia D'Elia",
+        "party": "PD-IDP",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:claudiodurigon",
+        "name": "Claudio Durigon",
+        "party": "LSP-PSd'Az",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:claudiofazzone",
+        "name": "Claudio Fazzone",
+        "party": "FI-BP-PPE",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:estermieli",
+        "name": "Ester Mieli",
+        "party": "FDI",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:giuliabongiorno",
+        "name": "Giulia Bongiorno",
+        "party": "LSP-PSd'Az",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:giuseppedecristofaro",
+        "name": "Giuseppe De Cristofaro",
+        "party": "Misto/AVS (SI)",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:laviniamennuni",
+        "name": "Lavinia Mennuni",
+        "party": "FDI",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:marcoscurria",
+        "name": "Marco Scurria",
+        "party": "FDI",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:marcosilvestroni",
+        "name": "Marco Silvestroni",
+        "party": "FDI",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:mauriziogasparri",
+        "name": "Maurizio Gasparri",
+        "party": "FI-BP-PPE",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:nicolacalandrini",
+        "name": "Nicola Calandrini",
+        "party": "FDI",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:raffaellapaita",
+        "name": "Raffaella Paita",
+        "party": "Az-IV-RE (IV)",
+        "region": "Lazio"
+      },
+      {
+        "id": "lazio:stefanopatuanelli",
+        "name": "Stefano Patuanelli",
+        "party": "M5S",
+        "region": "Lazio"
+      }
+    ],
+    "Emilia-Romagna": [
+      {
+        "id": "emiliaromagna:albertobalboni",
+        "name": "Alberto Balboni",
+        "party": "FDI",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:danielemanca",
+        "name": "Daniele Manca",
+        "party": "PD-IDP",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:domenicaspinelli",
+        "name": "Domenica Spinelli",
+        "party": "FDI",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:elenamurelli",
+        "name": "Elena Murelli",
+        "party": "LSP-PSd'Az",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:grazianodelrio",
+        "name": "Graziano Delrio",
+        "party": "PD-IDP",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:luciaborgonzoni",
+        "name": "Lucia Borgonzoni",
+        "party": "LSP-PSd'Az",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:marcocroatti",
+        "name": "Marco Croatti",
+        "party": "M5S",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:marcolisei",
+        "name": "Marco Lisei",
+        "party": "FDI",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:martafarolfi",
+        "name": "Marta Farolfi",
+        "party": "FDI",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:michelebarcaiuolo",
+        "name": "Michele Barcaiuolo",
+        "party": "FDI",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:pierferdinandocasini",
+        "name": "Pier Ferdinando Casini",
+        "party": "PD-IDP (CpE)",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:sandrazampa",
+        "name": "Sandra Zampa",
+        "party": "PD-IDP",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:silviafregolent",
+        "name": "Silvia Fregolent",
+        "party": "Az-IV-RE (IV)",
+        "region": "Emilia-Romagna"
+      },
+      {
+        "id": "emiliaromagna:vincenzarando",
+        "name": "Vincenza Rando",
+        "party": "PD-IDP",
+        "region": "Emilia-Romagna"
+      }
+    ],
+    "Liguria": [
+      {
+        "id": "liguria:giovanniberrino",
+        "name": "Giovanni Berrino",
+        "party": "FDI",
+        "region": "Liguria"
+      },
+      {
+        "id": "liguria:lorenzobasso",
+        "name": "Lorenzo Basso",
+        "party": "PD-IDP",
+        "region": "Liguria"
+      },
+      {
+        "id": "liguria:lucapirondini",
+        "name": "Luca Pirondini",
+        "party": "M5S",
+        "region": "Liguria"
+      },
+      {
+        "id": "liguria:robertomenia",
+        "name": "Roberto Menia",
+        "party": "FDI",
+        "region": "Liguria"
+      },
+      {
+        "id": "liguria:stefaniapucciarelli",
+        "name": "Stefania Pucciarelli",
+        "party": "LSP-PSd'Az",
+        "region": "Liguria"
+      }
+    ],
+    "Sicilia": [
+      {
+        "id": "sicilia:annamariafurlan",
+        "name": "Annamaria Furlan",
+        "party": "PD-IDP (Ind.)",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:antoninosalvatoregermana",
+        "name": "Antonino Salvatore Germanà",
+        "party": "LSP-PSd'Az",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:antonionicita",
+        "name": "Antonio Nicita",
+        "party": "PD-IDP",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:barbarafloridia",
+        "name": "Barbara Floridia",
+        "party": "M5S",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:carlocalenda",
+        "name": "Carlo Calenda",
+        "party": "Az-IV-RE (Az)",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:carmelabucalo",
+        "name": "Carmela Bucalo",
+        "party": "FDI",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:concettadamante",
+        "name": "Concetta Damante",
+        "party": "M5S",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:dafnemusolino",
+        "name": "Dafne Musolino",
+        "party": "Aut (SVP-Patt, Cb, SCN) (ScN)",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:doloresbevilacqua",
+        "name": "Dolores Bevilacqua",
+        "party": "M5S",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:gianfrancomicciche",
+        "name": "Gianfranco Micciché",
+        "party": "FI-BP-PPE",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:nellomusumeci",
+        "name": "Nello Musumeci",
+        "party": "FDI (#DB)",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:pietrolorefice",
+        "name": "Pietro Lorefice",
+        "party": "M5S",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:raoulrusso",
+        "name": "Raoul Russo",
+        "party": "FDI",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:salvopogliese",
+        "name": "Salvo Pogliese",
+        "party": "FDI",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:salvosallemi",
+        "name": "Salvo Sallemi",
+        "party": "FDI",
+        "region": "Sicilia"
+      },
+      {
+        "id": "sicilia:stefaniacraxi",
+        "name": "Stefania Craxi",
+        "party": "FI-BP-PPE",
+        "region": "Sicilia"
+      }
+    ],
+    "Trentino-Alto Adige": [
+      {
+        "id": "trentinoaltoadige:elenatestor",
+        "name": "Elena Testor",
+        "party": "LSP-PSd'Az (AF)",
+        "region": "Trentino-Alto Adige"
+      },
+      {
+        "id": "trentinoaltoadige:julianeunterberger",
+        "name": "Juliane Unterberger",
+        "party": "Aut (SVP-Patt, Cb, SCN) (SVP)",
+        "region": "Trentino-Alto Adige"
+      },
+      {
+        "id": "trentinoaltoadige:luigispagnolli",
+        "name": "Luigi Spagnolli",
+        "party": "Aut (SVP-Patt, Cb, SCN) (PD)",
+        "region": "Trentino-Alto Adige"
+      },
+      {
+        "id": "trentinoaltoadige:meinharddurnwalder",
+        "name": "Meinhard Durnwalder",
+        "party": "Aut (SVP-Patt, Cb, SCN) (SVP)",
+        "region": "Trentino-Alto Adige"
+      },
+      {
+        "id": "trentinoaltoadige:michaelabiancofiore",
+        "name": "Michaela Biancofiore",
+        "party": "CdI-NM (UdC-CI-NcI-IaC)-MAIE (CI)",
+        "region": "Trentino-Alto Adige"
+      },
+      {
+        "id": "trentinoaltoadige:pietropatton",
+        "name": "Pietro Patton",
+        "party": "Aut (SVP-Patt, Cb, SCN) (Cb)",
+        "region": "Trentino-Alto Adige"
+      }
+    ],
+    "Puglia": [
+      {
+        "id": "puglia:annamariafallucchi",
+        "name": "Anna Maria Fallucchi",
+        "party": "FDI",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:antoniosalvatoretrevisi",
+        "name": "Antonio Salvatore Trevisi",
+        "party": "M5S",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:dariodamiani",
+        "name": "Dario Damiani",
+        "party": "FI-BP-PPE",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:filippomelchiorre",
+        "name": "Filippo Melchiorre",
+        "party": "FDI",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:francescoboccia",
+        "name": "Francesco Boccia",
+        "party": "PD-IDP",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:francescopaolosisto",
+        "name": "Francesco Paolo Sisto",
+        "party": "FI-BP-PPE",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:giovanbattistafazzolari",
+        "name": "Giovanbattista Fazzolari",
+        "party": "FDI",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:gisellanaturale",
+        "name": "Gisella Naturale",
+        "party": "M5S",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:ignaziozullo",
+        "name": "Ignazio Zullo",
+        "party": "FDI",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:matteosalvini",
+        "name": "Matteo Salvini",
+        "party": "LSP-PSd'Az",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:robertomarti",
+        "name": "Roberto Marti",
+        "party": "LSP-PSd'Az",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:valeriavalente",
+        "name": "Valeria Valente",
+        "party": "PD-IDP",
+        "region": "Puglia"
+      },
+      {
+        "id": "puglia:vitamarianocco",
+        "name": "Vita Maria Nocco",
+        "party": "FDI",
+        "region": "Puglia"
+      }
+    ],
+    "Estero": [
+      {
+        "id": "estero:andreacrisanti",
+        "name": "Andrea Crisanti",
+        "party": "PD-IDP",
+        "region": "Estero"
+      },
+      {
+        "id": "estero:francescalamarca",
+        "name": "Francesca La Marca",
+        "party": "PD-IDP",
+        "region": "Estero"
+      },
+      {
+        "id": "estero:francescogiacobbe",
+        "name": "Francesco Giacobbe",
+        "party": "PD-IDP",
+        "region": "Estero"
+      },
+      {
+        "id": "estero:marioborghese",
+        "name": "Mario Borghese",
+        "party": "CdI-NM (UdC-CI-NcI-IaC)-MAIE (MAIE)",
+        "region": "Estero"
+      }
+    ],
+    "Toscana": [
+      {
+        "id": "toscana:claudioborghi",
+        "name": "Claudio Borghi",
+        "party": "LSP-PSd'Az",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:darioparrini",
+        "name": "Dario Parrini",
+        "party": "PD-IDP",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:ettorelicheri",
+        "name": "Ettore Licheri",
+        "party": "M5S",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:ilariacucchi",
+        "name": "Ilaria Cucchi",
+        "party": "Misto/AVS",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:manfredipotenti",
+        "name": "Manfredi Potenti",
+        "party": "LSP-PSd'Az",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:mariastellagelmini",
+        "name": "Mariastella Gelmini",
+        "party": "Az-IV-RE (Az)",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:paolomarcheschi",
+        "name": "Paolo Marcheschi",
+        "party": "FDI",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:patriziogiacomolapietra",
+        "name": "Patrizio Giacomo La Pietra",
+        "party": "FDI",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:silviofranceschelli",
+        "name": "Silvio Franceschelli",
+        "party": "PD-IDP",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:simonapetrucci",
+        "name": "Simona Petrucci",
+        "party": "FDI",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:susannadonatellacampione",
+        "name": "Susanna Donatella Campione",
+        "party": "FDI",
+        "region": "Toscana"
+      },
+      {
+        "id": "toscana:yleniazambito",
+        "name": "Ylenia Zambito",
+        "party": "PD-IDP",
+        "region": "Toscana"
+      }
+    ],
+    "Marche": [
+      {
+        "id": "marche:albertolosacco",
+        "name": "Alberto Losacco",
+        "party": "PD-IDP",
+        "region": "Marche"
+      },
+      {
+        "id": "marche:antoniodepoli",
+        "name": "Antonio De Poli",
+        "party": "CdI-NM (UdC-CI-NcI-IaC)-MAIE (UdC)",
+        "region": "Marche"
+      },
+      {
+        "id": "marche:elenaleonardi",
+        "name": "Elena Leonardi",
+        "party": "FDI",
+        "region": "Marche"
+      },
+      {
+        "id": "marche:guidocastelli",
+        "name": "Guido Castelli",
+        "party": "FDI",
+        "region": "Marche"
+      },
+      {
+        "id": "marche:robertocataldi",
+        "name": "Roberto Cataldi",
+        "party": "M5S",
+        "region": "Marche"
+      }
+    ],
+    "A vita": [
+      {
+        "id": "avita:carlorubbia",
+        "name": "Carlo Rubbia",
+        "party": "Nessuno",
+        "region": "A vita"
+      },
+      {
+        "id": "avita:elenacattaneo",
+        "name": "Elena Cattaneo",
+        "party": "Aut (SVP-Patt, Cb, SCN)",
+        "region": "A vita"
+      },
+      {
+        "id": "avita:giorgionapolitano",
+        "name": "Giorgio Napolitano",
+        "party": "Aut (SVP-Patt, Cb, SCN)",
+        "region": "A vita"
+      },
+      {
+        "id": "avita:lilianasegre",
+        "name": "Liliana Segre",
+        "party": "Misto",
+        "region": "A vita"
+      },
+      {
+        "id": "avita:mariomonti",
+        "name": "Mario Monti",
+        "party": "Misto",
+        "region": "A vita"
+      },
+      {
+        "id": "avita:renzopiano",
+        "name": "Renzo Piano",
+        "party": "Misto",
+        "region": "A vita"
+      }
+    ],
+    "Friuli-Venezia Giulia": [
+      {
+        "id": "friuliveneziagiulia:francescatubetti",
+        "name": "Francesca Tubetti",
+        "party": "FDI",
+        "region": "Friuli-Venezia Giulia"
+      },
+      {
+        "id": "friuliveneziagiulia:lucaciriani",
+        "name": "Luca Ciriani",
+        "party": "FDI",
+        "region": "Friuli-Venezia Giulia"
+      },
+      {
+        "id": "friuliveneziagiulia:marcodreosto",
+        "name": "Marco Dreosto",
+        "party": "LSP-PSd'Az",
+        "region": "Friuli-Venezia Giulia"
+      },
+      {
+        "id": "friuliveneziagiulia:tatjanarojc",
+        "name": "Tatjana Rojc",
+        "party": "PD-IDP",
+        "region": "Friuli-Venezia Giulia"
+      }
+    ],
+    "Molise": [
+      {
+        "id": "molise:claudiolotito",
+        "name": "Claudio Lotito",
+        "party": "FI-BP-PPE",
+        "region": "Molise"
+      },
+      {
+        "id": "molise:costanzodellaporta",
+        "name": "Costanzo Della Porta",
+        "party": "FDI",
+        "region": "Molise"
+      }
+    ],
+    "Abruzzo": [
+      {
+        "id": "abruzzo:etelwardosigismondi",
+        "name": "Etelwardo Sigismondi",
+        "party": "FDI",
+        "region": "Abruzzo"
+      },
+      {
+        "id": "abruzzo:gabrielladigirolamo",
+        "name": "Gabriella Di Girolamo",
+        "party": "M5S",
+        "region": "Abruzzo"
+      },
+      {
+        "id": "abruzzo:guidoquintinoliris",
+        "name": "Guido Quintino Liris",
+        "party": "FDI",
+        "region": "Abruzzo"
+      },
+      {
+        "id": "abruzzo:michelefina",
+        "name": "Michele Fina",
+        "party": "PD-IDP",
+        "region": "Abruzzo"
+      }
+    ],
+    "Umbria": [
+      {
+        "id": "umbria:antonioguidi",
+        "name": "Antonio Guidi",
+        "party": "CdI-NM (UdC-CI-NcI-IaC)-MAIE (FdI)",
+        "region": "Umbria"
+      },
+      {
+        "id": "umbria:francescozaffini",
+        "name": "Francesco Zaffini",
+        "party": "FDI",
+        "region": "Umbria"
+      },
+      {
+        "id": "umbria:walterverini",
+        "name": "Walter Verini",
+        "party": "PD-IDP",
+        "region": "Umbria"
+      }
+    ],
+    "Calabria": [
+      {
+        "id": "calabria:ernestorapani",
+        "name": "Ernesto Rapani",
+        "party": "FDI",
+        "region": "Calabria"
+      },
+      {
+        "id": "calabria:faustoorsomarso",
+        "name": "Fausto Orsomarso",
+        "party": "FDI",
+        "region": "Calabria"
+      },
+      {
+        "id": "calabria:marioocchiuto",
+        "name": "Mario Occhiuto",
+        "party": "FI-BP-PPE",
+        "region": "Calabria"
+      },
+      {
+        "id": "calabria:nicolairto",
+        "name": "Nicola Irto",
+        "party": "PD-IDP",
+        "region": "Calabria"
+      },
+      {
+        "id": "calabria:robertoscarpinato",
+        "name": "Roberto Scarpinato",
+        "party": "M5S",
+        "region": "Calabria"
+      },
+      {
+        "id": "calabria:tildeminasi",
+        "name": "Tilde Minasi",
+        "party": "LSP-PSd'Az",
+        "region": "Calabria"
+      }
+    ],
+    "Sardegna": [
+      {
+        "id": "sardegna:antonellazedda",
+        "name": "Antonella Zedda",
+        "party": "FDI",
+        "region": "Sardegna"
+      },
+      {
+        "id": "sardegna:giovannisatta",
+        "name": "Giovanni Satta",
+        "party": "FDI",
+        "region": "Sardegna"
+      },
+      {
+        "id": "sardegna:marcellopera",
+        "name": "Marcello Pera",
+        "party": "FDI",
+        "region": "Sardegna"
+      },
+      {
+        "id": "sardegna:marcomeloni",
+        "name": "Marco Meloni",
+        "party": "PD-IDP",
+        "region": "Sardegna"
+      },
+      {
+        "id": "sardegna:sabrinalicheri",
+        "name": "Sabrina Licheri",
+        "party": "M5S",
+        "region": "Sardegna"
+      }
+    ],
+    "Valle d'Aosta": [
+      {
+        "id": "valledaosta:nicolettaspelgatti",
+        "name": "Nicoletta Spelgatti",
+        "party": "LSP-PSd'Az",
+        "region": "Valle d'Aosta"
+      }
+    ]
+  }
+}
