@@ -1,0 +1,237 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Government.se (cabinet); Wikidata P35 (monarch)",
+  "king": {
+    "name": "Carl XVI Gustaf",
+    "wikidataId": "Q45068",
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/06.11.2025%20%E2%80%93%20Recep%C3%A7%C3%A3o%20Oficial%20dos%20Chefes%20de%20Delega%C3%A7%C3%A3o%20da%20C%C3%BApula%20do%20Clima%20%2854906269035%29%20%28Carlos%20XVI%20Gustavo%29.jpg?width=330",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+  },
+  "ministers": [
+    {
+      "id": "prime-ministers-office-ulf-kristersson",
+      "name": "Ulf Kristersson",
+      "role": "Prime Minister",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/prime-ministers-office/ulf-kristersson/"
+    },
+    {
+      "id": "prime-ministers-office-anna-tenje",
+      "name": "Anna Tenje",
+      "role": "Minister for EU Affairs",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/prime-ministers-office/anna-tenje/"
+    },
+    {
+      "id": "ministry-of-climate-and-enterprise-elisabeth-thand-ringqvist",
+      "name": "Elisabeth Thand Ringqvist",
+      "role": "Minister for Business and Industry, and Deputy Prime Minister",
+      "party": "Centerpartiet",
+      "partyShort": "C",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-climate-and-enterprise/elisabeth-thand-ringqvist/"
+    },
+    {
+      "id": "ministry-of-climate-and-enterprise-carl-oskar-bohlin",
+      "name": "Carl-Oskar Bohlin",
+      "role": "Minister for Energy",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-climate-and-enterprise/carl-oskar-bohlin/"
+    },
+    {
+      "id": "ministry-of-climate-and-enterprise-emma-ytterell",
+      "name": "Emma Ytterell",
+      "role": "Minister for Environment and Climate",
+      "party": "Centerpartiet",
+      "partyShort": "C",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-climate-and-enterprise/emma-ytterell/"
+    },
+    {
+      "id": "ministry-of-culture-niels-paarup-petersen",
+      "name": "Niels Paarup-Petersen",
+      "role": "Minister for Culture and Democracy",
+      "party": "Centerpartiet",
+      "partyShort": "C",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-culture/niels-paarup-petersen/"
+    },
+    {
+      "id": "ministry-of-culture-nike-orbrink",
+      "name": "Nike Örbrink",
+      "role": "Minister for Children and Sport",
+      "party": "Kristdemokraterna",
+      "partyShort": "KD",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-culture/nike-orbrink/"
+    },
+    {
+      "id": "ministry-of-defence-pal-jonson",
+      "name": "Pål Jonson",
+      "role": "Minister for Defence",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-defence/pal-jonson/"
+    },
+    {
+      "id": "ministry-of-defence-tobias-karlstrom",
+      "name": "Tobias Karlström",
+      "role": "Minister for Civil Defence",
+      "party": "Kristdemokraterna",
+      "partyShort": "KD",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-defence/tobias-karlstrom/"
+    },
+    {
+      "id": "ministry-of-education-and-research-simona-mohamsson",
+      "name": "Simona Mohamsson",
+      "role": "Minister for Education",
+      "party": "Liberalerna",
+      "partyShort": "L",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-education-and-research/simona-mohamsson/"
+    },
+    {
+      "id": "ministry-of-education-and-research-lotta-edholm",
+      "name": "Lotta Edholm",
+      "role": "Minister for Higher Education and Research",
+      "party": "Liberalerna",
+      "partyShort": "L",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-education-and-research/lotta-edholm/"
+    },
+    {
+      "id": "ministry-of-education-and-research-romina-pourmokhtari",
+      "name": "Romina Pourmokhtari",
+      "role": "Minister for Integration and Gender Equality",
+      "party": "Liberalerna",
+      "partyShort": "L",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-education-and-research/romina-pourmokhtari/"
+    },
+    {
+      "id": "ministry-of-employment-magnus-demervall",
+      "name": "Magnus Demervall",
+      "role": "Minister for Employment",
+      "party": "Centerpartiet",
+      "partyShort": "C",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-employment/magnus-demervall/"
+    },
+    {
+      "id": "ministry-of-finance-elisabeth-svantesson",
+      "name": "Elisabeth Svantesson",
+      "role": "Minister for Finance",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-finance/elisabeth-svantesson/"
+    },
+    {
+      "id": "ministry-of-finance-niklas-wykman",
+      "name": "Niklas Wykman",
+      "role": "Minister for Financial Markets",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-finance/niklas-wykman/"
+    },
+    {
+      "id": "ministry-for-foreign-affairs-ebba-busch",
+      "name": "Ebba Busch",
+      "role": "Minister for Foreign Affairs",
+      "party": "Kristdemokraterna",
+      "partyShort": "KD",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-for-foreign-affairs/ebba-busch/"
+    },
+    {
+      "id": "ministry-for-foreign-affairs-johan-forssell",
+      "name": "Johan Forssell",
+      "role": "Minister for International Development Cooperation and Foreign Trade",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-for-foreign-affairs/johan-forssell/"
+    },
+    {
+      "id": "ministry-of-health-and-social-affairs-lina-nordquist",
+      "name": "Lina Nordquist",
+      "role": "Minister for Social Affairs and Public Health",
+      "party": "Liberalerna",
+      "partyShort": "L",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-health-and-social-affairs/lina-nordquist/"
+    },
+    {
+      "id": "ministry-of-health-and-social-affairs-jakob-forssmed",
+      "name": "Jakob Forssmed",
+      "role": "Minister for Health Care and Older People",
+      "party": "Kristdemokraterna",
+      "partyShort": "KD",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-health-and-social-affairs/jakob-forssmed/"
+    },
+    {
+      "id": "ministry-of-health-and-social-affairs-jessica-rosencrantz",
+      "name": "Jessica Rosencrantz",
+      "role": "Minister for Social Security",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-health-and-social-affairs/jessica-rosencrantz/"
+    },
+    {
+      "id": "ministry-of-justice-gunnar-strommer",
+      "name": "Gunnar Strömmer",
+      "role": "Minister for Justice",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-justice/gunnar-strommer/"
+    },
+    {
+      "id": "ministry-of-justice-benjamin-dousa",
+      "name": "Benjamin Dousa",
+      "role": "Minister for Migration",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-justice/benjamin-dousa/"
+    },
+    {
+      "id": "ministry-of-rural-affairs-and-infrastructure-peter-kullgren",
+      "name": "Peter Kullgren",
+      "role": "Minister for Agriculture and Forestry",
+      "party": "Kristdemokraterna",
+      "partyShort": "KD",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-rural-affairs-and-infrastructure/peter-kullgren/"
+    },
+    {
+      "id": "ministry-of-rural-affairs-and-infrastructure-hanna-mattsson-wagenius",
+      "name": "Hanna Mattsson Wagenius",
+      "role": "Minister for Rural Affairs",
+      "party": "Centerpartiet",
+      "partyShort": "C",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-rural-affairs-and-infrastructure/hanna-mattsson-wagenius/"
+    },
+    {
+      "id": "ministry-of-rural-affairs-and-infrastructure-parisa-liljestrand",
+      "name": "Parisa Liljestrand",
+      "role": "Minister for Infrastructure and Housing",
+      "party": "Moderaterna",
+      "partyShort": "M",
+      "photoUrl": null,
+      "sourceUrl": "https://www.government.se/government-of-sweden/ministry-of-rural-affairs-and-infrastructure/parisa-liljestrand/"
+    }
+  ]
+}

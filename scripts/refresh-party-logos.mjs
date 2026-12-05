@@ -163,6 +163,18 @@ const PARTIES = {
     "Miljøpartiet De Grønne": "MDG Logo 2025.svg",
     Rødt: "Rødt logo (bokmål).svg",
   },
+  se: {
+    Socialdemokraterna: "2022 Stockholm City Council election (cropped).svg",
+    Moderaterna: "M v1.svg",
+    Sverigedemokraterna: "Sweden Democrats textlogo.svg",
+    Centerpartiet: "C v1.svg",
+    Vänsterpartiet: "Vänsterpartiet logo.svg",
+    Kristdemokraterna: "Christian Democrats Sweden logo 2017.svg",
+    "Miljöpartiet de gröna": {
+      url: "https://thumb.wikimedia.org/wikipedia/en/thumb/9/95/Swedish_Green_Party_logo.svg/120px-Swedish_Green_Party_logo.svg.png",
+    },
+    Liberalerna: "L v1.svg",
+  },
 };
 
 // observed label -> canonical label
@@ -227,6 +239,7 @@ const ALIASES = {
   us: {},
   ca: {},
   no: {},
+  se: {},
 };
 
 function url(file) {

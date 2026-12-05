@@ -461,6 +461,104 @@ check(
 );
 check(noPostcodes.postcodes["9170"]?.constituency === null, "NO: Svalbard has no fixed constituency");
 
+// --- Sweden ------------------------------------------------------------------
+
+const SE = join(HERE, "..", "src", "countries", "se", "data");
+const sePostcodes = await read(SE, "postcodes.json");
+const seRiksdag = await read(SE, "riksdag.json");
+const seExecutive = await read(SE, "executive.json");
+const seMeps = await read(join(HERE, "..", "src", "countries", "eu", "data"), "meps-se.json");
+const seParties = await read(SE, "parties.json");
+
+check(
+  Object.keys(sePostcodes.postcodes).length === 18_887,
+  `SE: expected 18,887 postcodes, got ${Object.keys(sePostcodes.postcodes).length}`,
+);
+const seMunicipalities = new Set(
+  Object.values(sePostcodes.postcodes).map((entry) => entry.municipalityCode),
+);
+check(
+  seMunicipalities.size === 290,
+  `SE: expected postcodes in 290 municipalities, got ${seMunicipalities.size}`,
+);
+const seConstituencies = new Set(
+  Object.values(sePostcodes.postcodes).map((entry) => entry.constituency),
+);
+check(
+  seConstituencies.size === 29,
+  `SE: expected 29 postcode constituencies, got ${seConstituencies.size}`,
+);
+check(
+  seRiksdag.members.length === 348,
+  `SE: expected 348 Riksdag members, got ${seRiksdag.members.length}`,
+);
+check(
+  new Set(seRiksdag.members.map((member) => member.constituency)).size === 29,
+  "SE: expected Riksdag members in 29 constituencies",
+);
+check(
+  seExecutive.ministers.length === 25,
+  `SE: expected 25 ministers, got ${seExecutive.ministers.length}`,
+);
+check(
+  seExecutive.king.name === "Carl XVI Gustaf",
+  `SE: expected King Carl XVI Gustaf, got ${seExecutive.king.name}`,
+);
+check(
+  seExecutive.ministers.some(
+    (minister) => minister.name === "Ulf Kristersson" && minister.role === "Prime Minister",
+  ),
+  "SE: expected Ulf Kristersson as Prime Minister",
+);
+check(
+  seMeps.meps.length === 20,
+  `SE: expected 20 sitting MEPs, got ${seMeps.meps.length}`,
+);
+check(
+  seMeps.meps.some((mep) => mep.name === "Tomas Tobé"),
+  "SE: expected Tomas Tobé among the MEPs",
+);
+check(
+  !seMeps.meps.some((mep) => mep.name === "Emma Ytterell"),
+  "SE: the outgoing MEP should not be listed as sitting",
+);
+check(Object.keys(seParties.logos).length === 8, "SE: expected 8 party logos");
+
+const seKnown = {
+  "11120": ["Stockholm", "Stockholms län", "Stockholms kommun"],
+  "41103": ["Göteborg", "Västra Götalands län", "Göteborgs kommun"],
+  "21100": ["Malmö", "Skåne län", "Malmö kommun"],
+  "59040": ["Kinda", "Östergötlands län", "Östergötlands län"],
+  "57060": ["Ydre", "Östergötlands län", "Östergötlands län"],
+  "17508": ["Järfälla", "Stockholms län", "Stockholms län"],
+  "16970": ["Solna", "Stockholms län", "Stockholms län"],
+};
+for (const [code, [municipality, county, constituency]] of Object.entries(seKnown)) {
+  const entry = sePostcodes.postcodes[code];
+  check(Boolean(entry), `SE: postcode ${code} should resolve`);
+  if (!entry) continue;
+  check(
+    entry.municipality === municipality,
+    `SE: postcode ${code} should be in ${municipality}, got ${entry.municipality}`,
+  );
+  check(entry.county === county, `SE: postcode ${code} should be in ${county}`);
+  check(
+    entry.constituency === constituency,
+    `SE: postcode ${code} should be in ${constituency}, got ${entry.constituency}`,
+  );
+}
+check(
+  Object.values(sePostcodes.postcodes).every(
+    (entry) => entry.municipality && entry.county && entry.constituency,
+  ),
+  "SE: every postcode must carry a municipality, county and constituency",
+);
+check(
+  seRiksdag.note.includes("Speaker"),
+  "SE: the Riksdag snapshot should explain the missing Speaker",
+);
+
+
 
 const deStates = new Set(
   Object.values(geo.postcodes)
@@ -523,3 +621,4 @@ console.log(`  NL: ${Object.keys(nlGeo.postcodes).length} PC4 postcodes, ${nlMem
 console.log(`  US: ${Object.keys(usGeo.zctas).length} ZCTAs, ${usCongress.house.length} House members + ${usCongress.vacancies.length} vacancies, ${usCongress.senate.length} senators, ${usLegislators.legislators.length} state legislators, ${usGovernors.governors.length} governors/mayor, ${usMayors.mayors.length} local mayors`);
 console.log(`  CA: live Represent API, ${caMnas.mnas.length} Quebec MNAs + ${caMnas.vacancies.length} vacancy, ${caMap.features.length} Quebec riding polygons, ${Object.keys(caParties.logos).length} party logos`);
 console.log(`  NO: ${Object.keys(noPostcodes.postcodes).length} postcodes, ${Object.keys(noMayors.mayors).length} mayors, ${Object.keys(noMayors.countyMayors).length} county mayors, ${noStorting.members.length} Storting members, ${noExecutive.ministers.length} ministers, ${Object.keys(noParties.logos).length} party logos`);
+console.log(`  SE: ${Object.keys(sePostcodes.postcodes).length} postcodes, ${seMunicipalities.size} municipalities, ${seConstituencies.size} constituencies, ${seRiksdag.members.length} Riksdag members, ${seExecutive.ministers.length} ministers, ${seMeps.meps.length} sitting MEPs, ${Object.keys(seParties.logos).length} party logos`);

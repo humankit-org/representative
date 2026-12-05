@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "https://www.val.se/valresultat-och-statistik/eu-val/nuvarande-och-avgangna-ledamoter",
+  "note": "Emma Ytterell resigned on 3 December 2026; her Centre Party seat was in transition at snapshot time, so 20 sitting MEPs are shown.",
+  "meps": [
+    {
+      "id": "helene-fritzon",
+      "name": "Heléne Fritzon",
+      "party": "Socialdemokraterna",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "johan-danielsson",
+      "name": "Johan Danielsson",
+      "party": "Socialdemokraterna",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "evin-incir",
+      "name": "Evin Incir",
+      "party": "Socialdemokraterna",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "adnan-dibrani",
+      "name": "Adnan Dibrani",
+      "party": "Socialdemokraterna",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "sofie-eriksson",
+      "name": "Sofie Eriksson",
+      "party": "Socialdemokraterna",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "abir-al-sahlani",
+      "name": "Abir Al-Sahlani",
+      "party": "Centerpartiet",
+      "epGroup": "Renew"
+    },
+    {
+      "id": "alice-teodorescu-mawe",
+      "name": "Alice Teodorescu Måwe",
+      "party": "Kristdemokraterna",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "karin-karlsbro",
+      "name": "Karin Karlsbro",
+      "party": "Liberalerna",
+      "epGroup": "Renew"
+    },
+    {
+      "id": "alice-bah-kuhnke",
+      "name": "Alice Bah Kuhnke",
+      "party": "Miljöpartiet de gröna",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "par-holmgren",
+      "name": "Pär Holmgren",
+      "party": "Miljöpartiet de gröna",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "isabella-lovin",
+      "name": "Isabella Lövin",
+      "party": "Miljöpartiet de gröna",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "tomas-tobe",
+      "name": "Tomas Tobé",
+      "party": "Moderaterna",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "jessica-polfjard",
+      "name": "Jessica Polfjärd",
+      "party": "Moderaterna",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "jorgen-warborn",
+      "name": "Jörgen Warborn",
+      "party": "Moderaterna",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "arba-kokalari",
+      "name": "Arba Kokalari",
+      "party": "Moderaterna",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "charlie-weimers",
+      "name": "Charlie Weimers",
+      "party": "Sverigedemokraterna",
+      "epGroup": "ECR"
+    },
+    {
+      "id": "beatrice-timgren",
+      "name": "Beatrice Timgren",
+      "party": "Sverigedemokraterna",
+      "epGroup": "ECR"
+    },
+    {
+      "id": "dick-erixon",
+      "name": "Dick Erixon",
+      "party": "Sverigedemokraterna",
+      "epGroup": "ECR"
+    },
+    {
+      "id": "jonas-sjostedt",
+      "name": "Jonas Sjöstedt",
+      "party": "Vänsterpartiet",
+      "epGroup": "The Left"
+    },
+    {
+      "id": "hanna-gedin",
+      "name": "Hanna Gedin",
+      "party": "Vänsterpartiet",
+      "epGroup": "The Left"
+    }
+  ]
+}

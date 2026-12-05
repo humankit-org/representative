@@ -401,17 +401,52 @@ Svalbard and Jan Mayen postcodes have no fixed constituency because residents
 vote where they last lived; those postcodes show the national government only.
 
 ### 10. Sweden
-- [ ] Research and verify sources live
-- [ ] Postcode → kommun / region / valkrets
-- [ ] Riksdag
-- [ ] Government
-- [ ] European Parliament (21)
-- [ ] Party logos
-- [ ] Register, tests
-- [ ] Verify, build
+- [x] Research and verify sources live
+- [x] Postcode → kommun / region / valkrets
+- [x] Riksdag
+- [x] Government
+- [x] European Parliament (21)
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
 
-Note: `data.riksdagen.se` looks strong; the open question is postcode →
-valkrets.
+Done: 18,887 postcodes, 290 municipalities, 29 Riksdag constituencies,
+348 sitting members, the Kristersson II cabinet (King Carl XVI Gustaf, Prime
+Minister Ulf Kristersson and 24 ministers), 20 sitting MEPs, 8 party logos, and
+3 panels: Riksdag → Government → European Parliament.
+
+Notes: Sweden is a **snapshot** country. The official PostNord postcode register
+is commercial, so the spine starts from GeoNames' SE postal-code file (CC BY
+4.0). That file has stale municipality codes and some wrong ones (Kisa was
+assigned to Linköping, Österbymo to Boxholm, Järfälla to Stockholm), so each
+postcode is assigned by majority vote of three signals: GeoNames' municipality
+code, a postort → municipality table, and mackan.eu's Lantmäteriet-boundary
+lookup. A final postort correction pass guarantees that all 290 municipalities
+have at least one reachable postcode. The snapshot may still include retired
+postcodes, and some PO-box-only codes are missing because GeoNames does not
+carry every postal product.
+
+The 29 Riksdag constituencies are multi-member, so every member elected in the
+postcode's constituency is listed. Municipalities are mapped to the 2026
+constituencies from Valmyndigheten's constituency pages: Stockholm, Gothenburg
+and Malmö are their own constituencies, while Skåne and Västra Götaland are
+split into several. Riksdagen's open-data person list has 348 sitting members;
+the Speaker, Andreas Norlén, is not in that list, which is documented on the
+result rather than silently filled. Substitutes are included while ministers
+are on leave.
+
+The government is the Kristersson II cabinet formed on 4 December 2026 (M, C,
+KD and L). Government.se returned 403 to scripted requests during development,
+so the cabinet is a checked-in snapshot of that day's official list; the King
+comes from Wikidata. The European Parliament panel shows the 20 sitting MEPs:
+Emma Ytterell resigned on 3 December 2026 to become climate minister, and her
+Centre Party seat was still in transition at snapshot time.
+
+Municipal and regional officials are **not** included. The 2026 local elections
+left a number of municipalities without a completed governing coalition in
+November, and there is no consolidated national roster of municipal and
+regional board chairs. Municipality and county are shown as geography, with
+the Riksdag constituency; this is the documented gap for the local tier.
 
 ## Conventions
 
