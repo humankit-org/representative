@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { CountryMeta, ResolveOutcome, Suggestion } from "@/core/types";
+import { CountrySelect } from "@/components/CountrySelect";
 import { OfficialPanel } from "@/components/OfficialPanel";
+import { ResultsHeader } from "@/components/ResultsHeader";
 
 export default function Home() {
   const [countries, setCountries] = useState<CountryMeta[]>([]);
@@ -14,7 +16,6 @@ export default function Home() {
   const [active, setActive] = useState(-1);
   const [outcome, setOutcome] = useState<ResolveOutcome | null>(null);
   const [pending, setPending] = useState(false);
-  const [showInfo, setShowInfo] = useState(false);
   const blurTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
@@ -22,7 +23,11 @@ export default function Home() {
     fetch("/api/countries")
       .then((response) => response.json() as Promise<{ countries: CountryMeta[] }>)
       .then((data) => {
-        if (!cancelled) setCountries(data.countries);
+        if (!cancelled) {
+          setCountries(
+            [...data.countries].sort((a, b) => a.label.localeCompare(b.label, "en")),
+          );
+        }
       })
       .catch(() => {
         // the form still works with the default country
@@ -106,7 +111,6 @@ export default function Home() {
     setOutcome(null);
     setInput("");
     setCommitted(null);
-    setShowInfo(false);
     window.history.replaceState({}, "", window.location.pathname);
   }
 
@@ -126,6 +130,8 @@ export default function Home() {
   }, []);
 
   const current = countries.find((entry) => entry.code === country);
+  const alphanumericPostcode =
+    country === "ca" || country === "gb" || country === "nl";
 
   if (outcome?.ok) {
     const { geography, groups, meta } = outcome.result;
@@ -133,62 +139,23 @@ export default function Home() {
 
     return (
       <main className="app app-results">
-        <header className="topbar">
-          <div className="topbar-main">
-            <p className="topbar-title">
-              {geography.postcode}
-              {geography.locality ? ` · ${geography.locality}` : ""}
-            </p>
-            <dl className="topbar-facts">
-              {facts.map((fact) => (
-                <div key={`${fact.label}-${fact.value}`}>
-                  <dt>{fact.label}</dt>
-                  <dd>
-                    {fact.value}
-                    {fact.detail ? <span className="fact-detail"> · {fact.detail}</span> : null}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-
-          <div className="topbar-actions">
-            <button type="button" className="ghost" onClick={reset}>
-              Change
-            </button>
-            <button
-              type="button"
-              className="ghost"
-              aria-expanded={showInfo}
-              onClick={() => setShowInfo((value) => !value)}
-            >
-              Data
-            </button>
-          </div>
-
-          {showInfo ? (
-            <div className="info-popover" role="dialog" aria-label="Data sources">
-              <p>
-                Snapshot {meta.generatedAt}. Nothing is fetched live while you browse; each card
-                links to its source.
-              </p>
-              <ul>
-                {meta.sources.map((source) => (
-                  <li key={source}>{source}</li>
-                ))}
-              </ul>
-              {meta.notes.map((note) => (
-                <p className="note" key={note}>
-                  {note}
-                </p>
-              ))}
-            </div>
-          ) : null}
-        </header>
+        <ResultsHeader
+          postcode={geography.postcode}
+          locality={geography.locality}
+          facts={facts}
+          meta={meta}
+          onBack={reset}
+        />
 
         <div className="panels">
           {groups.map((group) => (
-            <OfficialPanel key={group.id} group={group} />
+            <OfficialPanel
+              key={group.id}
+              group={group}
+              href={`/list/${encodeURIComponent(outcome.result.country)}/${encodeURIComponent(
+                geography.postcode,
+              )}/${encodeURIComponent(group.id)}`}
+            />
           ))}
         </div>
       </main>
@@ -202,6 +169,9 @@ export default function Home() {
 
         <form
           className="search"
+          role="search"
+          autoComplete="off"
+          data-form-type="other"
           onSubmit={(event) => {
             event.preventDefault();
             submit();
@@ -210,24 +180,21 @@ export default function Home() {
           <label className="sr-only" htmlFor="country">
             Country
           </label>
-          <select
-            id="country"
-            className="country"
+          <CountrySelect
+            countries={
+              countries.length
+                ? countries
+                : [{ code: "dk", label: "Denmark" } as CountryMeta]
+            }
             value={country}
-            onChange={(event) => {
-              setCountry(event.target.value);
+            onChange={(code) => {
+              setCountry(code);
               setInput("");
               setCommitted(null);
               setOutcome(null);
               window.history.replaceState({}, "", window.location.pathname);
             }}
-          >
-            {(countries.length ? countries : [{ code: "dk", label: "Denmark" }]).map((entry) => (
-              <option key={entry.code} value={entry.code}>
-                {entry.label}
-              </option>
-            ))}
-          </select>
+          />
 
           <div className="autocomplete">
             <label className="sr-only" htmlFor="postcode">
@@ -235,10 +202,17 @@ export default function Home() {
             </label>
             <input
               id="postcode"
-              name="postcode"
-              inputMode="numeric"
-              autoComplete="postal-code"
-              autoFocus
+              type="text"
+              inputMode={alphanumericPostcode ? "text" : "numeric"}
+              autoComplete="off"
+              autoCorrect="off"
+              autoCapitalize="characters"
+              spellCheck={false}
+              enterKeyHint="search"
+              data-1p-ignore="true"
+              data-lpignore="true"
+              data-bwignore="true"
+              data-form-type="other"
               placeholder={current?.postcodePlaceholder ?? "Postcode"}
               value={input}
               onChange={(event) => setInput(event.target.value)}

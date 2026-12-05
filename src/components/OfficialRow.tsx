@@ -12,7 +12,7 @@ function initials(name: string) {
 function Body({ official }: { official: Official }) {
   return (
     <>
-      <span className="avatar" aria-hidden="true">
+      <span className="profile-avatar" aria-hidden="true">
         {official.photoUrl ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
@@ -27,20 +27,22 @@ function Body({ official }: { official: Official }) {
         <span>{initials(official.name)}</span>
       </span>
 
-      <span className="official-main">
-        <span className="official-name">{official.name}</span>
-        <span className="official-role">{official.role}</span>
-        <span className="official-meta">
+      <span className="profile-name">{official.name}</span>
+      <span className="profile-role">{official.role}</span>
+
+      {official.party ? (
+        <span className="profile-affiliation">
           {official.partyLogoUrl ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img className="party-logo" src={official.partyLogoUrl} alt="" loading="lazy" />
           ) : null}
-          {official.party ? <span className="official-party">{official.party}</span> : null}
-          {official.constituency ? (
-            <span className="official-where">{official.constituency}</span>
-          ) : null}
+          <span className="profile-party">{official.party}</span>
         </span>
-      </span>
+      ) : null}
+
+      {official.constituency ? (
+        <span className="profile-where">{official.constituency}</span>
+      ) : null}
     </>
   );
 }
@@ -48,13 +50,13 @@ function Body({ official }: { official: Official }) {
 export function OfficialRow({ official }: { official: Official }) {
   if (official.sourceUrl) {
     return (
-      <li>
+      <li className="profile-item">
         <a
-          className="official"
+          className="profile"
           href={official.sourceUrl}
           target="_blank"
           rel="noreferrer"
-          title="Open source"
+          title={`Open source for ${official.name}`}
         >
           <Body official={official} />
         </a>
@@ -63,8 +65,8 @@ export function OfficialRow({ official }: { official: Official }) {
   }
 
   return (
-    <li>
-      <span className="official">
+    <li className="profile-item">
+      <span className="profile">
         <Body official={official} />
       </span>
     </li>
