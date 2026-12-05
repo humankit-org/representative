@@ -164,6 +164,20 @@ export default function Home() {
 
   return (
     <main className="app app-landing">
+      <a
+        className="brand-link"
+        href="https://humankit.org"
+        title="Back to HumanKit"
+      >
+        <span className="brand-mark" aria-hidden="true">
+          HK
+        </span>
+        <span>HumanKit</span>
+        <span className="brand-arrow" aria-hidden="true">
+          ↗
+        </span>
+      </a>
+
       <div className="landing">
         <h1>Who represents you?</h1>
 

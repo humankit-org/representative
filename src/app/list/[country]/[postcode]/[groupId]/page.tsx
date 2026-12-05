@@ -147,16 +147,27 @@ export default function ListPage() {
           officials={officials}
           action={
             group.officials.length > 1 ? (
-              <label className="sort-control">
-                <span>Sort</span>
-                <select
-                  value={sort}
-                  onChange={(event) => setSort(event.target.value as SortMode)}
-                >
-                  <option value="default">Default order</option>
-                  <option value="party">Political party</option>
-                </select>
-              </label>
+              <div className="sort-bar">
+                <span className="sort-label">Sort</span>
+                <div className="sort-control" role="group" aria-label="Sort order">
+                  <button
+                    type="button"
+                    className="sort-option"
+                    aria-pressed={sort === "default"}
+                    onClick={() => setSort("default")}
+                  >
+                    Default
+                  </button>
+                  <button
+                    type="button"
+                    className="sort-option"
+                    aria-pressed={sort === "party"}
+                    onClick={() => setSort("party")}
+                  >
+                    By party
+                  </button>
+                </div>
+              </div>
             ) : undefined
           }
         />

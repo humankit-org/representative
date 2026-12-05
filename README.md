@@ -1,10 +1,7 @@
 # representative
 
 Enter a postcode and see who represents you: your local and state officials, your
-national representatives, the government, and your MEPs.
-
-Supported: **Denmark** and **Germany**. Adding a country is additive — see
-[PLAN.md](./PLAN.md) and the per-country notes in [docs/](./docs).
+national representatives, the government, and your MEPs. From as local as we can go to as high-level as we can go.
 
 ## Run
 
@@ -63,16 +60,16 @@ example postcodes. `GET /api/resolve?postcode=…&country=…` returns the resul
 
 ## Sources
 
-| Country | What | Where |
-| --- | --- | --- |
-| DK | Postcodes and municipalities | [DAGI](http://data.information.dk/open/dagi/) spatial join |
-| DK | Kommune → storkreds | [Valgkredse i Danmark](https://da.wikipedia.org/wiki/Valgkredse_i_Danmark) |
-| DK | Mayors | [Wikidata](https://www.wikidata.org) `P6` |
-| DK | MPs and ministers | [Folketinget ODA](https://oda.ft.dk/) |
-| DE | PLZ → Wahlkreis, state | [OpenWahlkreisMap](https://github.com/maximilion-ai/OpenWahlkreisMap) |
-| DE | Bundestag, Landtage, MEPs | [abgeordnetenwatch](https://www.abgeordnetenwatch.de/api) (CC0) |
-| DE | Premiers, Chancellor, President | Wikidata |
-| Both | MEPs (DK) | [EP term list](https://en.wikipedia.org/wiki/List_of_members_of_the_European_Parliament_for_Denmark,_2024%E2%80%932029) |
+| Country | What                            | Where                                                                                                                   |
+| ------- | ------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| DK      | Postcodes and municipalities    | [DAGI](http://data.information.dk/open/dagi/) spatial join                                                              |
+| DK      | Kommune → storkreds             | [Valgkredse i Danmark](https://da.wikipedia.org/wiki/Valgkredse_i_Danmark)                                              |
+| DK      | Mayors                          | [Wikidata](https://www.wikidata.org) `P6`                                                                               |
+| DK      | MPs and ministers               | [Folketinget ODA](https://oda.ft.dk/)                                                                                   |
+| DE      | PLZ → Wahlkreis, state          | [OpenWahlkreisMap](https://github.com/maximilion-ai/OpenWahlkreisMap)                                                   |
+| DE      | Bundestag, Landtage, MEPs       | [abgeordnetenwatch](https://www.abgeordnetenwatch.de/api) (CC0)                                                         |
+| DE      | Premiers, Chancellor, President | Wikidata                                                                                                                |
+| Both    | MEPs (DK)                       | [EP term list](https://en.wikipedia.org/wiki/List_of_members_of_the_European_Parliament_for_Denmark,_2024%E2%80%932029) |
 
 ## Known limits
 
