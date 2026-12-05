@@ -1,0 +1,2976 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "https://data.senat.fr/data/senateurs/ODSEN_GENERAL.csv (Sénat, active senators)",
+  "byDepartment": {
+    "10": [
+      {
+        "id": "18503J",
+        "name": "Valérie Bazin-Malgras",
+        "group": "Les Républicains",
+        "department": "Aube",
+        "departmentCode": "10",
+        "email": "v.bazin-malgras@senat.fr"
+      },
+      {
+        "id": "20050V",
+        "name": "Vanina Paoli-Gagin",
+        "group": "Les Indépendants",
+        "department": "Aube",
+        "departmentCode": "10",
+        "email": "v.paoli-gagin@senat.fr"
+      }
+    ],
+    "11": [
+      {
+        "id": "21646Y",
+        "name": "Claudie Faucon Mejean",
+        "group": "SER",
+        "department": "Aude",
+        "departmentCode": "11",
+        "email": "c.faucon-mejean@senat.fr"
+      },
+      {
+        "id": "20030R",
+        "name": "Sebastien Pla",
+        "group": "SER",
+        "department": "Aude",
+        "departmentCode": "11",
+        "email": "s.pla@senat.fr"
+      }
+    ],
+    "12": [
+      {
+        "id": "14111D",
+        "name": "Alain Marc",
+        "group": "UCI",
+        "department": "Aveyron",
+        "departmentCode": "12",
+        "email": "a.marc@senat.fr"
+      },
+      {
+        "id": "20032T",
+        "name": "Jean-Claude Anglars",
+        "group": "Les Républicains",
+        "department": "Aveyron",
+        "departmentCode": "12",
+        "email": "jc.anglars@senat.fr"
+      }
+    ],
+    "13": [
+      {
+        "id": "20248J",
+        "name": "Brigitte Devésa",
+        "group": "UCI",
+        "department": "Bouches-du-Rhône",
+        "departmentCode": "13",
+        "email": "b.devesa@senat.fr"
+      },
+      {
+        "id": "21670Y",
+        "name": "Fabien Bravi",
+        "group": "UNT",
+        "department": "Bouches-du-Rhône",
+        "departmentCode": "13",
+        "email": "f.bravi@senat.fr"
+      },
+      {
+        "id": "20110Q",
+        "name": "Guy Benarroche",
+        "group": "GEST",
+        "department": "Bouches-du-Rhône",
+        "departmentCode": "13",
+        "email": "g.benarroche@senat.fr"
+      },
+      {
+        "id": "20112S",
+        "name": "Jérémy Bacchi",
+        "group": "CRCE-K",
+        "department": "Bouches-du-Rhône",
+        "departmentCode": "13",
+        "email": "j.bacchi@senat.fr"
+      },
+      {
+        "id": "12028B",
+        "name": "Marie-Arlette Carlotti",
+        "group": "SER",
+        "department": "Bouches-du-Rhône",
+        "departmentCode": "13",
+        "email": "ma.carlotti@senat.fr"
+      },
+      {
+        "id": "21668F",
+        "name": "Marie-Pierre Callet",
+        "group": "UNT",
+        "department": "Bouches-du-Rhône",
+        "departmentCode": "13",
+        "email": "mp.callet@senat.fr"
+      },
+      {
+        "id": "02042T",
+        "name": "Renaud Muselier",
+        "group": "UCI",
+        "department": "Bouches-du-Rhône",
+        "departmentCode": "13",
+        "email": "r.muselier@senat.fr"
+      },
+      {
+        "id": "17737W",
+        "name": "Valérie Boyer",
+        "group": "Les Républicains",
+        "department": "Bouches-du-Rhône",
+        "departmentCode": "13",
+        "email": "v.boyer@senat.fr"
+      }
+    ],
+    "14": [
+      {
+        "id": "14281W",
+        "name": "Corinne Féret",
+        "group": "SER",
+        "department": "Calvados",
+        "departmentCode": "14",
+        "email": "c.feret@senat.fr"
+      },
+      {
+        "id": "14137P",
+        "name": "François Aubey",
+        "group": "RDSE",
+        "department": "Calvados",
+        "departmentCode": "14",
+        "email": "f.aubey@senat.fr"
+      },
+      {
+        "id": "19735D",
+        "name": "Sonia de La Provôté",
+        "group": "UCI",
+        "department": "Calvados",
+        "departmentCode": "14",
+        "email": "s.delaprovote@senat.fr"
+      }
+    ],
+    "15": [
+      {
+        "id": "14327T",
+        "name": "Bernard Delcros",
+        "group": "UCI",
+        "department": "Cantal",
+        "departmentCode": "15",
+        "email": "b.delcros@senat.fr"
+      },
+      {
+        "id": "20044X",
+        "name": "Stéphane Sautarel",
+        "group": "Les Républicains",
+        "department": "Cantal",
+        "departmentCode": "15",
+        "email": "s.sautarel@senat.fr"
+      }
+    ],
+    "16": [
+      {
+        "id": "20042V",
+        "name": "François Bonneau",
+        "group": "UCI",
+        "department": "Charente",
+        "departmentCode": "16",
+        "email": "f.bonneau@senat.fr"
+      },
+      {
+        "id": "08060W",
+        "name": "Nicole Bonnefoy",
+        "group": "SER",
+        "department": "Charente",
+        "departmentCode": "16",
+        "email": "n.bonnefoy@senat.fr"
+      }
+    ],
+    "17": [
+      {
+        "id": "20718T",
+        "name": "Christophe Plassard",
+        "group": "Les Indépendants",
+        "department": "Charente-Maritime",
+        "departmentCode": "17",
+        "email": "c.plassard@senat.fr"
+      },
+      {
+        "id": "14213J",
+        "name": "Corinne Imbert",
+        "group": "Les Républicains",
+        "department": "Charente-Maritime",
+        "departmentCode": "17",
+        "email": "c.imbert@senat.fr"
+      },
+      {
+        "id": "20064C",
+        "name": "Mickaël Vallet",
+        "group": "SER",
+        "department": "Charente-Maritime",
+        "departmentCode": "17",
+        "email": "m.vallet@senat.fr"
+      }
+    ],
+    "18": [
+      {
+        "id": "18543S",
+        "name": "Loïc Kervran",
+        "group": "Les Indépendants",
+        "department": "Cher",
+        "departmentCode": "18",
+        "email": "l.kervran@senat.fr"
+      },
+      {
+        "id": "21650U",
+        "name": "Samir Rhimini",
+        "group": "Les Républicains",
+        "department": "Cher",
+        "departmentCode": "18",
+        "email": "s.rhimini@senat.fr"
+      }
+    ],
+    "19": [
+      {
+        "id": "21640S",
+        "name": "Julien Bounie",
+        "group": "Les Républicains",
+        "department": "Corrèze",
+        "departmentCode": "19",
+        "email": "j.bounie@senat.fr"
+      },
+      {
+        "id": "21642U",
+        "name": "Pascal Coste",
+        "group": "Les Républicains",
+        "department": "Corrèze",
+        "departmentCode": "19",
+        "email": "p.coste@senat.fr"
+      }
+    ],
+    "21": [
+      {
+        "id": "08069G",
+        "name": "Alain Houpert",
+        "group": "Les Républicains",
+        "department": "Côte-d'Or",
+        "departmentCode": "21",
+        "email": "a.houpert@senat.fr"
+      },
+      {
+        "id": "14205J",
+        "name": "Anne-Catherine Loisier",
+        "group": "UCI",
+        "department": "Côte-d'Or",
+        "departmentCode": "21",
+        "email": "ac.loisier@senat.fr"
+      },
+      {
+        "id": "08070Y",
+        "name": "François Rebsamen",
+        "group": "SER",
+        "department": "Côte-d'Or",
+        "departmentCode": "21",
+        "email": "f.rebsamen@senat.fr"
+      }
+    ],
+    "22": [
+      {
+        "id": "20104S",
+        "name": "Alain Cadec",
+        "group": "Les Républicains",
+        "department": "Côtes-d'Armor",
+        "departmentCode": "22",
+        "email": "a.cadec@senat.fr"
+      },
+      {
+        "id": "18193Q",
+        "name": "Annie Le Houerou",
+        "group": "SER",
+        "department": "Côtes-d'Armor",
+        "departmentCode": "22",
+        "email": "a.le-houerou@senat.fr"
+      },
+      {
+        "id": "20102Q",
+        "name": "Gérard Lahellec",
+        "group": "CRCE-K",
+        "department": "Côtes-d'Armor",
+        "departmentCode": "22",
+        "email": "g.lahellec@senat.fr"
+      }
+    ],
+    "23": [
+      {
+        "id": "21648B",
+        "name": "Bertrand Labar",
+        "group": "Les Républicains",
+        "department": "Creuse",
+        "departmentCode": "23",
+        "email": "b.labar@senat.fr"
+      },
+      {
+        "id": "08012N",
+        "name": "Jean-Jacques Lozach",
+        "group": "SER",
+        "department": "Creuse",
+        "departmentCode": "23",
+        "email": "jj.lozach@senat.fr"
+      }
+    ],
+    "24": [
+      {
+        "id": "20046A",
+        "name": "Marie-Claude Varaillas",
+        "group": "CRCE-K",
+        "department": "Dordogne",
+        "departmentCode": "24",
+        "email": "mc.varaillas@senat.fr"
+      },
+      {
+        "id": "20028X",
+        "name": "Serge Mérillou",
+        "group": "SER",
+        "department": "Dordogne",
+        "departmentCode": "24",
+        "email": "s.merillou@senat.fr"
+      }
+    ],
+    "25": [
+      {
+        "id": "21700M",
+        "name": "Arnaud Marthey",
+        "group": "SER",
+        "department": "Doubs",
+        "departmentCode": "25",
+        "email": "a.marthey@senat.fr"
+      },
+      {
+        "id": "14123H",
+        "name": "Jacques Grosperrin",
+        "group": "Les Républicains",
+        "department": "Doubs",
+        "departmentCode": "25",
+        "email": "j.grosperrin@senat.fr"
+      },
+      {
+        "id": "14219Q",
+        "name": "Jean-François Longeot",
+        "group": "UCI",
+        "department": "Doubs",
+        "departmentCode": "25",
+        "email": "jf.longeot@senat.fr"
+      }
+    ],
+    "26": [
+      {
+        "id": "21694H",
+        "name": "Florent Brunet",
+        "group": "Les Républicains",
+        "department": "Drôme",
+        "departmentCode": "26",
+        "email": "f.brunet@senat.fr"
+      },
+      {
+        "id": "21534R",
+        "name": "Marie-Pierre Mouton",
+        "group": "Les Républicains",
+        "department": "Drôme",
+        "departmentCode": "26",
+        "email": "mp.mouton@senat.fr"
+      },
+      {
+        "id": "18233F",
+        "name": "Nathalie Nieson",
+        "group": "RDPI",
+        "department": "Drôme",
+        "departmentCode": "26",
+        "email": "n.nieson@senat.fr"
+      }
+    ],
+    "27": [
+      {
+        "id": "21682D",
+        "name": "Frédéric Duché",
+        "group": "Les Indépendants",
+        "department": "Eure",
+        "departmentCode": "27",
+        "email": "f.duche@senat.fr"
+      },
+      {
+        "id": "08009T",
+        "name": "Hervé Maurey",
+        "group": "UCI",
+        "department": "Eure",
+        "departmentCode": "27",
+        "email": "h.maurey@senat.fr"
+      },
+      {
+        "id": "20118Y",
+        "name": "Kristina Pluchet",
+        "group": "Les Républicains",
+        "department": "Eure",
+        "departmentCode": "27",
+        "email": "k.pluchet@senat.fr"
+      }
+    ],
+    "28": [
+      {
+        "id": "08011M",
+        "name": "Albéric de Montgolfier",
+        "group": "Les Républicains",
+        "department": "Eure-et-Loir",
+        "departmentCode": "28",
+        "email": "a.de-montgolfier@senat.fr"
+      },
+      {
+        "id": "21660W",
+        "name": "Alexis Robin",
+        "group": "Les Républicains",
+        "department": "Eure-et-Loir",
+        "departmentCode": "28",
+        "email": "a.robin@senat.fr"
+      },
+      {
+        "id": "21658D",
+        "name": "Virginie Quentin",
+        "group": "Les Républicains",
+        "department": "Eure-et-Loir",
+        "departmentCode": "28",
+        "email": "v.quentin@senat.fr"
+      }
+    ],
+    "29": [
+      {
+        "id": "21690D",
+        "name": "Forough Dadkhah",
+        "group": "SER",
+        "department": "Finistère",
+        "departmentCode": "29",
+        "email": "f.dadkhah@senat.fr"
+      },
+      {
+        "id": "14083S",
+        "name": "Michel Canévet",
+        "group": "UCI",
+        "department": "Finistère",
+        "departmentCode": "29",
+        "email": "m.canevet@senat.fr"
+      },
+      {
+        "id": "20106U",
+        "name": "Nadège Havet",
+        "group": "RDPI",
+        "department": "Finistère",
+        "departmentCode": "29",
+        "email": "n.havet@senat.fr"
+      },
+      {
+        "id": "21688K",
+        "name": "Patrick Leclerc",
+        "group": "Les Indépendants",
+        "department": "Finistère",
+        "departmentCode": "29",
+        "email": "p.leclerc@senat.fr"
+      }
+    ],
+    "30": [
+      {
+        "id": "20088L",
+        "name": "Denis Bouad",
+        "group": "SER",
+        "department": "Gard",
+        "departmentCode": "30",
+        "email": "d.bouad@senat.fr"
+      },
+      {
+        "id": "20090E",
+        "name": "Laurent Burgoa",
+        "group": "Les Républicains",
+        "department": "Gard",
+        "departmentCode": "30",
+        "email": "l.burgoa@senat.fr"
+      },
+      {
+        "id": "21217F",
+        "name": "Sylvie Josserand",
+        "group": "UNT",
+        "department": "Gard",
+        "departmentCode": "30",
+        "email": "s.josserand@senat.fr"
+      }
+    ],
+    "31": [
+      {
+        "id": "14223L",
+        "name": "Brigitte Micouleau",
+        "group": "Les Républicains",
+        "department": "Haute-Garonne",
+        "departmentCode": "31",
+        "email": "b.micouleau@senat.fr"
+      },
+      {
+        "id": "21722T",
+        "name": "Magali Gasto Oustric",
+        "group": "RDSE",
+        "department": "Haute-Garonne",
+        "departmentCode": "31",
+        "email": "m.gasto-oustric@senat.fr"
+      },
+      {
+        "id": "21724V",
+        "name": "Marc Péré",
+        "group": "GEST",
+        "department": "Haute-Garonne",
+        "departmentCode": "31",
+        "email": "m.pere@senat.fr"
+      },
+      {
+        "id": "14221J",
+        "name": "Pierre Médevielle",
+        "group": "UCI",
+        "department": "Haute-Garonne",
+        "departmentCode": "31",
+        "email": "p.medevielle@senat.fr"
+      },
+      {
+        "id": "21720R",
+        "name": "Thierry Suaud",
+        "group": "SER",
+        "department": "Haute-Garonne",
+        "departmentCode": "31",
+        "email": "t.suaud@senat.fr"
+      }
+    ],
+    "32": [
+      {
+        "id": "20040T",
+        "name": "Alain Duffourg",
+        "group": "UCI",
+        "department": "Gers",
+        "departmentCode": "32",
+        "email": "a.duffourg@senat.fr"
+      },
+      {
+        "id": "21654Y",
+        "name": "Carole Rolando",
+        "group": "SER",
+        "department": "Gers",
+        "departmentCode": "32",
+        "email": "c.rolando@senat.fr"
+      }
+    ],
+    "33": [
+      {
+        "id": "21710P",
+        "name": "Christine Bost",
+        "group": "SER",
+        "department": "Gironde",
+        "departmentCode": "33",
+        "email": "c.bost@senat.fr"
+      },
+      {
+        "id": "20390P",
+        "name": "Edwige Diaz",
+        "group": "UNT",
+        "department": "Gironde",
+        "departmentCode": "33",
+        "email": "e.diaz@senat.fr"
+      },
+      {
+        "id": "21714T",
+        "name": "Géraldine Amouroux",
+        "group": "Les Républicains",
+        "department": "Gironde",
+        "departmentCode": "33",
+        "email": "g.amouroux@senat.fr"
+      },
+      {
+        "id": "19820Y",
+        "name": "Hervé Gillé",
+        "group": "SER",
+        "department": "Gironde",
+        "departmentCode": "33",
+        "email": "h.gille@senat.fr"
+      },
+      {
+        "id": "21712R",
+        "name": "Jacques Breillat",
+        "group": "Les Indépendants",
+        "department": "Gironde",
+        "departmentCode": "33",
+        "email": "j.breillat@senat.fr"
+      },
+      {
+        "id": "19719D",
+        "name": "Nathalie Delattre",
+        "group": "RDSE",
+        "department": "Gironde",
+        "departmentCode": "33",
+        "email": "n.delattre@senat.fr"
+      }
+    ],
+    "34": [
+      {
+        "id": "20114U",
+        "name": "Hussein Bourgi",
+        "group": "SER",
+        "department": "Hérault",
+        "departmentCode": "34",
+        "email": "h.bourgi@senat.fr"
+      },
+      {
+        "id": "21708V",
+        "name": "Joseph Francis",
+        "group": "Les Républicains",
+        "department": "Hérault",
+        "departmentCode": "34",
+        "email": "j.francis@senat.fr"
+      },
+      {
+        "id": "21706T",
+        "name": "Julie Frêche",
+        "group": "SER",
+        "department": "Hérault",
+        "departmentCode": "34",
+        "email": "j.freche@senat.fr"
+      },
+      {
+        "id": "21223D",
+        "name": "Manon Bouquin",
+        "group": "UNT",
+        "department": "Hérault",
+        "departmentCode": "34",
+        "email": "m.bouquin@senat.fr"
+      }
+    ],
+    "35": [
+      {
+        "id": "21421H",
+        "name": "Anne-Sophie Patru",
+        "group": "UCI",
+        "department": "Ille-et-Vilaine",
+        "departmentCode": "35",
+        "email": "as.patru@senat.fr"
+      },
+      {
+        "id": "20092G",
+        "name": "Daniel Salmon",
+        "group": "GEST",
+        "department": "Ille-et-Vilaine",
+        "departmentCode": "35",
+        "email": "d.salmon@senat.fr"
+      },
+      {
+        "id": "21684F",
+        "name": "Nicolas Belloir",
+        "group": "Les Républicains",
+        "department": "Ille-et-Vilaine",
+        "departmentCode": "35",
+        "email": "n.belloir@senat.fr"
+      },
+      {
+        "id": "14229S",
+        "name": "Sylvie Robert",
+        "group": "SER",
+        "department": "Ille-et-Vilaine",
+        "departmentCode": "35",
+        "email": "s.robert@senat.fr"
+      }
+    ],
+    "36": [
+      {
+        "id": "20022R",
+        "name": "Nadine Bellurot",
+        "group": "Les Républicains",
+        "department": "Indre",
+        "departmentCode": "36",
+        "email": "n.bellurot@senat.fr"
+      },
+      {
+        "id": "21652W",
+        "name": "Régis Blanchet",
+        "group": "UCI",
+        "department": "Indre",
+        "departmentCode": "36",
+        "email": "r.blanchet@senat.fr"
+      }
+    ],
+    "37": [
+      {
+        "id": "21055F",
+        "name": "Jean-Gérard Paumier",
+        "group": "Les Républicains",
+        "department": "Indre-et-Loire",
+        "departmentCode": "37",
+        "email": null
+      },
+      {
+        "id": "21056G",
+        "name": "Pierre-Alain Roiron",
+        "group": "SER",
+        "department": "Indre-et-Loire",
+        "departmentCode": "37",
+        "email": "pa.roiron@senat.fr"
+      },
+      {
+        "id": "21054E",
+        "name": "Vincent Louault",
+        "group": "Les Indépendants",
+        "department": "Indre-et-Loire",
+        "departmentCode": "37",
+        "email": "v.louault@senat.fr"
+      }
+    ],
+    "38": [
+      {
+        "id": "21732V",
+        "name": "Annick Merle",
+        "group": "Les Républicains",
+        "department": "Isère",
+        "departmentCode": "38",
+        "email": "a.merle@senat.fr"
+      },
+      {
+        "id": "21080G",
+        "name": "Damien Michallet",
+        "group": "Les Républicains",
+        "department": "Isère",
+        "departmentCode": "38",
+        "email": "d.michallet@senat.fr"
+      },
+      {
+        "id": "19349W",
+        "name": "Didier Rambaud",
+        "group": "RDPI",
+        "department": "Isère",
+        "departmentCode": "38",
+        "email": "d.rambaud@senat.fr"
+      },
+      {
+        "id": "19679N",
+        "name": "Frédérique Puissat",
+        "group": "Les Républicains",
+        "department": "Isère",
+        "departmentCode": "38",
+        "email": "f.puissat@senat.fr"
+      },
+      {
+        "id": "19347U",
+        "name": "Guillaume Gontard",
+        "group": "GEST",
+        "department": "Isère",
+        "departmentCode": "38",
+        "email": "g.gontard@senat.fr"
+      }
+    ],
+    "39": [
+      {
+        "id": "21047F",
+        "name": "Clément Pernot",
+        "group": "Les Républicains",
+        "department": "Jura",
+        "departmentCode": "39",
+        "email": "c.pernot@senat.fr"
+      },
+      {
+        "id": "19479G",
+        "name": "Sylvie Vermeillet",
+        "group": "UCI",
+        "department": "Jura",
+        "departmentCode": "39",
+        "email": "s.vermeillet@senat.fr"
+      }
+    ],
+    "40": [
+      {
+        "id": "19489J",
+        "name": "Éric Kerrouche",
+        "group": "SER",
+        "department": "Landes",
+        "departmentCode": "40",
+        "email": "e.kerrouche@senat.fr"
+      },
+      {
+        "id": "17779H",
+        "name": "Monique Lubin",
+        "group": "SER",
+        "department": "Landes",
+        "departmentCode": "40",
+        "email": "m.lubin@senat.fr"
+      }
+    ],
+    "41": [
+      {
+        "id": "21053D",
+        "name": "Bernard Pillefer",
+        "group": "UCI",
+        "department": "Loir-et-Cher",
+        "departmentCode": "41",
+        "email": "b.pillefer@senat.fr"
+      },
+      {
+        "id": "21052C",
+        "name": "Jean-Luc Brault",
+        "group": "UCI",
+        "department": "Loir-et-Cher",
+        "departmentCode": "41",
+        "email": "jl.brault@senat.fr"
+      }
+    ],
+    "42": [
+      {
+        "id": "11056N",
+        "name": "Cécile Cukierman",
+        "group": "CRCE-K",
+        "department": "Loire",
+        "departmentCode": "42",
+        "email": "c.cukierman@senat.fr"
+      },
+      {
+        "id": "21068L",
+        "name": "Hervé Reynaud",
+        "group": "Les Républicains",
+        "department": "Loire",
+        "departmentCode": "42",
+        "email": "h.reynaud@senat.fr"
+      },
+      {
+        "id": "19413M",
+        "name": "Jean-Claude Tissot",
+        "group": "SER",
+        "department": "Loire",
+        "departmentCode": "42",
+        "email": "jc.tissot@senat.fr"
+      },
+      {
+        "id": "21070E",
+        "name": "Pierre Jean Rochette",
+        "group": "NI",
+        "department": "Loire",
+        "departmentCode": "42",
+        "email": "pj.rochette@senat.fr"
+      }
+    ],
+    "43": [
+      {
+        "id": "19507S",
+        "name": "Laurent Duplomb",
+        "group": "Les Républicains",
+        "department": "Haute-Loire",
+        "departmentCode": "43",
+        "email": "l.duplomb@senat.fr"
+      },
+      {
+        "id": "14267Y",
+        "name": "Olivier Cigolotti",
+        "group": "UCI",
+        "department": "Haute-Loire",
+        "departmentCode": "43",
+        "email": "o.cigolotti@senat.fr"
+      }
+    ],
+    "44": [
+      {
+        "id": "18395Y",
+        "name": "Karine Daniel",
+        "group": "SER",
+        "department": "Loire-Atlantique",
+        "departmentCode": "44",
+        "email": "k.daniel@senat.fr"
+      },
+      {
+        "id": "20172F",
+        "name": "Laurence Garnier",
+        "group": "Les Républicains",
+        "department": "Loire-Atlantique",
+        "departmentCode": "44",
+        "email": "l.garnier@senat.fr"
+      },
+      {
+        "id": "21514M",
+        "name": "Marie-Pierre Bessin-Guérin",
+        "group": "Les Indépendants",
+        "department": "Loire-Atlantique",
+        "departmentCode": "44",
+        "email": "mp.bessin-guerin@senat.fr"
+      },
+      {
+        "id": "21066J",
+        "name": "Philippe Grosvalet",
+        "group": "RDSE",
+        "department": "Loire-Atlantique",
+        "departmentCode": "44",
+        "email": "p.grosvalet@senat.fr"
+      },
+      {
+        "id": "11065P",
+        "name": "Ronan Dantec",
+        "group": "GEST",
+        "department": "Loire-Atlantique",
+        "departmentCode": "44",
+        "email": "r.dantec@senat.fr"
+      }
+    ],
+    "45": [
+      {
+        "id": "21057H",
+        "name": "Christophe Chaillou",
+        "group": "SER",
+        "department": "Loiret",
+        "departmentCode": "45",
+        "email": "c.chaillou@senat.fr"
+      },
+      {
+        "id": "19421M",
+        "name": "Hugues Saury",
+        "group": "Les Républicains",
+        "department": "Loiret",
+        "departmentCode": "45",
+        "email": "h.saury@senat.fr"
+      },
+      {
+        "id": "21058J",
+        "name": "Pauline Martin",
+        "group": "Les Républicains",
+        "department": "Loiret",
+        "departmentCode": "45",
+        "email": "pauline.martin@senat.fr"
+      }
+    ],
+    "46": [
+      {
+        "id": "21031W",
+        "name": "Jean-Marc Vayssouze-Faure",
+        "group": "SER",
+        "department": "Lot",
+        "departmentCode": "46",
+        "email": "jm.vayssouze-faure@senat.fr"
+      },
+      {
+        "id": "21041Y",
+        "name": "Raphaël Daubet",
+        "group": "RDSE",
+        "department": "Lot",
+        "departmentCode": "46",
+        "email": "r.daubet@senat.fr"
+      }
+    ],
+    "47": [
+      {
+        "id": "19367Y",
+        "name": "Christine Bonfanti-Dossat",
+        "group": "Les Républicains",
+        "department": "Lot-et-Garonne",
+        "departmentCode": "47",
+        "email": "c.bonfanti-dossat@senat.fr"
+      },
+      {
+        "id": "21040X",
+        "name": "Michel Masset",
+        "group": "RDSE",
+        "department": "Lot-et-Garonne",
+        "departmentCode": "47",
+        "email": "m.masset@senat.fr"
+      }
+    ],
+    "48": [
+      {
+        "id": "19866P",
+        "name": "Guylène Pantel",
+        "group": "RDSE",
+        "department": "Lozère",
+        "departmentCode": "48",
+        "email": "g.pantel@senat.fr"
+      }
+    ],
+    "49": [
+      {
+        "id": "21046E",
+        "name": "Corinne Bourcier",
+        "group": "Les Indépendants",
+        "department": "Maine-et-Loire",
+        "departmentCode": "49",
+        "email": "c.bourcier@senat.fr"
+      },
+      {
+        "id": "19545Y",
+        "name": "Emmanuel Capus",
+        "group": "Les Indépendants",
+        "department": "Maine-et-Loire",
+        "departmentCode": "49",
+        "email": "e.capus@senat.fr"
+      },
+      {
+        "id": "21048G",
+        "name": "Grégory Blanc",
+        "group": "GEST",
+        "department": "Maine-et-Loire",
+        "departmentCode": "49",
+        "email": "g.blanc@senat.fr"
+      },
+      {
+        "id": "19533U",
+        "name": "Stéphane Piednoir",
+        "group": "Les Républicains",
+        "department": "Maine-et-Loire",
+        "departmentCode": "49",
+        "email": "s.piednoir@senat.fr"
+      }
+    ],
+    "50": [
+      {
+        "id": "20180F",
+        "name": "Béatrice Gosselin",
+        "group": "Les Républicains",
+        "department": "Manche",
+        "departmentCode": "50",
+        "email": "b.gosselin@senat.fr"
+      },
+      {
+        "id": "21486B",
+        "name": "David Margueritte",
+        "group": "Les Républicains",
+        "department": "Manche",
+        "departmentCode": "50",
+        "email": "d.margueritte@senat.fr"
+      },
+      {
+        "id": "21062E",
+        "name": "Sébastien Fagnen",
+        "group": "SER",
+        "department": "Manche",
+        "departmentCode": "50",
+        "email": "s.fagnen@senat.fr"
+      }
+    ],
+    "51": [
+      {
+        "id": "21064G",
+        "name": "Anne-Sophie Romagny",
+        "group": "UCI",
+        "department": "Marne",
+        "departmentCode": "51",
+        "email": "as.romagny@senat.fr"
+      },
+      {
+        "id": "21065H",
+        "name": "Cédric Chevalier",
+        "group": "Les Indépendants",
+        "department": "Marne",
+        "departmentCode": "51",
+        "email": "c.chevalier@senat.fr"
+      },
+      {
+        "id": "21063F",
+        "name": "Christian Bruyen",
+        "group": "Les Républicains",
+        "department": "Marne",
+        "departmentCode": "51",
+        "email": "c.bruyen@senat.fr"
+      }
+    ],
+    "52": [
+      {
+        "id": "21039F",
+        "name": "Anne-Marie Nédélec",
+        "group": "Les Républicains",
+        "department": "Haute-Marne",
+        "departmentCode": "52",
+        "email": "am.nedelec@senat.fr"
+      },
+      {
+        "id": "01058X",
+        "name": "Bruno Sido",
+        "group": "Les Républicains",
+        "department": "Haute-Marne",
+        "departmentCode": "52",
+        "email": "b.sido@senat.fr"
+      }
+    ],
+    "53": [
+      {
+        "id": "14042U",
+        "name": "Élisabeth Doineau",
+        "group": "UCI",
+        "department": "Mayenne",
+        "departmentCode": "53",
+        "email": "e.doineau@senat.fr"
+      },
+      {
+        "id": "18083K",
+        "name": "Guillaume Chevrollier",
+        "group": "Les Républicains",
+        "department": "Mayenne",
+        "departmentCode": "53",
+        "email": "g.chevrollier@senat.fr"
+      }
+    ],
+    "54": [
+      {
+        "id": "11048N",
+        "name": "Jean-François Husson",
+        "group": "Les Républicains",
+        "department": "Meurthe-et-Moselle",
+        "departmentCode": "54",
+        "email": "jf.husson@senat.fr"
+      },
+      {
+        "id": "19551W",
+        "name": "Olivier Jacquin",
+        "group": "SER",
+        "department": "Meurthe-et-Moselle",
+        "departmentCode": "54",
+        "email": "o.jacquin@senat.fr"
+      },
+      {
+        "id": "21584C",
+        "name": "Pierre Boileau",
+        "group": "Les Républicains",
+        "department": "Meurthe-et-Moselle",
+        "departmentCode": "54",
+        "email": "p.boileau@senat.fr"
+      },
+      {
+        "id": "21049H",
+        "name": "Silvana Silvani",
+        "group": "CRCE-K",
+        "department": "Meurthe-et-Moselle",
+        "departmentCode": "54",
+        "email": "s.silvani@senat.fr"
+      }
+    ],
+    "55": [
+      {
+        "id": "19563B",
+        "name": "Franck Menonville",
+        "group": "UCI",
+        "department": "Meuse",
+        "departmentCode": "55",
+        "email": "f.menonville@senat.fr"
+      },
+      {
+        "id": "21042A",
+        "name": "Jocelyne Antoine",
+        "group": "UCI",
+        "department": "Meuse",
+        "departmentCode": "55",
+        "email": "j.antoine@senat.fr"
+      }
+    ],
+    "56": [
+      {
+        "id": "19447X",
+        "name": "Muriel Jourda",
+        "group": "Les Républicains",
+        "department": "Morbihan",
+        "departmentCode": "56",
+        "email": "m.jourda@senat.fr"
+      },
+      {
+        "id": "21051B",
+        "name": "Simon Uzenat",
+        "group": "SER",
+        "department": "Morbihan",
+        "departmentCode": "56",
+        "email": "s.uzenat@senat.fr"
+      },
+      {
+        "id": "21050A",
+        "name": "Yves Bleunven",
+        "group": "UCI",
+        "department": "Morbihan",
+        "departmentCode": "56",
+        "email": "y.bleunven@senat.fr"
+      }
+    ],
+    "57": [
+      {
+        "id": "19954N",
+        "name": "Catherine Belrhiti",
+        "group": "Les Républicains",
+        "department": "Moselle",
+        "departmentCode": "57",
+        "email": "c.belrhiti@senat.fr"
+      },
+      {
+        "id": "19685L",
+        "name": "Christine Herzog",
+        "group": "UCI",
+        "department": "Moselle",
+        "departmentCode": "57",
+        "email": "c.herzog@senat.fr"
+      },
+      {
+        "id": "19335Q",
+        "name": "Jean-Marie Mizzon",
+        "group": "UCI",
+        "department": "Moselle",
+        "departmentCode": "57",
+        "email": "jm.mizzon@senat.fr"
+      },
+      {
+        "id": "21081H",
+        "name": "Khalifé Khalifé",
+        "group": "Les Républicains",
+        "department": "Moselle",
+        "departmentCode": "57",
+        "email": "k.khalife@senat.fr"
+      },
+      {
+        "id": "21082J",
+        "name": "Michaël Weber",
+        "group": "SER",
+        "department": "Moselle",
+        "departmentCode": "57",
+        "email": "m.weber@senat.fr"
+      }
+    ],
+    "58": [
+      {
+        "id": "19713W",
+        "name": "Nadia Sollogoub",
+        "group": "UCI",
+        "department": "Nièvre",
+        "departmentCode": "58",
+        "email": "n.sollogoub@senat.fr"
+      },
+      {
+        "id": "19531S",
+        "name": "Patrice Joly",
+        "group": "SER",
+        "department": "Nièvre",
+        "departmentCode": "58",
+        "email": "p.joly@senat.fr"
+      }
+    ],
+    "59": [
+      {
+        "id": "21460Q",
+        "name": "Alexandre Basquin",
+        "group": "CRCE-K",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "a.basquin@senat.fr"
+      },
+      {
+        "id": "18207D",
+        "name": "Audrey Linkenheld",
+        "group": "SER",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "a.linkenheld@senat.fr"
+      },
+      {
+        "id": "19585H",
+        "name": "Dany Wattebled",
+        "group": "RDSE",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "d.wattebled@senat.fr"
+      },
+      {
+        "id": "15197G",
+        "name": "Franck Dhersin",
+        "group": "UCI",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "f.dhersin@senat.fr"
+      },
+      {
+        "id": "21083K",
+        "name": "Guislain Cambier",
+        "group": "UCI",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "g.cambier@senat.fr"
+      },
+      {
+        "id": "21085M",
+        "name": "Joshua Hochart",
+        "group": "UNT",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": null
+      },
+      {
+        "id": "04008A",
+        "name": "Marc-Philippe Daubresse",
+        "group": "Les Républicains",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "mp.daubresse@senat.fr"
+      },
+      {
+        "id": "21087P",
+        "name": "Marie-Claude Lermytte",
+        "group": "RDSE",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "mc.lermytte@senat.fr"
+      },
+      {
+        "id": "19565D",
+        "name": "Michelle Gréaume",
+        "group": "CRCE-K",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "m.greaume@senat.fr"
+      },
+      {
+        "id": "19569H",
+        "name": "Olivier Henno",
+        "group": "UCI",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "o.henno@senat.fr"
+      },
+      {
+        "id": "14021P",
+        "name": "Patrick Kanner",
+        "group": "SER",
+        "department": "Nord",
+        "departmentCode": "59",
+        "email": "p.kanner@senat.fr"
+      }
+    ],
+    "60": [
+      {
+        "id": "21060C",
+        "name": "Alexandre Ouizille",
+        "group": "SER",
+        "department": "Oise",
+        "departmentCode": "60",
+        "email": "a.ouizille@senat.fr"
+      },
+      {
+        "id": "11115U",
+        "name": "Édouard Courtial",
+        "group": "UCI",
+        "department": "Oise",
+        "departmentCode": "60",
+        "email": "e.courtial@senat.fr"
+      },
+      {
+        "id": "19573D",
+        "name": "Olivier Paccaud",
+        "group": "Les Républicains",
+        "department": "Oise",
+        "departmentCode": "60",
+        "email": "o.paccaud@senat.fr"
+      },
+      {
+        "id": "21061D",
+        "name": "Sylvie Valente Le Hir",
+        "group": "Les Républicains",
+        "department": "Oise",
+        "departmentCode": "60",
+        "email": null
+      }
+    ],
+    "61": [
+      {
+        "id": "07004J",
+        "name": "Nathalie Goulet",
+        "group": "UCI",
+        "department": "Orne",
+        "departmentCode": "61",
+        "email": "n.goulet@senat.fr"
+      },
+      {
+        "id": "21043B",
+        "name": "Olivier Bitz",
+        "group": "UCI",
+        "department": "Orne",
+        "departmentCode": "61",
+        "email": null
+      }
+    ],
+    "62": [
+      {
+        "id": "20286Q",
+        "name": "Amel Gacquerre",
+        "group": "UCI",
+        "department": "Pas-de-Calais",
+        "departmentCode": "62",
+        "email": "a.gacquerre@senat.fr"
+      },
+      {
+        "id": "18045D",
+        "name": "Brigitte Bourguignon",
+        "group": "UCI",
+        "department": "Pas-de-Calais",
+        "departmentCode": "62",
+        "email": "b.bourguignon@senat.fr"
+      },
+      {
+        "id": "19760E",
+        "name": "Cathy Apourceau-Poly",
+        "group": "CRCE-K",
+        "department": "Pas-de-Calais",
+        "departmentCode": "62",
+        "email": "c.apourceau-poly@senat.fr"
+      },
+      {
+        "id": "21069M",
+        "name": "Christopher Szczurek",
+        "group": "UNT",
+        "department": "Pas-de-Calais",
+        "departmentCode": "62",
+        "email": "c.szczurek@senat.fr"
+      },
+      {
+        "id": "14331P",
+        "name": "Jean-François Rapin",
+        "group": "Les Républicains",
+        "department": "Pas-de-Calais",
+        "departmentCode": "62",
+        "email": "jf.rapin@senat.fr"
+      },
+      {
+        "id": "19681G",
+        "name": "Jean-Pierre Corbisez",
+        "group": "CRCE-K",
+        "department": "Pas-de-Calais",
+        "departmentCode": "62",
+        "email": "jp.corbisez@senat.fr"
+      },
+      {
+        "id": "21067K",
+        "name": "Jérôme Darras",
+        "group": "SER",
+        "department": "Pas-de-Calais",
+        "departmentCode": "62",
+        "email": "j.darras@senat.fr"
+      }
+    ],
+    "63": [
+      {
+        "id": "19387D",
+        "name": "Éric Gold",
+        "group": "RDSE",
+        "department": "Puy-de-Dôme",
+        "departmentCode": "63",
+        "email": "e.gold@senat.fr"
+      },
+      {
+        "id": "19383Y",
+        "name": "Jean-Marc Boyer",
+        "group": "Les Républicains",
+        "department": "Puy-de-Dôme",
+        "departmentCode": "63",
+        "email": "jm.boyer@senat.fr"
+      },
+      {
+        "id": "21045D",
+        "name": "Marion Canalès",
+        "group": "SER",
+        "department": "Puy-de-Dôme",
+        "departmentCode": "63",
+        "email": "m.canales@senat.fr"
+      }
+    ],
+    "64": [
+      {
+        "id": "19619A",
+        "name": "Denise Saint-Pé",
+        "group": "UCI",
+        "department": "Pyrénées-Atlantiques",
+        "departmentCode": "64",
+        "email": "d.saint-pe@senat.fr"
+      },
+      {
+        "id": "11110B",
+        "name": "Frédérique Espagnac",
+        "group": "SER",
+        "department": "Pyrénées-Atlantiques",
+        "departmentCode": "64",
+        "email": "f.espagnac@senat.fr"
+      },
+      {
+        "id": "19621T",
+        "name": "Max Brisson",
+        "group": "Les Républicains",
+        "department": "Pyrénées-Atlantiques",
+        "departmentCode": "64",
+        "email": "m.brisson@senat.fr"
+      }
+    ],
+    "65": [
+      {
+        "id": "19629C",
+        "name": "Maryse Carrère",
+        "group": "RDSE",
+        "department": "Hautes-Pyrénées",
+        "departmentCode": "65",
+        "email": "m.carrere@senat.fr"
+      },
+      {
+        "id": "19631V",
+        "name": "Viviane Artigalas",
+        "group": "SER",
+        "department": "Hautes-Pyrénées",
+        "departmentCode": "65",
+        "email": "v.artigalas@senat.fr"
+      }
+    ],
+    "66": [
+      {
+        "id": "19703U",
+        "name": "Jean Sol",
+        "group": "Les Républicains",
+        "department": "Pyrénées-Orientales",
+        "departmentCode": "66",
+        "email": "j.sol@senat.fr"
+      },
+      {
+        "id": "21044C",
+        "name": "Lauriane Josende",
+        "group": "Les Républicains",
+        "department": "Pyrénées-Orientales",
+        "departmentCode": "66",
+        "email": "l.josende@senat.fr"
+      }
+    ],
+    "67": [
+      {
+        "id": "20098N",
+        "name": "Elsa Schalck",
+        "group": "Les Républicains",
+        "department": "Bas-Rhin",
+        "departmentCode": "67",
+        "email": "e.schalck@senat.fr"
+      },
+      {
+        "id": "21680B",
+        "name": "Isabelle Dollinger",
+        "group": "UCI",
+        "department": "Bas-Rhin",
+        "departmentCode": "67",
+        "email": "i.dollinger@senat.fr"
+      },
+      {
+        "id": "20096L",
+        "name": "Laurence Muller-Bronn",
+        "group": "Les Républicains",
+        "department": "Bas-Rhin",
+        "departmentCode": "67",
+        "email": "l.muller-bronn@senat.fr"
+      },
+      {
+        "id": "21510H",
+        "name": "Marc Séné",
+        "group": "Les Républicains",
+        "department": "Bas-Rhin",
+        "departmentCode": "67",
+        "email": "m.sene@senat.fr"
+      },
+      {
+        "id": "21678H",
+        "name": "Pernelle Richardot",
+        "group": "SER",
+        "department": "Bas-Rhin",
+        "departmentCode": "67",
+        "email": "p.richardot@senat.fr"
+      }
+    ],
+    "68": [
+      {
+        "id": "21662Y",
+        "name": "Benjamin Huin",
+        "group": "RDPI",
+        "department": "Haut-Rhin",
+        "departmentCode": "68",
+        "email": "b.huin@senat.fr"
+      },
+      {
+        "id": "20126Y",
+        "name": "Christian Klinger",
+        "group": "Les Républicains",
+        "department": "Haut-Rhin",
+        "departmentCode": "68",
+        "email": "c.klinger@senat.fr"
+      },
+      {
+        "id": "20128B",
+        "name": "Ludovic Haye",
+        "group": "UCI",
+        "department": "Haut-Rhin",
+        "departmentCode": "68",
+        "email": "l.haye@senat.fr"
+      },
+      {
+        "id": "20124W",
+        "name": "Sabine Drexler",
+        "group": "Les Républicains",
+        "department": "Haut-Rhin",
+        "departmentCode": "68",
+        "email": "s.drexler@senat.fr"
+      }
+    ],
+    "69": [
+      {
+        "id": "20132W",
+        "name": "Bernard Fialaire",
+        "group": "RDSE",
+        "department": "Rhône",
+        "departmentCode": "69",
+        "email": "b.fialaire@senat.fr"
+      },
+      {
+        "id": "14215L",
+        "name": "Catherine Di Folco",
+        "group": "Les Républicains",
+        "department": "Rhône",
+        "departmentCode": "69",
+        "email": "c.di-folco@senat.fr"
+      },
+      {
+        "id": "17331C",
+        "name": "Christophe Guilloteau",
+        "group": "Les Républicains",
+        "department": "Rhône",
+        "departmentCode": "69",
+        "email": "c.guilloteau@senat.fr"
+      },
+      {
+        "id": "20684B",
+        "name": "Gabriel Amard",
+        "group": "NI",
+        "department": "Rhône",
+        "departmentCode": "69",
+        "email": "g.amard@senat.fr"
+      },
+      {
+        "id": "21726X",
+        "name": "Sébastien Michel",
+        "group": "Les Républicains",
+        "department": "Rhône",
+        "departmentCode": "69",
+        "email": "s.michel@senat.fr"
+      },
+      {
+        "id": "21728A",
+        "name": "Serge Berard",
+        "group": "Les Républicains",
+        "department": "Rhône",
+        "departmentCode": "69",
+        "email": "s.berard@senat.fr"
+      },
+      {
+        "id": "20134Y",
+        "name": "Thomas Dossus",
+        "group": "GEST",
+        "department": "Rhône",
+        "departmentCode": "69",
+        "email": "t.dossus@senat.fr"
+      }
+    ],
+    "70": [
+      {
+        "id": "21644W",
+        "name": "Dimitri Doussot",
+        "group": "Les Républicains",
+        "department": "Haute-Saône",
+        "departmentCode": "70",
+        "email": "d.doussot@senat.fr"
+      },
+      {
+        "id": "20054A",
+        "name": "Olivier Rietmann",
+        "group": "Les Républicains",
+        "department": "Haute-Saône",
+        "departmentCode": "70",
+        "email": "o.rietmann@senat.fr"
+      }
+    ],
+    "71": [
+      {
+        "id": "20120S",
+        "name": "Fabien Genet",
+        "group": "Les Républicains",
+        "department": "Saône-et-Loire",
+        "departmentCode": "71",
+        "email": "f.genet@senat.fr"
+      },
+      {
+        "id": "14147R",
+        "name": "Marie Mercier",
+        "group": "Les Républicains",
+        "department": "Saône-et-Loire",
+        "departmentCode": "71",
+        "email": "marie.mercier@senat.fr"
+      },
+      {
+        "id": "21512K",
+        "name": "Paulette Matray",
+        "group": "SER",
+        "department": "Saône-et-Loire",
+        "departmentCode": "71",
+        "email": "p.matray@senat.fr"
+      }
+    ],
+    "72": [
+      {
+        "id": "17305A",
+        "name": "Dominique Le Mèner",
+        "group": "Les Républicains",
+        "department": "Sarthe",
+        "departmentCode": "72",
+        "email": "d.le-mener@senat.fr"
+      },
+      {
+        "id": "14173T",
+        "name": "Jean Pierre Vogel",
+        "group": "Les Républicains",
+        "department": "Sarthe",
+        "departmentCode": "72",
+        "email": "jp.vogel@senat.fr"
+      },
+      {
+        "id": "20070A",
+        "name": "Thierry Cozic",
+        "group": "SER",
+        "department": "Sarthe",
+        "departmentCode": "72",
+        "email": "t.cozic@senat.fr"
+      }
+    ],
+    "73": [
+      {
+        "id": "20058E",
+        "name": "Cédric Vial",
+        "group": "Les Républicains",
+        "department": "Savoie",
+        "departmentCode": "73",
+        "email": "c.vial@senat.fr"
+      },
+      {
+        "id": "19575F",
+        "name": "Martine Berthet",
+        "group": "Les Républicains",
+        "department": "Savoie",
+        "departmentCode": "73",
+        "email": "m.berthet@senat.fr"
+      }
+    ],
+    "74": [
+      {
+        "id": "14237S",
+        "name": "Cyril Pellevat",
+        "group": "UCI",
+        "department": "Haute-Savoie",
+        "departmentCode": "74",
+        "email": "c.pellevat@senat.fr"
+      },
+      {
+        "id": "14179A",
+        "name": "Loïc Hervé",
+        "group": "UCI",
+        "department": "Haute-Savoie",
+        "departmentCode": "74",
+        "email": "l.herve@senat.fr"
+      },
+      {
+        "id": "19768N",
+        "name": "Sylviane Noël",
+        "group": "Les Républicains",
+        "department": "Haute-Savoie",
+        "departmentCode": "74",
+        "email": "s.noel@senat.fr"
+      }
+    ],
+    "75": [
+      {
+        "id": "21091K",
+        "name": "Agnès Evren",
+        "group": "Les Républicains",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": "a.evren@senat.fr"
+      },
+      {
+        "id": "21094N",
+        "name": "Anne Souyris",
+        "group": "GEST",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": "a.souyris@senat.fr"
+      },
+      {
+        "id": "21092L",
+        "name": "Antoinette Guhl",
+        "group": "GEST",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": null
+      },
+      {
+        "id": "19683J",
+        "name": "Bernard Jomier",
+        "group": "GEST",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": "b.jomier@senat.fr"
+      },
+      {
+        "id": "07033P",
+        "name": "Catherine Dumas",
+        "group": "Les Républicains",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": "c.dumas@senat.fr"
+      },
+      {
+        "id": "21089R",
+        "name": "Colombe Brossel",
+        "group": "SER",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": null
+      },
+      {
+        "id": "21095P",
+        "name": "Francis Szpiner",
+        "group": "Les Républicains",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": "f.szpiner@senat.fr"
+      },
+      {
+        "id": "21088Q",
+        "name": "Ian Brossat",
+        "group": "CRCE-K",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": null
+      },
+      {
+        "id": "21090J",
+        "name": "Marie-Claire Carrère-Gée",
+        "group": "Les Républicains",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": "mc.carrere-gee@senat.fr"
+      },
+      {
+        "id": "19649G",
+        "name": "Marie-Pierre de La Gontrie",
+        "group": "SER",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": null
+      },
+      {
+        "id": "19647E",
+        "name": "Rémi Féraud",
+        "group": "SER",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": "r.feraud@senat.fr"
+      },
+      {
+        "id": "21093M",
+        "name": "Yannick Jadot",
+        "group": "GEST",
+        "department": "Paris",
+        "departmentCode": "75",
+        "email": "y.jadot@senat.fr"
+      }
+    ],
+    "76": [
+      {
+        "id": "14053L",
+        "name": "Agnès Canayer",
+        "group": "Les Républicains",
+        "department": "Seine-Maritime",
+        "departmentCode": "76",
+        "email": "a.canayer@senat.fr"
+      },
+      {
+        "id": "19916G",
+        "name": "Bastien Coriton",
+        "group": "SER",
+        "department": "Seine-Maritime",
+        "departmentCode": "76",
+        "email": "b.coriton@senat.fr"
+      },
+      {
+        "id": "04070G",
+        "name": "Catherine Morin-Desailly",
+        "group": "UCI",
+        "department": "Seine-Maritime",
+        "departmentCode": "76",
+        "email": "c.morin-desailly@senat.fr"
+      },
+      {
+        "id": "19758L",
+        "name": "Céline Brulin",
+        "group": "CRCE-K",
+        "department": "Seine-Maritime",
+        "departmentCode": "76",
+        "email": "c.brulin@senat.fr"
+      },
+      {
+        "id": "21692F",
+        "name": "Léon Levasseur",
+        "group": "UNT",
+        "department": "Seine-Maritime",
+        "departmentCode": "76",
+        "email": "l.levasseur@senat.fr"
+      },
+      {
+        "id": "19826F",
+        "name": "Pascal Martin",
+        "group": "UCI",
+        "department": "Seine-Maritime",
+        "departmentCode": "76",
+        "email": "p.martin@senat.fr"
+      }
+    ],
+    "77": [
+      {
+        "id": "14329V",
+        "name": "Anne Chain-Larché",
+        "group": "Les Républicains",
+        "department": "Seine-et-Marne",
+        "departmentCode": "77",
+        "email": "a.chain-larche@senat.fr"
+      },
+      {
+        "id": "21074J",
+        "name": "Aymeric Durox",
+        "group": "UNT",
+        "department": "Seine-et-Marne",
+        "departmentCode": "77",
+        "email": "a.durox@senat.fr"
+      },
+      {
+        "id": "21076L",
+        "name": "Louis Vogel",
+        "group": "UCI",
+        "department": "Seine-et-Marne",
+        "departmentCode": "77",
+        "email": "l.vogel@senat.fr"
+      },
+      {
+        "id": "21075K",
+        "name": "Marianne Margaté",
+        "group": "CRCE-K",
+        "department": "Seine-et-Marne",
+        "departmentCode": "77",
+        "email": "m.margate@senat.fr"
+      },
+      {
+        "id": "14357A",
+        "name": "Pierre Cuypers",
+        "group": "Les Républicains",
+        "department": "Seine-et-Marne",
+        "departmentCode": "77",
+        "email": null
+      },
+      {
+        "id": "11074Q",
+        "name": "Vincent Éblé",
+        "group": "SER",
+        "department": "Seine-et-Marne",
+        "departmentCode": "77",
+        "email": "v.eble@senat.fr"
+      }
+    ],
+    "78": [
+      {
+        "id": "86034E",
+        "name": "Gérard Larcher",
+        "group": "Les Républicains",
+        "department": "Yvelines",
+        "departmentCode": "78",
+        "email": "g.larcher@senat.fr"
+      },
+      {
+        "id": "21079P",
+        "name": "Ghislaine Senée",
+        "group": "GEST",
+        "department": "Yvelines",
+        "departmentCode": "78",
+        "email": "g.senee@senat.fr"
+      },
+      {
+        "id": "19701S",
+        "name": "Marta de Cidrac",
+        "group": "Les Républicains",
+        "department": "Yvelines",
+        "departmentCode": "78",
+        "email": "m.de-cidrac@senat.fr"
+      },
+      {
+        "id": "19697Q",
+        "name": "Martin Lévrier",
+        "group": "RDPI",
+        "department": "Yvelines",
+        "departmentCode": "78",
+        "email": "m.levrier@senat.fr"
+      },
+      {
+        "id": "19699S",
+        "name": "Michel Laugier",
+        "group": "UCI",
+        "department": "Yvelines",
+        "departmentCode": "78",
+        "email": "m.laugier@senat.fr"
+      },
+      {
+        "id": "11090Q",
+        "name": "Sophie Primas",
+        "group": "Les Républicains",
+        "department": "Yvelines",
+        "departmentCode": "78",
+        "email": "s.primas@senat.fr"
+      }
+    ],
+    "79": [
+      {
+        "id": "21656B",
+        "name": "Marie-Pierre Missioux",
+        "group": "Les Républicains",
+        "department": "Deux-Sèvres",
+        "departmentCode": "79",
+        "email": "mp.missioux@senat.fr"
+      },
+      {
+        "id": "14071N",
+        "name": "Philippe Mouiller",
+        "group": "Les Républicains",
+        "department": "Deux-Sèvres",
+        "departmentCode": "79",
+        "email": "p.mouiller@senat.fr"
+      }
+    ],
+    "80": [
+      {
+        "id": "20062A",
+        "name": "Laurent Somon",
+        "group": "Les Républicains",
+        "department": "Somme",
+        "departmentCode": "80",
+        "email": "l.somon@senat.fr"
+      },
+      {
+        "id": "20060X",
+        "name": "Rémi Cardon",
+        "group": "SER",
+        "department": "Somme",
+        "departmentCode": "80",
+        "email": "r.cardon@senat.fr"
+      },
+      {
+        "id": "17229F",
+        "name": "Stéphane Demilly",
+        "group": "UCI",
+        "department": "Somme",
+        "departmentCode": "80",
+        "email": "s.demilly@senat.fr"
+      }
+    ],
+    "81": [
+      {
+        "id": "21415K",
+        "name": "Marie-Lise Housseau",
+        "group": "UCI",
+        "department": "Tarn",
+        "departmentCode": "81",
+        "email": "ml.housseau@senat.fr"
+      },
+      {
+        "id": "17023S",
+        "name": "Philippe Folliot",
+        "group": "UCI",
+        "department": "Tarn",
+        "departmentCode": "81",
+        "email": "p.folliot@senat.fr"
+      }
+    ],
+    "82": [
+      {
+        "id": "14069U",
+        "name": "François Bonhomme",
+        "group": "Les Républicains",
+        "department": "Tarn-et-Garonne",
+        "departmentCode": "82",
+        "email": "f.bonhomme@senat.fr"
+      },
+      {
+        "id": "20052X",
+        "name": "Pierre-Antoine Levi",
+        "group": "UCI",
+        "department": "Tarn-et-Garonne",
+        "departmentCode": "82",
+        "email": "pa.levi@senat.fr"
+      }
+    ],
+    "83": [
+      {
+        "id": "21698M",
+        "name": "Carine Leroy",
+        "group": "UNT",
+        "department": "Var",
+        "departmentCode": "83",
+        "email": "c.leroy@senat.fr"
+      },
+      {
+        "id": "21696K",
+        "name": "Christian Simon",
+        "group": "Les Républicains",
+        "department": "Var",
+        "departmentCode": "83",
+        "email": "c.simon@senat.fr"
+      },
+      {
+        "id": "20074E",
+        "name": "Françoise Dumont",
+        "group": "Les Républicains",
+        "department": "Var",
+        "departmentCode": "83",
+        "email": "f.dumont@senat.fr"
+      },
+      {
+        "id": "20874F",
+        "name": "Frank Giletti",
+        "group": "UNT",
+        "department": "Var",
+        "departmentCode": "83",
+        "email": "f.giletti@senat.fr"
+      }
+    ],
+    "84": [
+      {
+        "id": "21702P",
+        "name": "Dominique Santoni",
+        "group": "Les Républicains",
+        "department": "Vaucluse",
+        "departmentCode": "84",
+        "email": "d.santoni@senat.fr"
+      },
+      {
+        "id": "20086J",
+        "name": "Jean-Baptiste Blanc",
+        "group": "Les Républicains",
+        "department": "Vaucluse",
+        "departmentCode": "84",
+        "email": "jb.blanc@senat.fr"
+      },
+      {
+        "id": "21704R",
+        "name": "Thierry d'Aigremont",
+        "group": "UNT",
+        "department": "Vaucluse",
+        "departmentCode": "84",
+        "email": "t.d-aigremont@senat.fr"
+      }
+    ],
+    "85": [
+      {
+        "id": "14030Q",
+        "name": "Annick Billon",
+        "group": "UCI",
+        "department": "Vendée",
+        "departmentCode": "85",
+        "email": "a.billon@senat.fr"
+      },
+      {
+        "id": "04033B",
+        "name": "Bruno Retailleau",
+        "group": "Les Républicains",
+        "department": "Vendée",
+        "departmentCode": "85",
+        "email": "b.retailleau@senat.fr"
+      },
+      {
+        "id": "21676F",
+        "name": "Maxence de Rugy",
+        "group": "Les Républicains",
+        "department": "Vendée",
+        "departmentCode": "85",
+        "email": "m.de-rugy@senat.fr"
+      }
+    ],
+    "86": [
+      {
+        "id": "20024T",
+        "name": "Bruno Belin",
+        "group": "Les Républicains",
+        "department": "Vienne",
+        "departmentCode": "86",
+        "email": "b.belin@senat.fr"
+      },
+      {
+        "id": "21125C",
+        "name": "Marie-Jeanne Bellamy",
+        "group": "Les Républicains",
+        "department": "Vienne",
+        "departmentCode": "86",
+        "email": "mj.bellamy@senat.fr"
+      }
+    ],
+    "87": [
+      {
+        "id": "20082E",
+        "name": "Christian Redon-Sarrazy",
+        "group": "SER",
+        "department": "Haute-Vienne",
+        "departmentCode": "87",
+        "email": "c.redon-sarrazy@senat.fr"
+      },
+      {
+        "id": "20080C",
+        "name": "Isabelle Briquet",
+        "group": "SER",
+        "department": "Haute-Vienne",
+        "departmentCode": "87",
+        "email": "i.briquet@senat.fr"
+      }
+    ],
+    "88": [
+      {
+        "id": "14033T",
+        "name": "Daniel Gremillet",
+        "group": "Les Républicains",
+        "department": "Vosges",
+        "departmentCode": "88",
+        "email": "d.gremillet@senat.fr"
+      },
+      {
+        "id": "20048C",
+        "name": "Jean Hingray",
+        "group": "UCI",
+        "department": "Vosges",
+        "departmentCode": "88",
+        "email": "j.hingray@senat.fr"
+      }
+    ],
+    "89": [
+      {
+        "id": "19749K",
+        "name": "Dominique Vérien",
+        "group": "UCI",
+        "department": "Yonne",
+        "departmentCode": "89",
+        "email": "d.verien@senat.fr"
+      },
+      {
+        "id": "14037X",
+        "name": "Jean-Baptiste Lemoyne",
+        "group": "RDPI",
+        "department": "Yonne",
+        "departmentCode": "89",
+        "email": "jb.lemoyne@senat.fr"
+      }
+    ],
+    "90": [
+      {
+        "id": "14193X",
+        "name": "Cédric Perrin",
+        "group": "Les Républicains",
+        "department": "Territoire de Belfort",
+        "departmentCode": "90",
+        "email": "cedric.perrin@senat.fr"
+      }
+    ],
+    "91": [
+      {
+        "id": "21059K",
+        "name": "David Ros",
+        "group": "SER",
+        "department": "Essonne",
+        "departmentCode": "91",
+        "email": "d.ros@senat.fr"
+      },
+      {
+        "id": "19399H",
+        "name": "Jean-Raymond Hugonet",
+        "group": "Les Républicains",
+        "department": "Essonne",
+        "departmentCode": "91",
+        "email": "jr.hugonet@senat.fr"
+      },
+      {
+        "id": "19691J",
+        "name": "Jocelyne Guidez",
+        "group": "UCI",
+        "department": "Essonne",
+        "departmentCode": "91",
+        "email": "j.guidez@senat.fr"
+      },
+      {
+        "id": "19693L",
+        "name": "Laure Darcos",
+        "group": "Les Indépendants",
+        "department": "Essonne",
+        "departmentCode": "91",
+        "email": "l.darcos@senat.fr"
+      },
+      {
+        "id": "11070L",
+        "name": "Vincent Delahaye",
+        "group": "UCI",
+        "department": "Essonne",
+        "departmentCode": "91",
+        "email": "v.delahaye@senat.fr"
+      }
+    ],
+    "92": [
+      {
+        "id": "19711U",
+        "name": "Christine Lavarde",
+        "group": "Les Républicains",
+        "department": "Hauts-de-Seine",
+        "departmentCode": "92",
+        "email": "c.lavarde@senat.fr"
+      },
+      {
+        "id": "11085T",
+        "name": "Hervé Marseille",
+        "group": "UCI",
+        "department": "Hauts-de-Seine",
+        "departmentCode": "92",
+        "email": "h.marseille@senat.fr"
+      },
+      {
+        "id": "19111A",
+        "name": "Isabelle Florennes",
+        "group": "UCI",
+        "department": "Hauts-de-Seine",
+        "departmentCode": "92",
+        "email": "i.florennes@senat.fr"
+      },
+      {
+        "id": "21071F",
+        "name": "Marie-Do Aeschlimann",
+        "group": "Les Républicains",
+        "department": "Hauts-de-Seine",
+        "departmentCode": "92",
+        "email": "md.aeschlimann@senat.fr"
+      },
+      {
+        "id": "19593H",
+        "name": "Pierre Ouzoulias",
+        "group": "CRCE-K",
+        "department": "Hauts-de-Seine",
+        "departmentCode": "92",
+        "email": "p.ouzoulias@senat.fr"
+      },
+      {
+        "id": "99004R",
+        "name": "Roger Karoutchi",
+        "group": "Les Républicains",
+        "department": "Hauts-de-Seine",
+        "departmentCode": "92",
+        "email": "r.karoutchi@senat.fr"
+      },
+      {
+        "id": "19591F",
+        "name": "Xavier Iacovelli",
+        "group": "RDPI",
+        "department": "Hauts-de-Seine",
+        "departmentCode": "92",
+        "email": "x.iacovelli@senat.fr"
+      }
+    ],
+    "93": [
+      {
+        "id": "21077M",
+        "name": "Adel Ziane",
+        "group": "SER",
+        "department": "Seine-Saint-Denis",
+        "departmentCode": "93",
+        "email": null
+      },
+      {
+        "id": "21078N",
+        "name": "Ahmed Laouedj",
+        "group": "RDSE",
+        "department": "Seine-Saint-Denis",
+        "departmentCode": "93",
+        "email": "a.laouedj@senat.fr"
+      },
+      {
+        "id": "18231D",
+        "name": "Corinne Narassiguin",
+        "group": "SER",
+        "department": "Seine-Saint-Denis",
+        "departmentCode": "93",
+        "email": null
+      },
+      {
+        "id": "19695N",
+        "name": "Fabien Gay",
+        "group": "CRCE-K",
+        "department": "Seine-Saint-Denis",
+        "departmentCode": "93",
+        "email": "f.gay@senat.fr"
+      },
+      {
+        "id": "20252E",
+        "name": "Thierry Meignen",
+        "group": "Les Républicains",
+        "department": "Seine-Saint-Denis",
+        "departmentCode": "93",
+        "email": null
+      },
+      {
+        "id": "11053K",
+        "name": "Vincent Capo-Canellas",
+        "group": "UCI",
+        "department": "Seine-Saint-Denis",
+        "departmentCode": "93",
+        "email": "v.capo-canellas@senat.fr"
+      }
+    ],
+    "94": [
+      {
+        "id": "21073H",
+        "name": "Akli Mellouli",
+        "group": "GEST",
+        "department": "Val-de-Marne",
+        "departmentCode": "94",
+        "email": "a.mellouli@senat.fr"
+      },
+      {
+        "id": "04042C",
+        "name": "Christian Cambon",
+        "group": "Les Républicains",
+        "department": "Val-de-Marne",
+        "departmentCode": "94",
+        "email": "c.cambon@senat.fr"
+      },
+      {
+        "id": "11045K",
+        "name": "Laurence Rossignol",
+        "group": "SER",
+        "department": "Val-de-Marne",
+        "departmentCode": "94",
+        "email": "l.rossignol@senat.fr"
+      },
+      {
+        "id": "19611R",
+        "name": "Laurent Lafon",
+        "group": "UCI",
+        "department": "Val-de-Marne",
+        "departmentCode": "94",
+        "email": "l.lafon@senat.fr"
+      },
+      {
+        "id": "21072G",
+        "name": "Marie-Carole Ciuntu",
+        "group": "Les Républicains",
+        "department": "Val-de-Marne",
+        "departmentCode": "94",
+        "email": "mc.ciuntu@senat.fr"
+      },
+      {
+        "id": "19687N",
+        "name": "Pascal Savoldelli",
+        "group": "CRCE-K",
+        "department": "Val-de-Marne",
+        "departmentCode": "94",
+        "email": "p.savoldelli@senat.fr"
+      }
+    ],
+    "95": [
+      {
+        "id": "19667J",
+        "name": "Arnaud Bazin",
+        "group": "Les Républicains",
+        "department": "Val-d'Oise",
+        "departmentCode": "95",
+        "email": "a.bazin@senat.fr"
+      },
+      {
+        "id": "21086N",
+        "name": "Daniel Fargeot",
+        "group": "UCI",
+        "department": "Val-d'Oise",
+        "departmentCode": "95",
+        "email": "d.fargeot@senat.fr"
+      },
+      {
+        "id": "19673G",
+        "name": "Jacqueline Eustache-Brinio",
+        "group": "Les Républicains",
+        "department": "Val-d'Oise",
+        "departmentCode": "95",
+        "email": "j.eustache-brinio@senat.fr"
+      },
+      {
+        "id": "21084L",
+        "name": "Pierre Barros",
+        "group": "CRCE-K",
+        "department": "Val-d'Oise",
+        "departmentCode": "95",
+        "email": "p.barros@senat.fr"
+      },
+      {
+        "id": "19669L",
+        "name": "Rachid Temal",
+        "group": "SER",
+        "department": "Val-d'Oise",
+        "departmentCode": "95",
+        "email": "r.temal@senat.fr"
+      }
+    ],
+    "971": [
+      {
+        "id": "19301E",
+        "name": "Dominique Théophile",
+        "group": "RDSE",
+        "department": "Guadeloupe",
+        "departmentCode": "971",
+        "email": "d.theophile@senat.fr"
+      },
+      {
+        "id": "21097R",
+        "name": "Solanges Nadille",
+        "group": "RDPI",
+        "department": "Guadeloupe",
+        "departmentCode": "971",
+        "email": "s.nadille@senat.fr"
+      },
+      {
+        "id": "12016W",
+        "name": "Victorin Lurel",
+        "group": "SER",
+        "department": "Guadeloupe",
+        "departmentCode": "971",
+        "email": "v.lurel@senat.fr"
+      }
+    ],
+    "972": [
+      {
+        "id": "19295A",
+        "name": "Catherine Conconne",
+        "group": "SER",
+        "department": "Martinique",
+        "departmentCode": "972",
+        "email": "c.conconne@senat.fr"
+      },
+      {
+        "id": "21096Q",
+        "name": "Frédéric Buval",
+        "group": "RDPI",
+        "department": "Martinique",
+        "departmentCode": "972",
+        "email": null
+      }
+    ],
+    "973": [
+      {
+        "id": "21686H",
+        "name": "Rodolphe Alexandre",
+        "group": "RDPI",
+        "department": "Guyane",
+        "departmentCode": "973",
+        "email": "r.alexandre@senat.fr"
+      },
+      {
+        "id": "21730T",
+        "name": "Ryan Persaud",
+        "group": "RDPI",
+        "department": "Guyane",
+        "departmentCode": "973",
+        "email": "r.persaud@senat.fr"
+      }
+    ],
+    "974": [
+      {
+        "id": "21035B",
+        "name": "Audrey Bélim",
+        "group": "SER",
+        "department": "La Réunion",
+        "departmentCode": "974",
+        "email": "a.belim@senat.fr"
+      },
+      {
+        "id": "21034A",
+        "name": "Evelyne Corbière Naminzo",
+        "group": "CRCE-K",
+        "department": "La Réunion",
+        "departmentCode": "974",
+        "email": "e.corbiere-naminzo@senat.fr"
+      },
+      {
+        "id": "21033Y",
+        "name": "Stéphane Fouassin",
+        "group": "RDPI",
+        "department": "La Réunion",
+        "departmentCode": "974",
+        "email": "s.fouassin@senat.fr"
+      },
+      {
+        "id": "19657G",
+        "name": "Viviane Malet",
+        "group": "Les Républicains",
+        "department": "La Réunion",
+        "departmentCode": "974",
+        "email": "v.malet@senat.fr"
+      }
+    ],
+    "976": [
+      {
+        "id": "19331L",
+        "name": "Saïd Omar Oili",
+        "group": "SER",
+        "department": "Mayotte",
+        "departmentCode": "976",
+        "email": "s.omar-oili@senat.fr"
+      },
+      {
+        "id": "11072N",
+        "name": "Thani Mohamed Soilihi",
+        "group": "RDPI",
+        "department": "Mayotte",
+        "departmentCode": "976",
+        "email": "t.mohamed-soilihi@senat.fr"
+      }
+    ],
+    "05": [
+      {
+        "id": "14189C",
+        "name": "Jean-Michel Arnaud",
+        "group": "UCI",
+        "department": "Hautes-Alpes",
+        "departmentCode": "05",
+        "email": "jm.arnaud@senat.fr"
+      }
+    ],
+    "01": [
+      {
+        "id": "20094J",
+        "name": "Florence Blatrix Contat",
+        "group": "SER",
+        "department": "Ain",
+        "departmentCode": "01",
+        "email": "f.blatrix-contat@senat.fr"
+      },
+      {
+        "id": "08056B",
+        "name": "Sylvie Goy-Chavent",
+        "group": "UNT",
+        "department": "Ain",
+        "departmentCode": "01",
+        "email": "s.goy-chavent@senat.fr"
+      },
+      {
+        "id": "21674D",
+        "name": "Véronique Baude",
+        "group": "Les Républicains",
+        "department": "Ain",
+        "departmentCode": "01",
+        "email": "v.baude@senat.fr"
+      }
+    ],
+    "06": [
+      {
+        "id": "20138D",
+        "name": "Alexandra Borchio Fontimp",
+        "group": "Les Républicains",
+        "department": "Alpes-Maritimes",
+        "departmentCode": "06",
+        "email": "a.borchio-fontimp@senat.fr"
+      },
+      {
+        "id": "14187A",
+        "name": "Dominique Estrosi Sassone",
+        "group": "Les Républicains",
+        "department": "Alpes-Maritimes",
+        "departmentCode": "06",
+        "email": "d.estrosi-sassone@senat.fr"
+      },
+      {
+        "id": "21718X",
+        "name": "Gaëlle Frontoni",
+        "group": "UNT",
+        "department": "Alpes-Maritimes",
+        "departmentCode": "06",
+        "email": "g.frontoni@senat.fr"
+      },
+      {
+        "id": "21470S",
+        "name": "Jean-Marc Delia",
+        "group": "Les Républicains",
+        "department": "Alpes-Maritimes",
+        "departmentCode": "06",
+        "email": null
+      },
+      {
+        "id": "21716V",
+        "name": "Laurent Castillo",
+        "group": "UNT",
+        "department": "Alpes-Maritimes",
+        "departmentCode": "06",
+        "email": "l.castillo@senat.fr"
+      }
+    ],
+    "ZZ": [
+      {
+        "id": "21672B",
+        "name": "Bertrand Dupont",
+        "group": "Les Républicains",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "b.dupont@senat.fr"
+      },
+      {
+        "id": "19705W",
+        "name": "Évelyne Renaud-Garabedian",
+        "group": "Les Républicains",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "e.renaud-garabedian@senat.fr"
+      },
+      {
+        "id": "11027H",
+        "name": "Hélène Conway-Mouret",
+        "group": "SER",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "h.conway-mouret@senat.fr"
+      },
+      {
+        "id": "21036C",
+        "name": "Jean-Luc Ruelle",
+        "group": "Les Républicains",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "jl.ruelle@senat.fr"
+      },
+      {
+        "id": "21436Q",
+        "name": "Marie-Ange Rousselot",
+        "group": "RDPI",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "ma.rousselot@senat.fr"
+      },
+      {
+        "id": "21037D",
+        "name": "Mathilde Ollivier",
+        "group": "GEST",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "m.ollivier@senat.fr"
+      },
+      {
+        "id": "20266L",
+        "name": "Mélanie Vogel",
+        "group": "GEST",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "m.vogel@senat.fr"
+      },
+      {
+        "id": "21038E",
+        "name": "Olivia Richard",
+        "group": "UCI",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "o.richard@senat.fr"
+      },
+      {
+        "id": "14255U",
+        "name": "Olivier Cadic",
+        "group": "UCI",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "o.cadic@senat.fr"
+      },
+      {
+        "id": "19709B",
+        "name": "Ronan Le Gleut",
+        "group": "Les Républicains",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "r.le-gleut@senat.fr"
+      },
+      {
+        "id": "21404G",
+        "name": "Sophie Briante Guillemont",
+        "group": "RDSE",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "s.briante-guillemont@senat.fr"
+      },
+      {
+        "id": "20264J",
+        "name": "Yan Chantrel",
+        "group": "SER",
+        "department": "Français établis hors de France",
+        "departmentCode": "ZZ",
+        "email": "y.chantrel@senat.fr"
+      }
+    ],
+    "07": [
+      {
+        "id": "20026V",
+        "name": "Anne Ventalon",
+        "group": "Les Républicains",
+        "department": "Ardèche",
+        "departmentCode": "07",
+        "email": "a.ventalon@senat.fr"
+      },
+      {
+        "id": "14259Y",
+        "name": "Mathieu Darnaud",
+        "group": "Les Républicains",
+        "department": "Ardèche",
+        "departmentCode": "07",
+        "email": "m.darnaud@senat.fr"
+      }
+    ],
+    "02": [
+      {
+        "id": "08010L",
+        "name": "Antoine Lefèvre",
+        "group": "Les Républicains",
+        "department": "Aisne",
+        "departmentCode": "02",
+        "email": "a.lefevre@senat.fr"
+      },
+      {
+        "id": "21664B",
+        "name": "Nicolas Fricoteaux",
+        "group": "RDPI",
+        "department": "Aisne",
+        "departmentCode": "02",
+        "email": "n.fricoteaux@senat.fr"
+      },
+      {
+        "id": "21666D",
+        "name": "Paul Mougenot",
+        "group": "NI",
+        "department": "Aisne",
+        "departmentCode": "02",
+        "email": "p.mougenot@senat.fr"
+      }
+    ],
+    "ZP": [
+      {
+        "id": "15689X",
+        "name": "Édouard Fritch",
+        "group": "Les Républicains",
+        "department": "Polynésie française",
+        "departmentCode": "ZP",
+        "email": "e.fritch@senat.fr"
+      },
+      {
+        "id": "14275Y",
+        "name": "Lana Tetuanui",
+        "group": "UCI",
+        "department": "Polynésie française",
+        "departmentCode": "ZP",
+        "email": "l.tetuanui@senat.fr"
+      }
+    ],
+    "ZS": [
+      {
+        "id": "21032X",
+        "name": "Annick Girardin",
+        "group": "RDSE",
+        "department": "Saint-Pierre-et-Miquelon",
+        "departmentCode": "ZS",
+        "email": "a.girardin@senat.fr"
+      }
+    ],
+    "08": [
+      {
+        "id": "20056C",
+        "name": "Else Joseph",
+        "group": "Les Républicains",
+        "department": "Ardennes",
+        "departmentCode": "08",
+        "email": "e.joseph@senat.fr"
+      },
+      {
+        "id": "07029T",
+        "name": "Marc Laménie",
+        "group": "Les Indépendants",
+        "department": "Ardennes",
+        "departmentCode": "08",
+        "email": "m.lamenie@senat.fr"
+      }
+    ],
+    "03": [
+      {
+        "id": "20020P",
+        "name": "Bruno Rojouan",
+        "group": "Les Républicains",
+        "department": "Allier",
+        "departmentCode": "03",
+        "email": "b.rojouan@senat.fr"
+      },
+      {
+        "id": "14251Q",
+        "name": "Claude Malhuret",
+        "group": "Les Indépendants",
+        "department": "Allier",
+        "departmentCode": "03",
+        "email": "c.malhuret@senat.fr"
+      }
+    ],
+    "09": [
+      {
+        "id": "20018V",
+        "name": "Jean-Jacques Michau",
+        "group": "RDSE",
+        "department": "Ariège",
+        "departmentCode": "09",
+        "email": "jj.michau@senat.fr"
+      }
+    ],
+    "ZN": [
+      {
+        "id": "21029D",
+        "name": "Georges Naturel",
+        "group": "UCI",
+        "department": "Nouvelle-Calédonie",
+        "departmentCode": "ZN",
+        "email": "g.naturel@senat.fr"
+      },
+      {
+        "id": "21030V",
+        "name": "Robert Wienie Xowie",
+        "group": "CRCE-K",
+        "department": "Nouvelle-Calédonie",
+        "departmentCode": "ZN",
+        "email": "rw.xowie@senat.fr"
+      }
+    ],
+    "2A": [
+      {
+        "id": "14191V",
+        "name": "Jean-Jacques Panunzi",
+        "group": "Les Républicains",
+        "department": "Corse-du-Sud",
+        "departmentCode": "2A",
+        "email": "jj.panunzi@senat.fr"
+      }
+    ],
+    "2B": [
+      {
+        "id": "20036X",
+        "name": "Paul Toussaint Parigi",
+        "group": "UCI",
+        "department": "Haute-Corse",
+        "departmentCode": "2B",
+        "email": "pt.parigi@senat.fr"
+      }
+    ],
+    "04": [
+      {
+        "id": "14107H",
+        "name": "Jean-Yves Roux",
+        "group": "RDSE",
+        "department": "Alpes-de-Haute-Provence",
+        "departmentCode": "04",
+        "email": "jy.roux@senat.fr"
+      }
+    ]
+  }
+}

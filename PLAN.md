@@ -146,9 +146,158 @@ country has a separate government data source.
 - Address-level precision (street + number) if a licensed geocoder is acceptable
 - Localisation: the UI is English with Danish institutional names
 
+## Country rollout
+
+> **Critical instruction:** if an issue requires a larger structural change, or
+> if acquiring the data a country needs turns out to be a larger problem, stop
+> and ask. Do not improvise a silent fallback.
+
+One country at a time, in this order. A country is finished and verified before
+the next one starts.
+
+### 1. France
+- [x] Research and verify sources live
+- [x] Postcode → commune / département / région
+- [x] Postcode → circonscription
+- [x] Assemblée nationale
+- [x] Sénat
+- [x] Government
+- [x] European Parliament (81)
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
+
+Done: 6,328 postcodes, 573 deputies, 348 senators, 34,845 mayors,
+577 circonscriptions, 81 MEPs. Paris/Lyon/Marseille postcodes span several
+seats, so every covering deputy is listed with an explicit note. Mayors come
+from the RNE; departmental and regional council presidents are not yet
+included. Government is President + Prime Minister (cabinet not listed).
+
+### 2. Italy
+- [x] Research and verify sources live
+- [x] Attempt single-member college mapping
+- [ ] CAP → comune / regione
+- [ ] Camera dei Deputati
+- [ ] Senato
+- [ ] Government
+- [ ] European Parliament (76)
+- [ ] Party logos
+- [ ] Register, tests
+- [ ] Verify, build
+
+College mapping outcome: the Interior Ministry's 2024 `collegi-comuni-camera`
+dataset exists but its download endpoint returns the site shell, and the Camera
+linked data exposes only the circoscrizione for proportional seats. Per the
+agreed fallback, Italy will use **circoscrizione-level** listing (every deputy
+elected there), like the France approach. Mayors will be a Wikidata best-effort,
+as chosen.
+
+### 3. Spain
+- [ ] Research and verify sources live
+- [ ] Postcode → municipio / provincia / comunidad
+- [ ] Congreso de los Diputados
+- [ ] Senado
+- [ ] Government
+- [ ] European Parliament (61)
+- [ ] Party logos
+- [ ] Register, tests
+- [ ] Verify, build
+
+Note: the first two digits of a Spanish postcode are the province, which makes
+the district mapping much easier than France or Italy.
+
+### 4. Poland
+- [ ] Research and verify sources live
+- [ ] Postcode → gmina / powiat / województwo
+- [ ] Sejm
+- [ ] Senat
+- [ ] Government
+- [ ] European Parliament (53)
+- [ ] Party logos
+- [ ] Register, tests
+- [ ] Verify, build
+
+Risk: Polish postcodes do not encode the gmina cleanly.
+
+### 5. Great Britain
+- [ ] Research and verify sources live
+- [ ] Postcode → constituency / local authority
+- [ ] House of Commons
+- [ ] Government
+- [ ] Party logos
+- [ ] Register, tests
+- [ ] Verify, build
+
+Note: no EU tier. Sources look strong: `postcodes.io` and the Parliament
+Members API.
+
+### 6. Netherlands
+- [ ] Research and verify sources live
+- [ ] Postcode → gemeente
+- [ ] Tweede Kamer
+- [ ] Government
+- [ ] European Parliament (31)
+- [ ] Party logos
+- [ ] Register, tests
+- [ ] Verify, build
+
+Note: the Tweede Kamer is elected from one national constituency, so there is no
+district-level MP mapping to build.
+
+### 7. United States
+- [ ] Research and verify sources live
+- [ ] ZIP → congressional district
+- [ ] House of Representatives
+- [ ] Senate
+- [ ] President
+- [ ] State officials (scope decision)
+- [ ] Party logos
+- [ ] Register, tests
+- [ ] Verify, build
+
+Risk: ZIPs split across districts; Congress.gov requires an API key; state
+legislatures need Open States (key).
+
+### 8. Canada
+- [ ] Research and verify sources live
+- [ ] Postcode → federal riding / provincial district / municipal ward
+- [ ] House of Commons
+- [ ] Provincial legislatures
+- [ ] Government
+- [ ] Party logos
+- [ ] Register, tests
+- [ ] Verify, build
+
+Note: the Represent API from Open North appears to cover all three levels by
+postcode.
+
+### 9. Norway
+- [ ] Research and verify sources live
+- [ ] Postcode → kommune
+- [ ] Stortinget
+- [ ] Government
+- [ ] Party logos
+- [ ] Register, tests
+- [ ] Verify, build
+
+Note: no EU tier. `data.stortinget.no` looks strong.
+
+### 10. Sweden
+- [ ] Research and verify sources live
+- [ ] Postcode → kommun / region / valkrets
+- [ ] Riksdag
+- [ ] Government
+- [ ] European Parliament (21)
+- [ ] Party logos
+- [ ] Register, tests
+- [ ] Verify, build
+
+Note: `data.riksdagen.se` looks strong; the open question is postcode →
+valkrets.
+
 ## Conventions
 
-- Category order is fixed: local → regional → national → government → supranational.
+- Levels are declared by each country and rendered left → right in that order.
 - Every `Official` carries `source` and `updatedAt`. No exceptions.
 - Anything approximated is labelled or counted in a refresh report.
 - No source is called at request time for geography.

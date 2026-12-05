@@ -13,6 +13,7 @@ import { COUNTRY_META } from "./country-meta";
 const LOADERS: Record<string, () => Promise<CountryModule>> = {
   dk: () => import("@/countries/dk").then((module) => module.dk),
   de: () => import("@/countries/de").then((module) => module.de),
+  fr: () => import("@/countries/fr").then((module) => module.fr),
 };
 
 /** Metadata only — safe to call without loading any country data. */

@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata (P35 President, P6 Prime Minister)",
+  "president": {
+    "name": "Emmanuel Macron",
+    "wikidataId": "Q3052772"
+  },
+  "primeMinister": {
+    "name": "Sébastien Lecornu",
+    "wikidataId": "Q20089181"
+  }
+}

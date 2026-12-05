@@ -1,0 +1,493 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "https://en.wikipedia.org/wiki/List_of_members_of_the_European_Parliament_for_France,_2024%E2%80%932029",
+  "note": "term snapshot from the Wikipedia delegation page",
+  "meps": [
+    {
+      "id": "jordan-bardella",
+      "name": "Jordan Bardella",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "malika-sorel",
+      "name": "Malika Sorel",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "fabrice-leggeri",
+      "name": "Fabrice Leggeri",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "mathilde-androuet",
+      "name": "Mathilde Androuët",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "jean-paul-garraud",
+      "name": "Jean-Paul Garraud",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "melanie-disdier",
+      "name": "Mélanie Disdier",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "matthieu-valet",
+      "name": "Matthieu Valet",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "anne-sophie-frigout",
+      "name": "Anne-Sophie Frigout",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "thierry-mariani",
+      "name": "Thierry Mariani",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "pascale-piera",
+      "name": "Pascale Piera",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "philippe-olivier",
+      "name": "Philippe Olivier",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "marie-luce-brasier-clain",
+      "name": "Marie-Luce Brasier-Clain",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "alexandre-varaut",
+      "name": "Alexandre Varaut",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "catherine-griset",
+      "name": "Catherine Griset",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "gilles-pennelle",
+      "name": "Gilles Pennelle",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "virginie-joron",
+      "name": "Virginie Joron",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "julien-sanchez",
+      "name": "Julien Sanchez",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "julie-rechagneux",
+      "name": "Julie Rechagneux",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "aleksandar-nikolic",
+      "name": "Aleksandar Nikolic",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "valerie-deloge",
+      "name": "Valérie Deloge",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "rody-tolassy",
+      "name": "Rody Tolassy",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "marie-dauchy",
+      "name": "Marie Dauchy",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "pierre-romain-thionnet",
+      "name": "Pierre-Romain Thionnet",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "pierre-pimpie",
+      "name": "Pierre Pimpie",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "severine-werbrouck",
+      "name": "Séverine Werbrouck",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "julien-leonardelli",
+      "name": "Julien Leonardelli",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "angeline-furet",
+      "name": "Angéline Furet",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "christophe-bay",
+      "name": "Christophe Bay",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "france-jamet",
+      "name": "France Jamet",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "andre-rouge",
+      "name": "André Rougé",
+      "party": "National Rally (RN)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "valerie-hayer",
+      "name": "Valérie Hayer",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "pascal-canfin",
+      "name": "Pascal Canfin",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "fabienne-keller",
+      "name": "Fabienne Keller",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "stephanie-yon-courtin",
+      "name": "Stéphanie Yon-Courtin",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "jeremy-decerle",
+      "name": "Jérémy Decerle",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "laurence-farreng",
+      "name": "Laurence Farreng",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "christophe-grudler",
+      "name": "Christophe Grudler",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "sandro-gozi",
+      "name": "Sandro Gozi",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "nathalie-loiseau",
+      "name": "Nathalie Loiseau",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "gilles-boyer",
+      "name": "Gilles Boyer",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "valerie-devaux",
+      "name": "Valérie Devaux",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "bernard-guetta",
+      "name": "Bernard Guetta",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "gregory-allione",
+      "name": "Grégory Allione",
+      "party": "Renaissance (RE)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "nora-mebarek",
+      "name": "Nora Mebarek",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "pierre-jouvet",
+      "name": "Pierre Jouvet",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "christophe-clergeau",
+      "name": "Christophe Clergeau",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "murielle-laurent",
+      "name": "Murielle Laurent",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "jean-marc-germain",
+      "name": "Jean-Marc Germain",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "emma-rafowicz",
+      "name": "Emma Rafowicz",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "chloe-ridel",
+      "name": "Chloé Ridel",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "eric-sargiacomo",
+      "name": "Éric Sargiacomo",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "claire-fita",
+      "name": "Claire Fita",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "francois-kalfon",
+      "name": "François Kalfon",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "raphael-glucksmann",
+      "name": "Raphaël Glucksmann",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "aurore-lalucq",
+      "name": "Aurore Lalucq",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "thomas-pellerin-carlin",
+      "name": "Thomas Pellerin-Carlin",
+      "party": "Socialist Party (PS)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "manon-aubry",
+      "name": "Manon Aubry",
+      "party": "La France Insoumise (LFI)",
+      "epGroup": "GUE–NGL"
+    },
+    {
+      "id": "younous-omarjee",
+      "name": "Younous Omarjee",
+      "party": "La France Insoumise (LFI)",
+      "epGroup": "GUE–NGL"
+    },
+    {
+      "id": "marina-mesure",
+      "name": "Marina Mesure",
+      "party": "La France Insoumise (LFI)",
+      "epGroup": "GUE–NGL"
+    },
+    {
+      "id": "anthony-smith",
+      "name": "Anthony Smith",
+      "party": "La France Insoumise (LFI)",
+      "epGroup": "GUE–NGL"
+    },
+    {
+      "id": "leila-chaibi",
+      "name": "Leïla Chaibi",
+      "party": "La France Insoumise (LFI)",
+      "epGroup": "GUE–NGL"
+    },
+    {
+      "id": "arash-saeidi",
+      "name": "Arash Saeidi",
+      "party": "La France Insoumise (LFI)",
+      "epGroup": "GUE–NGL"
+    },
+    {
+      "id": "rima-hassan",
+      "name": "Rima Hassan",
+      "party": "La France Insoumise (LFI)",
+      "epGroup": "GUE–NGL"
+    },
+    {
+      "id": "damien-careme",
+      "name": "Damien Carême",
+      "party": "La France Insoumise (LFI)",
+      "epGroup": "GUE–NGL"
+    },
+    {
+      "id": "emma-fourreau",
+      "name": "Emma Fourreau",
+      "party": "La France Insoumise (LFI)",
+      "epGroup": "GUE–NGL"
+    },
+    {
+      "id": "francois-xavier-bellamy",
+      "name": "François-Xavier Bellamy",
+      "party": "The Republicans (LR)",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "celine-imart",
+      "name": "Céline Imart",
+      "party": "The Republicans (LR)",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "christophe-gomart",
+      "name": "Christophe Gomart",
+      "party": "The Republicans (LR)",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "isabelle-le-callennec",
+      "name": "Isabelle Le Callennec",
+      "party": "The Republicans (LR)",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "nadine-morano",
+      "name": "Nadine Morano",
+      "party": "The Republicans (LR)",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "laurent-castillo",
+      "name": "Laurent Castillo",
+      "party": "Union of the Right for the Republic (UDR)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "marie-toussaint",
+      "name": "Marie Toussaint",
+      "party": "The Ecologists (LE)",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "david-cormand",
+      "name": "David Cormand",
+      "party": "The Ecologists (LE)",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "melissa-camara",
+      "name": "Mélissa Camara",
+      "party": "The Ecologists (LE)",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "mounir-satouri",
+      "name": "Mounir Satouri",
+      "party": "The Ecologists (LE)",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "majdouline-sbai",
+      "name": "Majdouline Sbaï",
+      "party": "The Ecologists (LE)",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "sarah-knafo",
+      "name": "Sarah Knafo",
+      "party": "Reconquête (R!)",
+      "epGroup": "ESN"
+    },
+    {
+      "id": "guillaume-peltier",
+      "name": "Guillaume Peltier",
+      "party": "Identity-Liberties (IDL)",
+      "epGroup": "ECR"
+    },
+    {
+      "id": "marion-marechal",
+      "name": "Marion Maréchal",
+      "party": "Identity-Liberties (IDL)",
+      "epGroup": "ECR"
+    },
+    {
+      "id": "nicolas-bay",
+      "name": "Nicolas Bay",
+      "party": "Identity-Liberties (IDL)",
+      "epGroup": "ECR"
+    },
+    {
+      "id": "laurence-trochu",
+      "name": "Laurence Trochu",
+      "party": "Identity-Liberties (IDL)",
+      "epGroup": "ECR"
+    }
+  ]
+}

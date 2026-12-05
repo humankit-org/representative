@@ -70,6 +70,38 @@ const landtag = await read(DE, "landtag.json");
 const meps = await read(join(HERE, "..", "src", "countries", "eu", "data"), "meps-de.json");
 const executive = await read(DE, "executive.json");
 
+// --- France -------------------------------------------------------------------
+
+const FR = join(HERE, "..", "src", "countries", "fr", "data");
+const frGeo = await read(FR, "geography.json");
+const frDeputies = await read(FR, "deputies.json");
+const frSenators = await read(FR, "senators.json");
+const frMayors = await read(FR, "mayors.json");
+const frMeps = await read(join(HERE, "..", "src", "countries", "eu", "data"), "meps-fr.json");
+
+check(Object.keys(frGeo.postcodes).length > 6000, "FR: expected >6,000 postcodes");
+check(Object.keys(frDeputies.byCirco).length > 560, "FR: expected >560 deputies");
+check(Object.keys(frSenators.byDepartment).flatMap((k) => frSenators.byDepartment[k]).length >= 345, "FR: expected >=345 senators");
+check(Object.keys(frMayors.byCommune).length > 34000, "FR: expected >34,000 mayors");
+check(frMeps.meps.length === 81, `FR: expected 81 MEPs, got ${frMeps.meps.length}`);
+
+const frKnown = {
+  "75001": "75",
+  "13001": "13",
+  "20000": "2A",
+  "35000": "35",
+};
+for (const [code, dept] of Object.entries(frKnown)) {
+  check(
+    frGeo.postcodes[code]?.communes?.[0]?.departmentCode === dept,
+    `FR: postcode ${code} should be in ${dept}`,
+  );
+}
+check(
+  frGeo.postcodes["75001"].communes[0].circonscriptions.length === 18,
+  "FR: 75001 should span 18 Paris constituencies",
+);
+
 const deStates = new Set(
   Object.values(geo.postcodes)
     .map((entry) => entry.landtag?.state)
@@ -122,3 +154,4 @@ if (failures.length) {
 console.log("ok");
 console.log(`  DK: ${Object.keys(postcodes.postcodes).length} postcodes, ${kommuner.kommuner.length} kommuner, ${folketing.members.length} member records`);
 console.log(`  DE: ${Object.keys(geo.postcodes).length} postcodes, ${deStates.size} states, ${bundestag.members.length} Bundestag, ${landtag.members.length} Landtag, ${meps.meps.length} MEPs`);
+console.log(`  FR: ${Object.keys(frGeo.postcodes).length} postcodes, ${Object.keys(frDeputies.byCirco).length} deputies, ${Object.values(frSenators.byDepartment).flat().length} senators, ${Object.keys(frMayors.byCommune).length} mayors, ${frMeps.meps.length} MEPs`);

@@ -50,6 +50,19 @@ const PARTIES = {
     "FREIE WÄHLER": "FreieWählerBayernLogo2020.svg",
     "Bürger in Wut": "Bürger in Wut Logo.svg",
   },
+  fr: {
+    Renaissance: "Renaissance-logotype-officiel.svg",
+    "Rassemblement national": "Logo Rassemblement National.svg",
+    "La France insoumise": "LFI Logo 2024.svg",
+    "Les Républicains": "Les Républicains - logo (France, 2023).svg",
+    "Mouvement démocrate": "MoDem logo 2019.svg",
+    Horizons: "Logo Parti Politique Horizons - 2021.svg",
+    "Parti communiste français": "Logo – Parti communiste français (2018).svg",
+    "Union des démocrates et indépendants": "Logo UDI 2019.png",
+    "Parti socialiste": {
+      url: "https://thumb.wikimedia.org/wikipedia/fr/thumb/a/af/Logo_Parti_Socialiste_-_2024.svg/langfr-330px-Logo_Parti_Socialiste_-_2024.svg.png",
+    },
+  },
 };
 
 // observed label -> canonical label
@@ -80,6 +93,32 @@ const ALIASES = {
     "Südschleswigscher Wählerverband": "SSW",
     "Bündnis 90/Die Grünen": "BÜNDNIS 90/DIE GRÜNEN",
   },
+  fr: {
+    // Assemblée nationale groups
+    "Ensemble pour la République": "Renaissance",
+    "Rassemblement National": "Rassemblement national",
+    "La France insoumise - Nouveau Front Populaire": "La France insoumise",
+    "Socialistes et apparentés": "Parti socialiste",
+    "Droite Républicaine": "Les Républicains",
+    "Horizons & Indépendants": "Horizons",
+    "Les Démocrates": "Mouvement démocrate",
+    "Gauche Démocrate et Républicaine": "Parti communiste français",
+    // Senate groups
+    LR: "Les Républicains",
+    SER: "Parti socialiste",
+    "Socialiste, Écologiste et Républicain": "Parti socialiste",
+    UC: "Union des démocrates et indépendants",
+    RDPI: "Renaissance",
+    CRCE: "Parti communiste français",
+    // MEP national parties
+    "National Rally (RN)": "Rassemblement national",
+    "La France Insoumise (LFI)": "La France insoumise",
+    "Socialist Party (PS)": "Parti socialiste",
+    "The Republicans (LR)": "Les Républicains",
+    "Democratic Movement (MoDem)": "Mouvement démocrate",
+    "Horizons (HOR)": "Horizons",
+    "Communist Party (PCF)": "Parti communiste français",
+  },
 };
 
 function url(file) {
@@ -96,7 +135,7 @@ for (const [country, parties] of Object.entries(PARTIES)) {
   const logos = {};
 
   for (const [party, file] of Object.entries(parties)) {
-    const candidate = url(file);
+    const candidate = typeof file === "string" ? url(file) : file.url;
     try {
       const res = await fetch(candidate, { signal: AbortSignal.timeout(30_000) });
       const type = res.headers.get("content-type") ?? "";
