@@ -83,6 +83,6 @@ const snapshot = {
 };
 
 await mkdir(DATA, { recursive: true });
-await writeFile(join(DATA, "meps.json"), JSON.stringify(snapshot, null, 2) + "\n", "utf8");
+await writeFile(join(DATA, "meps-dk.json"), JSON.stringify(snapshot, null, 2) + "\n", "utf8");
 
 console.log(`wrote ${snapshot.meps.length} MEPs`);

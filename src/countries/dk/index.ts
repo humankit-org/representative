@@ -15,6 +15,7 @@ export const dk: CountryModule = {
   label: "Denmark",
   postcodePlaceholder: "Postcode, e.g. 2100",
   postcodeHint: "Danish postcodes are four digits, for example 2100 or 8000.",
+  examples: ["2100", "8000", "5000", "9000"],
 
   normalizePostcode(input) {
     const trimmed = input.trim();
@@ -31,21 +32,21 @@ export const dk: CountryModule = {
 
     const kommune = findKommune(entry.kommune);
     const mayor = mayorFor(entry.kommune);
-
-    const geography = {
-      postcode,
-      city: entry.city,
-      kommune: entry.kommune,
-      kommuneCode: kommune?.code,
-      region: entry.region,
-      storkreds: kommune?.storkreds,
-    };
+    const storkreds = kommune?.storkreds ?? null;
 
     return {
-      geography,
+      geography: {
+        postcode,
+        locality: entry.city,
+        areas: [
+          { label: "Municipality", value: entry.kommune, detail: kommune?.code },
+          { label: "Region", value: entry.region },
+        ],
+        districts: storkreds ? [{ label: "Storkreds", value: storkreds }] : [],
+      },
       groups: buildGroups({
         local: mayor ? [mayor] : [],
-        national: membersForStorkreds(geography.storkreds),
+        national: membersForStorkreds(storkreds ?? undefined),
         government: currentMinisters(),
         supranational: danishMeps(),
       }),

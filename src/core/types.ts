@@ -49,13 +49,21 @@ export interface Official {
   updatedAt: string;
 }
 
+export interface GeoFact {
+  label: string;
+  value: string;
+  /** Optional qualifier, e.g. "52% of this postcode". */
+  detail?: string;
+}
+
 export interface Geography {
   postcode: string;
-  city?: string;
-  kommune: string;
-  kommuneCode?: string;
-  region: string;
-  storkreds?: string;
+  /** Human-readable place name for the postcode. */
+  locality?: string;
+  /** Administrative units, most local first. Country-specific labels. */
+  areas: GeoFact[];
+  /** Electoral districts that determined the returned officials. */
+  districts: GeoFact[];
 }
 
 export interface OfficialGroup {
@@ -95,6 +103,8 @@ export interface CountryModule {
   postcodePlaceholder: string;
   /** Shown when the input cannot be parsed. */
   postcodeHint: string;
+  /** Example postcodes offered in the UI. */
+  examples: string[];
   /** Returns a canonical postcode, or null when unparseable. */
   normalizePostcode(input: string): string | null;
   /** Returns null when the postcode is well-formed but unknown. */

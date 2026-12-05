@@ -10,9 +10,6 @@ function initials(name: string) {
 }
 
 export function OfficialCard({ official }: { official: Official }) {
-  const where =
-    official.constituency ?? (official.scope === "at-large" ? "All of Denmark" : undefined);
-
   return (
     <article className="card">
       <div className="avatar" aria-hidden="true">
@@ -34,7 +31,7 @@ export function OfficialCard({ official }: { official: Official }) {
         <h3>{official.name}</h3>
         <p className="role">{official.role}</p>
         {official.party ? <p className="party">{official.party}</p> : null}
-        {where ? <p className="where">{where}</p> : null}
+        {official.constituency ? <p className="where">{official.constituency}</p> : null}
 
         <div className="card-links">
           {official.contact?.email ? (

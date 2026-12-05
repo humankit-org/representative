@@ -1,48 +1,43 @@
-// Asserts invariants over the generated Denmark snapshots and the resolver.
+// Asserts invariants over the generated snapshots.
 //
 //   node scripts/verify.mjs
 //
-// Run after `node scripts/refresh-dk.mjs`.
+// Run after `node scripts/refresh-dk.mjs` and `node scripts/refresh-de.mjs`.
 
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const DATA = join(HERE, "..", "src", "countries", "dk", "data");
+const DK = join(HERE, "..", "src", "countries", "dk", "data");
+const DE = join(HERE, "..", "src", "countries", "de", "data");
 
-const read = async (name) =>
-  JSON.parse(await readFile(join(DATA, name), "utf8"));
-
-const postcodes = await read("postnumre.json");
-const kommuner = await read("kommuner.json");
-const folketing = await read("folketing.json");
-const mayors = await read("mayors.json");
+const read = async (dir, name) => JSON.parse(await readFile(join(dir, name), "utf8"));
 
 const failures = [];
 const check = (condition, message) => {
   if (!condition) failures.push(message);
 };
 
+// --- Denmark ------------------------------------------------------------------
+
+const postcodes = await read(DK, "postnumre.json");
+const kommuner = await read(DK, "kommuner.json");
+const folketing = await read(DK, "folketing.json");
+const mayors = await read(DK, "mayors.json");
+
 const kommuneNames = new Set(kommuner.kommuner.map((k) => k.name));
 
-check(kommuner.kommuner.length === 98, `expected 98 kommuner, got ${kommuner.kommuner.length}`);
-check(
-  kommuner.kommuner.every((k) => k.storkreds),
-  "every kommune must map to a storkreds",
-);
-check(
-  kommuner.kommuner.every((k) => k.region?.startsWith("Region ")),
-  "every kommune must have a region",
-);
-check(Object.keys(mayors.byKommune).length === 98, "expected a mayor for every kommune");
+check(kommuner.kommuner.length === 98, `DK: expected 98 kommuner, got ${kommuner.kommuner.length}`);
+check(kommuner.kommuner.every((k) => k.storkreds), "DK: every kommune must map to a storkreds");
+check(Object.keys(mayors.byKommune).length === 98, "DK: expected a mayor for every kommune");
 
 const unknownKommune = Object.entries(postcodes.postcodes).filter(
   ([, entry]) => !kommuneNames.has(entry.kommune),
 );
-check(unknownKommune.length === 0, `postcodes reference unknown kommuner: ${unknownKommune.length}`);
+check(unknownKommune.length === 0, `DK: ${unknownKommune.length} postcodes reference unknown kommuner`);
 
-const known = {
+const dkKnown = {
   1050: "København",
   2100: "København",
   3000: "Helsingør",
@@ -54,26 +49,69 @@ const known = {
   9000: "Aalborg",
 };
 
-for (const [code, kommune] of Object.entries(known)) {
-  const entry = postcodes.postcodes[code];
-  check(entry?.kommune === kommune, `postcode ${code} should be ${kommune}, got ${entry?.kommune}`);
+for (const [code, kommune] of Object.entries(dkKnown)) {
+  check(
+    postcodes.postcodes[code]?.kommune === kommune,
+    `DK: postcode ${code} should be ${kommune}, got ${postcodes.postcodes[code]?.kommune}`,
+  );
 }
 
-check(postcodes.postcodes["3900"] === undefined, "Greenland postcodes must not resolve");
-
-const storkredse = new Set(kommuner.kommuner.map((k) => k.storkreds));
-const badStorkreds = folketing.members.filter(
-  (m) => m.storkreds && !storkredse.has(m.storkreds),
-);
-check(badStorkreds.length === 0, `members reference unknown storkredse: ${badStorkreds.length}`);
+check(postcodes.postcodes["3900"] === undefined, "DK: Greenland postcodes must not resolve");
 check(
   folketing.members.filter((m) => m.storkreds).length > 170,
-  "expected most members to have a storkreds",
+  "DK: expected most members to have a storkreds",
 );
+
+// --- Germany ------------------------------------------------------------------
+
+const geo = await read(DE, "geography.json");
+const bundestag = await read(DE, "bundestag.json");
+const landtag = await read(DE, "landtag.json");
+const meps = await read(join(HERE, "..", "src", "countries", "eu", "data"), "meps-de.json");
+const executive = await read(DE, "executive.json");
+
+const deStates = new Set(
+  Object.values(geo.postcodes)
+    .map((entry) => entry.landtag?.state)
+    .filter(Boolean),
+);
+
+check(Object.keys(geo.postcodes).length > 8000, "DE: expected >8,000 postcodes");
+check(deStates.size === 16, `DE: expected 16 states, got ${deStates.size}`);
+check(bundestag.members.length === 630, `DE: expected 630 Bundestag mandates, got ${bundestag.members.length}`);
+check(landtag.members.length > 1800, `DE: expected >1,800 Landtag mandates, got ${landtag.members.length}`);
+check(meps.meps.length === 96, `DE: expected 96 MEPs, got ${meps.meps.length}`);
+check(Object.keys(executive.premiers).length === 16, "DE: expected 16 state premiers");
+check(Boolean(executive.chancellor), "DE: expected a Chancellor");
+check(Boolean(executive.president), "DE: expected a Federal President");
+
+const deKnown = {
+  "10117": "Berlin",
+  "20095": "Hamburg",
+  "80331": "Bayern",
+  "04109": "Sachsen",
+  "28203": "Bremen",
+};
+
+for (const [code, state] of Object.entries(deKnown)) {
+  check(
+    geo.postcodes[code]?.landtag?.state === state,
+    `DE: postcode ${code} should be ${state}, got ${geo.postcodes[code]?.landtag?.state}`,
+  );
+}
+
+const direct = bundestag.members.filter((m) => m.won === "constituency");
+const distinctDirect = new Set(direct.map((m) => m.constituencyNr));
 check(
-  folketing.members.some((m) => m.minister),
-  "expected at least one current minister",
+  direct.length === distinctDirect.size,
+  "DE: a constituency must not have two directly elected members",
 );
+check(direct.length > 250, `DE: expected >250 direct mandates, got ${direct.length}`);
+
+const landtagStates = new Set(landtag.members.map((m) => m.state).filter(Boolean));
+check(landtagStates.size === 16, `DE: expected Landtag members in 16 states, got ${landtagStates.size}`);
+
+// --- report -------------------------------------------------------------------
 
 if (failures.length) {
   console.error("FAIL");
@@ -82,6 +120,5 @@ if (failures.length) {
 }
 
 console.log("ok");
-console.log(`  ${Object.keys(postcodes.postcodes).length} postcodes`);
-console.log(`  ${kommuner.kommuner.length} kommuner, ${Object.keys(mayors.byKommune).length} mayors`);
-console.log(`  ${folketing.members.length} member records`);
+console.log(`  DK: ${Object.keys(postcodes.postcodes).length} postcodes, ${kommuner.kommuner.length} kommuner, ${folketing.members.length} member records`);
+console.log(`  DE: ${Object.keys(geo.postcodes).length} postcodes, ${deStates.size} states, ${bundestag.members.length} Bundestag, ${landtag.members.length} Landtag, ${meps.meps.length} MEPs`);

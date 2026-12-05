@@ -78,12 +78,13 @@ h1 {
 .search {
   display: flex;
   gap: 10px;
-  max-width: 460px;
+  max-width: 560px;
+  flex-wrap: wrap;
 }
 
 .search input {
   flex: 1;
-  min-width: 0;
+  min-width: 180px;
   padding: 13px 16px;
   font-size: 1rem;
   color: var(--ink);
@@ -93,7 +94,18 @@ h1 {
   outline: none;
 }
 
-.search input:focus {
+.search select {
+  padding: 13px 14px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.search input:focus,
+.search select:focus {
   border-color: var(--accent);
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
@@ -181,6 +193,11 @@ h1 {
 .geo-grid dd {
   margin: 2px 0 0;
   font-size: 0.98rem;
+}
+
+.fact-detail {
+  font-size: 0.82rem;
+  color: var(--muted);
 }
 
 /* --- groups -------------------------------------------------------------- */

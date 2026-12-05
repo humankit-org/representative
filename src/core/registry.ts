@@ -1,13 +1,17 @@
 import type { CountryModule, ResolveOutcome } from "./types";
 import { dk } from "@/countries/dk";
+import { de } from "@/countries/de";
 
 /** The single place a new country is registered. */
-export const registry: Record<string, CountryModule> = { dk };
+export const registry: Record<string, CountryModule> = { dk, de };
 
 export function supportedCountries() {
   return Object.values(registry).map((module) => ({
     code: module.code,
     label: module.label,
+    postcodePlaceholder: module.postcodePlaceholder,
+    postcodeHint: module.postcodeHint,
+    examples: module.examples,
   }));
 }
 

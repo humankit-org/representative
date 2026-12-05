@@ -66,27 +66,23 @@ Caveats, recorded rather than hidden:
 src/
   core/
     types.ts            # Official, Category, Scope, Geography, ResolveResult
-    groups.ts           # category order, copy, VISIBLE_LIMIT, buildGroups()
+    groups.ts           # category order, copy (+ per-country overrides)
     registry.ts         # supported countries + resolve() entry point
   countries/
-    dk/
-      index.ts          # implements CountryModule
-      geography.ts      # postcode lookup, kommune lookup
-      officials/
-        municipal.ts    # mayor
-        national.ts     # MPs per storkreds + current ministers
-      data/             # committed snapshots
-    eu/
-      index.ts          # Danish MEPs, at-large
-      data/
+    dk/                 # Denmark: 98 kommuner, Folketing, mayors
+    de/                 # Germany: 16 states, Bundestag, Landtage, executive
+    eu/                 # shared MEP data, one module per member state
   components/
     OfficialCard.tsx
     OfficialGroupSection.tsx
-  app/                  # Next.js App Router, /api/resolve
+  app/                  # Next.js App Router, /api/resolve, /api/countries
 scripts/
   refresh-dk.mjs
+  refresh-de.mjs
   refresh-eu.mjs
   verify.mjs
+docs/
+  germany.md            # research, decisions and checklist for Germany
 tests/
   resolver.test.ts
 ```
@@ -127,6 +123,9 @@ country has a separate government data source.
 - [ ] Snapshot fixtures for a handful of postcodes, so upstream reshuffles fail CI
 
 **v2 — second country**
+- [x] Germany implemented — see [docs/germany.md](./docs/germany.md)
+  - Bundestag, all 16 Landtage, state premiers, Chancellor, President, 96 MEPs
+  - Local tier deliberately absent: no national dataset for ~11,000 mayors
 - [ ] US federal via Congress.gov, state via Open States
 - [ ] The local tier is the wall: no national API for US mayors
 - [ ] Extract shared concepts only after two countries exist

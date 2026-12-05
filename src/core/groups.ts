@@ -36,16 +36,25 @@ export const CATEGORY_COPY: Record<Category, { title: string; blurb: string }> =
 /** How many cards to show before "show all". Presentation only. */
 export const VISIBLE_LIMIT = 5;
 
+export interface GroupCopy {
+  title?: string;
+  blurb?: string;
+}
+
 /**
  * Builds a group in canonical position, omitting empty ones. Kept in core so
- * no country module ever formats output for the UI.
+ * no country module ever formats output for the UI. Countries may override the
+ * default copy, which is written for Denmark.
  */
-export function buildGroups(byCategory: Partial<Record<Category, Official[]>>): OfficialGroup[] {
+export function buildGroups(
+  byCategory: Partial<Record<Category, Official[]>>,
+  overrides: Partial<Record<Category, GroupCopy>> = {},
+): OfficialGroup[] {
   return CATEGORY_ORDER.filter((category) => (byCategory[category]?.length ?? 0) > 0).map(
     (category) => ({
       category,
-      title: CATEGORY_COPY[category].title,
-      blurb: CATEGORY_COPY[category].blurb,
+      title: overrides[category]?.title ?? CATEGORY_COPY[category].title,
+      blurb: overrides[category]?.blurb ?? CATEGORY_COPY[category].blurb,
       officials: byCategory[category] ?? [],
     }),
   );

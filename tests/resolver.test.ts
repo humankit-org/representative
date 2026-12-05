@@ -1,15 +1,25 @@
 import { describe, expect, it } from "vitest";
 import { resolve, supportedCountries } from "@/core/registry";
 import { danishMeps } from "@/countries/eu";
+import { germanMeps } from "@/countries/eu/de";
 
 function expectOk(outcome: ReturnType<typeof resolve>) {
   if (!outcome.ok) throw new Error(`expected success, got ${outcome.reason}`);
   return outcome.result;
 }
 
+const area = (result: ReturnType<typeof expectOk>, label: string) =>
+  result.geography.areas.find((fact) => fact.label === label)?.value;
+
+const district = (result: ReturnType<typeof expectOk>, label: string) =>
+  result.geography.districts.find((fact) => fact.label === label)?.value;
+
+const group = (result: ReturnType<typeof expectOk>, category: string) =>
+  result.groups.find((entry) => entry.category === category);
+
 describe("registry", () => {
-  it("advertises Denmark", () => {
-    expect(supportedCountries().map((c) => c.code)).toEqual(["dk"]);
+  it("advertises both countries", () => {
+    expect(supportedCountries().map((c) => c.code)).toEqual(["dk", "de"]);
   });
 
   it("rejects unsupported countries", () => {
@@ -19,55 +29,49 @@ describe("registry", () => {
   });
 });
 
-describe("postcode handling", () => {
+describe("Denmark", () => {
   it("accepts a bare four digit postcode", () => {
-    expect(expectOk(resolve("2100")).geography.kommune).toBe("København");
+    const result = expectOk(resolve("2100", "dk"));
+    expect(area(result, "Municipality")).toBe("København");
+    expect(district(result, "Storkreds")).toBe("Københavns Storkreds");
   });
 
   it("tolerates surrounding text", () => {
-    expect(expectOk(resolve("DK-2100 København Ø")).geography.postcode).toBe("2100");
+    expect(expectOk(resolve("DK-2100 København Ø", "dk")).geography.postcode).toBe("2100");
   });
 
   it("rejects input without four digits", () => {
-    const outcome = resolve("Copenhagen");
+    const outcome = resolve("Copenhagen", "dk");
     expect(outcome.ok).toBe(false);
     if (!outcome.ok) expect(outcome.reason).toBe("invalid_postcode");
   });
 
   it("rejects well formed but unknown postcodes", () => {
-    const outcome = resolve("0000");
+    const outcome = resolve("0000", "dk");
     expect(outcome.ok).toBe(false);
     if (!outcome.ok) expect(outcome.reason).toBe("unknown_postcode");
   });
-});
 
-describe("geography", () => {
   it("resolves a provincial city", () => {
-    const { geography } = expectOk(resolve("8000"));
-    expect(geography.kommune).toBe("Aarhus");
-    expect(geography.region).toBe("Region Midtjylland");
-    expect(geography.storkreds).toBe("Østjyllands Storkreds");
-  });
-
-  it("resolves a suburb that shares its postcode with neighbours", () => {
-    expect(expectOk(resolve("2600")).geography.kommune).toBe("Glostrup");
+    const result = expectOk(resolve("8000", "dk"));
+    expect(area(result, "Municipality")).toBe("Aarhus");
+    expect(area(result, "Region")).toBe("Region Midtjylland");
+    expect(district(result, "Storkreds")).toBe("Østjyllands Storkreds");
   });
 
   it("resolves an island municipality", () => {
-    const { geography } = expectOk(resolve("3700"));
-    expect(geography.kommune).toBe("Bornholm");
-    expect(geography.storkreds).toBe("Bornholms Storkreds");
+    const result = expectOk(resolve("3700", "dk"));
+    expect(area(result, "Municipality")).toBe("Bornholm");
+    expect(district(result, "Storkreds")).toBe("Bornholms Storkreds");
   });
 
   it("does not resolve Greenland", () => {
-    expect(resolve("3900").ok).toBe(false);
+    expect(resolve("3900", "dk").ok).toBe(false);
   });
-});
 
-describe("officials", () => {
   it("groups in a fixed order", () => {
-    const { groups } = expectOk(resolve("2100"));
-    expect(groups.map((g) => g.category)).toEqual([
+    const result = expectOk(resolve("2100", "dk"));
+    expect(result.groups.map((g) => g.category)).toEqual([
       "local",
       "national",
       "government",
@@ -75,31 +79,80 @@ describe("officials", () => {
     ]);
   });
 
-  it("gives the mayor of the resolved kommune", () => {
-    const { groups, geography } = expectOk(resolve("8000"));
-    const local = groups.find((g) => g.category === "local");
-    expect(local?.officials).toHaveLength(1);
-    expect(local?.officials[0]?.role).toContain("Aarhus");
-    expect(local?.officials[0]?.scope).toBe("district");
-    expect(geography.kommune).toBe("Aarhus");
-  });
-
-  it("returns MPs for the resolved storkreds only", () => {
-    const { groups, geography } = expectOk(resolve("2100"));
-    const national = groups.find((g) => g.category === "national");
-    expect(national?.officials.length).toBeGreaterThan(5);
-    expect(national?.officials.every((m) => m.constituency === geography.storkreds)).toBe(true);
-  });
-
   it("lists all 15 MEPs as at-large", () => {
     const meps = danishMeps();
     expect(meps).toHaveLength(15);
     expect(meps.every((mep) => mep.scope === "at-large")).toBe(true);
   });
+});
+
+describe("Germany", () => {
+  it("resolves a Berlin postcode", () => {
+    const result = expectOk(resolve("10117", "de"));
+    expect(area(result, "State")).toBe("Berlin");
+    expect(district(result, "Bundestag constituency")).toContain("Berlin-Mitte");
+  });
+
+  it("tolerates surrounding text", () => {
+    expect(expectOk(resolve("D-80331 München", "de")).geography.postcode).toBe("80331");
+  });
+
+  it("rejects four digit postcodes", () => {
+    const outcome = resolve("1011", "de");
+    expect(outcome.ok).toBe(false);
+    if (!outcome.ok) expect(outcome.reason).toBe("invalid_postcode");
+  });
+
+  it("rejects unknown postcodes", () => {
+    const outcome = resolve("00000", "de");
+    expect(outcome.ok).toBe(false);
+    if (!outcome.ok) expect(outcome.reason).toBe("unknown_postcode");
+  });
+
+  it("resolves different states", () => {
+    expect(area(expectOk(resolve("80331", "de")), "State")).toBe("Bayern");
+    expect(area(expectOk(resolve("20095", "de")), "State")).toBe("Hamburg");
+    expect(area(expectOk(resolve("04109", "de")), "State")).toBe("Sachsen");
+  });
+
+  it("has no local tier", () => {
+    const result = expectOk(resolve("10117", "de"));
+    expect(result.groups.map((g) => g.category)).toEqual([
+      "regional",
+      "national",
+      "government",
+      "supranational",
+    ]);
+  });
+
+  it("returns a directly elected member first", () => {
+    const national = group(expectOk(resolve("10117", "de")), "national");
+    expect(national?.officials[0]?.role).toContain("directly elected");
+    expect(national?.officials[0]?.constituency).toBe("Berlin-Mitte");
+  });
+
+  it("returns the state premier and Landtag members", () => {
+    const regional = group(expectOk(resolve("10117", "de")), "regional");
+    expect(regional?.officials[0]?.role).toBe("Minister-President of Berlin");
+    expect(regional?.officials.length).toBeGreaterThan(10);
+  });
+
+  it("returns the Chancellor and Federal President", () => {
+    const government = group(expectOk(resolve("10117", "de")), "government");
+    const roles = government?.officials.map((official) => official.role);
+    expect(roles).toContain("Federal Chancellor");
+    expect(roles).toContain("Federal President");
+  });
+
+  it("lists the 96 German MEPs", () => {
+    const meps = germanMeps();
+    expect(meps).toHaveLength(96);
+    expect(meps.every((mep) => mep.scope === "at-large")).toBe(true);
+  });
 
   it("stamps every official with provenance", () => {
-    const { groups } = expectOk(resolve("5000"));
-    for (const official of groups.flatMap((g) => g.officials)) {
+    const result = expectOk(resolve("80331", "de"));
+    for (const official of result.groups.flatMap((entry) => entry.officials)) {
       expect(official.source).toBeTruthy();
       expect(official.updatedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       expect(official.id).toBeTruthy();

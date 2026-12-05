@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata (P6 chancellor, P35 president, P6 state premiers)",
+  "chancellor": {
+    "name": "Friedrich Merz",
+    "wikidataId": "Q566257"
+  },
+  "president": {
+    "name": "Frank-Walter Steinmeier",
+    "wikidataId": "Q76658"
+  },
+  "premiers": {
+    "Berlin": {
+      "name": "Kai Wegner",
+      "wikidataId": "Q1721361"
+    },
+    "Bayern": {
+      "name": "Markus Söder",
+      "wikidataId": "Q50664"
+    },
+    "Baden-Württemberg": {
+      "name": "Cem Özdemir",
+      "wikidataId": "Q12839"
+    },
+    "Hamburg": {
+      "name": "Peter Tschentscher",
+      "wikidataId": "Q971774"
+    },
+    "Schleswig-Holstein": {
+      "name": "Daniel Günther",
+      "wikidataId": "Q969340"
+    },
+    "Mecklenburg-Vorpommern": {
+      "name": "Manuela Schwesig",
+      "wikidataId": "Q72845"
+    },
+    "Niedersachsen": {
+      "name": "Olaf Lies",
+      "wikidataId": "Q120630"
+    },
+    "Nordrhein-Westfalen": {
+      "name": "Hendrik Wüst",
+      "wikidataId": "Q1387541"
+    },
+    "Hessen": {
+      "name": "Boris Rhein",
+      "wikidataId": "Q118885"
+    },
+    "Rheinland-Pfalz": {
+      "name": "Gordon Schnieder",
+      "wikidataId": "Q23565831"
+    },
+    "Saarland": {
+      "name": "Anke Rehlinger",
+      "wikidataId": "Q556844"
+    },
+    "Sachsen": {
+      "name": "Michael Kretschmer",
+      "wikidataId": "Q1928299"
+    },
+    "Thüringen": {
+      "name": "Mario Voigt",
+      "wikidataId": "Q1899065"
+    },
+    "Sachsen-Anhalt": {
+      "name": "Sven Schulze",
+      "wikidataId": "Q17093506"
+    },
+    "Brandenburg": {
+      "name": "Dietmar Woidke",
+      "wikidataId": "Q99660"
+    },
+    "Bremen": {
+      "name": "Andreas Bovenschulte",
+      "wikidataId": "Q496300"
+    }
+  }
+}
