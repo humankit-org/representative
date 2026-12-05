@@ -1,0 +1,891 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikipedia — 44th Quebec Legislature; Élections Québec 2026 map",
+  "mnas": [
+    {
+      "code": "689",
+      "district": "Abitibi-Est",
+      "name": "Stéphane Tremblay",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stéphane_Tremblay"
+    },
+    {
+      "code": "681",
+      "district": "Abitibi-Ouest",
+      "name": "Sébastien D'Astous",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sébastien_D'Astous"
+    },
+    {
+      "code": "299",
+      "district": "Acadie",
+      "name": "André Albert Morin",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/André_Morin"
+    },
+    {
+      "code": "833",
+      "district": "Anjou-Louis-Riel",
+      "name": "Nicolas Plourde",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicolas_Plourde"
+    },
+    {
+      "code": "589",
+      "district": "Argenteuil",
+      "name": "Pierre Nantel",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pierre_Nantel"
+    },
+    {
+      "code": "147",
+      "district": "Arthabaska-L'Érable",
+      "name": "Tarek Henoud",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tarek_Henoud"
+    },
+    {
+      "code": "781",
+      "district": "Beauce-Nord",
+      "name": "Patricia Drouin",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Patricia_Drouin"
+    },
+    {
+      "code": "777",
+      "district": "Beauce-Sud",
+      "name": "Jonathan Poulin",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jonathan_Poulin"
+    },
+    {
+      "code": "179",
+      "district": "Beauharnois",
+      "name": "Alexandre Daneau",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Daneau"
+    },
+    {
+      "code": "797",
+      "district": "Bellechasse",
+      "name": "Éric Duhaime",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Éric_Duhaime"
+    },
+    {
+      "code": "591",
+      "district": "Bellefeuille",
+      "name": "Audrey Bujold",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audrey_Bujold"
+    },
+    {
+      "code": "627",
+      "district": "Berthier",
+      "name": "Elsie Lefebvre",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elsie_Lefebvre"
+    },
+    {
+      "code": "641",
+      "district": "Bertrand",
+      "name": "Alexandre Girard-Duchaine",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Girard-Duchaine"
+    },
+    {
+      "code": "607",
+      "district": "Blainville",
+      "name": "Nadine Le Gal",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nadine_Le_Gal"
+    },
+    {
+      "code": "837",
+      "district": "Bonaventure",
+      "name": "Pier-Luc Bujold",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pier-Luc_Bujold"
+    },
+    {
+      "code": "237",
+      "district": "Borduas",
+      "name": "Cédric Gagnon-Ducharme",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cédric_Gagnon-Ducharme"
+    },
+    {
+      "code": "327",
+      "district": "Bourassa-Sauvé",
+      "name": "Madwa-Nika Cadet",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madwa-Nika_Cadet"
+    },
+    {
+      "code": "157",
+      "district": "Brome-Missisquoi",
+      "name": "Frédéric Beauchemin",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fred_Beauchemin"
+    },
+    {
+      "code": "337",
+      "district": "Camille-Laurin",
+      "name": "Paul St-Pierre Plamondon",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Paul_St-Pierre_Plamondon"
+    },
+    {
+      "code": "207",
+      "district": "Chambly",
+      "name": "Julie Guyot",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julie_Guyot"
+    },
+    {
+      "code": "701",
+      "district": "Champlain",
+      "name": "Adriana Szalontai",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Adriana_Szalontai"
+    },
+    {
+      "code": "667",
+      "district": "Chapleau",
+      "name": "Michel Langevin",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michel_Langevin_(politician)"
+    },
+    {
+      "code": "767",
+      "district": "Charlesbourg",
+      "name": "Éloïse Coulombe",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Éloïse_Coulombe"
+    },
+    {
+      "code": "771",
+      "district": "Charlevoix-Côte-de-Beaupré",
+      "name": "Caroline Simard",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caroline_Simard"
+    },
+    {
+      "code": "191",
+      "district": "Châteauguay",
+      "name": "Félix Rhéaume",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Félix_Rhéaume"
+    },
+    {
+      "code": "769",
+      "district": "Chauveau",
+      "name": "Karim Elayoubi",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karim_Elayoubi"
+    },
+    {
+      "code": "821",
+      "district": "Chicoutimi",
+      "name": "Marie-Karlynn Laflamme",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie-Karlynn_Laflamme"
+    },
+    {
+      "code": "351",
+      "district": "Chomedey",
+      "name": "Madeleine Féquière",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madeleine_Féquière"
+    },
+    {
+      "code": "789",
+      "district": "Chutes-de-la-Chaudière",
+      "name": "Dominique Dumas",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dominique_Dumas"
+    },
+    {
+      "code": "799",
+      "district": "Côte-du-Sud",
+      "name": "Frédéric Poulin",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frédéric_Poulin"
+    },
+    {
+      "code": "277",
+      "district": "D'Arcy-McGee",
+      "name": "Elisabeth Prass",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elisabeth_Prass"
+    },
+    {
+      "code": "131",
+      "district": "Daniel-Johnson",
+      "name": "Nathalie Boisclair",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nathalie_Boisclair"
+    },
+    {
+      "code": "581",
+      "district": "Deux-Montagnes",
+      "name": "Linda Vaillant",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Linda_Vaillant"
+    },
+    {
+      "code": "141",
+      "district": "Drummond-Bois-Francs",
+      "name": "Charles Page",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Page_(politician)"
+    },
+    {
+      "code": "819",
+      "district": "Dubuc",
+      "name": "Émile Simard",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Émile_Simard"
+    },
+    {
+      "code": "813",
+      "district": "Duplessis",
+      "name": "Meggie Richard",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Meggie_Richard"
+    },
+    {
+      "code": "357",
+      "district": "Fabre",
+      "name": "Marie Claude Fournier",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Claude_Fournier"
+    },
+    {
+      "code": "809",
+      "district": "Gaspé",
+      "name": "Méganne Perry Mélançon",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Méganne_Perry_Mélançon"
+    },
+    {
+      "code": "661",
+      "district": "Gatineau",
+      "name": "David Logue",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/David_Logue"
+    },
+    {
+      "code": "311",
+      "district": "Gouin",
+      "name": "Alexandre Boulerice",
+      "party": "Québec solidaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Boulerice"
+    },
+    {
+      "code": "577",
+      "district": "Groulx",
+      "name": "Marie-Claude Sarrazin",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie-Claude_Sarrazin"
+    },
+    {
+      "code": "317",
+      "district": "Hochelaga-Maisonneuve",
+      "name": "Alexandre Leduc",
+      "party": "Québec solidaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Leduc"
+    },
+    {
+      "code": "651",
+      "district": "Hull",
+      "name": "Sacha Cannon",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sacha_Cannon"
+    },
+    {
+      "code": "171",
+      "district": "Huntingdon",
+      "name": "Frédéric Laplante",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frédéric_Laplante"
+    },
+    {
+      "code": "161",
+      "district": "Iberville",
+      "name": "Camille Pellerin-Forget",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Camille_Pellerin-Forget"
+    },
+    {
+      "code": "811",
+      "district": "Îles-de-la-Madeleine",
+      "name": "Joël Arseneau",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joël_Arseneau"
+    },
+    {
+      "code": "259",
+      "district": "Jacques-Cartier",
+      "name": "Gregory Kelley",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Greg_Kelley_(politician)"
+    },
+    {
+      "code": "757",
+      "district": "Jean-Lesage",
+      "name": "Sol Zanetti",
+      "party": "Québec solidaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sol_Zanetti"
+    },
+    {
+      "code": "707",
+      "district": "Jean-Talon",
+      "name": "Julie White",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julie_White_(politician)"
+    },
+    {
+      "code": "331",
+      "district": "Jeanne-Mance-Viger",
+      "name": "Filomena Rotiroti",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Filomena_Rotiroti"
+    },
+    {
+      "code": "629",
+      "district": "Joliette",
+      "name": "Véronique Venne",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Véronique_Venne"
+    },
+    {
+      "code": "823",
+      "district": "Jonquière",
+      "name": "Jimmy Bouchard",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Bouchard"
+    },
+    {
+      "code": "621",
+      "district": "L'Assomption",
+      "name": "Maxime Laporte",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maxime_Laporte"
+    },
+    {
+      "code": "729",
+      "district": "La Peltrie",
+      "name": "Maïté Blanchette Vézina",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maïté_Blanchette_Vézina"
+    },
+    {
+      "code": "201",
+      "district": "La Pinière",
+      "name": "Linda Caron",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Linda_Caron"
+    },
+    {
+      "code": "199",
+      "district": "La Prairie",
+      "name": "Sonia Ziadé",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sonia_Ziadé"
+    },
+    {
+      "code": "649",
+      "district": "Labelle",
+      "name": "Catherine Drouin",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Catherine_Drouin"
+    },
+    {
+      "code": "827",
+      "district": "Lac-Saint-Jean",
+      "name": "William Fradette",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_Fradette"
+    },
+    {
+      "code": "339",
+      "district": "LaFontaine",
+      "name": "Marc Tanguay",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marc_Tanguay"
+    },
+    {
+      "code": "307",
+      "district": "Laurier-Dorion",
+      "name": "Andrés Fontecilla",
+      "party": "Québec solidaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrés_Fontecilla"
+    },
+    {
+      "code": "347",
+      "district": "Laval-des-Rapides",
+      "name": "Caroline De Guire",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caroline_De_Guire"
+    },
+    {
+      "code": "697",
+      "district": "Laviolette-Saint-Maurice",
+      "name": "Élodie Murphy-Gauthier",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Élodie_Murphy-Gauthier"
+    },
+    {
+      "code": "601",
+      "district": "Les Plaines",
+      "name": "Dieudonné Ella Oyono",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dieudonné_Ella_Oyono"
+    },
+    {
+      "code": "791",
+      "district": "Lévis",
+      "name": "Karine Laflamme",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karine_Laflamme"
+    },
+    {
+      "code": "787",
+      "district": "Lotbinière-Frontenac",
+      "name": "Renaud Labrecque",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Renaud_Labrecque"
+    },
+    {
+      "code": "709",
+      "district": "Louis-Hébert",
+      "name": "Marcos Archambault",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marcos_Archambault"
+    },
+    {
+      "code": "251",
+      "district": "Marguerite-Bourgeoys",
+      "name": "Michel Leblanc",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michel_Leblanc_(politician)"
+    },
+    {
+      "code": "139",
+      "district": "Marie-Lacoste-Gérin-Lajoie",
+      "name": "Natalie Bisaillon",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Natalie_Bisaillon"
+    },
+    {
+      "code": "219",
+      "district": "Marie-Victorin",
+      "name": "Nicolas Marceau",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicolas_Marceau"
+    },
+    {
+      "code": "257",
+      "district": "Marquette",
+      "name": "Enrico Ciccone",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Enrico_Ciccone"
+    },
+    {
+      "code": "693",
+      "district": "Maskinongé",
+      "name": "Isabelle Blais",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Isabelle_Blais"
+    },
+    {
+      "code": "611",
+      "district": "Masson",
+      "name": "Stéphane Handfield",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stéphane_Handfield"
+    },
+    {
+      "code": "807",
+      "district": "Matane-Matapédia-Mitis",
+      "name": "Pascal Bérubé",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pascal_Bérubé"
+    },
+    {
+      "code": "301",
+      "district": "Maurice-Richard",
+      "name": "Nada Boumeftah",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nada_Boumeftah"
+    },
+    {
+      "code": "117",
+      "district": "Mégantic",
+      "name": "Jimmy Gagnon",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Gagnon"
+    },
+    {
+      "code": "313",
+      "district": "Mercier",
+      "name": "Ruba Ghazal",
+      "party": "Québec solidaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ruba_Ghazal"
+    },
+    {
+      "code": "571",
+      "district": "Mille-Îles",
+      "name": "Virginie Dufour",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Virginie_Dufour"
+    },
+    {
+      "code": "587",
+      "district": "Mirabel",
+      "name": "Geneviève Couture",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Geneviève_Couture"
+    },
+    {
+      "code": "297",
+      "district": "Mont-Royal-Outremont",
+      "name": "Michelle Setlakwe",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michelle_Setlakwe"
+    },
+    {
+      "code": "227",
+      "district": "Montarville",
+      "name": "Mathieu Lavoie",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mathieu_Lavoie"
+    },
+    {
+      "code": "761",
+      "district": "Montmorency",
+      "name": "Marie-Josée Hélie",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie-Josée_Hélie"
+    },
+    {
+      "code": "261",
+      "district": "Nelligan",
+      "name": "Monsef Derraji",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Monsef_Derraji"
+    },
+    {
+      "code": "151",
+      "district": "Nicolet-Bécancour",
+      "name": "Guillaume Langlois",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guillaume_Langlois"
+    },
+    {
+      "code": "279",
+      "district": "Notre-Dame-de-Grâce",
+      "name": "Désirée McGraw",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Désirée_McGraw"
+    },
+    {
+      "code": "127",
+      "district": "Orford",
+      "name": "Charles Milliard",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Milliard"
+    },
+    {
+      "code": "669",
+      "district": "Papineau",
+      "name": "Isabelle Millette",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Isabelle_Millette"
+    },
+    {
+      "code": "217",
+      "district": "Pierre-Laporte",
+      "name": "David Bowles",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/David_Bowles_(Canadian_politician)"
+    },
+    {
+      "code": "341",
+      "district": "Pointe-aux-Trembles",
+      "name": "Stéphane Paquet",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stéphane_Paquet"
+    },
+    {
+      "code": "657",
+      "district": "Pontiac",
+      "name": "André Fortin",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/André_Fortin_(politician)"
+    },
+    {
+      "code": "727",
+      "district": "Portneuf",
+      "name": "Marcel Bouchard",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marcel_Bouchard"
+    },
+    {
+      "code": "637",
+      "district": "Prévost",
+      "name": "Anne Nguyen",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Nguyen"
+    },
+    {
+      "code": "817",
+      "district": "René-Lévesque",
+      "name": "Odette Lavigne",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Odette_Lavigne"
+    },
+    {
+      "code": "617",
+      "district": "Repentigny",
+      "name": "Nicolas Girard",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicolas_Girard"
+    },
+    {
+      "code": "241",
+      "district": "Richelieu",
+      "name": "Jocelyn Desjardins",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jocelyn_Desjardins"
+    },
+    {
+      "code": "137",
+      "district": "Richmond",
+      "name": "Bernard Sévigny",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bernard_Sévigny"
+    },
+    {
+      "code": "803",
+      "district": "Rimouski",
+      "name": "Yohann St-Pierre",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yohann_St-Pierre"
+    },
+    {
+      "code": "801",
+      "district": "Rivière-du-Loup–Témiscouata–Les Basques",
+      "name": "Ariane Boyer",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ariane_Boyer"
+    },
+    {
+      "code": "267",
+      "district": "Robert-Baldwin",
+      "name": "Brigitte Garceau",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brigitte_Garceau"
+    },
+    {
+      "code": "829",
+      "district": "Roberval",
+      "name": "Isabelle Thibeault",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Isabelle_Thibeault"
+    },
+    {
+      "code": "319",
+      "district": "Rosemont",
+      "name": "Gisèle Pouhe Njall",
+      "party": "Québec solidaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gisèle_Pouhe_Njall"
+    },
+    {
+      "code": "631",
+      "district": "Rousseau",
+      "name": "Mathieu Lebrun",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mathieu_Lebrun"
+    },
+    {
+      "code": "671",
+      "district": "Rouyn-Noranda-Témiscamingue",
+      "name": "Diane Dallaire",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Diane_Dallaire"
+    },
+    {
+      "code": "119",
+      "district": "Saint-François",
+      "name": "Sylvie Tanguay",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sylvie_Tanguay"
+    },
+    {
+      "code": "281",
+      "district": "Saint-Henri-Sainte-Anne",
+      "name": "Benoit Clermont",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benoit_Clermont"
+    },
+    {
+      "code": "239",
+      "district": "Saint-Hyacinthe",
+      "name": "Simon-Pierre Savard-Tremblay",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Simon-Pierre_Savard-Tremblay"
+    },
+    {
+      "code": "167",
+      "district": "Saint-Jean",
+      "name": "Gaétan Bédard",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gaétan_Bédard"
+    },
+    {
+      "code": "597",
+      "district": "Saint-Jérôme",
+      "name": "Sandrine Michon",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sandrine_Michon"
+    },
+    {
+      "code": "271",
+      "district": "Saint-Laurent",
+      "name": "Valérie Assouline",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Valérie_Assouline"
+    },
+    {
+      "code": "287",
+      "district": "Sainte-Marie-Saint-Jacques",
+      "name": "Roxane Milot",
+      "party": "Québec solidaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roxane_Milot"
+    },
+    {
+      "code": "359",
+      "district": "Sainte-Rose",
+      "name": "Cécile Tremblay",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cécile_Tremblay"
+    },
+    {
+      "code": "197",
+      "district": "Sanguinet",
+      "name": "Alain Therrien",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alain_Therrien"
+    },
+    {
+      "code": "121",
+      "district": "Sherbrooke",
+      "name": "Stéphanie Vachon",
+      "party": "Québec solidaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stéphanie_Vachon"
+    },
+    {
+      "code": "181",
+      "district": "Soulanges",
+      "name": "Olivier Bertin-Mahieux",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Olivier_Bertin-Mahieux"
+    },
+    {
+      "code": "221",
+      "district": "Taillon",
+      "name": "Sandra Hernández",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sandra_Hernández_(politician)"
+    },
+    {
+      "code": "751",
+      "district": "Taschereau",
+      "name": "Étienne Grandmont",
+      "party": "Québec solidaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Étienne_Grandmont"
+    },
+    {
+      "code": "609",
+      "district": "Terrebonne",
+      "name": "Catherine Gentilcore",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Catherine_Gentilcore"
+    },
+    {
+      "code": "691",
+      "district": "Trois-Rivières",
+      "name": "Jean Pellerin",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jean_Pellerin"
+    },
+    {
+      "code": "831",
+      "district": "Ungava",
+      "name": "Sonia Caron",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sonia_Caron"
+    },
+    {
+      "code": "211",
+      "district": "Vachon",
+      "name": "Stephan Fogaing",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stephan_Fogaing"
+    },
+    {
+      "code": "749",
+      "district": "Vanier-Les Rivières",
+      "name": "Patrick Paquet",
+      "party": "Conservative Party of Quebec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Patrick_Paquet"
+    },
+    {
+      "code": "187",
+      "district": "Vaudreuil",
+      "name": "James Hughes",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_Hughes_(Canadian_politician)"
+    },
+    {
+      "code": "231",
+      "district": "Verchères",
+      "name": "Guy Lapointe",
+      "party": "Parti Québécois",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guy_Lapointe_(politician)"
+    },
+    {
+      "code": "247",
+      "district": "Verdun",
+      "name": "Antoine Dionne Charest",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_Dionne_Charest"
+    },
+    {
+      "code": "321",
+      "district": "Viau",
+      "name": "Frantz Benjamin",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frantz_Benjamin"
+    },
+    {
+      "code": "569",
+      "district": "Vimont-Auteuil",
+      "name": "Louis Ialenti",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Ialenti"
+    },
+    {
+      "code": "291",
+      "district": "Westmount-Saint-Louis",
+      "name": "Jennifer Maccarone",
+      "party": "Quebec Liberal Party",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jennifer_Maccarone"
+    }
+  ],
+  "vacancies": [
+    "Granby"
+  ]
+}

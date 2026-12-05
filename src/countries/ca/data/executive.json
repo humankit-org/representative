@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata (P35 monarch, P1308 governor general, P6 prime minister)",
+  "king": {
+    "name": "Charles III",
+    "wikidataId": "Q43274",
+    "party": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/King_Charles_III_%28July_2023%29.jpg/330px-King_Charles_III_%28July_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_III"
+  },
+  "governorGeneral": {
+    "name": "Louise Arbour",
+    "wikidataId": "Q239235",
+    "party": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Louise_Arbour_during_her_first_official_visit_to_the_Citadelle_de_Qu%C3%A9bec_%283-4_cropped%29.jpg/330px-Louise_Arbour_during_her_first_official_visit_to_the_Citadelle_de_Qu%C3%A9bec_%283-4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Louise_Arbour"
+  },
+  "primeMinister": {
+    "name": "Mark Carney",
+    "wikidataId": "Q192533",
+    "party": "Liberal",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/330px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Carney"
+  }
+}

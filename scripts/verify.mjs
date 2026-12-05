@@ -278,6 +278,9 @@ const usCongress = await read(US, "congress.json");
 const usLegislators = await read(US, "legislators.json");
 const usGovernors = await read(US, "governors.json");
 const usExecutive = await read(US, "executive.json");
+const usMayors = await read(US, "local-mayors.json");
+const usCentroids = await read(US, "zcta-centroids.json");
+const usCountyFips = await read(US, "county-fips.json");
 
 check(Object.keys(usGeo.zctas).length > 33000, "US: expected >33,000 ZCTAs");
 check(
@@ -292,6 +295,19 @@ check(usCongress.senate.length === 100, `US: expected 100 senators, got ${usCong
 check(usGovernors.governors.length === 51, `US: expected 51 governors/mayor, got ${usGovernors.governors.length}`);
 check(Boolean(usExecutive.president), "US: expected a President");
 check(Boolean(usExecutive.vicePresident), "US: expected a Vice President");
+check(usMayors.mayors.length >= 200, `US: expected >200 local mayors, got ${usMayors.mayors.length}`);
+check(
+  Object.keys(usCentroids.centroids).length > 33000,
+  `US: expected >33,000 ZCTA centroids, got ${Object.keys(usCentroids.centroids).length}`,
+);
+check(
+  Object.keys(usCountyFips).length > 3000,
+  `US: expected >3,000 county FIPS codes, got ${Object.keys(usCountyFips).length}`,
+);
+check(
+  usMayors.mayors.some((mayor) => mayor.state === "CA" && mayor.place === "San Francisco"),
+  "US: expected a San Francisco mayor",
+);
 
 const usZcta = (zip) => {
   const raw = usGeo.zctas[zip];
@@ -323,6 +339,35 @@ for (const [zip, expected] of Object.entries(usKnown)) {
   check(entry.sd.includes(expected.sd), `US: ZIP ${zip} should include ${expected.sd}`);
   if (expected.hd) check(entry.hd.includes(expected.hd), `US: ZIP ${zip} should include ${expected.hd}`);
 }
+
+// --- Canada ------------------------------------------------------------------
+
+const CA = join(HERE, "..", "src", "countries", "ca", "data");
+const caExecutive = await read(CA, "executive.json");
+const caMnas = await read(CA, "quebec-mnas.json");
+const caMap = await read(CA, "quebec-ridings.json");
+const caParties = await read(CA, "parties.json");
+
+check(Boolean(caExecutive.king), "CA: expected a King");
+check(Boolean(caExecutive.governorGeneral), "CA: expected a Governor General");
+check(Boolean(caExecutive.primeMinister), "CA: expected a Prime Minister");
+check(
+  caExecutive.primeMinister.party === "Liberal",
+  `CA: expected a Liberal Prime Minister, got ${caExecutive.primeMinister.party}`,
+);
+check(
+  caMnas.mnas.length + caMnas.vacancies.length === 127,
+  `CA: expected 127 Quebec seats, got ${caMnas.mnas.length} members + ${caMnas.vacancies.length} vacancies`,
+);
+check(caMap.features.length === 127, `CA: expected 127 Quebec riding polygons, got ${caMap.features.length}`);
+check(
+  caMnas.mnas.some((mna) => mna.name === "Roxane Milot" && mna.district === "Sainte-Marie-Saint-Jacques"),
+  "CA: expected the 2026 Sainte-Marie-Saint-Jacques MNA",
+);
+const qcCodes = new Set(caMap.features.map((feature) => String(feature.properties.CO_CEP)));
+const missingQcCodes = caMnas.mnas.filter((mna) => !qcCodes.has(mna.code));
+check(missingQcCodes.length === 0, `CA: ${missingQcCodes.length} Quebec MNAs reference unknown ridings`);
+check(Object.keys(caParties.logos).length >= 10, "CA: expected at least 10 party logos");
 
 const deStates = new Set(
   Object.values(geo.postcodes)
@@ -382,4 +427,5 @@ console.log(`  ES: ${Object.keys(esGeo.postcodes).length} postcodes, ${Object.va
 console.log(`  PL: ${Object.keys(plGeo.postcodes).length} postcodes, ${Object.values(plDeputies.byVoivodeship).flat().length} deputies, ${Object.values(plSenators.byVoivodeship).flat().length} senators, ${plMeps.meps.length} MEPs`);
 console.log(`  GB: ${Object.keys(gbGeo.sectors).length} sectors, ${Object.values(gbMembers.byConstituency).flat().length} MPs`);
 console.log(`  NL: ${Object.keys(nlGeo.postcodes).length} PC4 postcodes, ${nlMembers.members.length} MPs, ${nlMeps.meps.length} MEPs, ${nlMunicipalities.size} municipalities, ${nlProvinces.size} provinces`);
-console.log(`  US: ${Object.keys(usGeo.zctas).length} ZCTAs, ${usCongress.house.length} House members + ${usCongress.vacancies.length} vacancies, ${usCongress.senate.length} senators, ${usLegislators.legislators.length} state legislators, ${usGovernors.governors.length} governors/mayor`);
+console.log(`  US: ${Object.keys(usGeo.zctas).length} ZCTAs, ${usCongress.house.length} House members + ${usCongress.vacancies.length} vacancies, ${usCongress.senate.length} senators, ${usLegislators.legislators.length} state legislators, ${usGovernors.governors.length} governors/mayor, ${usMayors.mayors.length} local mayors`);
+console.log(`  CA: live Represent API, ${caMnas.mnas.length} Quebec MNAs + ${caMnas.vacancies.length} vacancy, ${caMap.features.length} Quebec riding polygons, ${Object.keys(caParties.logos).length} party logos`);

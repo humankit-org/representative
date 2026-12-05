@@ -20,6 +20,7 @@ const LOADERS: Record<string, () => Promise<CountryModule>> = {
   gb: () => import("@/countries/gb").then((module) => module.gb),
   nl: () => import("@/countries/nl").then((module) => module.nl),
   us: () => import("@/countries/us").then((module) => module.us),
+  ca: () => import("@/countries/ca").then((module) => module.ca),
 };
 
 /** Metadata only — safe to call without loading any country data. */
@@ -52,7 +53,11 @@ export async function resolve(
     return { ok: false, reason: "invalid_postcode", message: module.postcodeHint };
   }
 
-  const resolved = module.resolve(postcode);
+  const resolved = module.resolveAsync
+    ? await module.resolveAsync(postcode)
+    : module.resolve
+      ? module.resolve(postcode)
+      : null;
 
   if (!resolved) {
     return {

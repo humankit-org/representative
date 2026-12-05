@@ -152,6 +152,7 @@ export const us: CountryModule = {
       "ZIPs can span districts; every covering congressional and state legislative district is listed.",
       "New Hampshire floterial House districts are matched by county, so a few members may be over-listed.",
       "Maine's tribal representatives and DC's at-large council members are listed for every ZIP in the state or district.",
+      "Local officials are best-effort: mayors from Open States, then CivicBallot, then Rallybase. If none respond, no local panel is shown. Rallybase lookups are cached and limited to 500/month.",
       "The 50 states and DC are covered; U.S. territories are not yet.",
     ];
     if (vacancies.length) {

@@ -64,4 +64,11 @@ export const COUNTRY_META = {
     postcodeHint:
       "US ZIP codes are five digits, e.g. 94103. ZIP+4 is accepted. The 50 states and DC are covered; territories are not yet.",
   },
+  ca: {
+    code: "ca",
+    label: "Canada",
+    postcodePlaceholder: "Postal code, e.g. M5V 3A8",
+    postcodeHint:
+      "Canadian postal codes look like M5V 3A8. There is no autocomplete list; type the full code.",
+  },
 } as const satisfies Record<string, CountryMeta>;

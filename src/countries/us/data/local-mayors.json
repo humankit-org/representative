@@ -1,0 +1,2454 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Open States people (municipal mayors)",
+  "mayors": [
+    {
+      "state": "AK",
+      "place": "Anchorage",
+      "slug": "anchorage",
+      "name": "Suzanne LaFrance",
+      "endDate": "2027-06-30",
+      "sourceUrl": "https://www.muni.org/Departments/Mayor/Pages/default.aspx"
+    },
+    {
+      "state": "AL",
+      "place": "Alabaster",
+      "slug": "alabaster",
+      "name": "Scott Brakefield",
+      "endDate": "2029-11-03",
+      "sourceUrl": "https://www.cityofalabaster.com/Directory.aspx?EID=11"
+    },
+    {
+      "state": "AL",
+      "place": "Anniston",
+      "slug": "anniston",
+      "name": "Ciara Smith-Roston",
+      "endDate": "2028-11-06",
+      "sourceUrl": "https://annistonal.gov/mayor/"
+    },
+    {
+      "state": "AL",
+      "place": "Birmingham",
+      "slug": "birmingham",
+      "name": "Randall Woodfin",
+      "endDate": "2029-11-04",
+      "sourceUrl": "https://www.birminghamal.gov/government/mayors-office"
+    },
+    {
+      "state": "AL",
+      "place": "Gulf Shores",
+      "slug": "gulf_shores",
+      "name": "Robert Craft",
+      "endDate": "2029-10-01",
+      "sourceUrl": "https://www.gulfshoresal.gov/401/Mayors-Office"
+    },
+    {
+      "state": "AL",
+      "place": "Irondale",
+      "slug": "irondale",
+      "name": "James Douglas Stewart Jr.",
+      "endDate": "2029-11-05",
+      "sourceUrl": "https://cityofirondaleal.gov/government/mayors-page/"
+    },
+    {
+      "state": "AL",
+      "place": "Vestavia Hills",
+      "slug": "vestavia_hills",
+      "name": "Ashley Curry",
+      "endDate": "2029-11-03",
+      "sourceUrl": "https://vhal.org/government/city-leadership-2/"
+    },
+    {
+      "state": "AR",
+      "place": "Farmington",
+      "slug": "farmington",
+      "name": "Ernie Penn",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.cityoffarmington-ar.gov/mayors-office"
+    },
+    {
+      "state": "AR",
+      "place": "Rogers",
+      "slug": "rogers",
+      "name": "Greg Hines",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.rogersar.gov/738/Mayors-Office"
+    },
+    {
+      "state": "AZ",
+      "place": "Apache Junction",
+      "slug": "apache_junction",
+      "name": "Chip Wilson",
+      "endDate": "2027-01-01",
+      "sourceUrl": "https://www.apachejunctionaz.gov/282/Our-City-Council"
+    },
+    {
+      "state": "AZ",
+      "place": "Casa Grande",
+      "slug": "casa_grande",
+      "name": "Lisa Navarro Fitzgibbons",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://casagrandeaz.gov/353/City-Council"
+    },
+    {
+      "state": "AZ",
+      "place": "Chandler",
+      "slug": "chandler",
+      "name": "Kevin Hartke",
+      "endDate": "2027-01-01",
+      "sourceUrl": "https://www.chandleraz.gov/government/mayor-and-council"
+    },
+    {
+      "state": "AZ",
+      "place": "Flagstaff",
+      "slug": "flagstaff",
+      "name": "Becky Daggett",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.flagstaff.az.gov/2459/Mayor"
+    },
+    {
+      "state": "AZ",
+      "place": "Mesa",
+      "slug": "mesa",
+      "name": "Mark Freeman",
+      "endDate": "2029-01-07",
+      "sourceUrl": "https://www.mesaaz.gov/Government/Mayor-City-Council/Mayor-Mark-Freeman"
+    },
+    {
+      "state": "AZ",
+      "place": "Peoria",
+      "slug": "peoria",
+      "name": "Jason Beck",
+      "endDate": "2027-01-01",
+      "sourceUrl": "https://www.peoriaaz.gov/government/mayor-and-city-council/mayor-jason-beck"
+    },
+    {
+      "state": "AZ",
+      "place": "Phoenix",
+      "slug": "phoenix",
+      "name": "Kate Gallego",
+      "endDate": "2029-01-31",
+      "sourceUrl": "https://www.phoenix.gov/mayor/contact-mayor-gallego"
+    },
+    {
+      "state": "AZ",
+      "place": "Surprise",
+      "slug": "surprise",
+      "name": "Kevin Sartor",
+      "endDate": "2029-01-08",
+      "sourceUrl": "https://surpriseaz.gov/738/Office-of-the-Mayor---Kevin-Sartor"
+    },
+    {
+      "state": "AZ",
+      "place": "Tempe",
+      "slug": "tempe",
+      "name": "Corey D. Woods",
+      "endDate": "2028-07-01",
+      "sourceUrl": "https://www.tempe.gov/government/mayor-and-city-council/corey-d-woods-mayor"
+    },
+    {
+      "state": "AZ",
+      "place": "Tolleson",
+      "slug": "tolleson",
+      "name": "Juan F. Rodriguez",
+      "endDate": "2028-12-12",
+      "sourceUrl": "https://www.tolleson.az.gov/32/Mayor-Juan-F-Rodriguez"
+    },
+    {
+      "state": "AZ",
+      "place": "Tucson",
+      "slug": "tucson",
+      "name": "Regina Romero",
+      "endDate": "2027-12-06",
+      "sourceUrl": "https://www.tucsonaz.gov/Government/Mayor-Council-and-City-Manager/Mayor-Regina-Romero"
+    },
+    {
+      "state": "AZ",
+      "place": "Yuma",
+      "slug": "yuma",
+      "name": "Douglas J. Nicholls",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.yumaaz.gov/government/mayor-and-council"
+    },
+    {
+      "state": "CA",
+      "place": "Campbell",
+      "slug": "campbell",
+      "name": "Sergio Lopez",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.campbellca.gov/767/Sergio-Lopez---Dist-2"
+    },
+    {
+      "state": "CA",
+      "place": "Chino",
+      "slug": "chino",
+      "name": "Eunice M. Ulloa",
+      "endDate": "2028-12-31",
+      "sourceUrl": "http://www.cityofchino.org/"
+    },
+    {
+      "state": "CA",
+      "place": "Culver City",
+      "slug": "culver_city",
+      "name": "Freddy Puza",
+      "endDate": "2026-12-14",
+      "sourceUrl": "https://www.culvercity.gov/City-Hall/City-Council/Mayor-Freddy-Puza"
+    },
+    {
+      "state": "CA",
+      "place": "El Cajon",
+      "slug": "el_cajon",
+      "name": "Bill Wells",
+      "endDate": "2026-12-31",
+      "sourceUrl": null
+    },
+    {
+      "state": "CA",
+      "place": "Eureka",
+      "slug": "eureka",
+      "name": "Kim Bergel",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.eurekaca.gov/345/Meet-the-Mayor-Council"
+    },
+    {
+      "state": "CA",
+      "place": "Fairfield",
+      "slug": "fairfield",
+      "name": "Rick Vaccaro",
+      "endDate": "2026-12-15",
+      "sourceUrl": "https://www.fairfield.ca.gov/Home/Components/News/News/1554/"
+    },
+    {
+      "state": "CA",
+      "place": "Fremont",
+      "slug": "fremont",
+      "name": "Raj Salwan",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.fremont.gov/government/mayor-city-council"
+    },
+    {
+      "state": "CA",
+      "place": "Fresno",
+      "slug": "fresno",
+      "name": "Jerry Dyer",
+      "endDate": "2029-01-07",
+      "sourceUrl": "https://www.fresno.gov/mayor/about-the-mayor/"
+    },
+    {
+      "state": "CA",
+      "place": "Fullerton",
+      "slug": "fullerton",
+      "name": "Fred Jung",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.cityoffullerton.com/government/city-council/mayor-fred-jung"
+    },
+    {
+      "state": "CA",
+      "place": "Garden Grove",
+      "slug": "garden_grove",
+      "name": "Stephanie Klopfenstein",
+      "endDate": "2028-12-10",
+      "sourceUrl": "https://ggcity.org/city-council/stephanie-klopfenstein"
+    },
+    {
+      "state": "CA",
+      "place": "Huntington Beach",
+      "slug": "huntington_beach",
+      "name": "Pat Burns",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.huntingtonbeachca.gov/government/city_council/index.php"
+    },
+    {
+      "state": "CA",
+      "place": "Lompoc",
+      "slug": "lompoc",
+      "name": "James Mosby",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.cityoflompoc.com/government/our-city/your-city-council"
+    },
+    {
+      "state": "CA",
+      "place": "Long Beach",
+      "slug": "long_beach",
+      "name": "Rex Richardson",
+      "endDate": "2026-12-15",
+      "sourceUrl": "https://www.longbeach.gov/mayor"
+    },
+    {
+      "state": "CA",
+      "place": "Los Altos Hills",
+      "slug": "los_altos_hills",
+      "name": "Rajiv Bhateja",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.losaltoshills.ca.gov"
+    },
+    {
+      "state": "CA",
+      "place": "Los Angeles",
+      "slug": "los_angeles",
+      "name": "Karen Bass",
+      "endDate": "2026-12-11",
+      "sourceUrl": "ftp://www.leginfo.ca.gov/pub/bill/"
+    },
+    {
+      "state": "CA",
+      "place": "Marysville",
+      "slug": "marysville",
+      "name": "Chris Branscum",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.marysville.ca.us/meet-the-mayor-council"
+    },
+    {
+      "state": "CA",
+      "place": "Modesto",
+      "slug": "modesto",
+      "name": "Sue Zwahlen",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.modestogov.com/717/Mayor---Sue-Zwahlen"
+    },
+    {
+      "state": "CA",
+      "place": "Mountain View",
+      "slug": "mountain_view",
+      "name": "Ellen Kamei",
+      "endDate": "2027-01-31",
+      "sourceUrl": "https://www.mountainview.gov/our-city/city-council/city-councilmembers/mayor-kamei"
+    },
+    {
+      "state": "CA",
+      "place": "Oakland",
+      "slug": "oakland",
+      "name": "Barbara Lee",
+      "endDate": "2027-01-03",
+      "sourceUrl": "https://www.oaklandca.gov/officials/office-of-the-mayor"
+    },
+    {
+      "state": "CA",
+      "place": "Oceanside",
+      "slug": "oceanside",
+      "name": "Esther C. Sanchez",
+      "endDate": "2028-11-05",
+      "sourceUrl": null
+    },
+    {
+      "state": "CA",
+      "place": "Pacific Grove",
+      "slug": "pacific_grove",
+      "name": "Nick Smith",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.cityofpacificgrove.gov/our_city/city_council_/nick_smith_biography.php"
+    },
+    {
+      "state": "CA",
+      "place": "Palo Alto",
+      "slug": "palo_alto",
+      "name": "Vicki Veenker",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.paloalto.gov/Departments/City-Clerk/City-Council"
+    },
+    {
+      "state": "CA",
+      "place": "Pasadena",
+      "slug": "pasadena",
+      "name": "Victor Gordo",
+      "endDate": "2028-12-07",
+      "sourceUrl": "https://www.cityofpasadena.net/mayor/contact/"
+    },
+    {
+      "state": "CA",
+      "place": "Rancho Cucamonga",
+      "slug": "rancho_cucamonga",
+      "name": "L. Dennis Michael",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.cityofrc.us/directory/l-dennis-michael"
+    },
+    {
+      "state": "CA",
+      "place": "Redondo Beach",
+      "slug": "redondo_beach",
+      "name": "Jim Light",
+      "endDate": "2029-03-31",
+      "sourceUrl": "https://www.redondo.org/government/mayor_and_city_council/mayor.php"
+    },
+    {
+      "state": "CA",
+      "place": "Sacramento",
+      "slug": "sacramento",
+      "name": "Kevin McCarty",
+      "endDate": "2028-12-10",
+      "sourceUrl": "https://www.cityofsacramento.gov/mayor-council/mayor"
+    },
+    {
+      "state": "CA",
+      "place": "San Diego",
+      "slug": "san_diego",
+      "name": "Todd Gloria",
+      "endDate": "2028-12-10",
+      "sourceUrl": "https://www.sandiego.gov/mayor"
+    },
+    {
+      "state": "CA",
+      "place": "San Francisco",
+      "slug": "san_francisco",
+      "name": "Daniel Lurie",
+      "endDate": "2029-01-08",
+      "sourceUrl": "https://www.sf.gov/profile--daniel-lurie"
+    },
+    {
+      "state": "CA",
+      "place": "San Jose",
+      "slug": "san_jose",
+      "name": "Matt Mahan",
+      "endDate": "2027-01-01",
+      "sourceUrl": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/mayor-s-office"
+    },
+    {
+      "state": "CA",
+      "place": "San Marcos",
+      "slug": "san_marcos",
+      "name": "Rebecca Jones",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.san-marcos.net/government/city-council/mayor"
+    },
+    {
+      "state": "CA",
+      "place": "San Mateo",
+      "slug": "san_mateo",
+      "name": "Adam Loraine",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.cityofsanmateo.org/3121/Mayor-Adam-Loraine"
+    },
+    {
+      "state": "CA",
+      "place": "Santa Cruz",
+      "slug": "santa_cruz",
+      "name": "Fred Keeley",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.santacruzca.gov/Government/City-Council/Meet-the-Mayor-and-City-Council/Mayor-Fred-Keeley"
+    },
+    {
+      "state": "CA",
+      "place": "Santa Monica",
+      "slug": "santa_monica",
+      "name": "Lana Negrete",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.santamonica.gov/departments/city-managers-office/city-council"
+    },
+    {
+      "state": "CA",
+      "place": "Santa Rosa",
+      "slug": "santa_rosa",
+      "name": "Mark Stapp",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.srcity.org/Directory.aspx?EID=740"
+    },
+    {
+      "state": "CA",
+      "place": "Stockton",
+      "slug": "stockton",
+      "name": "Christina Fugazi",
+      "endDate": "2029-01-01",
+      "sourceUrl": "https://www.stocktonca.gov/government/city_council/mayor.php"
+    },
+    {
+      "state": "CA",
+      "place": "Ventura",
+      "slug": "ventura",
+      "name": "Jeannette Sanchez-Palacios",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.cityofventura.ca.gov/712/City-Council"
+    },
+    {
+      "state": "CA",
+      "place": "Vista",
+      "slug": "vista",
+      "name": "John B. Franklin",
+      "endDate": "2026-12-15",
+      "sourceUrl": "https://www.vista.gov/city-hall/elected-officials/john-b-franklin"
+    },
+    {
+      "state": "CO",
+      "place": "Arvada",
+      "slug": "arvada",
+      "name": "Lauren Simpson",
+      "endDate": null,
+      "sourceUrl": "https://www.arvadaco.gov/823/Lauren-Simpson-Mayor"
+    },
+    {
+      "state": "CO",
+      "place": "Berthoud",
+      "slug": "berthoud",
+      "name": "William Karspeck",
+      "endDate": "2028-04-30",
+      "sourceUrl": "https://berthoud.org/directory.aspx?EID=48"
+    },
+    {
+      "state": "CO",
+      "place": "Colorado Springs",
+      "slug": "colorado_springs",
+      "name": "Yemi Mobolade",
+      "endDate": "2027-04-20",
+      "sourceUrl": "https://coloradosprings.gov/mayor"
+    },
+    {
+      "state": "CO",
+      "place": "Denver",
+      "slug": "denver",
+      "name": "Mike Johnston",
+      "endDate": "2027-05-04",
+      "sourceUrl": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Mayors-Office"
+    },
+    {
+      "state": "CO",
+      "place": "Longmont",
+      "slug": "longmont",
+      "name": "Susie Hidalgo-Fahring",
+      "endDate": "2027-12-07",
+      "sourceUrl": "https://longmontcolorado.gov/government/mayor-city-council-members/"
+    },
+    {
+      "state": "CT",
+      "place": "North Branford",
+      "slug": "north_branford",
+      "name": "Rose Marie Angeloni",
+      "endDate": "2027-11-30",
+      "sourceUrl": "https://www.northbranfordct.gov/197/Town-Council"
+    },
+    {
+      "state": "CT",
+      "place": "Wallingford",
+      "slug": "wallingford",
+      "name": "Vincent Cervoni",
+      "endDate": "2027-11-30",
+      "sourceUrl": "https://www.wallingfordct.gov/government/departments/mayors-office/"
+    },
+    {
+      "state": "DE",
+      "place": "Dover",
+      "slug": "dover",
+      "name": "Robin R. Christiansen",
+      "endDate": "2027-05-01",
+      "sourceUrl": "http://www.cityofdover.gov/mayor"
+    },
+    {
+      "state": "FL",
+      "place": "Homestead",
+      "slug": "homestead",
+      "name": "Steven D. Losner",
+      "endDate": "2027-11-30",
+      "sourceUrl": "https://www.homesteadfl.gov/522/Mayor-Steven-D-Losner"
+    },
+    {
+      "state": "FL",
+      "place": "Jacksonville",
+      "slug": "jacksonville",
+      "name": "Donna Deegan",
+      "endDate": "2027-07-01",
+      "sourceUrl": "https://www.coj.net/office-of-mayor-donna-deegan#Contact%20Information"
+    },
+    {
+      "state": "FL",
+      "place": "Largo",
+      "slug": "largo",
+      "name": "Louis \"Woody\" Brown",
+      "endDate": "2028-11-30",
+      "sourceUrl": "https://www.largo.com/connect/mayor_and_commission/mayor.php"
+    },
+    {
+      "state": "FL",
+      "place": "Oldsmar",
+      "slug": "oldsmar",
+      "name": "Katie Gannon",
+      "endDate": "2028-03-31",
+      "sourceUrl": "https://myoldsmar.com/1257/City-Council-Members"
+    },
+    {
+      "state": "FL",
+      "place": "Tampa",
+      "slug": "tampa",
+      "name": "Jane Castor",
+      "endDate": "2027-05-01",
+      "sourceUrl": "https://apps.tampagov.net/appl_customer_service_center/form.asp?strServiceID=708&id=708"
+    },
+    {
+      "state": "FL",
+      "place": "West Palm Beach",
+      "slug": "west_palm_beach",
+      "name": "Keith A. James",
+      "endDate": "2027-03-09",
+      "sourceUrl": "https://www.wpb.org/Our-City/Office-of-Mayor-Keith-A.-James"
+    },
+    {
+      "state": "FL",
+      "place": "Winter Garden",
+      "slug": "winter_garden",
+      "name": "John Rees",
+      "endDate": "2027-03-31",
+      "sourceUrl": "https://www.cwgdn.com/331/John-Rees"
+    },
+    {
+      "state": "GA",
+      "place": "Marietta",
+      "slug": "marietta",
+      "name": "Steve Tumlin",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://www.mariettaga.gov/731/Mayor"
+    },
+    {
+      "state": "GA",
+      "place": "Richmond Hill",
+      "slug": "richmond_hill",
+      "name": "Kristi Cox",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.richmondhill-ga.gov/199/Meet-the-Mayor-Council"
+    },
+    {
+      "state": "GA",
+      "place": "Savannah",
+      "slug": "savannah",
+      "name": "Van R. Johnson II",
+      "endDate": "2028-01-01",
+      "sourceUrl": "https://www.savannahga.gov/388/Office-of-the-Mayor"
+    },
+    {
+      "state": "GA",
+      "place": "Snellville",
+      "slug": "snellville",
+      "name": "Barbara Bender",
+      "endDate": "2027-11-02",
+      "sourceUrl": "https://www.snellville.gov/mayor-and-council"
+    },
+    {
+      "state": "GA",
+      "place": "Valdosta",
+      "slug": "valdosta",
+      "name": "Scott James Matheson",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.valdostacity.com/mayor"
+    },
+    {
+      "state": "IA",
+      "place": "Ankeny",
+      "slug": "ankeny",
+      "name": "Bobbi Bentz",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.ankenyiowa.gov/456/Mayor-City-Council"
+    },
+    {
+      "state": "IA",
+      "place": "Bettendorf",
+      "slug": "bettendorf",
+      "name": "Robert Gallagher",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.bettendorf.org/government/mayor___council/index.php"
+    },
+    {
+      "state": "IA",
+      "place": "Council Bluffs",
+      "slug": "council_bluffs",
+      "name": "Jill Shudak",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.councilbluffs-ia.gov/586/Jill-Shudak"
+    },
+    {
+      "state": "IA",
+      "place": "Eldridge",
+      "slug": "eldridge",
+      "name": "Scott Campbell",
+      "endDate": "2030-01-02",
+      "sourceUrl": "https://cityofeldridgeia.org/staff-council/scott-campbell-2/"
+    },
+    {
+      "state": "ID",
+      "place": "Idaho Falls",
+      "slug": "idaho_falls",
+      "name": "Lisa Burtenshaw",
+      "endDate": "2030-01-01",
+      "sourceUrl": "https://www.idahofallsidaho.gov/1712/About-the-Mayor"
+    },
+    {
+      "state": "ID",
+      "place": "Lewiston",
+      "slug": "lewiston",
+      "name": "Daniel Johnson",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.cityoflewiston.org/372/Daniel-Johnson"
+    },
+    {
+      "state": "ID",
+      "place": "Nampa",
+      "slug": "nampa",
+      "name": "Darl Bruner",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.cityofnampa.us/529/Office-of-the-Mayor"
+    },
+    {
+      "state": "IL",
+      "place": "Berwyn",
+      "slug": "berwyn",
+      "name": "Robert J. Lovero",
+      "endDate": "2029-05-05",
+      "sourceUrl": "https://www.berwyn-il.gov/?q=contact_the_city"
+    },
+    {
+      "state": "IL",
+      "place": "Bloomington",
+      "slug": "bloomington",
+      "name": "Dan Brady",
+      "endDate": "2029-05-01",
+      "sourceUrl": "https://www.bloomingtonil.gov/government/city-council/city-council-info/dan-brady"
+    },
+    {
+      "state": "IL",
+      "place": "Champaign",
+      "slug": "champaign",
+      "name": "Deborah Frank Feinen",
+      "endDate": "2027-01-08",
+      "sourceUrl": "https://champaignil.gov/council/"
+    },
+    {
+      "state": "IL",
+      "place": "Chicago",
+      "slug": "chicago",
+      "name": "Brandon Johnson",
+      "endDate": "2027-05-16",
+      "sourceUrl": "https://webapps1.chicago.gov/eforms/contactUsForm"
+    },
+    {
+      "state": "IL",
+      "place": "Dunlap",
+      "slug": "dunlap",
+      "name": "Roger Nelson",
+      "endDate": "2029-05-01",
+      "sourceUrl": "https://www.villageofdunlap-il.gov/village-officials.html"
+    },
+    {
+      "state": "IL",
+      "place": "Evanston",
+      "slug": "evanston",
+      "name": "Daniel Biss",
+      "endDate": "2029-05-01",
+      "sourceUrl": "https://www.cityofevanston.org/government/mayor/"
+    },
+    {
+      "state": "IL",
+      "place": "Geneva",
+      "slug": "geneva",
+      "name": "Kevin Burns",
+      "endDate": "2029-05-03",
+      "sourceUrl": "https://www.geneva.il.us/124/City-Council"
+    },
+    {
+      "state": "IL",
+      "place": "Glenview",
+      "slug": "glenview",
+      "name": "Michael Jenny",
+      "endDate": "2029-05-01",
+      "sourceUrl": "https://www.glenview.il.us/559/Board-of-Trustees"
+    },
+    {
+      "state": "IL",
+      "place": "Gurnee",
+      "slug": "gurnee",
+      "name": "Thomas Hood",
+      "endDate": "2029-04-30",
+      "sourceUrl": "https://www.gurnee.il.us/government/members-terms-of-the-village-board/thomas-hood-mayor"
+    },
+    {
+      "state": "IL",
+      "place": "Homewood",
+      "slug": "homewood",
+      "name": "Rich Hofeld",
+      "endDate": "2029-05-01",
+      "sourceUrl": "https://www.village.homewood.il.us/government-departments/mayor-trustees"
+    },
+    {
+      "state": "IL",
+      "place": "Naperville",
+      "slug": "naperville",
+      "name": "Scott A. Wehrli",
+      "endDate": "2027-05-05",
+      "sourceUrl": "https://www.naperville.il.us/government/meet-your-city-council/mayor-scott-wehrli/"
+    },
+    {
+      "state": "IL",
+      "place": "O Fallon",
+      "slug": "o_fallon",
+      "name": "Eric Van Hook",
+      "endDate": "2029-05-05",
+      "sourceUrl": "https://www.ofallon.org/348/Mayors-Office"
+    },
+    {
+      "state": "IL",
+      "place": "West Chicago",
+      "slug": "west_chicago",
+      "name": "Daniel Bovey",
+      "endDate": "2029-05-05",
+      "sourceUrl": "https://westchicago.org/elected-officials/"
+    },
+    {
+      "state": "IN",
+      "place": "Evansville",
+      "slug": "evansville",
+      "name": "Stephanie Terry",
+      "endDate": "2028-01-01",
+      "sourceUrl": "https://www.evansvillegov.org/city/department/index.php?structureid=3"
+    },
+    {
+      "state": "IN",
+      "place": "Indianapolis",
+      "slug": "indianapolis",
+      "name": "Joe Hogsett",
+      "endDate": "2028-01-01",
+      "sourceUrl": "https://www.indy.gov/agency/office-of-the-mayor"
+    },
+    {
+      "state": "KS",
+      "place": "Mission",
+      "slug": "mission",
+      "name": "Sollie Flora",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.missionks.org/city-government/governing-body/mayor-sollie-flora/"
+    },
+    {
+      "state": "KS",
+      "place": "Overland Park",
+      "slug": "overland_park",
+      "name": "Curt Skoog",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.opkansas.org/city-government/mayors-office/mayor-curt-skoog/"
+    },
+    {
+      "state": "KS",
+      "place": "Prairie Village",
+      "slug": "prairie_village",
+      "name": "Eric Mikkelson",
+      "endDate": "2027-01-01",
+      "sourceUrl": "https://www.pvkansas.com/governing-body/meet-the-mayor"
+    },
+    {
+      "state": "KS",
+      "place": "Wichita",
+      "slug": "wichita",
+      "name": "Lily Wu",
+      "endDate": "2028-01-10",
+      "sourceUrl": "https://www.wichita.gov/785/Mayor-Lily-Wu"
+    },
+    {
+      "state": "KY",
+      "place": "Louisville",
+      "slug": "louisville",
+      "name": "Craig Greenberg",
+      "endDate": "2027-01-04",
+      "sourceUrl": "https://louisvilleky.gov/government/mayor-craig-greenberg"
+    },
+    {
+      "state": "KY",
+      "place": "Morgantown",
+      "slug": "morgantown",
+      "name": "Billy Phelps",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.cityofmorgantown.com/"
+    },
+    {
+      "state": "LA",
+      "place": "Baton Rouge",
+      "slug": "baton_rouge",
+      "name": "Sid Edwards",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.brla.gov/588/Mayor-President"
+    },
+    {
+      "state": "LA",
+      "place": "New Orleans",
+      "slug": "new_orleans",
+      "name": "LaToya Cantrell",
+      "endDate": "2026-12-26",
+      "sourceUrl": "https://www.nola.gov/services/"
+    },
+    {
+      "state": "LA",
+      "place": "Shreveport",
+      "slug": "shreveport",
+      "name": "Tom Arceneaux",
+      "endDate": "2027-01-02",
+      "sourceUrl": "https://www.shreveportla.gov/directory.aspx?EID=822"
+    },
+    {
+      "state": "MA",
+      "place": "Boston",
+      "slug": "boston",
+      "name": "Michelle Wu",
+      "endDate": "2030-01-07",
+      "sourceUrl": "https://www.boston.gov/departments/mayors-office"
+    },
+    {
+      "state": "MA",
+      "place": "Greenfield",
+      "slug": "greenfield",
+      "name": "Virginia DeSorgher",
+      "endDate": "2028-01-01",
+      "sourceUrl": "https://greenfield-ma.gov/government/mayors_office/index.php"
+    },
+    {
+      "state": "MA",
+      "place": "Lynn",
+      "slug": "lynn",
+      "name": "Jared Nicholson",
+      "endDate": "2030-01-05",
+      "sourceUrl": "https://www.lynnma.gov/city_government/mayor"
+    },
+    {
+      "state": "MA",
+      "place": "Malden",
+      "slug": "malden",
+      "name": "Gary Christenson",
+      "endDate": "2028-01-03",
+      "sourceUrl": "https://www.cityofmalden.org/263/Mayor"
+    },
+    {
+      "state": "MA",
+      "place": "Newton",
+      "slug": "newton",
+      "name": "Marc Laredo",
+      "endDate": "2030-01-01",
+      "sourceUrl": "https://www.newtonma.gov/government/mayor-laredo"
+    },
+    {
+      "state": "MA",
+      "place": "Waltham",
+      "slug": "waltham",
+      "name": "Jeannette A. McCarthy",
+      "endDate": "2027-11-02",
+      "sourceUrl": "https://www.city.waltham.ma.us/mayors-office"
+    },
+    {
+      "state": "MD",
+      "place": "Baltimore",
+      "slug": "baltimore",
+      "name": "Brandon M. Scott",
+      "endDate": "2028-12-05",
+      "sourceUrl": "https://mayor.baltimorecity.gov/contact-mayor"
+    },
+    {
+      "state": "MD",
+      "place": "Bel Air",
+      "slug": "bel_air",
+      "name": "Paula S. Etting",
+      "endDate": "2029-11-30",
+      "sourceUrl": "https://www.belairmd.org/212/Board-of-Town-Commissioners"
+    },
+    {
+      "state": "MD",
+      "place": "North Beach",
+      "slug": "north_beach",
+      "name": "Mike Benton",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.northbeachmd.org/mayor-mike-benton"
+    },
+    {
+      "state": "ME",
+      "place": "Portland",
+      "slug": "portland",
+      "name": "Mark N. Dion",
+      "endDate": "2027-12-01",
+      "sourceUrl": "https://www.portlandmaine.gov/771/Mayor"
+    },
+    {
+      "state": "ME",
+      "place": "South Portland",
+      "slug": "south_portland",
+      "name": "Elyse Tipton",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.southportland.gov/directory.aspx?eid=124"
+    },
+    {
+      "state": "MI",
+      "place": "Adrian",
+      "slug": "adrian",
+      "name": "Angela Sword Heath",
+      "endDate": "2027-11-30",
+      "sourceUrl": "https://www.adriancity.com/government/city_government/city_commission.php"
+    },
+    {
+      "state": "MI",
+      "place": "Chelsea",
+      "slug": "chelsea",
+      "name": "Kate Henson",
+      "endDate": "2029-11-01",
+      "sourceUrl": "https://city-chelsea.org/government"
+    },
+    {
+      "state": "MI",
+      "place": "Deerfield",
+      "slug": "deerfield",
+      "name": "Todd Nighswander",
+      "endDate": "2029-01-08",
+      "sourceUrl": "https://www.deerfieldmichigan.gov/contact_information/index.php"
+    },
+    {
+      "state": "MI",
+      "place": "Detroit",
+      "slug": "detroit",
+      "name": "Mary Sheffield",
+      "endDate": "2030-01-01",
+      "sourceUrl": "https://detroitmi.gov/government/mayors-office/mayor"
+    },
+    {
+      "state": "MI",
+      "place": "Grand Rapids",
+      "slug": "grand_rapids",
+      "name": "David LaGrand",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.grandrapidsmi.gov/Government/Departments/Mayor-s-Office"
+    },
+    {
+      "state": "MI",
+      "place": "Kalamazoo",
+      "slug": "kalamazoo",
+      "name": "David Anderson",
+      "endDate": "2027-11-30",
+      "sourceUrl": "https://www.kalamazoocity.org/citycommission"
+    },
+    {
+      "state": "MI",
+      "place": "Muskegon",
+      "slug": "muskegon",
+      "name": "Ken Johnson",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://muskegon-mi.gov/city-services/elected-officials/mayor-ken-johnson/"
+    },
+    {
+      "state": "MI",
+      "place": "Roseville",
+      "slug": "roseville",
+      "name": "Robert R. Taylor",
+      "endDate": "2029-11-30",
+      "sourceUrl": "https://www.roseville-mi.gov/229/City-Officials"
+    },
+    {
+      "state": "MN",
+      "place": "Circle Pines",
+      "slug": "circle_pines",
+      "name": "Matt Percy",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://circlepinesmn.gov/council"
+    },
+    {
+      "state": "MN",
+      "place": "Lake Elmo",
+      "slug": "lake_elmo",
+      "name": "Charles Cadenhead",
+      "endDate": "2029-01-01",
+      "sourceUrl": "http://www.lakeelmo.org/government/city_council.php"
+    },
+    {
+      "state": "MN",
+      "place": "Minneapolis",
+      "slug": "minneapolis",
+      "name": "Jacob Frey",
+      "endDate": "2030-01-05",
+      "sourceUrl": "https://app.smartsheet.com/b/form/d189a2276e234cacb9f02db60dac0569"
+    },
+    {
+      "state": "MN",
+      "place": "Saint Paul",
+      "slug": "saint_paul",
+      "name": "Kaohly Her",
+      "endDate": "2029-01-08",
+      "sourceUrl": "https://www.stpaul.gov/departments/mayors-office"
+    },
+    {
+      "state": "MN",
+      "place": "South Saint Paul",
+      "slug": "south_saint_paul",
+      "name": "Jimmy Francis",
+      "endDate": "2029-01-01",
+      "sourceUrl": "https://www.southstpaulmn.gov/229/Mayor-Council"
+    },
+    {
+      "state": "MN",
+      "place": "Stillwater",
+      "slug": "stillwater",
+      "name": "Ted Kozlowski",
+      "endDate": "2027-01-03",
+      "sourceUrl": "https://www.stillwatermn.gov/city-government/mayor-council"
+    },
+    {
+      "state": "MO",
+      "place": "Kansas City",
+      "slug": "kansas_city",
+      "name": "Quinton Lucas",
+      "endDate": "2027-07-31",
+      "sourceUrl": "https://www.kcmo.gov/city-hall/city-officials/mayor-quinton-lucas"
+    },
+    {
+      "state": "MO",
+      "place": "Pevely",
+      "slug": "pevely",
+      "name": "Stephanie Markus",
+      "endDate": "2027-04-06",
+      "sourceUrl": "https://cityofpevely.org/"
+    },
+    {
+      "state": "MO",
+      "place": "Saint Louis",
+      "slug": "saint_louis",
+      "name": "Cara Spencer",
+      "endDate": "2029-04-17",
+      "sourceUrl": "https://www.stlouis-mo.gov/government/departments/mayor/profiles/mayor-cara-spencer.cfm"
+    },
+    {
+      "state": "MO",
+      "place": "Strafford",
+      "slug": "strafford",
+      "name": "Sandy Strecker",
+      "endDate": "2027-04-06",
+      "sourceUrl": "https://www.straffordmo.net/city_government/city_hall.php"
+    },
+    {
+      "state": "MO",
+      "place": "Wentzville",
+      "slug": "wentzville",
+      "name": "Nick Guccione",
+      "endDate": "2028-04-04",
+      "sourceUrl": "https://www.wentzvillemo.gov/government/mayor-aldermen/mayors-welcome/"
+    },
+    {
+      "state": "MS",
+      "place": "Saltillo",
+      "slug": "saltillo",
+      "name": "Copey Grantham",
+      "endDate": "2029-07-01",
+      "sourceUrl": "http://www.saltilloms.org/contact-us/"
+    },
+    {
+      "state": "MT",
+      "place": "Billings",
+      "slug": "billings",
+      "name": "Bill Cole",
+      "endDate": "2026-12-31",
+      "sourceUrl": null
+    },
+    {
+      "state": "MT",
+      "place": "Bozeman",
+      "slug": "bozeman",
+      "name": "Cyndy Andrus",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.bozeman.net/Home/Components/StaffDirectory/StaffDirectory/773/2052"
+    },
+    {
+      "state": "MT",
+      "place": "Kalispell",
+      "slug": "kalispell",
+      "name": "Mark Johnson",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.kalispell.com/184/Mayor-City-Council"
+    },
+    {
+      "state": "NC",
+      "place": "Cary",
+      "slug": "cary",
+      "name": "Harold Weinbrecht",
+      "endDate": "2027-12-02",
+      "sourceUrl": "https://www.carync.gov/mayor-council/town-council/council-members/harold-weinbrecht"
+    },
+    {
+      "state": "NC",
+      "place": "Concord",
+      "slug": "concord",
+      "name": "Stephen M. Morris",
+      "endDate": "2029-12-13",
+      "sourceUrl": "https://concordnc.gov/Government/City-Government/Mayor"
+    },
+    {
+      "state": "NC",
+      "place": "Durham",
+      "slug": "durham",
+      "name": "Leonardo Williams",
+      "endDate": "2027-12-04",
+      "sourceUrl": "https://www.durhamnc.gov/4669/Mayor-Leonardo-Williams"
+    },
+    {
+      "state": "NC",
+      "place": "Fayetteville",
+      "slug": "fayetteville",
+      "name": "Mitch Colvin",
+      "endDate": "2027-12-06",
+      "sourceUrl": "https://www.fayettevillenc.gov/City-Council/City-Council-Members/Mayor-Mitch-Colvin"
+    },
+    {
+      "state": "NC",
+      "place": "Greenville",
+      "slug": "greenville",
+      "name": "P.J. Connelly",
+      "endDate": "2027-12-01",
+      "sourceUrl": "http://www.greenvillenc.gov/"
+    },
+    {
+      "state": "NC",
+      "place": "Hickory",
+      "slug": "hickory",
+      "name": "Hank Guess",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.hickorync.gov/hickory-mayor-hank-guess"
+    },
+    {
+      "state": "NC",
+      "place": "Laurinburg",
+      "slug": "laurinburg",
+      "name": "James T. Willis",
+      "endDate": "2027-11-30",
+      "sourceUrl": "https://www.laurinburg.org/government/"
+    },
+    {
+      "state": "NC",
+      "place": "Morehead City",
+      "slug": "morehead_city",
+      "name": "Lee Anthony Stiles",
+      "endDate": null,
+      "sourceUrl": "https://www.moreheadcitync.gov/277/Mayor"
+    },
+    {
+      "state": "NC",
+      "place": "New Bern",
+      "slug": "new_bern",
+      "name": "Jeffrey T. Odham",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.newbernnc.gov/government/mayor-board-of-aldermen/mayor/"
+    },
+    {
+      "state": "ND",
+      "place": "Horace",
+      "slug": "horace",
+      "name": "Jeff Trudeau",
+      "endDate": "2028-06-30",
+      "sourceUrl": "https://www.cityofhorace.com/"
+    },
+    {
+      "state": "NE",
+      "place": "Lincoln",
+      "slug": "lincoln",
+      "name": "Leirion Gaylor Baird",
+      "endDate": "2027-05-01",
+      "sourceUrl": "https://www.lincoln.ne.gov/City/Mayor"
+    },
+    {
+      "state": "NE",
+      "place": "Papillion",
+      "slug": "papillion",
+      "name": "David P. Black",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.papillion.org/236/Mayors-Office"
+    },
+    {
+      "state": "NJ",
+      "place": "Barrington",
+      "slug": "barrington",
+      "name": "Kyle Hanson",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://barringtonboro.com/government/mayor-and-council-info/"
+    },
+    {
+      "state": "NJ",
+      "place": "Berlin",
+      "slug": "berlin",
+      "name": "Rick Miller",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.berlinnj.org/biographies/"
+    },
+    {
+      "state": "NJ",
+      "place": "Cherry Hill",
+      "slug": "cherry_hill",
+      "name": "David Fleisher",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.chnj.gov/Directory.aspx?DID=9"
+    },
+    {
+      "state": "NJ",
+      "place": "Jefferson Township",
+      "slug": "jefferson_township",
+      "name": "Eric Wilsusen",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.jeffersontownship.net/454/About-the-Mayor"
+    },
+    {
+      "state": "NJ",
+      "place": "Jersey City",
+      "slug": "jersey_city",
+      "name": "James Solomon",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.jerseycitynj.gov/cityhall/MayorSolomon"
+    },
+    {
+      "state": "NJ",
+      "place": "Marlboro",
+      "slug": "marlboro",
+      "name": "Jonathan Hornik",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.marlboro-nj.gov/Officials/Bio/mayor-jonathan-hornik"
+    },
+    {
+      "state": "NJ",
+      "place": "Montclair",
+      "slug": "montclair",
+      "name": "Renee Baskerville",
+      "endDate": "2028-06-30",
+      "sourceUrl": "https://www.montclairnjusa.org/Government/Mayor-Township-Council/Mayor-Dr.-Renee-Baskerville"
+    },
+    {
+      "state": "NJ",
+      "place": "Old Bridge Township",
+      "slug": "old_bridge_township",
+      "name": "Debbie Walker",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.oldbridge.com/page/government"
+    },
+    {
+      "state": "NJ",
+      "place": "Sparta",
+      "slug": "sparta",
+      "name": "Dean Blumetti",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.spartanj.org/224/Sparta-Township-Council"
+    },
+    {
+      "state": "NJ",
+      "place": "Stafford",
+      "slug": "stafford",
+      "name": "Robert Henken",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.staffordnj.gov/453/Mayor-and-Council"
+    },
+    {
+      "state": "NM",
+      "place": "Silver City",
+      "slug": "silver_city",
+      "name": "Simon Wheaton-Smith",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.townofsilvercity.org/directory.aspx?EID=39"
+    },
+    {
+      "state": "NV",
+      "place": "Las Vegas",
+      "slug": "las_vegas",
+      "name": "Shelley Berkley",
+      "endDate": "2029-06-30",
+      "sourceUrl": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Mayor"
+    },
+    {
+      "state": "NY",
+      "place": "Albany",
+      "slug": "albany",
+      "name": "Dorcey Applyrs",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.albanyny.gov/214/Mayors-Office"
+    },
+    {
+      "state": "NY",
+      "place": "Amityville",
+      "slug": "amityville",
+      "name": "Michael O'Neill",
+      "endDate": "2029-04-22",
+      "sourceUrl": "https://www.amityville.gov/175/Mayor"
+    },
+    {
+      "state": "NY",
+      "place": "Cortland",
+      "slug": "cortland",
+      "name": "Scott Steve",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.cortland.org/government/mayor"
+    },
+    {
+      "state": "NY",
+      "place": "Lynbrook",
+      "slug": "lynbrook",
+      "name": "Alan C. Beach",
+      "endDate": "2027-03-31",
+      "sourceUrl": "https://lynbrookvillage.gov/mayor-board/"
+    },
+    {
+      "state": "NY",
+      "place": "New York",
+      "slug": "new_york",
+      "name": "Zohran K. Mamdani",
+      "endDate": "2030-12-31",
+      "sourceUrl": "https://www1.nyc.gov/office-of-the-mayor/mayor-contact.page"
+    },
+    {
+      "state": "NY",
+      "place": "Rochester",
+      "slug": "rochester",
+      "name": "Malik D. Evans",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.cityofrochester.gov/departments/mayors-office/malik-evans-mayor"
+    },
+    {
+      "state": "NY",
+      "place": "Sea Cliff",
+      "slug": "sea_cliff",
+      "name": "Elena Villafane",
+      "endDate": "2027-03-31",
+      "sourceUrl": "https://www.seacliff-ny.gov/about-village/pages/mayors-corner"
+    },
+    {
+      "state": "NY",
+      "place": "Troy",
+      "slug": "troy",
+      "name": "Carmella Mantello",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.troyny.gov/318/Mayors-Office"
+    },
+    {
+      "state": "NY",
+      "place": "Warwick",
+      "slug": "warwick",
+      "name": "Michael J. Newhard",
+      "endDate": "2028-04-01",
+      "sourceUrl": "https://villageofwarwickny.gov/mayors-office/"
+    },
+    {
+      "state": "NY",
+      "place": "White Plains",
+      "slug": "white_plains",
+      "name": "Justin C. Brasch",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.cityofwhiteplains.com/1066/Mayor-Justin-C-Brasch"
+    },
+    {
+      "state": "OH",
+      "place": "Akron",
+      "slug": "akron",
+      "name": "Shammas Malik",
+      "endDate": "2027-11-02",
+      "sourceUrl": "https://www.akronohio.gov/government/mayor_s_office/index.php"
+    },
+    {
+      "state": "OH",
+      "place": "Cincinnati",
+      "slug": "cincinnati",
+      "name": "Aftab Pureval",
+      "endDate": "2030-01-08",
+      "sourceUrl": "https://www.cincinnati-oh.gov/mayor/contact-the-mayor/"
+    },
+    {
+      "state": "OH",
+      "place": "Cleveland",
+      "slug": "cleveland",
+      "name": "Justin Bibb",
+      "endDate": "2030-01-31",
+      "sourceUrl": "https://clevelandohio.gov/mayor"
+    },
+    {
+      "state": "OH",
+      "place": "Columbus",
+      "slug": "columbus",
+      "name": "Andrew Ginther",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.columbus.gov/Government/Mayors-Office"
+    },
+    {
+      "state": "OH",
+      "place": "Dayton",
+      "slug": "dayton",
+      "name": "Shenise Turner-Sloss",
+      "endDate": "2030-01-07",
+      "sourceUrl": "https://www.daytonohio.gov/548/Meet-the-Mayor"
+    },
+    {
+      "state": "OH",
+      "place": "Granville",
+      "slug": "granville",
+      "name": "Melissa Hartfield",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.granville.oh.us/village-council"
+    },
+    {
+      "state": "OH",
+      "place": "Richfield",
+      "slug": "richfield",
+      "name": "Michael Wheeler",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://richfieldvillageohio.org/167/Mayor"
+    },
+    {
+      "state": "OH",
+      "place": "Toledo",
+      "slug": "toledo",
+      "name": "Wade Kapszukiewicz",
+      "endDate": "2030-01-02",
+      "sourceUrl": "https://toledo.oh.gov/government/mayor"
+    },
+    {
+      "state": "OH",
+      "place": "Urbana",
+      "slug": "urbana",
+      "name": "Bill Bean",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.urbanaohio.com/mayors--directors.html"
+    },
+    {
+      "state": "OH",
+      "place": "Wilmington",
+      "slug": "wilmington",
+      "name": "Patrick Haley",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://wilmingtonohio.gov/departments/elected-officials/"
+    },
+    {
+      "state": "OH",
+      "place": "Worthington",
+      "slug": "worthington",
+      "name": "Scott Holmes",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.worthington.org/27/Our-Government"
+    },
+    {
+      "state": "OK",
+      "place": "Claremore",
+      "slug": "claremore",
+      "name": "Debbie Long",
+      "endDate": "2027-05-01",
+      "sourceUrl": "https://www.claremorecity.com/61/Mayor"
+    },
+    {
+      "state": "OK",
+      "place": "Mcalester",
+      "slug": "mcalester",
+      "name": "Justin Few",
+      "endDate": "2027-05-01",
+      "sourceUrl": "https://www.cityofmcalester.com/government/city_council/index.php"
+    },
+    {
+      "state": "OK",
+      "place": "Oklahoma City",
+      "slug": "oklahoma_city",
+      "name": "David Holt",
+      "endDate": "2030-05-05",
+      "sourceUrl": "https://www.okc.gov/Government/Elected-Officials/Mayor"
+    },
+    {
+      "state": "OR",
+      "place": "Albany",
+      "slug": "albany",
+      "name": "Alex Johnson II",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.cityofalbany.net/"
+    },
+    {
+      "state": "OR",
+      "place": "Ashland",
+      "slug": "ashland",
+      "name": "Tonya Graham",
+      "endDate": "2028-12-30",
+      "sourceUrl": "http://www.ashland.or.us/contactus.asp"
+    },
+    {
+      "state": "OR",
+      "place": "Beaverton",
+      "slug": "beaverton",
+      "name": "Lacey Beaty",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://beavertonoregon.gov/185/Mayor"
+    },
+    {
+      "state": "OR",
+      "place": "Dayton",
+      "slug": "dayton",
+      "name": "Annette Frank",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.daytonoregon.gov/page/admin_city_councilor_frank"
+    },
+    {
+      "state": "OR",
+      "place": "Eugene",
+      "slug": "eugene",
+      "name": "Kaarin Knudson",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.eugene-or.gov/3458/Mayor-Kaarin-Knudson-Bio"
+    },
+    {
+      "state": "OR",
+      "place": "Florence",
+      "slug": "florence",
+      "name": "Rob Ward",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.ci.florence.or.us/166/City-Council"
+    },
+    {
+      "state": "OR",
+      "place": "Harrisburg",
+      "slug": "harrisburg",
+      "name": "Bobby Duncan",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.ci.harrisburg.or.us/citycouncil/page/mayors-page"
+    },
+    {
+      "state": "OR",
+      "place": "Hillsboro",
+      "slug": "hillsboro",
+      "name": "Beach Pace",
+      "endDate": "2029-12-31",
+      "sourceUrl": null
+    },
+    {
+      "state": "OR",
+      "place": "Lake Oswego",
+      "slug": "lake_oswego",
+      "name": "Joe Buck",
+      "endDate": "2028-12-31",
+      "sourceUrl": null
+    },
+    {
+      "state": "OR",
+      "place": "Medford",
+      "slug": "medford",
+      "name": "Michael Zarosinski",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.medfordoregon.gov/Government/Mayor-City-Council"
+    },
+    {
+      "state": "OR",
+      "place": "Mill City",
+      "slug": "mill_city",
+      "name": "Tim Kirsch",
+      "endDate": "2026-12-31",
+      "sourceUrl": "http://www.ci.mill-city.or.us/departments/office-of-the-mayor"
+    },
+    {
+      "state": "OR",
+      "place": "Portland",
+      "slug": "portland",
+      "name": "Keith Wilson",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.portland.gov/mayor/keith-wilson"
+    },
+    {
+      "state": "OR",
+      "place": "Scappoose",
+      "slug": "scappoose",
+      "name": "Joseph A. Backus",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.scappoose.gov/citycouncil"
+    },
+    {
+      "state": "OR",
+      "place": "Sherwood",
+      "slug": "sherwood",
+      "name": "Tim Rosener",
+      "endDate": "2027-01-01",
+      "sourceUrl": "https://www.sherwoodoregon.gov/government/city-council/"
+    },
+    {
+      "state": "OR",
+      "place": "Springfield",
+      "slug": "springfield",
+      "name": "Sean VanGordon",
+      "endDate": "2028-12-30",
+      "sourceUrl": "https://www.springfield-or.gov"
+    },
+    {
+      "state": "PA",
+      "place": "Aldan",
+      "slug": "aldan",
+      "name": "Michael Ceci",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.aldanpa.gov/borough-government"
+    },
+    {
+      "state": "PA",
+      "place": "Allentown",
+      "slug": "allentown",
+      "name": "Matt Tuerk",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://www.allentownpa.gov/en-us/Government/Elected-Offices/Mayors-Office"
+    },
+    {
+      "state": "PA",
+      "place": "Beaver",
+      "slug": "beaver",
+      "name": "Lincoln Kretchmar",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://beaverpa.us/council-members-and-mayor/"
+    },
+    {
+      "state": "PA",
+      "place": "Bethlehem",
+      "slug": "bethlehem",
+      "name": "J. William Reynolds",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://www.bethlehem-pa.gov/Meet-Your-Government/The-Mayor"
+    },
+    {
+      "state": "PA",
+      "place": "Carlisle",
+      "slug": "carlisle",
+      "name": "Sean Shultz",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.carlislepa.org/government/borough_council/sean_shultz.php"
+    },
+    {
+      "state": "PA",
+      "place": "Duryea",
+      "slug": "duryea",
+      "name": "Trina Moss",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://duryeaborough.com/government/borough-officials/"
+    },
+    {
+      "state": "PA",
+      "place": "Greencastle",
+      "slug": "greencastle",
+      "name": "Ben Thomas Jr.",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://greencastlepa.gov/government/mayor/"
+    },
+    {
+      "state": "PA",
+      "place": "Greensburg",
+      "slug": "greensburg",
+      "name": "Robert Bell",
+      "endDate": "2028-01-02",
+      "sourceUrl": "https://www.greensburgpa.org/people/robert-l-bell"
+    },
+    {
+      "state": "PA",
+      "place": "Harrisburg",
+      "slug": "harrisburg",
+      "name": "Wanda R. D. Williams",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://harrisburgpa.gov/government/mayor.php"
+    },
+    {
+      "state": "PA",
+      "place": "Langhorne",
+      "slug": "langhorne",
+      "name": "Barry Truchil",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://www.langhorneboro.com/mayor"
+    },
+    {
+      "state": "PA",
+      "place": "Latrobe",
+      "slug": "latrobe",
+      "name": "Eric J. Bartels",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://cityoflatrobe.com/governments/city_council.php"
+    },
+    {
+      "state": "PA",
+      "place": "New Alexandria",
+      "slug": "new_alexandria",
+      "name": "Christopher Baldridge",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://newalexpa.org/government/"
+    },
+    {
+      "state": "PA",
+      "place": "Philadelphia",
+      "slug": "philadelphia",
+      "name": "Cherelle Parker",
+      "endDate": "2028-01-01",
+      "sourceUrl": null
+    },
+    {
+      "state": "PA",
+      "place": "Pittsburgh",
+      "slug": "pittsburgh",
+      "name": "Corey O'Connor",
+      "endDate": "2030-01-07",
+      "sourceUrl": "https://pittsburghpa.gov/mayor/"
+    },
+    {
+      "state": "PA",
+      "place": "Reading",
+      "slug": "reading",
+      "name": "Eddie Morán",
+      "endDate": "2028-01-03",
+      "sourceUrl": "https://www.readingpa.gov/office-of-the-mayor"
+    },
+    {
+      "state": "PA",
+      "place": "Scranton",
+      "slug": "scranton",
+      "name": "Paige Gebhardt Cognetti",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://scrantonpa.gov/mayor/"
+    },
+    {
+      "state": "PA",
+      "place": "Shippensburg",
+      "slug": "shippensburg",
+      "name": "Shaun Rogers",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://borough.shippensburg.pa.us/Government/Officials/Mayor"
+    },
+    {
+      "state": "PA",
+      "place": "Waynesboro",
+      "slug": "waynesboro",
+      "name": "Dade Royer",
+      "endDate": "2030-01-05",
+      "sourceUrl": "https://waynesboropa.gov/mayor/"
+    },
+    {
+      "state": "PA",
+      "place": "West Chester",
+      "slug": "west_chester",
+      "name": "Lillian DeBaptiste",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://west-chester.com/213/Mayor"
+    },
+    {
+      "state": "RI",
+      "place": "Cranston",
+      "slug": "cranston",
+      "name": "Kenneth Hopkins",
+      "endDate": "2029-01-01",
+      "sourceUrl": null
+    },
+    {
+      "state": "SC",
+      "place": "Aiken",
+      "slug": "aiken",
+      "name": "Teddy Milner",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.cityofaikensc.gov/home/contact-us/contact-teddy-milner-mayor/"
+    },
+    {
+      "state": "SC",
+      "place": "Fort Mill",
+      "slug": "fort_mill",
+      "name": "Guynn Savage",
+      "endDate": "2028-01-01",
+      "sourceUrl": "https://fortmillsc.gov/240/Mayors-Office"
+    },
+    {
+      "state": "SC",
+      "place": "Fountain Inn",
+      "slug": "fountain_inn",
+      "name": "George Patrick McLeer, Jr.",
+      "endDate": "2027-11-30",
+      "sourceUrl": "https://www.fountaininn.org/211/Mayor"
+    },
+    {
+      "state": "SC",
+      "place": "Greenville",
+      "slug": "greenville",
+      "name": "Knox H. White",
+      "endDate": "2027-11-02",
+      "sourceUrl": null
+    },
+    {
+      "state": "SC",
+      "place": "Greer",
+      "slug": "greer",
+      "name": "Richard W. Dinner",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.cityofgreer.org/page/mayor"
+    },
+    {
+      "state": "SC",
+      "place": "Mauldin",
+      "slug": "mauldin",
+      "name": "Terry Merrit",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://cityofmauldin.org/your-government/meet-your-mayor/"
+    },
+    {
+      "state": "SC",
+      "place": "Myrtle Beach",
+      "slug": "myrtle_beach",
+      "name": "Mark Kruea",
+      "endDate": "2030-01-13",
+      "sourceUrl": "https://www.cityofmyrtlebeach.com/government/mayor___city_council/index.php"
+    },
+    {
+      "state": "SC",
+      "place": "Simpsonville",
+      "slug": "simpsonville",
+      "name": "Paul Shewmaker",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.simpsonville.com/contact"
+    },
+    {
+      "state": "SD",
+      "place": "Rapid City",
+      "slug": "rapid_city",
+      "name": "Jason Salamun",
+      "endDate": "2027-06-06",
+      "sourceUrl": "https://www.rcgov.org/departments/mayor-s-office-city-council/mayor-s-office.html"
+    },
+    {
+      "state": "TN",
+      "place": "Clarksville",
+      "slug": "clarksville",
+      "name": "Joe Pitts",
+      "endDate": "2027-01-06",
+      "sourceUrl": "https://www.clarksvilletn.gov/283/Mayors-Office"
+    },
+    {
+      "state": "TN",
+      "place": "Memphis",
+      "slug": "memphis",
+      "name": "Paul Young",
+      "endDate": "2028-01-01",
+      "sourceUrl": "https://memphistn.gov/government-mayor/"
+    },
+    {
+      "state": "TN",
+      "place": "Nashville",
+      "slug": "nashville",
+      "name": "Freddie O'Connell",
+      "endDate": "2027-09-25",
+      "sourceUrl": "https://www.nashville.gov/departments/mayor"
+    },
+    {
+      "state": "TN",
+      "place": "Rogersville",
+      "slug": "rogersville",
+      "name": "John Metz",
+      "endDate": "2029-06-02",
+      "sourceUrl": "https://www.mtas.tennessee.edu/city/rogersville"
+    },
+    {
+      "state": "TX",
+      "place": "Addison",
+      "slug": "addison",
+      "name": "Bruce Arfsten",
+      "endDate": "2027-05-31",
+      "sourceUrl": "https://www.addisontx.gov/Government/City-Council/Bruce-Arfsten"
+    },
+    {
+      "state": "TX",
+      "place": "Austin",
+      "slug": "austin",
+      "name": "Kirk Watson",
+      "endDate": "2029-01-06",
+      "sourceUrl": "https://www.austintexas.gov/department/mayor-kirk-watson"
+    },
+    {
+      "state": "TX",
+      "place": "Burleson",
+      "slug": "burleson",
+      "name": "Chris Fletcher",
+      "endDate": "2029-05-05",
+      "sourceUrl": "https://www.burlesontx.com/129/Mayor"
+    },
+    {
+      "state": "TX",
+      "place": "Dallas",
+      "slug": "dallas",
+      "name": "Eric Johnson",
+      "endDate": "2027-05-06",
+      "sourceUrl": "https://dallascityhall.com/government/citymayor/Pages/contact.aspx"
+    },
+    {
+      "state": "TX",
+      "place": "Edinburg",
+      "slug": "edinburg",
+      "name": "Omar Ochoa",
+      "endDate": "2029-11-06",
+      "sourceUrl": "https://cityofedinburg.com/government/mayor.php"
+    },
+    {
+      "state": "TX",
+      "place": "Fort Worth",
+      "slug": "fort_worth",
+      "name": "Mattie Parker",
+      "endDate": "2027-05-06",
+      "sourceUrl": "https://www.fortworthtexas.gov/government/elected-officials/mattie-parker"
+    },
+    {
+      "state": "TX",
+      "place": "Granbury",
+      "slug": "granbury",
+      "name": "Jim Jarratt",
+      "endDate": "2028-11-30",
+      "sourceUrl": "https://www.granbury.org/15/City-Council-Members"
+    },
+    {
+      "state": "TX",
+      "place": "Houston",
+      "slug": "houston",
+      "name": "John Whitmire",
+      "endDate": "2028-01-01",
+      "sourceUrl": "https://houstontx.gov/contactus/index.html"
+    },
+    {
+      "state": "TX",
+      "place": "Humble",
+      "slug": "humble",
+      "name": "Norman Funderburk",
+      "endDate": "2027-05-01",
+      "sourceUrl": "https://www.cityofhumbletx.gov/city-council/"
+    },
+    {
+      "state": "TX",
+      "place": "Leander",
+      "slug": "leander",
+      "name": "Na'Cole Thompson",
+      "endDate": "2027-05-31",
+      "sourceUrl": "https://www.leandertx.gov/527/City-Council"
+    },
+    {
+      "state": "TX",
+      "place": "Manor",
+      "slug": "manor",
+      "name": "Christopher Harvey",
+      "endDate": "2028-11-01",
+      "sourceUrl": "https://www.manortx.gov/173/City-Council"
+    },
+    {
+      "state": "TX",
+      "place": "Mckinney",
+      "slug": "mckinney",
+      "name": "Bill Cox",
+      "endDate": "2029-05-05",
+      "sourceUrl": "https://www.mckinneytexas.org/1167/Council-Members"
+    },
+    {
+      "state": "TX",
+      "place": "Northlake",
+      "slug": "northlake",
+      "name": "Brian Montini",
+      "endDate": "2027-05-31",
+      "sourceUrl": "https://www.town.northlake.tx.us/222/Brian-Montini"
+    },
+    {
+      "state": "TX",
+      "place": "Pflugerville",
+      "slug": "pflugerville",
+      "name": "Doug Weiss",
+      "endDate": "2028-11-01",
+      "sourceUrl": "https://www.pflugervilletx.gov/178/City-Council-Mayor"
+    },
+    {
+      "state": "TX",
+      "place": "Princeton",
+      "slug": "princeton",
+      "name": "Eugene Escobar Jr",
+      "endDate": "2029-01-30",
+      "sourceUrl": "https://princetontx.gov/721/Office-of-the-Mayor"
+    },
+    {
+      "state": "TX",
+      "place": "Richardson",
+      "slug": "richardson",
+      "name": "Amir Omar",
+      "endDate": "2027-05-31",
+      "sourceUrl": "https://www.cor.net/government/city-council/who-are-our-city-council-members/amir-omar"
+    },
+    {
+      "state": "TX",
+      "place": "Rowlett",
+      "slug": "rowlett",
+      "name": "Jeff Winget",
+      "endDate": "2028-05-31",
+      "sourceUrl": "https://www.rowletttx.gov/653/Jeff-Winget-Mayor"
+    },
+    {
+      "state": "TX",
+      "place": "Texarkana",
+      "slug": "texarkana",
+      "name": "Bob Bruggeman",
+      "endDate": "2027-11-30",
+      "sourceUrl": "https://www.texarkanatexas.gov/302/Bob-Bruggeman-Mayor"
+    },
+    {
+      "state": "TX",
+      "place": "Weslaco",
+      "slug": "weslaco",
+      "name": "Adrian Gonzalez",
+      "endDate": "2027-11-30",
+      "sourceUrl": "https://www.weslacotx.gov/government/office_of_the_mayor/index.php"
+    },
+    {
+      "state": "UT",
+      "place": "Cedar City",
+      "slug": "cedar_city",
+      "name": "Steve Nelson",
+      "endDate": "2030-01-06",
+      "sourceUrl": "https://www.cedarcityut.gov/141/Meet-the-Mayor"
+    },
+    {
+      "state": "UT",
+      "place": "Ivins",
+      "slug": "ivins",
+      "name": "Kevin Smith",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.ivinsutah.gov/government/mayor.php"
+    },
+    {
+      "state": "UT",
+      "place": "Midvale ",
+      "slug": "midvale_",
+      "name": "Dustin Gettel",
+      "endDate": "2029-01-08",
+      "sourceUrl": "https://www.midvale.utah.gov/government/mayor.php"
+    },
+    {
+      "state": "UT",
+      "place": "Ogden",
+      "slug": "ogden",
+      "name": "Ben Nadolski",
+      "endDate": "2028-01-02",
+      "sourceUrl": "https://www.ogdencity.gov/3341/Mayor-Nadolski-Bio"
+    },
+    {
+      "state": "UT",
+      "place": "Orem",
+      "slug": "orem",
+      "name": "Karen McCandless",
+      "endDate": "2030-01-01",
+      "sourceUrl": "https://orem.gov/citycouncil/"
+    },
+    {
+      "state": "UT",
+      "place": "Salt Lake City",
+      "slug": "salt_lake_city",
+      "name": "Erin Mendenhall",
+      "endDate": "2028-01-04",
+      "sourceUrl": null
+    },
+    {
+      "state": "UT",
+      "place": "Taylorsville",
+      "slug": "taylorsville",
+      "name": "Kristie S. Overson",
+      "endDate": "2030-01-01",
+      "sourceUrl": "https://www.taylorsvilleut.gov/government/elected-officials/mayor"
+    },
+    {
+      "state": "UT",
+      "place": "West Jordan",
+      "slug": "west_jordan",
+      "name": "Dirk Burton",
+      "endDate": "2028-01-06",
+      "sourceUrl": "https://www.westjordan.utah.gov/mayor/"
+    },
+    {
+      "state": "VA",
+      "place": "Charlottesville",
+      "slug": "charlottesville",
+      "name": "Juandiego Wade",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.charlottesville.gov/1482/Juandiego-Wade"
+    },
+    {
+      "state": "VA",
+      "place": "Fairfax",
+      "slug": "fairfax",
+      "name": "Catherine S. Read",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.fairfaxva.gov/government/mayor-city-council/mayor-catherine-s-read"
+    },
+    {
+      "state": "VA",
+      "place": "Leesburg",
+      "slug": "leesburg",
+      "name": "Kelly Burk",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.leesburgva.gov/government/mayor-council/council-bios#Kelly"
+    },
+    {
+      "state": "VA",
+      "place": "Lovettsville",
+      "slug": "lovettsville",
+      "name": "Christopher Hornbaker",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.lovettsvilleva.gov/"
+    },
+    {
+      "state": "VA",
+      "place": "Newport News",
+      "slug": "newport_news",
+      "name": "Phillip Jones",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.nnva.gov/2965/Office-of-Mayor-Phillip-Jones"
+    },
+    {
+      "state": "VA",
+      "place": "Norfolk",
+      "slug": "norfolk",
+      "name": "Kenneth Cooper Alexander",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.norfolk.gov/directory.aspx?EID=3"
+    },
+    {
+      "state": "VA",
+      "place": "Richmond",
+      "slug": "richmond",
+      "name": "Danny Avula",
+      "endDate": "2029-01-01",
+      "sourceUrl": "https://www.rva.gov/mayors-office"
+    },
+    {
+      "state": "VA",
+      "place": "Roanoke",
+      "slug": "roanoke",
+      "name": "Joseph L. Cobb",
+      "endDate": "2028-12-31",
+      "sourceUrl": "https://www.roanokeva.gov/1007/Joseph-L-Cobb"
+    },
+    {
+      "state": "WA",
+      "place": "Bellevue",
+      "slug": "bellevue",
+      "name": "Mo Malakoutian",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://bellevuewa.gov/city-government/city-council/councilmembers/mo-malakoutian"
+    },
+    {
+      "state": "WA",
+      "place": "Bellingham",
+      "slug": "bellingham",
+      "name": "Kim Lund",
+      "endDate": "2027-12-31",
+      "sourceUrl": null
+    },
+    {
+      "state": "WA",
+      "place": "Bremerton",
+      "slug": "bremerton",
+      "name": "Greg Wheeler",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.bremertonwa.gov/194/Mayor-Greg-Wheeler"
+    },
+    {
+      "state": "WA",
+      "place": "Burien",
+      "slug": "burien",
+      "name": "Kevin Schilling",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.burienwa.gov/city_hall/city_council/mayor_kevin_schilling"
+    },
+    {
+      "state": "WA",
+      "place": "Camas",
+      "slug": "camas",
+      "name": "Steve Hogan",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.cityofcamas.us/mayor/page/mayor-steve-hogan"
+    },
+    {
+      "state": "WA",
+      "place": "East Wenatchee",
+      "slug": "east_wenatchee",
+      "name": "Jerrilea Crawford",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.eastwenatcheewa.gov/246/Mayors-Office"
+    },
+    {
+      "state": "WA",
+      "place": "Edmonds",
+      "slug": "edmonds",
+      "name": "Mike Rosen",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.edmondswa.gov/government/departments/mayors_office"
+    },
+    {
+      "state": "WA",
+      "place": "Everett",
+      "slug": "everett",
+      "name": "Cassie Franklin",
+      "endDate": "2026-12-31",
+      "sourceUrl": "https://www.everettwa.gov/1132/About-Mayor-Franklin"
+    },
+    {
+      "state": "WA",
+      "place": "Federal Way",
+      "slug": "federal_way",
+      "name": "Jim Ferrell",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.federalwaywa.gov/mayors-office"
+    },
+    {
+      "state": "WA",
+      "place": "Kent",
+      "slug": "kent",
+      "name": "Dana Ralph",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.kentwa.gov/government/kent-mayor"
+    },
+    {
+      "state": "WA",
+      "place": "Kirkland",
+      "slug": "kirkland",
+      "name": "Kelli Curtis",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.kirklandwa.gov/Government/City-Council"
+    },
+    {
+      "state": "WA",
+      "place": "Lynnwood",
+      "slug": "lynnwood",
+      "name": "George Hurst",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.lynnwoodwa.gov/Government/Mayor-George-Hurst/About-Mayor-George-Hurst"
+    },
+    {
+      "state": "WA",
+      "place": "Mount Vernon",
+      "slug": "mount_vernon",
+      "name": "Peter Donovan",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.mountvernonwa.gov/91/Mayor"
+    },
+    {
+      "state": "WA",
+      "place": "Olympia",
+      "slug": "olympia",
+      "name": "Dontae Payne",
+      "endDate": "2027-11-02",
+      "sourceUrl": null
+    },
+    {
+      "state": "WA",
+      "place": "Pullman",
+      "slug": "pullman",
+      "name": "Francis A. Benjamin",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.pullman-wa.gov/government/mayor.php"
+    },
+    {
+      "state": "WA",
+      "place": "Redmond",
+      "slug": "redmond",
+      "name": "Angela Birney",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.redmond.gov/284/Office-of-the-Mayor"
+    },
+    {
+      "state": "WA",
+      "place": "Renton",
+      "slug": "renton",
+      "name": "Armondo Pavone",
+      "endDate": "2028-01-01",
+      "sourceUrl": "https://www.rentonwa.gov/Government/Mayor"
+    },
+    {
+      "state": "WA",
+      "place": "Seattle",
+      "slug": "seattle",
+      "name": "Katie B. Wilson",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://www.seattle.gov/mayor/about-the-mayor"
+    },
+    {
+      "state": "WA",
+      "place": "Selah",
+      "slug": "selah",
+      "name": "Roger Bell",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://selahwa.gov/mayor/"
+    },
+    {
+      "state": "WA",
+      "place": "Shoreline",
+      "slug": "shoreline",
+      "name": "Betsy Robertson",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.shorelinewa.gov/government/elected-and-appointed-officials/shoreline-city-council/robertson"
+    },
+    {
+      "state": "WA",
+      "place": "Spokane",
+      "slug": "spokane",
+      "name": "Lisa Brown",
+      "endDate": "2028-12-29",
+      "sourceUrl": "https://my.spokanecity.org/mayor/about/"
+    },
+    {
+      "state": "WA",
+      "place": "Spokane Valley",
+      "slug": "spokane_valley",
+      "name": "Laura Padden",
+      "endDate": "2027-12-31",
+      "sourceUrl": "https://www.spokanevalleywa.gov/220/Mayor-Council"
+    },
+    {
+      "state": "WA",
+      "place": "Tacoma",
+      "slug": "tacoma",
+      "name": "Anders Ibsen",
+      "endDate": "2029-12-31",
+      "sourceUrl": "https://tacoma.gov/profile/office-of-mayor-anders-ibsen/"
+    },
+    {
+      "state": "WI",
+      "place": "Appleton",
+      "slug": "appleton",
+      "name": "Jake Woodford",
+      "endDate": "2028-04-15",
+      "sourceUrl": "https://www.appleton.org/government/mayor-s-office/contact-us"
+    },
+    {
+      "state": "WI",
+      "place": "Germantown",
+      "slug": "germantown",
+      "name": "Bob Soderberg",
+      "endDate": "2028-04-18",
+      "sourceUrl": "https://www.germantownwi.gov/directory.aspx?EID=7"
+    },
+    {
+      "state": "WI",
+      "place": "Janesville",
+      "slug": "janesville",
+      "name": "Janesville City Council",
+      "endDate": "2030-04-01",
+      "sourceUrl": "https://www.janesvillewi.gov/government/city-council/contact-the-city-council"
+    },
+    {
+      "state": "WI",
+      "place": "Madison",
+      "slug": "madison",
+      "name": "Satya Rhodes-Conway",
+      "endDate": "2027-04-20",
+      "sourceUrl": "https://www.cityofmadison.com/mayor"
+    },
+    {
+      "state": "WI",
+      "place": "Marshfield",
+      "slug": "marshfield",
+      "name": "Lois TeStrake-Poeschel",
+      "endDate": "2028-04-18",
+      "sourceUrl": "https://www.ci.marshfield.wi.us/Mayor"
+    },
+    {
+      "state": "WI",
+      "place": "Milwaukee",
+      "slug": "milwaukee",
+      "name": "Cavalier Johnson",
+      "endDate": "2028-04-16",
+      "sourceUrl": null
+    },
+    {
+      "state": "WI",
+      "place": "Stoddard",
+      "slug": "stoddard",
+      "name": "Daniel Evans",
+      "endDate": "2027-04-20",
+      "sourceUrl": "https://www.villageofstoddard.com/"
+    },
+    {
+      "state": "WV",
+      "place": "Charleston",
+      "slug": "charleston",
+      "name": "Amy Goodwin",
+      "endDate": "2027-01-04",
+      "sourceUrl": "https://www.charlestonwv.gov/foia"
+    },
+    {
+      "state": "WY",
+      "place": "Mills",
+      "slug": "mills",
+      "name": "Leah Juarez",
+      "endDate": "2027-01-01",
+      "sourceUrl": "https://www.millswy.gov/directory-listing/leah-juarez"
+    }
+  ]
+}

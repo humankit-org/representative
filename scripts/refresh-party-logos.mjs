@@ -139,6 +139,19 @@ const PARTIES = {
     Democratic: "Democratic Party (United States) logo (traditional).svg",
     Republican: "Republican Party (United States) logo (traditional).svg",
   },
+  ca: {
+    Liberal: "Liberale Partei Kanadas Logo.svg",
+    Conservative: "Logo of the Conservative Party of Canada (2023–present).svg",
+    NDP: "NDP-NPD Canada.svg",
+    "Bloc Québécois": "Bloc Québécois-logo.svg",
+    Green: "Logo 2025 Green Party of Canada.svg",
+    "Quebec Liberal": "Logo officiel du Parti libéral du Québec (Version 2022).png",
+    PQ: "PQ logo complet grd bleu.png",
+    CAQ: "CAQ logo updated in November 2015.svg",
+    "Ontario PC": "Ontario-pc-rgb.png",
+    "Ontario Liberal": "OLP Logo 2024.png",
+    UCP: "UCP 2023 Logo.png",
+  },
 };
 
 // observed label -> canonical label
@@ -201,6 +214,7 @@ const ALIASES = {
   gb: {},
   nl: {},
   us: {},
+  ca: {},
 };
 
 function url(file) {

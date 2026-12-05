@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata P154 via Wikimedia Commons Special:FilePath; ?width=64 thumbnails",
+  "note": "Only URLs that returned an image are included. Aliases are country-specific.",
+  "aliases": {},
+  "logos": {
+    "Liberal": "https://commons.wikimedia.org/wiki/Special:FilePath/Liberale%20Partei%20Kanadas%20Logo.svg?width=64",
+    "Conservative": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20the%20Conservative%20Party%20of%20Canada%20(2023%E2%80%93present).svg?width=64",
+    "NDP": "https://commons.wikimedia.org/wiki/Special:FilePath/NDP-NPD%20Canada.svg?width=64",
+    "Bloc Québécois": "https://commons.wikimedia.org/wiki/Special:FilePath/Bloc%20Qu%C3%A9b%C3%A9cois-logo.svg?width=64",
+    "Green": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%202025%20Green%20Party%20of%20Canada.svg?width=64",
+    "Quebec Liberal": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20officiel%20du%20Parti%20lib%C3%A9ral%20du%20Qu%C3%A9bec%20(Version%202022).png?width=64",
+    "PQ": "https://commons.wikimedia.org/wiki/Special:FilePath/PQ%20logo%20complet%20grd%20bleu.png?width=64",
+    "CAQ": "https://commons.wikimedia.org/wiki/Special:FilePath/CAQ%20logo%20updated%20in%20November%202015.svg?width=64",
+    "Ontario PC": "https://commons.wikimedia.org/wiki/Special:FilePath/Ontario-pc-rgb.png?width=64",
+    "Ontario Liberal": "https://commons.wikimedia.org/wiki/Special:FilePath/OLP%20Logo%202024.png?width=64",
+    "UCP": "https://commons.wikimedia.org/wiki/Special:FilePath/UCP%202023%20Logo.png?width=64"
+  }
+}

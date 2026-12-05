@@ -25,23 +25,34 @@ export interface CountryModule extends CountryMeta {
   levels: Level[];                                     // ordered, left → right
   normalizePostcode(input: string): string | null;
   suggest(query: string, limit?: number): Suggestion[];
-  resolve(postcode: string): {
+  resolve?(postcode: string): {
     geography: Geography;
     groups: OfficialGroup[];
     meta: ResolveMeta;
   } | null;
+  resolveAsync?(postcode: string): Promise<{
+    geography: Geography;
+    groups: OfficialGroup[];
+    meta: ResolveMeta;
+  } | null>;
 }
 ```
 
 A module returns **groups in the order it declared its levels**. The UI renders
 one panel per group, left to right. It does not know what the levels mean.
 
+Snapshot-backed countries implement `resolve`; live-API countries implement
+`resolveAsync`, which the registry calls in preference to `resolve`. A live
+module should keep its cache in memory (no `node:fs`) so it stays safe to load
+from the lazy registry, and should return nothing rather than stale data when
+its source cannot answer.
+
 ## Checklist
 
 - [ ] Create `src/countries/<cc>/`
 - [ ] Add `data/` snapshots and a `scripts/refresh-<cc>.mjs` that regenerates them
 - [ ] Declare `LEVELS` (as many as the country actually has)
-- [ ] Implement `normalizePostcode` and `resolve`
+- [ ] Implement `normalizePostcode` and `resolve` or `resolveAsync`
 - [ ] Implement `suggest`
 - [ ] Add `data/parties.json` (run `npm run refresh:parties`)
 - [ ] Add an EU module under `src/countries/eu/<cc>.ts` if it has MEPs

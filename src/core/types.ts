@@ -78,12 +78,15 @@ export interface ResolveMeta {
   notes: string[];
 }
 
-export interface ResolveResult {
-  country: string;
-  countryLabel: string;
+export interface ResolveData {
   geography: Geography;
   groups: OfficialGroup[];
   meta: ResolveMeta;
+}
+
+export interface ResolveResult extends ResolveData {
+  country: string;
+  countryLabel: string;
 }
 
 export type FailureReason =
@@ -123,10 +126,15 @@ export interface CountryModule extends CountryMeta {
   normalizePostcode(input: string): string | null;
   /** Autocomplete for the postcode field. Returns [] for short queries. */
   suggest(query: string, limit?: number): Suggestion[];
-  /** Returns null when the postcode is well-formed but unknown. */
-  resolve(postcode: string): {
-    geography: Geography;
-    groups: OfficialGroup[];
-    meta: ResolveMeta;
-  } | null;
+  /**
+   * Snapshot-backed resolver. Returns null when the postcode is well-formed
+   * but unknown. Countries with a live API implement resolveAsync instead.
+   */
+  resolve?(postcode: string): ResolveData | null;
+  /**
+   * Live/API-backed resolver. Takes precedence over resolve(). Returns null
+   * when the postcode is well-formed but unknown or the upstream source could
+   * not answer.
+   */
+  resolveAsync?(postcode: string): Promise<ResolveData | null>;
 }

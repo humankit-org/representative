@@ -7,7 +7,8 @@
 //   Census        ZCTA -> 119th congressional district
 //   Census        ZCTA -> 2024 state senate / state house districts
 //   Census        ZCTA -> county and place
-//   Open States   current state legislators
+//   Census        ZCTA centroids and county FIPS (for best-effort local lookups)
+//   Open States   current state legislators, and municipal mayors
 //   House Clerk   current House roster (including delegates)
 //   U.S. Senate   current Senate roster
 //   Congress.gov  member photos (API key from .env)
@@ -15,6 +16,7 @@
 //   Wikidata      President and Vice President
 
 import { writeFile, mkdir, readFile } from "node:fs/promises";
+import { inflateRawSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -35,6 +37,12 @@ const SENATE_XML =
   "https://www.senate.gov/general/contact_information/senators_cfm.xml";
 const GOVERNORS_PAGE =
   "https://en.wikipedia.org/wiki/List_of_current_United_States_governors";
+const GAZETTEER_ZIP =
+  "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_zcta_national.zip";
+const OPENSTATES_TREE =
+  "https://api.github.com/repos/openstates/people/git/trees/main?recursive=1";
+const OPENSTATES_RAW =
+  "https://raw.githubusercontent.com/openstates/people/main/";
 
 const STATE_LIST = [
   ["AL", "01", "Alabama", "State Senate", "State House", "Senate", "House"],
@@ -142,6 +150,71 @@ async function cached(url, filename) {
   await mkdir(CACHE, { recursive: true });
   await writeFile(path, body, "utf8");
   return body;
+}
+
+async function cachedBuffer(url, filename) {
+  const path = join(CACHE, filename);
+  try {
+    return await readFile(path);
+  } catch {
+    // Not cached yet.
+  }
+  const res = await fetch(url, {
+    headers: { "user-agent": "representative/0.1 (data refresh)" },
+    signal: AbortSignal.timeout(300_000),
+  });
+  if (!res.ok) throw new Error(`${res.status} from ${url}`);
+  const buffer = Buffer.from(await res.arrayBuffer());
+  await mkdir(CACHE, { recursive: true });
+  await writeFile(path, buffer);
+  return buffer;
+}
+
+// Minimal ZIP reader for the Census Gazetteer, which ships only as a zip.
+function zipEntries(buffer) {
+  let eocd = -1;
+  const stop = Math.max(0, buffer.length - 65_557);
+  for (let i = buffer.length - 22; i >= stop; i -= 1) {
+    if (buffer.readUInt32LE(i) === 0x06054b50) {
+      eocd = i;
+      break;
+    }
+  }
+  if (eocd < 0) throw new Error("not a zip file");
+
+  const count = buffer.readUInt16LE(eocd + 10);
+  const offset = buffer.readUInt32LE(eocd + 16);
+  const entries = new Map();
+  let p = offset;
+
+  for (let i = 0; i < count; i += 1) {
+    if (buffer.readUInt32LE(p) !== 0x02014b50) throw new Error("bad zip directory");
+    const method = buffer.readUInt16LE(p + 10);
+    const compressedSize = buffer.readUInt32LE(p + 20);
+    const nameLength = buffer.readUInt16LE(p + 28);
+    const extraLength = buffer.readUInt16LE(p + 30);
+    const commentLength = buffer.readUInt16LE(p + 32);
+    const localOffset = buffer.readUInt32LE(p + 42);
+    const name = buffer.toString("utf8", p + 46, p + 46 + nameLength);
+    entries.set(name, { method, compressedSize, localOffset });
+    p += 46 + nameLength + extraLength + commentLength;
+  }
+
+  return entries;
+}
+
+function unzip(buffer, entry) {
+  if (!entry) throw new Error("missing zip entry");
+  const p = entry.localOffset;
+  if (buffer.readUInt32LE(p) !== 0x04034b50) throw new Error("bad zip header");
+  const nameLength = buffer.readUInt16LE(p + 26);
+  const extraLength = buffer.readUInt16LE(p + 28);
+  const start = p + 30 + nameLength + extraLength;
+  const data = buffer.subarray(start, start + entry.compressedSize);
+
+  if (entry.method === 0) return Buffer.from(data);
+  if (entry.method === 8) return inflateRawSync(data);
+  throw new Error(`unsupported zip method ${entry.method}`);
 }
 
 function parseCsv(body) {
@@ -296,6 +369,7 @@ function parseCensus() {
   const districts = new Map(); // geoid -> { label, type, stateFips }
   const countyArea = new Map(); // zcta -> Map(county, area)
   const placeArea = new Map(); // zcta -> Map(place, area)
+  const countyFips = new Map(); // "CA:San Francisco County" -> 06075
 
   const getZcta = (zip) => {
     let entry = zctas.get(zip);
@@ -359,11 +433,16 @@ function parseCensus() {
   readRel(countyText, (row, i) => {
     const zip = row[i.GEOID_ZCTA5_20];
     const county = row[i.NAMELSAD_COUNTY_20];
+    const fips = row[i.GEOID_COUNTY_20];
     const area = Number(row[i.AREALAND_PART] ?? 0);
     if (!zip || !county || !area) return;
     if (!countyArea.has(zip)) countyArea.set(zip, new Map());
     const tally = countyArea.get(zip);
     tally.set(county, (tally.get(county) ?? 0) + area);
+    if (fips) {
+      const state = BY_FIPS[fips.slice(0, 2)];
+      if (state) countyFips.set(`${state.code}:${county}`, fips);
+    }
   });
 
   const placeText = readFileSyncCached("tab20_zcta520_place20_natl.txt");
@@ -377,7 +456,7 @@ function parseCensus() {
     tally.set(place, (tally.get(place) ?? 0) + area);
   });
 
-  return { zctas, districts, countyArea, placeArea };
+  return { zctas, districts, countyArea, placeArea, countyFips };
 }
 
 // `cached` is async, but the Census parser is sync. Load the five files first.
@@ -821,6 +900,105 @@ function assembleGeography(census) {
   return { zctas: sortedZctas, districts: districtArray };
 }
 
+// --- 7. Local lookups --------------------------------------------------------
+
+async function centroids() {
+  const buffer = await cachedBuffer(GAZETTEER_ZIP, "gazetteer-zcta-2020.zip");
+  const entries = zipEntries(buffer);
+  const name = [...entries.keys()].find((entry) => entry.endsWith(".txt"));
+  if (!name) throw new Error("gazetteer csv not found");
+  const body = unzip(buffer, entries.get(name)).toString("utf8");
+  const lines = body.split(/\r?\n/);
+  const header = lines[0].split("\t").map((value) => value.trim());
+  const index = Object.fromEntries(header.map((value, i) => [value, i]));
+  const result = {};
+
+  for (let i = 1; i < lines.length; i += 1) {
+    if (!lines[i]) continue;
+    const row = lines[i].split("\t").map((value) => value.trim());
+    const zip = row[index.GEOID];
+    const lat = Number(row[index.INTPTLAT]);
+    const lng = Number(row[index.INTPTLONG]);
+    if (!/^\d{5}$/.test(zip ?? "") || !Number.isFinite(lat) || !Number.isFinite(lng)) {
+      continue;
+    }
+    result[zip] = [lat, lng];
+  }
+
+  const sorted = {};
+  for (const zip of Object.keys(result).sort()) sorted[zip] = result[zip];
+  return sorted;
+}
+
+function slugToPlace(slug) {
+  return slug
+    .replace(/_/g, " ")
+    .replace(/\b[a-z]/g, (char) => char.toUpperCase());
+}
+
+async function localMayors() {
+  const tree = JSON.parse(
+    await text(OPENSTATES_TREE, {
+      accept: "application/vnd.github+json",
+      "user-agent": "representative/0.1",
+    }),
+  );
+  const files = (tree.tree ?? []).filter((entry) =>
+    /^data\/[a-z]{2}\/municipalities\/.+\.yml$/.test(entry.path),
+  );
+  const mayors = new Map();
+
+  for (let offset = 0; offset < files.length; offset += 8) {
+    await Promise.all(
+      files.slice(offset, offset + 8).map(async (entry) => {
+        const stateFromPath = entry.path.slice(5, 7).toUpperCase();
+        const yaml = await cached(
+          OPENSTATES_RAW + entry.path,
+          `mayor-${entry.path.replace(/\//g, "_")}`,
+        );
+        const name = yaml.match(/^name:\s*(.+)$/m)?.[1]?.trim();
+        if (!name) return;
+
+        const roles = yaml.split(/^roles:\s*$/m)[1]?.split(/^[a-z_]+:/m)[0] ?? "";
+        for (const block of roles.split(/\n(?=\s*-\s)/)) {
+          if (!/type:\s*["']?mayor/i.test(block)) continue;
+          const jurisdiction = block.match(/jurisdiction:\s*(\S+)/)?.[1];
+          const endDate = block.match(/end_date:\s*['"]?(\d{4}-\d{2}-\d{2})/)?.[1] ?? null;
+          const placeSlug = jurisdiction?.match(/\/place:([a-z0-9_]+)/i)?.[1];
+          const state =
+            jurisdiction?.match(/\/state:([a-z]{2})/i)?.[1]?.toUpperCase() ??
+            stateFromPath;
+          if (!placeSlug) continue;
+          if (endDate && endDate < GENERATED_AT) continue;
+
+          const urls = [...yaml.matchAll(/- url:\s*(\S+)/g)].map((match) => match[1]);
+          const record = {
+            state,
+            place: slugToPlace(placeSlug),
+            slug: placeSlug,
+            name,
+            endDate,
+            sourceUrl: urls[0] ?? null,
+          };
+          const key = `${state}:${placeSlug}`;
+          const existing = mayors.get(key);
+          if (
+            !existing ||
+            (existing.endDate && !endDate) ||
+            (existing.endDate && endDate && endDate > existing.endDate)
+          ) {
+            mayors.set(key, record);
+          }
+        }
+      }),
+    );
+  }
+
+  return [...mayors.values()].sort(
+    (a, b) => a.state.localeCompare(b.state) || a.place.localeCompare(b.place),
+  );
+}
+
 // --- run ---------------------------------------------------------------------
 
 await mkdir(DATA, { recursive: true });
@@ -829,6 +1007,8 @@ await loadCensusFiles();
 const census = parseCensus();
 const geography = assembleGeography(census);
 const state = await stateLegislators(census.districts);
+const center = await centroids();
+const mayors = await localMayors();
 
 const env = await readFile(join(ROOT, ".env"), "utf8").catch(() => "");
 const apiKey = env.match(/^CONGRESS_API_KEY=(.*)$/m)?.[1]?.trim() ?? "";
@@ -869,6 +1049,17 @@ await write("executive.json", {
   president: executiveData.president,
   vicePresident: executiveData.vicePresident,
 });
+await write("county-fips.json", Object.fromEntries([...census.countyFips].sort()));
+await write("zcta-centroids.json", {
+  generatedAt: GENERATED_AT,
+  source: "U.S. Census Bureau 2020 Gazetteer ZCTA centroids",
+  centroids: center,
+});
+await write("local-mayors.json", {
+  generatedAt: GENERATED_AT,
+  source: "Open States people (municipal mayors)",
+  mayors,
+});
 
 console.log({
   geography: {
@@ -879,6 +1070,11 @@ console.log({
   congress: congressData.report,
   governors: governorData.report,
   executive: executiveData.report,
+  local: {
+    mayors: mayors.length,
+    centroids: Object.keys(center).length,
+    counties: census.countyFips.size,
+  },
   congressApi: apiKey ? "configured" : "missing",
 });
 
@@ -898,4 +1094,13 @@ if (state.legislators.length < 7_000) {
 }
 if (governorData.governors.length !== 51) {
   throw new Error(`expected 51 governors/mayor, got ${governorData.governors.length}`);
+}
+if (mayors.length < 200) {
+  throw new Error(`expected >200 municipal mayors, got ${mayors.length}`);
+}
+if (Object.keys(center).length < 33_000) {
+  throw new Error(`expected >33,000 ZCTA centroids, got ${Object.keys(center).length}`);
+}
+if (census.countyFips.size < 3_000) {
+  throw new Error(`expected >3,000 county FIPS codes, got ${census.countyFips.size}`);
 }

@@ -288,13 +288,16 @@ Tweede Kamer has different factions.
 - [x] Senate
 - [x] President
 - [x] State officials (governor + legislature)
+- [x] Best-effort local officials (mayor / county)
 - [x] Party logos
 - [x] Register, tests
 - [x] Verify, build
 
 Done: 33,642 ZCTAs, 433 House members plus 3 vacancies, 100 senators,
-7,336 state legislators, 51 governors/mayor, 2 party logos. Five panels:
-State legislature → Governor → U.S. House → U.S. Senate → President.
+7,336 state legislators, 51 governors/mayor, 306 best-effort mayors, 2 party
+logos. Five panels normally; six when a local official is found:
+Local officials → State legislature → Governor → U.S. House → U.S. Senate →
+President.
 
 Notes: geography comes from the Census 2020 ZCTA relationship files — the 119th
 Congress, 2024 state legislative districts, and county/place. State legislators
@@ -309,18 +312,58 @@ the state/district. Three House seats were vacant at the snapshot date (CA-34,
 FL-20, TX-23); the vacancy is stated in the data note. The 50 states and DC are
 covered; U.S. territories are not yet.
 
-### 8. Canada
-- [ ] Research and verify sources live
-- [ ] Postcode → federal riding / provincial district / municipal ward
-- [ ] House of Commons
-- [ ] Provincial legislatures
-- [ ] Government
-- [ ] Party logos
-- [ ] Register, tests
-- [ ] Verify, build
+Local officials are best-effort and requested at runtime, in this order:
+1. Open States municipal mayors (306 checked-in matches by place/state);
+2. CivicBallot public municipality rosters;
+3. Rallybase county/city lookup (`RALLYBASE_KEY` in `.env`, free tier 500
+   lookups/month).
+If all three return nothing, no local panel is shown. Results are cached in
+`scripts/.cache/us/local-cache.json` (30 days for a hit, 7 days for a miss,
+1 day for a quota hit) so repeated ZIPs do not spend the Rallybase allowance.
+Rallybase is the realistic path for rural county officials: it covers county
+officials in 3,095 counties across 49 states. CivicBallot public rosters are
+inconsistent; when its municipality page is awaiting verification, the lookup
+falls through to Rallybase. The local layer is deliberately returned as a
+separate best-effort panel, never as a silent substitute for the complete state
+and federal tiers.
 
-Note: the Represent API from Open North appears to cover all three levels by
-postcode.
+### 8. Canada
+- [x] Research and verify sources live
+- [x] Postcode → federal riding / provincial district / municipal ward
+- [x] House of Commons
+- [x] Provincial legislatures
+- [x] Government
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
+
+Done: live Represent (Open North) federal/provincial lookup, 343 MPs, 12 of 13
+provincial/territorial legislatures (Nunavut excepted), 127-seat Quebec map
+with 126 MNAs and 1 vacancy, 11 party logos, 3 panels: House of Commons →
+Provincial legislature → Government.
+
+Notes: Canada is intentionally a **live** country, not a postal-code snapshot.
+Represent covers 343 MPs and the provincial sets behind one keyless API; every
+request is cached in memory for six hours. A postal code is matched by its
+centroid, so a code that crosses a boundary can resolve to one side.
+
+Provincial currentness was the blocker: Represent's Quebec data is the 2022
+125-seat legislature, but Quebec elected a 127-seat National Assembly in October
+2026 under Paul St-Pierre Plamondon. Quebec therefore uses the checked-in 2026
+Élections Québec GeoJSON and the current 44th Legislature membership from
+Wikipedia; a point-in-polygon lookup picks the riding, then the MNA. Granby is
+currently vacant, so its provincial panel is omitted. BC and New Brunswick use
+their current 2023/2024 boundary sets plus Represent's current member lists.
+
+Municipal officials are deliberately omitted. Represent's municipal rosters are
+stale in major cities (it lists Valérie Plante for Montreal and Ken Sim for
+Vancouver; the current mayors are Soraya Martinez Ferrada and Pete Fry). The
+city and municipal ward are shown as geography only, using Represent's council
+rows for context. There is no postal-code autocomplete because Represent does
+not publish a postal-code list. Nunavut has no Represent territorial set, so
+Nunavut postcodes show the MP and government only. If a provincial member
+cannot be resolved, the provincial panel is omitted rather than filled with
+stale data.
 
 ### 9. Norway
 - [ ] Research and verify sources live
