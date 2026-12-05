@@ -38,4 +38,10 @@ export const COUNTRY_META = {
     postcodePlaceholder: "Código postal, e.g. 28001",
     postcodeHint: "Spanish postcodes are five digits, for example 28001 or 08001.",
   },
+  pl: {
+    code: "pl",
+    label: "Poland",
+    postcodePlaceholder: "Kod pocztowy, e.g. 00-001",
+    postcodeHint: "Polish postcodes are five digits in the form 00-001.",
+  },
 } as const satisfies Record<string, CountryMeta>;

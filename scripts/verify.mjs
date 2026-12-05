@@ -170,6 +170,38 @@ for (const [code, province] of Object.entries(esKnown)) {
   );
 }
 
+// --- Poland -------------------------------------------------------------------
+
+const PL = join(HERE, "..", "src", "countries", "pl", "data");
+const plGeo = await read(PL, "geography.json");
+const plDeputies = await read(PL, "deputies.json");
+const plSenators = await read(PL, "senators.json");
+const plMeps = await read(join(HERE, "..", "src", "countries", "eu", "data"), "meps-pl.json");
+
+check(Object.keys(plGeo.postcodes).length > 20000, "PL: expected >20,000 postcodes");
+check(
+  Object.values(plDeputies.byVoivodeship).flat().length === 460,
+  "PL: expected 460 deputies",
+);
+check(
+  Object.values(plSenators.byVoivodeship).flat().length >= 95,
+  "PL: expected >=95 senators",
+);
+check(plMeps.meps.length === 53, `PL: expected 53 MEPs, got ${plMeps.meps.length}`);
+
+const plKnown = {
+  "00-001": "Mazowieckie",
+  "30-001": "Małopolskie",
+  "80-001": "Pomorskie",
+  "50-001": "Dolnośląskie",
+};
+for (const [code, voivodeship] of Object.entries(plKnown)) {
+  check(
+    plGeo.postcodes[code]?.voivodeship === voivodeship,
+    `PL: postcode ${code} should be in ${voivodeship}`,
+  );
+}
+
 const deStates = new Set(
   Object.values(geo.postcodes)
     .map((entry) => entry.landtag?.state)
@@ -225,3 +257,4 @@ console.log(`  DE: ${Object.keys(geo.postcodes).length} postcodes, ${deStates.si
 console.log(`  FR: ${Object.keys(frGeo.postcodes).length} postcodes, ${Object.keys(frDeputies.byCirco).length} deputies, ${Object.values(frSenators.byDepartment).flat().length} senators, ${Object.keys(frMayors.byCommune).length} mayors, ${frMeps.meps.length} MEPs`);
 console.log(`  IT: ${Object.keys(itGeo.postcodes).length} CAPs, ${Object.values(itDeputies.byRegion).flat().length} deputies, ${Object.values(itSenators.byRegion).flat().length} senators, ${Object.keys(itMayors.byCode).length} mayors, ${itMeps.meps.length} MEPs`);
 console.log(`  ES: ${Object.keys(esGeo.postcodes).length} postcodes, ${Object.values(esDeputies.byProvince).flat().length} deputies, ${Object.values(esSenators.byProvince).flat().length} senators, ${Object.keys(esMayors.byName).length} mayors, ${esMeps.meps.length} MEPs`);
+console.log(`  PL: ${Object.keys(plGeo.postcodes).length} postcodes, ${Object.values(plDeputies.byVoivodeship).flat().length} deputies, ${Object.values(plSenators.byVoivodeship).flat().length} senators, ${plMeps.meps.length} MEPs`);

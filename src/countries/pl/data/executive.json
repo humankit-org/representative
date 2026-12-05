@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata (P35 President, P6 Prime Minister)",
+  "president": {
+    "name": "Karol Nawrocki",
+    "wikidataId": "Q17704749"
+  },
+  "primeMinister": {
+    "name": "Donald Tusk",
+    "wikidataId": "Q946"
+  }
+}

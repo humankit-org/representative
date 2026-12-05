@@ -218,17 +218,25 @@ best-effort; Barcelona is seeded explicitly because the capped Wikidata query
 drops it. Senators appointed by the autonomous communities are excluded.
 
 ### 4. Poland
-- [ ] Research and verify sources live
-- [ ] Postcode → gmina / powiat / województwo
-- [ ] Sejm
-- [ ] Senat
-- [ ] Government
-- [ ] European Parliament (53)
-- [ ] Party logos
-- [ ] Register, tests
-- [ ] Verify, build
+- [x] Research and verify sources live
+- [x] Postcode → city / powiat / voivodeship
+- [x] Sejm
+- [x] Senat
+- [x] Government
+- [x] European Parliament (53)
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
 
-Risk: Polish postcodes do not encode the gmina cleanly.
+Done: 22,090 postcodes, 460 active deputies, 99 senators, 53 MEPs, 3 party
+logos. Four panels: Sejm → Senate → Government → European Parliament.
+
+Notes: postcodes map to cities, powiats and voivodeships via the kody-pocztowe
+dataset; Sejm members come from `api.sejm.gov.pl` with official photos; senators
+from the Wikipedia membership table, mapped to a voivodeship through their
+largest city (one senator, Stargard, did not match). PiS, Civic Platform and
+Confederation have no reliably hotlinkable logo, so they fall back to text. The
+local tier is absent: no national open dataset for the ~2,500 gmina mayors.
 
 ### 5. Great Britain
 - [ ] Research and verify sources live

@@ -1,0 +1,731 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "pl.wikipedia.org — Senatorowie X kadencji",
+  "byVoivodeship": {
+    "Łódzkie": [
+      {
+        "id": "odzkie:arturdunin",
+        "name": "Artur Dunin",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 23",
+        "city": "Łódź"
+      },
+      {
+        "id": "odzkie:krzysztofkwiatkowski",
+        "name": "Krzysztof Kwiatkowski",
+        "party": "KWW Krzysztofa Kwiatkowskiego",
+        "district": "Okręg 24",
+        "city": "Łódź"
+      },
+      {
+        "id": "odzkie:maciejuczak",
+        "name": "Maciej Łuczak",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 26",
+        "city": "Pabianice"
+      },
+      {
+        "id": "odzkie:michasewerynski",
+        "name": "Michał Seweryński",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 27",
+        "city": "Zduńska Wola"
+      },
+      {
+        "id": "odzkie:przemysawbaszczyk",
+        "name": "Przemysław Błaszczyk",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 25",
+        "city": "Kutno"
+      },
+      {
+        "id": "odzkie:rafaambrozik",
+        "name": "Rafał Ambrozik",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 29",
+        "city": "Tomaszów Mazowiecki"
+      },
+      {
+        "id": "odzkie:wiesawdobkowski",
+        "name": "Wiesław Dobkowski",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 28",
+        "city": "Piotrków Trybunalski"
+      }
+    ],
+    "Wielkopolskie": [
+      {
+        "id": "wielkopolskie:adamszejnfeld",
+        "name": "Adam Szejnfeld",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 88",
+        "city": "Piła"
+      },
+      {
+        "id": "wielkopolskie:ewamatecka",
+        "name": "Ewa Matecka",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 95",
+        "city": "Ostrów Wielkopolski"
+      },
+      {
+        "id": "wielkopolskie:jadwigarotnicka",
+        "name": "Jadwiga Rotnicka",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 90",
+        "city": "Swarzędz"
+      },
+      {
+        "id": "wielkopolskie:janlibicki",
+        "name": "Jan Libicki",
+        "party": "Polskie Stronnictwo Ludowe",
+        "district": "Okręg 89",
+        "city": "Szamotuły"
+      },
+      {
+        "id": "wielkopolskie:januszpecherz",
+        "name": "Janusz Pęcherz",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 96",
+        "city": "Kalisz"
+      },
+      {
+        "id": "wielkopolskie:marcinbosacki",
+        "name": "Marcin Bosacki",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 91",
+        "city": "Poznań"
+      },
+      {
+        "id": "wielkopolskie:margaretabudner",
+        "name": "Margareta Budner",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 93",
+        "city": "Konin"
+      },
+      {
+        "id": "wielkopolskie:pawearndt",
+        "name": "Paweł Arndt",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 92",
+        "city": "Gniezno"
+      },
+      {
+        "id": "wielkopolskie:wojciechziemniak",
+        "name": "Wojciech Ziemniak",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 94",
+        "city": "Leszno"
+      }
+    ],
+    "Małopolskie": [
+      {
+        "id": "maopolskie:andrzejpajak",
+        "name": "Andrzej Pająk",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 30",
+        "city": "Oświęcim"
+      },
+      {
+        "id": "maopolskie:bogdanklich",
+        "name": "Bogdan Klich",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 33",
+        "city": "Kraków"
+      },
+      {
+        "id": "maopolskie:janhamerski",
+        "name": "Jan Hamerski",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 36",
+        "city": "Nowy Targ"
+      },
+      {
+        "id": "maopolskie:jerzyfedorowicz",
+        "name": "Jerzy Fedorowicz",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 32",
+        "city": "Kraków"
+      },
+      {
+        "id": "maopolskie:kazimierzwiatr",
+        "name": "Kazimierz Wiatr",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 35",
+        "city": "Tarnów"
+      },
+      {
+        "id": "maopolskie:marekpek",
+        "name": "Marek Pęk",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 31",
+        "city": "Olkusz"
+      },
+      {
+        "id": "maopolskie:wiktordurlak",
+        "name": "Wiktor Durlak",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 37",
+        "city": "Nowy Sącz"
+      },
+      {
+        "id": "maopolskie:wodzimierzbernacki",
+        "name": "Włodzimierz Bernacki",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 34",
+        "city": "Bochnia"
+      }
+    ],
+    "Śląskie": [
+      {
+        "id": "slaskie:agnieszkagorgonkomor",
+        "name": "Agnieszka Gorgoń-Komor",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 78",
+        "city": "Bielsko-Biała"
+      },
+      {
+        "id": "slaskie:beatamaeckalibera",
+        "name": "Beata Małecka-Libera",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 76",
+        "city": "Dąbrowa Górnicza"
+      },
+      {
+        "id": "slaskie:dorotatobiszowska",
+        "name": "Dorota Tobiszowska",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 74",
+        "city": "Ruda Śląska"
+      },
+      {
+        "id": "slaskie:ewagaweda",
+        "name": "Ewa Gawęda",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 72",
+        "city": "Jastrzębie-Zdrój"
+      },
+      {
+        "id": "slaskie:gabrielamorawskastanecka",
+        "name": "Gabriela Morawska-Stanecka",
+        "party": "Sojusz Lewicy Demokratycznej",
+        "district": "Okręg 75",
+        "city": "Tychy"
+      },
+      {
+        "id": "slaskie:halinabieda",
+        "name": "Halina Bieda",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 71",
+        "city": "Zabrze"
+      },
+      {
+        "id": "slaskie:joannasekua",
+        "name": "Joanna Sekuła",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 77",
+        "city": "Sosnowiec"
+      },
+      {
+        "id": "slaskie:marekplura",
+        "name": "Marek Plura",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 80",
+        "city": "Katowice"
+      },
+      {
+        "id": "slaskie:ryszardmajer",
+        "name": "Ryszard Majer",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 68",
+        "city": "Myszków"
+      },
+      {
+        "id": "slaskie:tadeuszkopec",
+        "name": "Tadeusz Kopeć",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 79",
+        "city": "Cieszyn"
+      },
+      {
+        "id": "slaskie:wojciechkonieczny",
+        "name": "Wojciech Konieczny",
+        "party": "Sojusz Lewicy Demokratycznej",
+        "district": "Okręg 69",
+        "city": "Częstochowa"
+      },
+      {
+        "id": "slaskie:wojciechpiecha",
+        "name": "Wojciech Piecha",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 73",
+        "city": "Rybnik"
+      },
+      {
+        "id": "slaskie:zygmuntfrankiewicz",
+        "name": "Zygmunt Frankiewicz",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 70",
+        "city": "Gliwice"
+      }
+    ],
+    "Lubelskie": [
+      {
+        "id": "lubelskie:grzegorzbierecki",
+        "name": "Grzegorz Bierecki",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 17",
+        "city": "Biała Podlaska"
+      },
+      {
+        "id": "lubelskie:grzegorzczelej",
+        "name": "Grzegorz Czelej",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 15",
+        "city": "Świdnik"
+      },
+      {
+        "id": "lubelskie:jacekbury",
+        "name": "Jacek Bury",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 16",
+        "city": "Lublin"
+      },
+      {
+        "id": "lubelskie:jerzychroscikowski",
+        "name": "Jerzy Chróścikowski",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 19",
+        "city": "Zamość"
+      },
+      {
+        "id": "lubelskie:jozefzajac",
+        "name": "Józef Zając",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 18",
+        "city": "Chełm"
+      },
+      {
+        "id": "lubelskie:stanisawgogacz",
+        "name": "Stanisław Gogacz",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 14",
+        "city": "Puławy"
+      }
+    ],
+    "Kujawsko-pomorskie": [
+      {
+        "id": "kujawskopomorskie:andrzejkobiak",
+        "name": "Andrzej Kobiak",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 9",
+        "city": "Bydgoszcz"
+      },
+      {
+        "id": "kujawskopomorskie:antonimezydo",
+        "name": "Antoni Mężydło",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 11",
+        "city": "Toruń"
+      },
+      {
+        "id": "kujawskopomorskie:jozefyczak",
+        "name": "Józef Łyczak",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 13",
+        "city": "Włocławek"
+      },
+      {
+        "id": "kujawskopomorskie:krzysztofbrejza",
+        "name": "Krzysztof Brejza",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 10",
+        "city": "Inowrocław"
+      },
+      {
+        "id": "kujawskopomorskie:ryszardbober",
+        "name": "Ryszard Bober",
+        "party": "Polskie Stronnictwo Ludowe",
+        "district": "Okręg 12",
+        "city": "Grudziądz"
+      }
+    ],
+    "Podlaskie": [
+      {
+        "id": "podlaskie:jacekbogucki",
+        "name": "Jacek Bogucki",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 61",
+        "city": "Bielsk Podlaski"
+      },
+      {
+        "id": "podlaskie:marekkomorowski",
+        "name": "Marek Komorowski",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 59",
+        "city": "Suwałki"
+      },
+      {
+        "id": "podlaskie:mariuszgromko",
+        "name": "Mariusz Gromko",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 60",
+        "city": "Białystok"
+      }
+    ],
+    "Mazowieckie": [
+      {
+        "id": "mazowieckie:aleksanderpociej",
+        "name": "Aleksander Pociej",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 45",
+        "city": "Warszawa"
+      },
+      {
+        "id": "mazowieckie:barbaraborysdamiecka",
+        "name": "Barbara Borys-Damięcka",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 43",
+        "city": "Warszawa"
+      },
+      {
+        "id": "mazowieckie:janjackowski",
+        "name": "Jan Jackowski",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 39",
+        "city": "Ciechanów"
+      },
+      {
+        "id": "mazowieckie:jolantahibner",
+        "name": "Jolanta Hibner",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 40",
+        "city": "Legionowo"
+      },
+      {
+        "id": "mazowieckie:kazimierzujazdowski",
+        "name": "Kazimierz Ujazdowski",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 44",
+        "city": "Warszawa"
+      },
+      {
+        "id": "mazowieckie:marekborowski",
+        "name": "Marek Borowski",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 42",
+        "city": "Warszawa"
+      },
+      {
+        "id": "mazowieckie:marekmartynowski",
+        "name": "Marek Martynowski",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 38",
+        "city": "Płock"
+      },
+      {
+        "id": "mazowieckie:mariakoc",
+        "name": "Maria Koc",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 47",
+        "city": "Mińsk Mazowiecki"
+      },
+      {
+        "id": "mazowieckie:michakaminski",
+        "name": "Michał Kamiński",
+        "party": "Polskie Stronnictwo Ludowe",
+        "district": "Okręg 41",
+        "city": "Pruszków"
+      },
+      {
+        "id": "mazowieckie:robertmamatow",
+        "name": "Robert Mamątow",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 46",
+        "city": "Ostrołęka"
+      },
+      {
+        "id": "mazowieckie:stanisawkarczewski",
+        "name": "Stanisław Karczewski",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 49",
+        "city": "Kozienice"
+      },
+      {
+        "id": "mazowieckie:waldemarkraska",
+        "name": "Waldemar Kraska",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 48",
+        "city": "Siedlce"
+      },
+      {
+        "id": "mazowieckie:wojciechskurkiewicz",
+        "name": "Wojciech Skurkiewicz",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 50",
+        "city": "Radom"
+      }
+    ],
+    "Pomorskie": [
+      {
+        "id": "pomorskie:bogdanborusewicz",
+        "name": "Bogdan Borusewicz",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 65",
+        "city": "Gdańsk"
+      },
+      {
+        "id": "pomorskie:kazimierzkleina",
+        "name": "Kazimierz Kleina",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 62",
+        "city": "Słupsk"
+      },
+      {
+        "id": "pomorskie:leszekczarnobaj",
+        "name": "Leszek Czarnobaj",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 67",
+        "city": "Malbork"
+      },
+      {
+        "id": "pomorskie:ryszardswilski",
+        "name": "Ryszard Świlski",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 66",
+        "city": "Tczew"
+      },
+      {
+        "id": "pomorskie:sawomirrybicki",
+        "name": "Sławomir Rybicki",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 64",
+        "city": "Gdynia"
+      },
+      {
+        "id": "pomorskie:stanisawlamczyk",
+        "name": "Stanisław Lamczyk",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 63",
+        "city": "Chojnice"
+      }
+    ],
+    "Dolnośląskie": [
+      {
+        "id": "dolnoslaskie:agnieszkakoaczleszczynska",
+        "name": "Agnieszka Kołacz-Leszczyńska",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 4",
+        "city": "Wałbrzych"
+      },
+      {
+        "id": "dolnoslaskie:aleksanderszwed",
+        "name": "Aleksander Szwed",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 5",
+        "city": "Dzierżoniów"
+      },
+      {
+        "id": "dolnoslaskie:alicjachybicka",
+        "name": "Alicja Chybicka",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 7",
+        "city": "Wrocław"
+      },
+      {
+        "id": "dolnoslaskie:barbarazdrojewska",
+        "name": "Barbara Zdrojewska",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 8",
+        "city": "Wrocław"
+      },
+      {
+        "id": "dolnoslaskie:bogdanzdrojewski",
+        "name": "Bogdan Zdrojewski",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 6",
+        "city": "Oleśnica"
+      },
+      {
+        "id": "dolnoslaskie:dorotaczudowska",
+        "name": "Dorota Czudowska",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 3",
+        "city": "Legnica"
+      },
+      {
+        "id": "dolnoslaskie:krzysztofmroz",
+        "name": "Krzysztof Mróz",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 2",
+        "city": "Jelenia Góra"
+      },
+      {
+        "id": "dolnoslaskie:rafaslusarz",
+        "name": "Rafał Ślusarz",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 1",
+        "city": "Bolesławiec"
+      }
+    ],
+    "Opolskie": [
+      {
+        "id": "opolskie:beniamingodyla",
+        "name": "Beniamin Godyla",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 53",
+        "city": "Kędzierzyn-Koźle"
+      },
+      {
+        "id": "opolskie:danutajazowiecka",
+        "name": "Danuta Jazłowiecka",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 52",
+        "city": "Opole"
+      },
+      {
+        "id": "opolskie:jerzyczerwinski",
+        "name": "Jerzy Czerwiński",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 51",
+        "city": "Nysa"
+      }
+    ],
+    "Lubuskie": [
+      {
+        "id": "lubuskie:robertdowhan",
+        "name": "Robert Dowhan",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 20",
+        "city": "Zielona Góra"
+      },
+      {
+        "id": "lubuskie:wadimtyszkiewicz",
+        "name": "Wadim Tyszkiewicz",
+        "party": "KWW Wadim Tyszkiewicz",
+        "district": "Okręg 22",
+        "city": "Nowa Sól"
+      },
+      {
+        "id": "lubuskie:wadysawkomarnicki",
+        "name": "Władysław Komarnicki",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 21",
+        "city": "Gorzów Wielkopolski"
+      }
+    ],
+    "Zachodniopomorskie": [
+      {
+        "id": "zachodniopomorskie:januszgromek",
+        "name": "Janusz Gromek",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 99",
+        "city": "Kołobrzeg"
+      },
+      {
+        "id": "zachodniopomorskie:stanisawgawowski",
+        "name": "Stanisław Gawłowski",
+        "party": "KWW Demokracja Obywatelska",
+        "district": "Okręg 100",
+        "city": "Koszalin"
+      },
+      {
+        "id": "zachodniopomorskie:tomaszgrodzki",
+        "name": "Tomasz Grodzki",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 97",
+        "city": "Szczecin"
+      }
+    ],
+    "Podkarpackie": [
+      {
+        "id": "podkarpackie:alicjazajac",
+        "name": "Alicja Zając",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 57",
+        "city": "Krosno"
+      },
+      {
+        "id": "podkarpackie:janinasagatowska",
+        "name": "Janina Sagatowska",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 54",
+        "city": "Stalowa Wola"
+      },
+      {
+        "id": "podkarpackie:mieczysawgolba",
+        "name": "Mieczysław Golba",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 58",
+        "city": "Przemyśl"
+      },
+      {
+        "id": "podkarpackie:stanisawozog",
+        "name": "Stanisław Ożóg",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 56",
+        "city": "Rzeszów"
+      },
+      {
+        "id": "podkarpackie:zdzisawpupa",
+        "name": "Zdzisław Pupa",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 55",
+        "city": "Mielec"
+      }
+    ],
+    "Warmińsko-mazurskie": [
+      {
+        "id": "warminskomazurskie:bogusawaorzechowska",
+        "name": "Bogusława Orzechowska",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 85",
+        "city": "Ostróda"
+      },
+      {
+        "id": "warminskomazurskie:jerzywcisa",
+        "name": "Jerzy Wcisła",
+        "party": "KKW Koalicja Obywatelska PO.N iPL Zieloni",
+        "district": "Okręg 84",
+        "city": "Elbląg"
+      },
+      {
+        "id": "warminskomazurskie:lidiastaron",
+        "name": "Lidia Staroń",
+        "party": "KWW Lidia Staroń – Zawsze po stronie ludzi",
+        "district": "Okręg 86",
+        "city": "Olsztyn"
+      },
+      {
+        "id": "warminskomazurskie:magorzatakopiczko",
+        "name": "Małgorzata Kopiczko",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 87",
+        "city": "Ełk"
+      }
+    ],
+    "Świętokrzyskie": [
+      {
+        "id": "swietokrzyskie:jacekwosowicz",
+        "name": "Jacek Włosowicz",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 81",
+        "city": "Końskie"
+      },
+      {
+        "id": "swietokrzyskie:jarosawrusiecki",
+        "name": "Jarosław Rusiecki",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 82",
+        "city": "Ostrowiec Świętokrzyski"
+      },
+      {
+        "id": "swietokrzyskie:krzysztofson",
+        "name": "Krzysztof Słoń",
+        "party": "Prawo i Sprawiedliwość",
+        "district": "Okręg 83",
+        "city": "Kielce"
+      }
+    ]
+  }
+}

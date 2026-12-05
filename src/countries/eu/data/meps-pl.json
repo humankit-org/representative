@@ -1,0 +1,378 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "https://en.wikipedia.org/wiki/List_of_members_of_the_European_Parliament_for_Poland,_2024%E2%80%932029",
+  "note": "term snapshot from the Wikipedia delegation page",
+  "meps": [
+    {
+      "id": "janusz-lewandowski",
+      "name": "Janusz Lewandowski",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Pomeranian"
+    },
+    {
+      "id": "magdalena-adamowicz",
+      "name": "Magdalena Adamowicz",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Pomeranian"
+    },
+    {
+      "id": "piotr-muller",
+      "name": "Piotr Müller",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Pomeranian"
+    },
+    {
+      "id": "krzysztof-brejza",
+      "name": "Krzysztof Brejza",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Kuyavian-Pomeranian"
+    },
+    {
+      "id": "kosma-z-otowski",
+      "name": "Kosma Złotowski",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Kuyavian-Pomeranian"
+    },
+    {
+      "id": "jacek-protas",
+      "name": "Jacek Protas",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Podlaskie Warmian-Masurian"
+    },
+    {
+      "id": "maciej-wasik",
+      "name": "Maciej Wąsik",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Podlaskie Warmian-Masurian"
+    },
+    {
+      "id": "micha-kobosko",
+      "name": "Michał Kobosko",
+      "party": "PL2050",
+      "epGroup": "Renew",
+      "constituency": "Warsaw"
+    },
+    {
+      "id": "ewa-zajaczkowska-hernik",
+      "name": "Ewa Zajączkowska-Hernik",
+      "party": "NN",
+      "epGroup": "ESN",
+      "constituency": "Warsaw"
+    },
+    {
+      "id": "kamila-gasiuk-pihowicz",
+      "name": "Kamila Gasiuk-Pihowicz",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Warsaw"
+    },
+    {
+      "id": "micha-szczerba",
+      "name": "Michał Szczerba",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Warsaw"
+    },
+    {
+      "id": "hanna-gronkiewicz-waltzsince-10-october-2024",
+      "name": "Hanna Gronkiewicz-WaltzSince 10 October 2024",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Warsaw"
+    },
+    {
+      "id": "robert-biedron",
+      "name": "Robert Biedroń",
+      "party": "NL",
+      "epGroup": "S&D",
+      "constituency": "Warsaw"
+    },
+    {
+      "id": "ma-gorzata-gosiewska",
+      "name": "Małgorzata Gosiewska",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Warsaw"
+    },
+    {
+      "id": "tobiasz-bochenski",
+      "name": "Tobiasz Bocheński",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Warsaw"
+    },
+    {
+      "id": "andrzej-halicki",
+      "name": "Andrzej Halicki",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Masovian"
+    },
+    {
+      "id": "adam-bielan",
+      "name": "Adam Bielan",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Masovian"
+    },
+    {
+      "id": "jacek-ozdoba",
+      "name": "Jacek Ozdoba",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Masovian"
+    },
+    {
+      "id": "dariusz-jonski",
+      "name": "Dariusz Joński",
+      "party": "iPL",
+      "epGroup": "EPP",
+      "constituency": "Łódź"
+    },
+    {
+      "id": "waldemar-buda",
+      "name": "Waldemar Buda",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Łódź"
+    },
+    {
+      "id": "krzysztof-hetman",
+      "name": "Krzysztof Hetman",
+      "party": "PSL",
+      "epGroup": "EPP",
+      "constituency": "Greater Poland"
+    },
+    {
+      "id": "anna-bry-ka",
+      "name": "Anna Bryłka",
+      "party": "RN",
+      "epGroup": "PfE",
+      "constituency": "Greater Poland"
+    },
+    {
+      "id": "ewa-kopacz",
+      "name": "Ewa Kopacz",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Greater Poland"
+    },
+    {
+      "id": "micha-wawrykiewicz",
+      "name": "Michał Wawrykiewicz",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Greater Poland"
+    },
+    {
+      "id": "joanna-scheuring-wielgus",
+      "name": "Joanna Scheuring-Wielgus",
+      "party": "NL",
+      "epGroup": "S&D",
+      "constituency": "Greater Poland"
+    },
+    {
+      "id": "marlena-malag",
+      "name": "Marlena Maląg",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Greater Poland"
+    },
+    {
+      "id": "marta-wcis-o",
+      "name": "Marta Wcisło",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Lublin"
+    },
+    {
+      "id": "mariusz-kaminski",
+      "name": "Mariusz Kamiński",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Lublin"
+    },
+    {
+      "id": "tomasz-buczek",
+      "name": "Tomasz Buczek",
+      "party": "RN",
+      "epGroup": "PfE",
+      "constituency": "Subcarpathian"
+    },
+    {
+      "id": "elzbieta-ukacijewska",
+      "name": "Elżbieta Łukacijewska",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Subcarpathian"
+    },
+    {
+      "id": "daniel-obajtek",
+      "name": "Daniel Obajtek",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Subcarpathian"
+    },
+    {
+      "id": "bogdan-rzonca",
+      "name": "Bogdan Rzońca",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Subcarpathian"
+    },
+    {
+      "id": "adam-jarubas",
+      "name": "Adam Jarubas",
+      "party": "PSL",
+      "epGroup": "EPP",
+      "constituency": "Lesser Poland and Świętokrzyskie"
+    },
+    {
+      "id": "grzegorz-braun",
+      "name": "Grzegorz Braun",
+      "party": "KKP",
+      "epGroup": "NI",
+      "constituency": "Lesser Poland and Świętokrzyskie"
+    },
+    {
+      "id": "bart-omiej-sienkiewicz",
+      "name": "Bartłomiej Sienkiewicz",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Lesser Poland and Świętokrzyskie"
+    },
+    {
+      "id": "jagna-marczu-ajtis-walczak",
+      "name": "Jagna Marczułajtis-Walczak",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Lesser Poland and Świętokrzyskie"
+    },
+    {
+      "id": "beata-szyd-o",
+      "name": "Beata Szydło",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Lesser Poland and Świętokrzyskie"
+    },
+    {
+      "id": "arkadiusz-mularczyk",
+      "name": "Arkadiusz Mularczyk",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Lesser Poland and Świętokrzyskie"
+    },
+    {
+      "id": "dominik-tarczynski",
+      "name": "Dominik Tarczyński",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Lesser Poland and Świętokrzyskie"
+    },
+    {
+      "id": "marcin-sypniewski",
+      "name": "Marcin Sypniewski",
+      "party": "NN",
+      "epGroup": "ESN",
+      "constituency": "Silesian"
+    },
+    {
+      "id": "borys-budka",
+      "name": "Borys Budka",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Silesian"
+    },
+    {
+      "id": "miros-awa-nykiel",
+      "name": "Mirosława Nykiel",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Silesian"
+    },
+    {
+      "id": "ukasz-kohut",
+      "name": "Łukasz Kohut",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Silesian"
+    },
+    {
+      "id": "jadwiga-wisniewska",
+      "name": "Jadwiga Wiśniewska",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Silesian"
+    },
+    {
+      "id": "patryk-jaki",
+      "name": "Patryk Jaki",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Silesian"
+    },
+    {
+      "id": "stanis-aw-tyszka",
+      "name": "Stanisław Tyszka",
+      "party": "NN",
+      "epGroup": "ESN",
+      "constituency": "Lower Silesian and Opole"
+    },
+    {
+      "id": "bogdan-zdrojewski",
+      "name": "Bogdan Zdrojewski",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Lower Silesian and Opole"
+    },
+    {
+      "id": "andrzej-bu-a",
+      "name": "Andrzej Buła",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Lower Silesian and Opole"
+    },
+    {
+      "id": "krzysztof-smiszek",
+      "name": "Krzysztof Śmiszek",
+      "party": "NL",
+      "epGroup": "S&D",
+      "constituency": "Lower Silesian and Opole"
+    },
+    {
+      "id": "anna-zalewska",
+      "name": "Anna Zalewska",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Lower Silesian and Opole"
+    },
+    {
+      "id": "micha-dworczyk",
+      "name": "Michał Dworczyk",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Lower Silesian and Opole"
+    },
+    {
+      "id": "bartosz-ar-ukowicz",
+      "name": "Bartosz Arłukowicz",
+      "party": "PO",
+      "epGroup": "EPP",
+      "constituency": "Lubusz and West Pomeranian"
+    },
+    {
+      "id": "joachim-brudzinski",
+      "name": "Joachim Brudziński",
+      "party": "PiS",
+      "epGroup": "ECR",
+      "constituency": "Lubusz and West Pomeranian"
+    }
+  ]
+}

@@ -101,6 +101,11 @@ const PARTIES = {
     "Coalición Canaria": "Coalición Canaria.svg",
     UPN: "Logo UPN 2017.svg",
   },
+  pl: {
+    PSL: "Logo of the Polish People's Party (2019 color).svg",
+    "Polska 2050": "Logo of the Poland 2050 (2023).svg",
+    "Nowa Lewica": "Nowa Lewica 2023.svg",
+  },
 };
 
 // observed label -> canonical label
@@ -159,6 +164,7 @@ const ALIASES = {
   },
   it: {},
   es: {},
+  pl: {},
 };
 
 function url(file) {
