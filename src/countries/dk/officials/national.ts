@@ -1,0 +1,60 @@
+import type { Official } from "@/core/types";
+import folketingData from "../data/folketing.json";
+
+export interface MemberRecord {
+  id: string;
+  name: string;
+  party: string | null;
+  partyShort: string | null;
+  storkreds: string | null;
+  minister: string | null;
+  email: string | null;
+  photoUrl: string | null;
+  sourceUrl: string | null;
+}
+
+export const MEMBERS = (folketingData as unknown as { members: MemberRecord[] }).members;
+export const FOLKETING_UPDATED_AT = (folketingData as unknown as { generatedAt: string })
+  .generatedAt;
+export const FOLKETING_NOTE = (folketingData as unknown as { note: string }).note;
+export const FOLKETING_SOURCE = {
+  source: (folketingData as unknown as { source: string }).source,
+  generatedAt: FOLKETING_UPDATED_AT,
+};
+
+function toOfficial(member: MemberRecord, role: string): Official {
+  return {
+    id: `dk:oda:aktor:${member.id}`,
+    name: member.name,
+    role,
+    category: "national",
+    scope: "district",
+    party: member.party ?? undefined,
+    constituency: member.storkreds ?? undefined,
+    photoUrl: member.photoUrl ?? undefined,
+    contact: member.email ? { email: member.email } : undefined,
+    sourceUrl: member.sourceUrl ?? "https://www.ft.dk/da/medlemmer",
+    source: "Folketinget (ODA)",
+    updatedAt: FOLKETING_UPDATED_AT,
+  };
+}
+
+export function membersForStorkreds(storkreds?: string): Official[] {
+  if (!storkreds) return [];
+
+  return MEMBERS.filter((member) => member.storkreds === storkreds)
+    .map((member) => toOfficial(member, "Member of the Folketing"))
+    .sort((a, b) => a.name.localeCompare(b.name, "da"));
+}
+
+/** Members currently holding a ministerial post, regardless of constituency. */
+export function currentMinisters(): Official[] {
+  return MEMBERS.filter((member) => member.minister)
+    .map((member) => ({
+      ...toOfficial(member, member.minister as string),
+      category: "government" as const,
+      scope: "at-large" as const,
+      constituency: undefined,
+    }))
+    .sort((a, b) => a.role.localeCompare(b.role, "da"));
+}

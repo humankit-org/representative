@@ -1,0 +1,398 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata SPARQL: P6 (head of government) on Q2177636",
+  "byKommune": {
+    "Albertslund": {
+      "name": "Lars Gravgaard Hansen",
+      "wikidataId": "Q136869154"
+    },
+    "Allerød": {
+      "name": "Clara Rao",
+      "wikidataId": "Q136954883"
+    },
+    "Assens": {
+      "name": "Søren Steen Andersen",
+      "wikidataId": "Q15551215"
+    },
+    "Ballerup": {
+      "name": "Jesper Würtzen",
+      "wikidataId": "Q12319688"
+    },
+    "Billund": {
+      "name": "Stephanie Storbank",
+      "wikidataId": "Q110359542"
+    },
+    "Bornholm": {
+      "name": "Frederik Tolstrup",
+      "wikidataId": "Q136954956"
+    },
+    "Brøndby": {
+      "name": "Maja Højgaard",
+      "wikidataId": "Q125949087"
+    },
+    "Brønderslev": {
+      "name": "Mikael Klitgaard",
+      "wikidataId": "Q12327115"
+    },
+    "Dragør": {
+      "name": "Kenneth Gøtterup",
+      "wikidataId": "Q109689760"
+    },
+    "Egedal": {
+      "name": "Birgitte Neergaard-Kofod",
+      "wikidataId": "Q136955014"
+    },
+    "Esbjerg": {
+      "name": "Jesper Frost Rasmussen",
+      "wikidataId": "Q46996605"
+    },
+    "Fanø": {
+      "name": "Frank Jensen",
+      "wikidataId": "Q110359524"
+    },
+    "Favrskov": {
+      "name": "Lars Storgaard",
+      "wikidataId": "Q23777439"
+    },
+    "Faxe": {
+      "name": "Mikkel Dam",
+      "wikidataId": "Q137527801"
+    },
+    "Fredensborg": {
+      "name": "Thomas Lykke Pedersen",
+      "wikidataId": "Q12339232"
+    },
+    "Fredericia": {
+      "name": "Peder Tind",
+      "wikidataId": "Q136955104"
+    },
+    "Frederiksberg": {
+      "name": "Michael Vindfeldt",
+      "wikidataId": "Q109609986"
+    },
+    "Frederikshavn": {
+      "name": "Jon Andersen",
+      "wikidataId": "Q136868827"
+    },
+    "Frederikssund": {
+      "name": "Anne Sofie Uhrskov",
+      "wikidataId": "Q136955134"
+    },
+    "Furesø": {
+      "name": "Nicolai Bechfeldt",
+      "wikidataId": "Q136955162"
+    },
+    "Faaborg-Midtfyn": {
+      "name": "Anstina Krogh",
+      "wikidataId": "Q136955193"
+    },
+    "Gentofte": {
+      "name": "Michael Fenger",
+      "wikidataId": "Q4992926"
+    },
+    "Gladsaxe": {
+      "name": "Serdal Benli",
+      "wikidataId": "Q12335026"
+    },
+    "Glostrup": {
+      "name": "Kasper Damsgaard",
+      "wikidataId": "Q109906261"
+    },
+    "Greve": {
+      "name": "Pernille Beckmann",
+      "wikidataId": "Q28759753"
+    },
+    "Gribskov": {
+      "name": "Trine Mette Egetved-Sørensen",
+      "wikidataId": "Q124376707"
+    },
+    "Guldborgsund": {
+      "name": "Simon Hansen",
+      "wikidataId": "Q110359540"
+    },
+    "Haderslev": {
+      "name": "Mads Skau",
+      "wikidataId": "Q110359536"
+    },
+    "Halsnæs": {
+      "name": "Steffen Jensen",
+      "wikidataId": "Q46996640"
+    },
+    "Hedensted": {
+      "name": "Ole Vind",
+      "wikidataId": "Q110359539"
+    },
+    "Helsingør": {
+      "name": "Benedikte Kiær",
+      "wikidataId": "Q2895762"
+    },
+    "Herlev": {
+      "name": "Marco Damgaard",
+      "wikidataId": "Q131546158"
+    },
+    "Herning": {
+      "name": "Dorte West",
+      "wikidataId": "Q104502499"
+    },
+    "Hillerød": {
+      "name": "Christoffer Lorenzen",
+      "wikidataId": "Q136831718"
+    },
+    "Hjørring": {
+      "name": "Søren Smalbro",
+      "wikidataId": "Q109647522"
+    },
+    "Holbæk": {
+      "name": "Christina Krzyrosiak Hansen",
+      "wikidataId": "Q43397758"
+    },
+    "Holstebro": {
+      "name": "Q136955306",
+      "wikidataId": "Q136955306"
+    },
+    "Horsens": {
+      "name": "Peter Sørensen",
+      "wikidataId": "Q12331736"
+    },
+    "Hvidovre": {
+      "name": "Anders Wolf Andresen",
+      "wikidataId": "Q109906272"
+    },
+    "Høje Taastrup": {
+      "name": "Michael Ziegler",
+      "wikidataId": "Q12327017"
+    },
+    "Hørsholm": {
+      "name": "Morten Slotved",
+      "wikidataId": "Q12327742"
+    },
+    "Ikast-Brande": {
+      "name": "Ib Boye Lauritsen",
+      "wikidataId": "Q46996677"
+    },
+    "Ishøj": {
+      "name": "Merete Amdisen",
+      "wikidataId": "Q110359537"
+    },
+    "Jammerbugt": {
+      "name": "Christian Hem",
+      "wikidataId": "Q136955355"
+    },
+    "Kalundborg": {
+      "name": "Martin Damm",
+      "wikidataId": "Q12326241"
+    },
+    "Kerteminde": {
+      "name": "Michael Nielsen",
+      "wikidataId": "Q136955365"
+    },
+    "Kolding": {
+      "name": "Jakob Ville",
+      "wikidataId": "Q136955370"
+    },
+    "København": {
+      "name": "Sisse Marie Welling",
+      "wikidataId": "Q30718343"
+    },
+    "Køge": {
+      "name": "Ken Kristensen",
+      "wikidataId": "Q136955382"
+    },
+    "Langeland": {
+      "name": "Jørgen Nielsen",
+      "wikidataId": "Q136955418"
+    },
+    "Lejre": {
+      "name": "Mikael Ralf Larsen",
+      "wikidataId": "Q136955421"
+    },
+    "Lemvig": {
+      "name": "Q137545532",
+      "wikidataId": "Q137545532"
+    },
+    "Lolland": {
+      "name": "Marie-Louise Brehm Nielsen",
+      "wikidataId": "Q136903026"
+    },
+    "Lyngby-Taarbæk": {
+      "name": "Sofia Osmani",
+      "wikidataId": "Q15278506"
+    },
+    "Læsø": {
+      "name": "Niels Odgaard",
+      "wikidataId": "Q136955436"
+    },
+    "Mariagerfjord": {
+      "name": "Jesper Skov Mikkelsen",
+      "wikidataId": "Q136955439"
+    },
+    "Middelfart": {
+      "name": "Anders Møllegård",
+      "wikidataId": "Q136867870"
+    },
+    "Morsø": {
+      "name": "Jens Dahlgaard",
+      "wikidataId": "Q136955445"
+    },
+    "Norddjurs": {
+      "name": "Kasper Bjerregaard",
+      "wikidataId": "Q110359533"
+    },
+    "Nordfyns": {
+      "name": "Mette Landtved-Holm",
+      "wikidataId": "Q118296698"
+    },
+    "Nyborg": {
+      "name": "Kenneth Muhs",
+      "wikidataId": "Q15298627"
+    },
+    "Næstved": {
+      "name": "Kenneth Sørensen",
+      "wikidataId": "Q136955470"
+    },
+    "Odder": {
+      "name": "Lone Jakobi",
+      "wikidataId": "Q62060106"
+    },
+    "Odense": {
+      "name": "Peter Rahbæk Juel",
+      "wikidataId": "Q12331698"
+    },
+    "Odsherred": {
+      "name": "Hanne Pigonska",
+      "wikidataId": "Q136955482"
+    },
+    "Randers": {
+      "name": "Rosa Lykke Yde",
+      "wikidataId": "Q136955502"
+    },
+    "Rebild": {
+      "name": "Jesper Greth",
+      "wikidataId": "Q109968627"
+    },
+    "Ringkøbing-Skjern": {
+      "name": "Lone Andersen",
+      "wikidataId": "Q62011374"
+    },
+    "Ringsted": {
+      "name": "Andreas Karlsen",
+      "wikidataId": "Q136955516"
+    },
+    "Roskilde": {
+      "name": "Tomas Breddam",
+      "wikidataId": "Q67718843"
+    },
+    "Rudersdal": {
+      "name": "Ann Sofie Orth",
+      "wikidataId": "Q109906253"
+    },
+    "Rødovre": {
+      "name": "Britt Jensen",
+      "wikidataId": "Q87830403"
+    },
+    "Samsø": {
+      "name": "Per Urban Olsen",
+      "wikidataId": "Q136955522"
+    },
+    "Silkeborg": {
+      "name": "Helle Gade",
+      "wikidataId": "Q110359526"
+    },
+    "Skanderborg": {
+      "name": "Frands Fischer",
+      "wikidataId": "Q63216110"
+    },
+    "Skive": {
+      "name": "Alfred Brunsgaard",
+      "wikidataId": "Q136840382"
+    },
+    "Slagelse": {
+      "name": "Knud Vincents",
+      "wikidataId": "Q110359535"
+    },
+    "Solrød": {
+      "name": "Emil Blücher",
+      "wikidataId": "Q109866473"
+    },
+    "Sorø": {
+      "name": "Jakob Spliid",
+      "wikidataId": "Q136955540"
+    },
+    "Stevns": {
+      "name": "Anette Mortensen",
+      "wikidataId": "Q46996773"
+    },
+    "Struer": {
+      "name": "Marianne Bredal",
+      "wikidataId": "Q50354006"
+    },
+    "Svendborg": {
+      "name": "Bo Hansen",
+      "wikidataId": "Q46996782"
+    },
+    "Syddjurs": {
+      "name": "Michael Stegger Jensen",
+      "wikidataId": "Q109968644"
+    },
+    "Sønderborg": {
+      "name": "Erik Lauritzen",
+      "wikidataId": "Q16063689"
+    },
+    "Thisted": {
+      "name": "Niels Jørgen Pedersen",
+      "wikidataId": "Q12328828"
+    },
+    "Tønder": {
+      "name": "Jørgen Popp Petersen",
+      "wikidataId": "Q110359531"
+    },
+    "Tårnby": {
+      "name": "Allan S. Andersen",
+      "wikidataId": "Q46996877"
+    },
+    "Vallensbæk": {
+      "name": "Henrik Bo Fomsgaard Rasmussen",
+      "wikidataId": "Q12316317"
+    },
+    "Varde": {
+      "name": "Sarah Andersen",
+      "wikidataId": "Q132809955"
+    },
+    "Vejen": {
+      "name": "Christian Lund",
+      "wikidataId": "Q136955562"
+    },
+    "Vejle": {
+      "name": "Jens Ejner Christensen",
+      "wikidataId": "Q18199395"
+    },
+    "Vesthimmerlands": {
+      "name": "Per Bach Laursen",
+      "wikidataId": "Q12331286"
+    },
+    "Viborg": {
+      "name": "Katrine Fusager Rohde",
+      "wikidataId": "Q136892399"
+    },
+    "Vordingborg": {
+      "name": "Michael Seiding Larsen",
+      "wikidataId": "Q30081864"
+    },
+    "Ærø": {
+      "name": "Peter Hansted",
+      "wikidataId": "Q109609919"
+    },
+    "Aabenraa": {
+      "name": "Jan Riber Jakobsen",
+      "wikidataId": "Q110359529"
+    },
+    "Aalborg": {
+      "name": "Lasse Frimand Jensen",
+      "wikidataId": "Q119726465"
+    },
+    "Aarhus": {
+      "name": "Anders Winnerskjold",
+      "wikidataId": "Q126392430"
+    }
+  }
+}

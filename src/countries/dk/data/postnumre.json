@@ -1,0 +1,7851 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "http://data.information.dk/open/dagi/geojson/dagi-500-postnumre.geojson joined onto DAGI kommuner",
+  "postcodes": {
+    "1000": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1001": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1002": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1003": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1004": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1005": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1006": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1007": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1008": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1009": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1010": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1011": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1012": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1013": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1014": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1015": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1016": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1017": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1018": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1019": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1020": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1021": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1022": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1023": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1024": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1025": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1026": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1027": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1028": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1029": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1030": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1031": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1032": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1033": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1034": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1035": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1036": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1037": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1038": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1039": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1040": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1041": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1042": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1043": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1044": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1045": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1046": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1047": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1048": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1049": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1050": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1051": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1052": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1053": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1054": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1055": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1056": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1057": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1058": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1059": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1060": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1061": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1062": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1063": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1064": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1065": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1066": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1067": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1068": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1069": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1070": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1071": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1072": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1073": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1074": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1075": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1076": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1077": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1078": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1079": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1080": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1081": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1082": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1083": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1084": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1085": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1086": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1087": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1088": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1089": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1090": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1091": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1092": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1093": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1094": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1095": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1096": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1097": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1098": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1099": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1100": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1101": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1102": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1103": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1104": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1105": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1106": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1107": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1108": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1109": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1110": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1111": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1112": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1113": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1114": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1115": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1116": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1117": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1118": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1119": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1120": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1121": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1122": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1123": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1124": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1125": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1126": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1127": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1128": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1129": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1130": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1131": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1132": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1133": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1134": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1135": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1136": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1137": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1138": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1139": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1140": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1141": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1142": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1143": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1144": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1145": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1146": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1147": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1148": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1149": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1150": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1151": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1152": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1153": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1154": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1155": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1156": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1157": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1158": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1159": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1160": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1161": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1162": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1163": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1164": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1165": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1166": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1167": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1168": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1169": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1170": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1171": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1172": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1173": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1174": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1175": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1176": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1177": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1178": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1179": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1180": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1181": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1182": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1183": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1184": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1185": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1186": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1187": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1188": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1189": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1190": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1191": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1192": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1193": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1194": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1195": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1196": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1197": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1198": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1199": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1200": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1201": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1202": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1203": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1204": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1205": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1206": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1207": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1208": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1209": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1210": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1211": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1212": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1213": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1214": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1215": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1216": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1217": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1218": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1219": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1220": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1221": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1222": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1223": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1224": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1225": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1226": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1227": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1228": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1229": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1230": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1231": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1232": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1233": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1234": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1235": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1236": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1237": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1238": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1239": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1240": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1241": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1242": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1243": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1244": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1245": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1246": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1247": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1248": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1249": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1250": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1251": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1252": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1253": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1254": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1255": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1256": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1257": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1258": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1259": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1260": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1261": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1262": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1263": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1264": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1265": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1266": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1267": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1268": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1269": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1270": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1271": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1272": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1273": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1274": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1275": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1276": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1277": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1278": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1279": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1280": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1281": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1282": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1283": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1284": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1285": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1286": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1287": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1288": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1289": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1290": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1291": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1292": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1293": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1294": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1295": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1296": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1297": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1298": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1299": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1300": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1301": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1302": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1303": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1304": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1305": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1306": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1307": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1308": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1309": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1310": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1311": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1312": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1313": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1314": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1315": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1316": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1317": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1318": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1319": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1320": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1321": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1322": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1323": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1324": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1325": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1326": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1327": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1328": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1329": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1330": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1331": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1332": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1333": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1334": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1335": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1336": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1337": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1338": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1339": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1340": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1341": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1342": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1343": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1344": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1345": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1346": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1347": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1348": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1349": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1350": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1351": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1352": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1353": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1354": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1355": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1356": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1357": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1358": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1359": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1360": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1361": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1362": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1363": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1364": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1365": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1366": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1367": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1368": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1369": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1370": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1371": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1372": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1373": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1374": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1375": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1376": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1377": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1378": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1379": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1380": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1381": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1382": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1383": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1384": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1385": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1386": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1387": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1388": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1389": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1390": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1391": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1392": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1393": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1394": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1395": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1396": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1397": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1398": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1399": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1400": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1401": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1402": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1403": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1404": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1405": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1406": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1407": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1408": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1409": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1410": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1411": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1412": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1413": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1414": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1415": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1416": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1417": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1418": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1419": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1420": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1421": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1422": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1423": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1424": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1425": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1426": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1427": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1428": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1429": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1430": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1431": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1432": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1433": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1434": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1435": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1436": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1437": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1438": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1439": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1440": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1441": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1442": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1443": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1444": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1445": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1446": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1447": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1448": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1449": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1450": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1451": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1452": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1453": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1454": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1455": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1456": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1457": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1458": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1459": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1460": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1461": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1462": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1463": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1464": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1465": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1466": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1467": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1468": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1469": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1470": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1471": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1472": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1473": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1474": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1475": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1476": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1477": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1478": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1479": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1480": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1481": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1482": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1483": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1484": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1485": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1486": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1487": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1488": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1489": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1490": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1491": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1492": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1493": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1494": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1495": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1496": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1497": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1498": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1499": {
+      "city": "København K",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1500": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1501": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1502": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1503": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1504": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1505": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1506": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1507": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1508": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1509": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1510": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1511": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1512": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1513": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1514": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1515": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1516": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1517": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1518": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1519": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1520": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1521": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1522": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1523": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1524": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1525": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1526": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1527": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1528": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1529": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1530": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1531": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1532": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1533": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1534": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1535": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1536": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1537": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1538": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1539": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1540": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1541": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1542": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1543": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1544": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1545": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1546": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1547": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1548": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1549": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1550": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1551": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1552": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1553": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1554": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1555": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1556": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1557": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1558": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1559": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1560": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1561": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1562": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1563": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1564": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1565": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1566": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1567": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1568": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1569": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1570": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1571": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1572": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1573": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1574": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1575": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1576": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1577": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1578": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1579": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1580": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1581": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1582": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1583": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1584": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1585": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1586": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1587": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1588": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1589": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1590": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1591": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1592": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1593": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1594": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1595": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1596": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1597": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1598": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1599": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1600": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1601": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1602": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1603": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1604": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1605": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1606": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1607": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1608": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1609": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1610": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1611": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1612": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1613": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1614": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1615": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1616": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1617": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1618": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1619": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1620": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1621": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1622": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1623": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1624": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1625": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1626": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1627": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1628": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1629": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1630": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1631": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1632": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1633": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1634": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1635": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1636": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1637": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1638": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1639": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1640": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1641": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1642": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1643": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1644": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1645": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1646": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1647": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1648": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1649": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1650": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1651": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1652": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1653": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1654": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1655": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1656": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1657": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1658": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1659": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1660": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1661": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1662": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1663": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1664": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1665": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1666": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1667": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1668": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1669": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1670": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1671": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1672": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1673": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1674": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1675": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1676": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1677": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1678": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1679": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1680": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1681": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1682": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1683": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1684": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1685": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1686": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1687": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1688": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1689": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1690": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1691": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1692": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1693": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1694": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1695": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1696": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1697": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1698": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1699": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1700": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1701": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1702": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1703": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1704": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1705": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1706": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1707": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1708": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1709": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1710": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1711": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1712": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1713": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1714": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1715": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1716": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1717": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1718": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1719": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1720": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1721": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1722": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1723": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1724": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1725": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1726": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1727": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1728": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1729": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1730": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1731": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1732": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1733": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1734": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1735": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1736": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1737": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1738": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1739": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1740": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1741": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1742": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1743": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1744": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1745": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1746": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1747": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1748": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1749": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1750": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1751": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1752": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1753": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1754": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1755": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1756": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1757": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1758": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1759": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1760": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1761": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1762": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1763": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1764": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1765": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1766": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1767": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1768": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1769": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1770": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1771": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1772": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1773": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1774": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1775": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1776": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1777": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1778": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1799": {
+      "city": "København V",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "1800": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1801": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1802": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1803": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1804": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1805": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1806": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1807": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1808": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1809": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1810": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1811": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1812": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1813": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1814": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1815": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1816": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1817": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1818": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1819": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1820": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1821": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1822": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1823": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1824": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1825": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1826": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1827": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1828": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1829": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1830": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1831": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1832": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1833": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1834": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1835": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1836": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1837": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1838": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1839": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1840": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1841": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1842": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1843": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1844": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1845": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1846": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1847": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1848": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1849": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1850": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1851": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1852": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1853": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1854": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1855": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1856": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1857": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1858": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1859": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1860": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1861": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1862": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1863": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1864": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1865": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1866": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1867": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1868": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1869": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1870": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1871": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1872": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1873": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1874": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1875": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1876": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1877": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1878": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1879": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1880": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1881": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1882": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1883": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1884": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1885": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1886": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1887": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1888": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1889": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1890": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1891": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1892": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1893": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1894": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1895": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1896": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1897": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1898": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1899": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1900": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1901": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1902": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1903": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1904": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1905": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1906": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1907": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1908": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1909": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1910": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1911": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1912": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1913": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1914": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1915": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1916": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1917": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1918": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1919": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1920": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1921": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1922": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1923": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1924": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1925": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1926": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1927": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1928": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1929": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1930": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1931": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1932": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1933": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1934": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1935": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1936": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1937": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1938": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1939": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1940": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1941": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1942": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1943": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1944": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1945": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1946": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1947": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1948": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1949": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1950": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1951": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1952": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1953": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1954": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1955": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1956": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1957": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1958": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1959": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1960": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1961": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1962": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1963": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1964": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1965": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1966": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1967": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1968": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1969": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1970": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1971": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1972": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1973": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1974": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1975": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1976": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1977": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1978": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1979": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1980": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1981": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1982": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1983": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1984": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1985": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1986": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1987": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1988": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1989": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1990": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1991": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1992": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1993": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1994": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1995": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1996": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1997": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1998": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "1999": {
+      "city": "Frederiksberg C",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "2000": {
+      "city": "Frederiksberg",
+      "kommune": "Frederiksberg",
+      "region": "Region Hovedstaden"
+    },
+    "2100": {
+      "city": "København Ø",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "2150": {
+      "city": "Nordhavn",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "2200": {
+      "city": "København N",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "2300": {
+      "city": "København S",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "2400": {
+      "city": "København NV",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "2450": {
+      "city": "København SV",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "2500": {
+      "city": "Valby",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "2600": {
+      "city": "Glostrup",
+      "kommune": "Glostrup",
+      "region": "Region Hovedstaden"
+    },
+    "2605": {
+      "city": "Brøndby",
+      "kommune": "Brøndby",
+      "region": "Region Hovedstaden"
+    },
+    "2610": {
+      "city": "Rødovre",
+      "kommune": "Rødovre",
+      "region": "Region Hovedstaden"
+    },
+    "2620": {
+      "city": "Albertslund",
+      "kommune": "Albertslund",
+      "region": "Region Hovedstaden"
+    },
+    "2625": {
+      "city": "Vallensbæk",
+      "kommune": "Vallensbæk",
+      "region": "Region Hovedstaden"
+    },
+    "2630": {
+      "city": "Taastrup",
+      "kommune": "Høje Taastrup",
+      "region": "Region Hovedstaden"
+    },
+    "2635": {
+      "city": "Ishøj",
+      "kommune": "Ishøj",
+      "region": "Region Hovedstaden"
+    },
+    "2640": {
+      "city": "Hedehusene",
+      "kommune": "Høje Taastrup",
+      "region": "Region Hovedstaden"
+    },
+    "2650": {
+      "city": "Hvidovre",
+      "kommune": "Hvidovre",
+      "region": "Region Hovedstaden"
+    },
+    "2660": {
+      "city": "Brøndby Strand",
+      "kommune": "Brøndby",
+      "region": "Region Hovedstaden"
+    },
+    "2665": {
+      "city": "Vallensbæk Strand",
+      "kommune": "Vallensbæk",
+      "region": "Region Hovedstaden"
+    },
+    "2670": {
+      "city": "Greve",
+      "kommune": "Greve",
+      "region": "Region Sjælland"
+    },
+    "2680": {
+      "city": "Solrød Strand",
+      "kommune": "Solrød",
+      "region": "Region Sjælland"
+    },
+    "2690": {
+      "city": "Karlslunde",
+      "kommune": "Greve",
+      "region": "Region Sjælland"
+    },
+    "2700": {
+      "city": "Brønshøj",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "2720": {
+      "city": "Vanløse",
+      "kommune": "København",
+      "region": "Region Hovedstaden"
+    },
+    "2730": {
+      "city": "Herlev",
+      "kommune": "Herlev",
+      "region": "Region Hovedstaden"
+    },
+    "2740": {
+      "city": "Skovlunde",
+      "kommune": "Ballerup",
+      "region": "Region Hovedstaden"
+    },
+    "2750": {
+      "city": "Ballerup",
+      "kommune": "Ballerup",
+      "region": "Region Hovedstaden"
+    },
+    "2760": {
+      "city": "Måløv",
+      "kommune": "Ballerup",
+      "region": "Region Hovedstaden"
+    },
+    "2765": {
+      "city": "Smørum",
+      "kommune": "Egedal",
+      "region": "Region Hovedstaden"
+    },
+    "2770": {
+      "city": "Kastrup",
+      "kommune": "Tårnby",
+      "region": "Region Hovedstaden"
+    },
+    "2791": {
+      "city": "Dragør",
+      "kommune": "Dragør",
+      "region": "Region Hovedstaden"
+    },
+    "2800": {
+      "city": "Kongens Lyngby",
+      "kommune": "Lyngby-Taarbæk",
+      "region": "Region Hovedstaden"
+    },
+    "2820": {
+      "city": "Gentofte",
+      "kommune": "Gentofte",
+      "region": "Region Hovedstaden"
+    },
+    "2830": {
+      "city": "Virum",
+      "kommune": "Lyngby-Taarbæk",
+      "region": "Region Hovedstaden"
+    },
+    "2840": {
+      "city": "Holte",
+      "kommune": "Rudersdal",
+      "region": "Region Hovedstaden"
+    },
+    "2850": {
+      "city": "Nærum",
+      "kommune": "Rudersdal",
+      "region": "Region Hovedstaden"
+    },
+    "2860": {
+      "city": "Søborg",
+      "kommune": "Gladsaxe",
+      "region": "Region Hovedstaden"
+    },
+    "2870": {
+      "city": "Dyssegård",
+      "kommune": "Gentofte",
+      "region": "Region Hovedstaden"
+    },
+    "2880": {
+      "city": "Bagsværd",
+      "kommune": "Gladsaxe",
+      "region": "Region Hovedstaden"
+    },
+    "2900": {
+      "city": "Hellerup",
+      "kommune": "Gentofte",
+      "region": "Region Hovedstaden"
+    },
+    "2920": {
+      "city": "Charlottenlund",
+      "kommune": "Gentofte",
+      "region": "Region Hovedstaden"
+    },
+    "2930": {
+      "city": "Klampenborg",
+      "kommune": "Lyngby-Taarbæk",
+      "region": "Region Hovedstaden"
+    },
+    "2942": {
+      "city": "Skodsborg",
+      "kommune": "Rudersdal",
+      "region": "Region Hovedstaden"
+    },
+    "2950": {
+      "city": "Vedbæk",
+      "kommune": "Rudersdal",
+      "region": "Region Hovedstaden"
+    },
+    "2960": {
+      "city": "Rungsted Kyst",
+      "kommune": "Hørsholm",
+      "region": "Region Hovedstaden"
+    },
+    "2970": {
+      "city": "Hørsholm",
+      "kommune": "Hørsholm",
+      "region": "Region Hovedstaden"
+    },
+    "2980": {
+      "city": "Kokkedal",
+      "kommune": "Fredensborg",
+      "region": "Region Hovedstaden"
+    },
+    "2990": {
+      "city": "Nivå",
+      "kommune": "Fredensborg",
+      "region": "Region Hovedstaden"
+    },
+    "3000": {
+      "city": "Helsingør",
+      "kommune": "Helsingør",
+      "region": "Region Hovedstaden"
+    },
+    "3050": {
+      "city": "Humlebæk",
+      "kommune": "Fredensborg",
+      "region": "Region Hovedstaden"
+    },
+    "3060": {
+      "city": "Espergærde",
+      "kommune": "Helsingør",
+      "region": "Region Hovedstaden"
+    },
+    "3070": {
+      "city": "Snekkersten",
+      "kommune": "Helsingør",
+      "region": "Region Hovedstaden"
+    },
+    "3080": {
+      "city": "Tikøb",
+      "kommune": "Helsingør",
+      "region": "Region Hovedstaden"
+    },
+    "3100": {
+      "city": "Hornbæk",
+      "kommune": "Helsingør",
+      "region": "Region Hovedstaden"
+    },
+    "3120": {
+      "city": "Dronningmølle",
+      "kommune": "Gribskov",
+      "region": "Region Hovedstaden"
+    },
+    "3140": {
+      "city": "Ålsgårde",
+      "kommune": "Helsingør",
+      "region": "Region Hovedstaden"
+    },
+    "3150": {
+      "city": "Hellebæk",
+      "kommune": "Helsingør",
+      "region": "Region Hovedstaden"
+    },
+    "3200": {
+      "city": "Helsinge",
+      "kommune": "Gribskov",
+      "region": "Region Hovedstaden"
+    },
+    "3210": {
+      "city": "Vejby",
+      "kommune": "Gribskov",
+      "region": "Region Hovedstaden"
+    },
+    "3220": {
+      "city": "Tisvildeleje",
+      "kommune": "Gribskov",
+      "region": "Region Hovedstaden"
+    },
+    "3230": {
+      "city": "Græsted",
+      "kommune": "Gribskov",
+      "region": "Region Hovedstaden"
+    },
+    "3250": {
+      "city": "Gilleleje",
+      "kommune": "Gribskov",
+      "region": "Region Hovedstaden"
+    },
+    "3300": {
+      "city": "Frederiksværk",
+      "kommune": "Halsnæs",
+      "region": "Region Hovedstaden"
+    },
+    "3310": {
+      "city": "Ølsted",
+      "kommune": "Halsnæs",
+      "region": "Region Hovedstaden"
+    },
+    "3320": {
+      "city": "Skævinge",
+      "kommune": "Hillerød",
+      "region": "Region Hovedstaden"
+    },
+    "3330": {
+      "city": "Gørløse",
+      "kommune": "Hillerød",
+      "region": "Region Hovedstaden"
+    },
+    "3360": {
+      "city": "Liseleje",
+      "kommune": "Halsnæs",
+      "region": "Region Hovedstaden"
+    },
+    "3370": {
+      "city": "Melby",
+      "kommune": "Halsnæs",
+      "region": "Region Hovedstaden"
+    },
+    "3390": {
+      "city": "Hundested",
+      "kommune": "Halsnæs",
+      "region": "Region Hovedstaden"
+    },
+    "3400": {
+      "city": "Hillerød",
+      "kommune": "Hillerød",
+      "region": "Region Hovedstaden"
+    },
+    "3450": {
+      "city": "Allerød",
+      "kommune": "Allerød",
+      "region": "Region Hovedstaden"
+    },
+    "3460": {
+      "city": "Birkerød",
+      "kommune": "Rudersdal",
+      "region": "Region Hovedstaden"
+    },
+    "3480": {
+      "city": "Fredensborg",
+      "kommune": "Fredensborg",
+      "region": "Region Hovedstaden"
+    },
+    "3490": {
+      "city": "Kvistgård",
+      "kommune": "Helsingør",
+      "region": "Region Hovedstaden"
+    },
+    "3500": {
+      "city": "Værløse",
+      "kommune": "Furesø",
+      "region": "Region Hovedstaden"
+    },
+    "3520": {
+      "city": "Farum",
+      "kommune": "Furesø",
+      "region": "Region Hovedstaden"
+    },
+    "3540": {
+      "city": "Lynge",
+      "kommune": "Allerød",
+      "region": "Region Hovedstaden"
+    },
+    "3550": {
+      "city": "Slangerup",
+      "kommune": "Frederikssund",
+      "region": "Region Hovedstaden"
+    },
+    "3600": {
+      "city": "Frederikssund",
+      "kommune": "Frederikssund",
+      "region": "Region Hovedstaden"
+    },
+    "3630": {
+      "city": "Jægerspris",
+      "kommune": "Frederikssund",
+      "region": "Region Hovedstaden"
+    },
+    "3650": {
+      "city": "Ølstykke",
+      "kommune": "Egedal",
+      "region": "Region Hovedstaden"
+    },
+    "3660": {
+      "city": "Stenløse",
+      "kommune": "Egedal",
+      "region": "Region Hovedstaden"
+    },
+    "3670": {
+      "city": "Veksø Sjælland",
+      "kommune": "Egedal",
+      "region": "Region Hovedstaden"
+    },
+    "3700": {
+      "city": "Rønne",
+      "kommune": "Bornholm",
+      "region": "Region Hovedstaden"
+    },
+    "3720": {
+      "city": "Aakirkeby",
+      "kommune": "Bornholm",
+      "region": "Region Hovedstaden"
+    },
+    "3730": {
+      "city": "Nexø",
+      "kommune": "Bornholm",
+      "region": "Region Hovedstaden"
+    },
+    "3740": {
+      "city": "Svaneke",
+      "kommune": "Bornholm",
+      "region": "Region Hovedstaden"
+    },
+    "3751": {
+      "city": "Østermarie",
+      "kommune": "Bornholm",
+      "region": "Region Hovedstaden"
+    },
+    "3760": {
+      "city": "Gudhjem",
+      "kommune": "Bornholm",
+      "region": "Region Hovedstaden"
+    },
+    "3770": {
+      "city": "Allinge",
+      "kommune": "Bornholm",
+      "region": "Region Hovedstaden"
+    },
+    "3782": {
+      "city": "Klemensker",
+      "kommune": "Bornholm",
+      "region": "Region Hovedstaden"
+    },
+    "3790": {
+      "city": "Hasle",
+      "kommune": "Bornholm",
+      "region": "Region Hovedstaden"
+    },
+    "4000": {
+      "city": "Roskilde",
+      "kommune": "Roskilde",
+      "region": "Region Sjælland"
+    },
+    "4030": {
+      "city": "Tune",
+      "kommune": "Greve",
+      "region": "Region Sjælland"
+    },
+    "4040": {
+      "city": "Jyllinge",
+      "kommune": "Roskilde",
+      "region": "Region Sjælland"
+    },
+    "4050": {
+      "city": "Skibby",
+      "kommune": "Frederikssund",
+      "region": "Region Hovedstaden"
+    },
+    "4060": {
+      "city": "Kirke Såby",
+      "kommune": "Lejre",
+      "region": "Region Sjælland"
+    },
+    "4070": {
+      "city": "Kirke Hyllinge",
+      "kommune": "Lejre",
+      "region": "Region Sjælland"
+    },
+    "4100": {
+      "city": "Ringsted",
+      "kommune": "Ringsted",
+      "region": "Region Sjælland"
+    },
+    "4130": {
+      "city": "Viby Sjælland",
+      "kommune": "Roskilde",
+      "region": "Region Sjælland"
+    },
+    "4140": {
+      "city": "Borup",
+      "kommune": "Køge",
+      "region": "Region Sjælland"
+    },
+    "4160": {
+      "city": "Herlufmagle",
+      "kommune": "Næstved",
+      "region": "Region Sjælland"
+    },
+    "4171": {
+      "city": "Glumsø",
+      "kommune": "Næstved",
+      "region": "Region Sjælland"
+    },
+    "4173": {
+      "city": "Fjenneslev",
+      "kommune": "Sorø",
+      "region": "Region Sjælland"
+    },
+    "4174": {
+      "city": "Jystrup Midtsj",
+      "kommune": "Ringsted",
+      "region": "Region Sjælland"
+    },
+    "4180": {
+      "city": "Sorø",
+      "kommune": "Sorø",
+      "region": "Region Sjælland"
+    },
+    "4190": {
+      "city": "Munke Bjergby",
+      "kommune": "Sorø",
+      "region": "Region Sjælland"
+    },
+    "4200": {
+      "city": "Slagelse",
+      "kommune": "Slagelse",
+      "region": "Region Sjælland"
+    },
+    "4220": {
+      "city": "Korsør",
+      "kommune": "Slagelse",
+      "region": "Region Sjælland"
+    },
+    "4230": {
+      "city": "Skælskør",
+      "kommune": "Slagelse",
+      "region": "Region Sjælland"
+    },
+    "4241": {
+      "city": "Vemmelev",
+      "kommune": "Slagelse",
+      "region": "Region Sjælland"
+    },
+    "4242": {
+      "city": "Boeslunde",
+      "kommune": "Slagelse",
+      "region": "Region Sjælland"
+    },
+    "4243": {
+      "city": "Rude",
+      "kommune": "Slagelse",
+      "region": "Region Sjælland"
+    },
+    "4250": {
+      "city": "Fuglebjerg",
+      "kommune": "Næstved",
+      "region": "Region Sjælland"
+    },
+    "4261": {
+      "city": "Dalmose",
+      "kommune": "Slagelse",
+      "region": "Region Sjælland"
+    },
+    "4262": {
+      "city": "Sandved",
+      "kommune": "Næstved",
+      "region": "Region Sjælland"
+    },
+    "4270": {
+      "city": "Høng",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4281": {
+      "city": "Gørlev",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4291": {
+      "city": "Ruds Vedby",
+      "kommune": "Sorø",
+      "region": "Region Sjælland"
+    },
+    "4293": {
+      "city": "Dianalund",
+      "kommune": "Sorø",
+      "region": "Region Sjælland"
+    },
+    "4295": {
+      "city": "Stenlille",
+      "kommune": "Sorø",
+      "region": "Region Sjælland"
+    },
+    "4296": {
+      "city": "Nyrup",
+      "kommune": "Sorø",
+      "region": "Region Sjælland"
+    },
+    "4300": {
+      "city": "Holbæk",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4320": {
+      "city": "Lejre",
+      "kommune": "Lejre",
+      "region": "Region Sjælland"
+    },
+    "4330": {
+      "city": "Hvalsø",
+      "kommune": "Lejre",
+      "region": "Region Sjælland"
+    },
+    "4340": {
+      "city": "Tølløse",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4350": {
+      "city": "Ugerløse",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4360": {
+      "city": "Kirke Eskilstrup",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4370": {
+      "city": "Store Merløse",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4390": {
+      "city": "Vipperød",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4400": {
+      "city": "Kalundborg",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4420": {
+      "city": "Regstrup",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4440": {
+      "city": "Mørkøv",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4450": {
+      "city": "Jyderup",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4460": {
+      "city": "Snertinge",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4470": {
+      "city": "Svebølle",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4480": {
+      "city": "Store Fuglede",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4490": {
+      "city": "Jerslev Sjælland",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4500": {
+      "city": "Nykøbing Sj",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4520": {
+      "city": "Svinninge",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4532": {
+      "city": "Gislinge",
+      "kommune": "Holbæk",
+      "region": "Region Sjælland"
+    },
+    "4534": {
+      "city": "Hørve",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4540": {
+      "city": "Fårevejle",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4550": {
+      "city": "Asnæs",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4560": {
+      "city": "Vig",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4571": {
+      "city": "Grevinge",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4572": {
+      "city": "Nørre Asmindrup",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4573": {
+      "city": "Højby",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4581": {
+      "city": "Rørvig",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4583": {
+      "city": "Sjællands Odde",
+      "kommune": "Odsherred",
+      "region": "Region Sjælland"
+    },
+    "4591": {
+      "city": "Føllenslev",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4592": {
+      "city": "Sejerø",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4593": {
+      "city": "Eskebjerg",
+      "kommune": "Kalundborg",
+      "region": "Region Sjælland"
+    },
+    "4600": {
+      "city": "Køge",
+      "kommune": "Køge",
+      "region": "Region Sjælland"
+    },
+    "4621": {
+      "city": "Gadstrup",
+      "kommune": "Roskilde",
+      "region": "Region Sjælland"
+    },
+    "4622": {
+      "city": "Havdrup",
+      "kommune": "Solrød",
+      "region": "Region Sjælland"
+    },
+    "4623": {
+      "city": "Lille Skensved",
+      "kommune": "Køge",
+      "region": "Region Sjælland"
+    },
+    "4632": {
+      "city": "Bjæverskov",
+      "kommune": "Køge",
+      "region": "Region Sjælland"
+    },
+    "4640": {
+      "city": "Faxe",
+      "kommune": "Faxe",
+      "region": "Region Sjælland"
+    },
+    "4652": {
+      "city": "Hårlev",
+      "kommune": "Stevns",
+      "region": "Region Sjælland"
+    },
+    "4653": {
+      "city": "Karise",
+      "kommune": "Faxe",
+      "region": "Region Sjælland"
+    },
+    "4654": {
+      "city": "Faxe Ladeplads",
+      "kommune": "Faxe",
+      "region": "Region Sjælland"
+    },
+    "4660": {
+      "city": "Store Heddinge",
+      "kommune": "Stevns",
+      "region": "Region Sjælland"
+    },
+    "4671": {
+      "city": "Strøby",
+      "kommune": "Stevns",
+      "region": "Region Sjælland"
+    },
+    "4672": {
+      "city": "Klippinge",
+      "kommune": "Stevns",
+      "region": "Region Sjælland"
+    },
+    "4673": {
+      "city": "Rødvig Stevns",
+      "kommune": "Stevns",
+      "region": "Region Sjælland"
+    },
+    "4681": {
+      "city": "Herfølge",
+      "kommune": "Køge",
+      "region": "Region Sjælland"
+    },
+    "4682": {
+      "city": "Tureby",
+      "kommune": "Faxe",
+      "region": "Region Sjælland"
+    },
+    "4683": {
+      "city": "Rønnede",
+      "kommune": "Faxe",
+      "region": "Region Sjælland"
+    },
+    "4684": {
+      "city": "Holmegaard",
+      "kommune": "Næstved",
+      "region": "Region Sjælland"
+    },
+    "4690": {
+      "city": "Haslev",
+      "kommune": "Faxe",
+      "region": "Region Sjælland"
+    },
+    "4700": {
+      "city": "Næstved",
+      "kommune": "Næstved",
+      "region": "Region Sjælland"
+    },
+    "4720": {
+      "city": "Præstø",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4733": {
+      "city": "Tappernøje",
+      "kommune": "Næstved",
+      "region": "Region Sjælland"
+    },
+    "4735": {
+      "city": "Mern",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4736": {
+      "city": "Karrebæksminde",
+      "kommune": "Næstved",
+      "region": "Region Sjælland"
+    },
+    "4750": {
+      "city": "Lundby",
+      "kommune": "Næstved",
+      "region": "Region Sjælland"
+    },
+    "4760": {
+      "city": "Vordingborg",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4771": {
+      "city": "Kalvehave",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4772": {
+      "city": "Langebæk",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4773": {
+      "city": "Stensved",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4780": {
+      "city": "Stege",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4791": {
+      "city": "Borre",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4792": {
+      "city": "Askeby",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4793": {
+      "city": "Bogø By",
+      "kommune": "Vordingborg",
+      "region": "Region Sjælland"
+    },
+    "4800": {
+      "city": "Nykøbing F",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4840": {
+      "city": "Nørre Alslev",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4850": {
+      "city": "Stubbekøbing",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4862": {
+      "city": "Guldborg",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4863": {
+      "city": "Eskilstrup",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4871": {
+      "city": "Horbelev",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4872": {
+      "city": "Idestrup",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4873": {
+      "city": "Væggerløse",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4874": {
+      "city": "Gedser",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4880": {
+      "city": "Nysted",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4891": {
+      "city": "Toreby L",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4892": {
+      "city": "Kettinge",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "4894": {
+      "city": "Øster Ulslev",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4895": {
+      "city": "Errindlev",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4900": {
+      "city": "Nakskov",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4912": {
+      "city": "Harpelunde",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4913": {
+      "city": "Horslunde",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4920": {
+      "city": "Søllested",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4930": {
+      "city": "Maribo",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4941": {
+      "city": "Bandholm",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4943": {
+      "city": "Torrig L",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4944": {
+      "city": "Fejø",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4951": {
+      "city": "Nørreballe",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4952": {
+      "city": "Stokkemarke",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4953": {
+      "city": "Vesterborg",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4960": {
+      "city": "Holeby",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4970": {
+      "city": "Rødby",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4983": {
+      "city": "Dannemare",
+      "kommune": "Lolland",
+      "region": "Region Sjælland"
+    },
+    "4990": {
+      "city": "Sakskøbing",
+      "kommune": "Guldborgsund",
+      "region": "Region Sjælland"
+    },
+    "5000": {
+      "city": "Odense C",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5200": {
+      "city": "Odense V",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5210": {
+      "city": "Odense NV",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5220": {
+      "city": "Odense SØ",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5230": {
+      "city": "Odense M",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5240": {
+      "city": "Odense NØ",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5250": {
+      "city": "Odense SV",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5260": {
+      "city": "Odense S",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5270": {
+      "city": "Odense N",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5290": {
+      "city": "Marslev",
+      "kommune": "Kerteminde",
+      "region": "Region Syddanmark"
+    },
+    "5300": {
+      "city": "Kerteminde",
+      "kommune": "Kerteminde",
+      "region": "Region Syddanmark"
+    },
+    "5320": {
+      "city": "Agedrup",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5330": {
+      "city": "Munkebo",
+      "kommune": "Kerteminde",
+      "region": "Region Syddanmark"
+    },
+    "5350": {
+      "city": "Rynkeby",
+      "kommune": "Kerteminde",
+      "region": "Region Syddanmark"
+    },
+    "5370": {
+      "city": "Mesinge",
+      "kommune": "Kerteminde",
+      "region": "Region Syddanmark"
+    },
+    "5380": {
+      "city": "Dalby",
+      "kommune": "Kerteminde",
+      "region": "Region Syddanmark"
+    },
+    "5390": {
+      "city": "Martofte",
+      "kommune": "Kerteminde",
+      "region": "Region Syddanmark"
+    },
+    "5400": {
+      "city": "Bogense",
+      "kommune": "Nordfyns",
+      "region": "Region Syddanmark"
+    },
+    "5450": {
+      "city": "Otterup",
+      "kommune": "Nordfyns",
+      "region": "Region Syddanmark"
+    },
+    "5462": {
+      "city": "Morud",
+      "kommune": "Nordfyns",
+      "region": "Region Syddanmark"
+    },
+    "5463": {
+      "city": "Harndrup",
+      "kommune": "Middelfart",
+      "region": "Region Syddanmark"
+    },
+    "5464": {
+      "city": "Brenderup Fyn",
+      "kommune": "Middelfart",
+      "region": "Region Syddanmark"
+    },
+    "5466": {
+      "city": "Asperup",
+      "kommune": "Middelfart",
+      "region": "Region Syddanmark"
+    },
+    "5471": {
+      "city": "Søndersø",
+      "kommune": "Nordfyns",
+      "region": "Region Syddanmark"
+    },
+    "5474": {
+      "city": "Veflinge",
+      "kommune": "Nordfyns",
+      "region": "Region Syddanmark"
+    },
+    "5485": {
+      "city": "Skamby",
+      "kommune": "Nordfyns",
+      "region": "Region Syddanmark"
+    },
+    "5491": {
+      "city": "Blommenslyst",
+      "kommune": "Odense",
+      "region": "Region Syddanmark"
+    },
+    "5492": {
+      "city": "Vissenbjerg",
+      "kommune": "Assens",
+      "region": "Region Syddanmark"
+    },
+    "5500": {
+      "city": "Middelfart",
+      "kommune": "Middelfart",
+      "region": "Region Syddanmark"
+    },
+    "5540": {
+      "city": "Ullerslev",
+      "kommune": "Nyborg",
+      "region": "Region Syddanmark"
+    },
+    "5550": {
+      "city": "Langeskov",
+      "kommune": "Kerteminde",
+      "region": "Region Syddanmark"
+    },
+    "5560": {
+      "city": "Aarup",
+      "kommune": "Assens",
+      "region": "Region Syddanmark"
+    },
+    "5580": {
+      "city": "Nørre Aaby",
+      "kommune": "Middelfart",
+      "region": "Region Syddanmark"
+    },
+    "5591": {
+      "city": "Gelsted",
+      "kommune": "Middelfart",
+      "region": "Region Syddanmark"
+    },
+    "5592": {
+      "city": "Ejby",
+      "kommune": "Middelfart",
+      "region": "Region Syddanmark"
+    },
+    "5600": {
+      "city": "Faaborg",
+      "kommune": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark"
+    },
+    "5610": {
+      "city": "Assens",
+      "kommune": "Assens",
+      "region": "Region Syddanmark"
+    },
+    "5620": {
+      "city": "Glamsbjerg",
+      "kommune": "Assens",
+      "region": "Region Syddanmark"
+    },
+    "5631": {
+      "city": "Ebberup",
+      "kommune": "Assens",
+      "region": "Region Syddanmark"
+    },
+    "5642": {
+      "city": "Millinge",
+      "kommune": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark"
+    },
+    "5672": {
+      "city": "Broby",
+      "kommune": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark"
+    },
+    "5683": {
+      "city": "Haarby",
+      "kommune": "Assens",
+      "region": "Region Syddanmark"
+    },
+    "5690": {
+      "city": "Tommerup",
+      "kommune": "Assens",
+      "region": "Region Syddanmark"
+    },
+    "5700": {
+      "city": "Svendborg",
+      "kommune": "Svendborg",
+      "region": "Region Syddanmark"
+    },
+    "5750": {
+      "city": "Ringe",
+      "kommune": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark"
+    },
+    "5762": {
+      "city": "Vester Skerninge",
+      "kommune": "Svendborg",
+      "region": "Region Syddanmark"
+    },
+    "5771": {
+      "city": "Stenstrup",
+      "kommune": "Svendborg",
+      "region": "Region Syddanmark"
+    },
+    "5772": {
+      "city": "Kværndrup",
+      "kommune": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark"
+    },
+    "5792": {
+      "city": "Årslev",
+      "kommune": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark"
+    },
+    "5800": {
+      "city": "Nyborg",
+      "kommune": "Nyborg",
+      "region": "Region Syddanmark"
+    },
+    "5853": {
+      "city": "Ørbæk",
+      "kommune": "Nyborg",
+      "region": "Region Syddanmark"
+    },
+    "5854": {
+      "city": "Gislev",
+      "kommune": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark"
+    },
+    "5856": {
+      "city": "Ryslinge",
+      "kommune": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark"
+    },
+    "5863": {
+      "city": "Ferritslev Fyn",
+      "kommune": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark"
+    },
+    "5871": {
+      "city": "Frørup",
+      "kommune": "Nyborg",
+      "region": "Region Syddanmark"
+    },
+    "5874": {
+      "city": "Hesselager",
+      "kommune": "Svendborg",
+      "region": "Region Syddanmark"
+    },
+    "5881": {
+      "city": "Skårup Fyn",
+      "kommune": "Svendborg",
+      "region": "Region Syddanmark"
+    },
+    "5882": {
+      "city": "Vejstrup",
+      "kommune": "Svendborg",
+      "region": "Region Syddanmark"
+    },
+    "5883": {
+      "city": "Oure",
+      "kommune": "Svendborg",
+      "region": "Region Syddanmark"
+    },
+    "5884": {
+      "city": "Gudme",
+      "kommune": "Svendborg",
+      "region": "Region Syddanmark"
+    },
+    "5892": {
+      "city": "Gudbjerg Sydfyn",
+      "kommune": "Svendborg",
+      "region": "Region Syddanmark"
+    },
+    "5900": {
+      "city": "Rudkøbing",
+      "kommune": "Langeland",
+      "region": "Region Syddanmark"
+    },
+    "5932": {
+      "city": "Humble",
+      "kommune": "Langeland",
+      "region": "Region Syddanmark"
+    },
+    "5935": {
+      "city": "Bagenkop",
+      "kommune": "Langeland",
+      "region": "Region Syddanmark"
+    },
+    "5953": {
+      "city": "Tranekær",
+      "kommune": "Langeland",
+      "region": "Region Syddanmark"
+    },
+    "5960": {
+      "city": "Marstal",
+      "kommune": "Ærø",
+      "region": "Region Syddanmark"
+    },
+    "5970": {
+      "city": "Ærøskøbing",
+      "kommune": "Ærø",
+      "region": "Region Syddanmark"
+    },
+    "5985": {
+      "city": "Søby Ærø",
+      "kommune": "Ærø",
+      "region": "Region Syddanmark"
+    },
+    "6000": {
+      "city": "Kolding",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6040": {
+      "city": "Egtved",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "6051": {
+      "city": "Almind",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6052": {
+      "city": "Viuf",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6064": {
+      "city": "Jordrup",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6070": {
+      "city": "Christiansfeld",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6091": {
+      "city": "Bjert",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6092": {
+      "city": "Sønder Stenderup",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6093": {
+      "city": "Sjølund",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6094": {
+      "city": "Hejls",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6100": {
+      "city": "Haderslev",
+      "kommune": "Assens",
+      "region": "Region Syddanmark"
+    },
+    "6200": {
+      "city": "Aabenraa",
+      "kommune": "Aabenraa",
+      "region": "Region Syddanmark"
+    },
+    "6230": {
+      "city": "Rødekro",
+      "kommune": "Aabenraa",
+      "region": "Region Syddanmark"
+    },
+    "6240": {
+      "city": "Løgumkloster",
+      "kommune": "Tønder",
+      "region": "Region Syddanmark"
+    },
+    "6261": {
+      "city": "Bredebro",
+      "kommune": "Tønder",
+      "region": "Region Syddanmark"
+    },
+    "6270": {
+      "city": "Tønder",
+      "kommune": "Tønder",
+      "region": "Region Syddanmark"
+    },
+    "6280": {
+      "city": "Højer",
+      "kommune": "Tønder",
+      "region": "Region Syddanmark"
+    },
+    "6300": {
+      "city": "Gråsten",
+      "kommune": "Sønderborg",
+      "region": "Region Syddanmark"
+    },
+    "6310": {
+      "city": "Broager",
+      "kommune": "Sønderborg",
+      "region": "Region Syddanmark"
+    },
+    "6320": {
+      "city": "Egernsund",
+      "kommune": "Sønderborg",
+      "region": "Region Syddanmark"
+    },
+    "6330": {
+      "city": "Padborg",
+      "kommune": "Aabenraa",
+      "region": "Region Syddanmark"
+    },
+    "6340": {
+      "city": "Kruså",
+      "kommune": "Aabenraa",
+      "region": "Region Syddanmark"
+    },
+    "6360": {
+      "city": "Tinglev",
+      "kommune": "Aabenraa",
+      "region": "Region Syddanmark"
+    },
+    "6372": {
+      "city": "Bylderup-Bov",
+      "kommune": "Aabenraa",
+      "region": "Region Syddanmark"
+    },
+    "6392": {
+      "city": "Bolderslev",
+      "kommune": "Aabenraa",
+      "region": "Region Syddanmark"
+    },
+    "6400": {
+      "city": "Sønderborg",
+      "kommune": "Sønderborg",
+      "region": "Region Syddanmark"
+    },
+    "6430": {
+      "city": "Nordborg",
+      "kommune": "Sønderborg",
+      "region": "Region Syddanmark"
+    },
+    "6440": {
+      "city": "Augustenborg",
+      "kommune": "Sønderborg",
+      "region": "Region Syddanmark"
+    },
+    "6470": {
+      "city": "Sydals",
+      "kommune": "Sønderborg",
+      "region": "Region Syddanmark"
+    },
+    "6500": {
+      "city": "Vojens",
+      "kommune": "Haderslev",
+      "region": "Region Syddanmark"
+    },
+    "6510": {
+      "city": "Gram",
+      "kommune": "Haderslev",
+      "region": "Region Syddanmark"
+    },
+    "6520": {
+      "city": "Toftlund",
+      "kommune": "Tønder",
+      "region": "Region Syddanmark"
+    },
+    "6534": {
+      "city": "Agerskov",
+      "kommune": "Tønder",
+      "region": "Region Syddanmark"
+    },
+    "6535": {
+      "city": "Branderup J",
+      "kommune": "Tønder",
+      "region": "Region Syddanmark"
+    },
+    "6541": {
+      "city": "Bevtoft",
+      "kommune": "Haderslev",
+      "region": "Region Syddanmark"
+    },
+    "6560": {
+      "city": "Sommersted",
+      "kommune": "Haderslev",
+      "region": "Region Syddanmark"
+    },
+    "6580": {
+      "city": "Vamdrup",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6600": {
+      "city": "Vejen",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6621": {
+      "city": "Gesten",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6622": {
+      "city": "Bække",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6623": {
+      "city": "Vorbasse",
+      "kommune": "Billund",
+      "region": "Region Syddanmark"
+    },
+    "6630": {
+      "city": "Rødding",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6640": {
+      "city": "Lunderskov",
+      "kommune": "Kolding",
+      "region": "Region Syddanmark"
+    },
+    "6650": {
+      "city": "Brørup",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6660": {
+      "city": "Lintrup",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6670": {
+      "city": "Holsted",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6682": {
+      "city": "Hovborg",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6683": {
+      "city": "Føvling",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6690": {
+      "city": "Gørding",
+      "kommune": "Esbjerg",
+      "region": "Region Syddanmark"
+    },
+    "6700": {
+      "city": "Esbjerg",
+      "kommune": "Esbjerg",
+      "region": "Region Syddanmark"
+    },
+    "6705": {
+      "city": "Esbjerg Ø",
+      "kommune": "Esbjerg",
+      "region": "Region Syddanmark"
+    },
+    "6710": {
+      "city": "Esbjerg V",
+      "kommune": "Esbjerg",
+      "region": "Region Syddanmark"
+    },
+    "6715": {
+      "city": "Esbjerg N",
+      "kommune": "Esbjerg",
+      "region": "Region Syddanmark"
+    },
+    "6720": {
+      "city": "Fanø",
+      "kommune": "Fanø",
+      "region": "Region Syddanmark"
+    },
+    "6731": {
+      "city": "Tjæreborg",
+      "kommune": "Esbjerg",
+      "region": "Region Syddanmark"
+    },
+    "6740": {
+      "city": "Bramming",
+      "kommune": "Esbjerg",
+      "region": "Region Syddanmark"
+    },
+    "6752": {
+      "city": "Glejbjerg",
+      "kommune": "Vejen",
+      "region": "Region Syddanmark"
+    },
+    "6753": {
+      "city": "Agerbæk",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6760": {
+      "city": "Ribe",
+      "kommune": "Esbjerg",
+      "region": "Region Syddanmark"
+    },
+    "6771": {
+      "city": "Gredstedbro",
+      "kommune": "Esbjerg",
+      "region": "Region Syddanmark"
+    },
+    "6780": {
+      "city": "Skærbæk",
+      "kommune": "Tønder",
+      "region": "Region Syddanmark"
+    },
+    "6792": {
+      "city": "Rømø",
+      "kommune": "Tønder",
+      "region": "Region Syddanmark"
+    },
+    "6800": {
+      "city": "Varde",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6818": {
+      "city": "Årre",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6823": {
+      "city": "Ansager",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6830": {
+      "city": "Nørre Nebel",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6840": {
+      "city": "Oksbøl",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6851": {
+      "city": "Janderup Vestj",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6852": {
+      "city": "Billum",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6853": {
+      "city": "Vejers Strand",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6854": {
+      "city": "Henne",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6855": {
+      "city": "Outrup",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6857": {
+      "city": "Blåvand",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6862": {
+      "city": "Tistrup",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6870": {
+      "city": "Ølgod",
+      "kommune": "Varde",
+      "region": "Region Syddanmark"
+    },
+    "6880": {
+      "city": "Tarm",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6893": {
+      "city": "Hemmet",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6900": {
+      "city": "Skjern",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6920": {
+      "city": "Videbæk",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6933": {
+      "city": "Kibæk",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "6940": {
+      "city": "Lem St",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6950": {
+      "city": "Ringkøbing",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6960": {
+      "city": "Hvide Sande",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6971": {
+      "city": "Spjald",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6973": {
+      "city": "Ørnhøj",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "6980": {
+      "city": "Tim",
+      "kommune": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland"
+    },
+    "6990": {
+      "city": "Ulfborg",
+      "kommune": "Holstebro",
+      "region": "Region Midtjylland"
+    },
+    "7000": {
+      "city": "Fredericia",
+      "kommune": "Fredericia",
+      "region": "Region Syddanmark"
+    },
+    "7080": {
+      "city": "Børkop",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7100": {
+      "city": "Vejle",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7120": {
+      "city": "Vejle Øst",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7130": {
+      "city": "Juelsminde",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "7140": {
+      "city": "Stouby",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "7150": {
+      "city": "Barrit",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "7160": {
+      "city": "Tørring",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "7171": {
+      "city": "Uldum",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "7173": {
+      "city": "Vonge",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7182": {
+      "city": "Bredsten",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7183": {
+      "city": "Randbøl",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7184": {
+      "city": "Vandel",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7190": {
+      "city": "Billund",
+      "kommune": "Billund",
+      "region": "Region Syddanmark"
+    },
+    "7200": {
+      "city": "Grindsted",
+      "kommune": "Billund",
+      "region": "Region Syddanmark"
+    },
+    "7250": {
+      "city": "Hejnsvig",
+      "kommune": "Billund",
+      "region": "Region Syddanmark"
+    },
+    "7260": {
+      "city": "Sønder Omme",
+      "kommune": "Billund",
+      "region": "Region Syddanmark"
+    },
+    "7270": {
+      "city": "Stakroge",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "7280": {
+      "city": "Sønder Felding",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "7300": {
+      "city": "Jelling",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7321": {
+      "city": "Gadbjerg",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7323": {
+      "city": "Give",
+      "kommune": "Vejle",
+      "region": "Region Syddanmark"
+    },
+    "7330": {
+      "city": "Brande",
+      "kommune": "Ikast-Brande",
+      "region": "Region Midtjylland"
+    },
+    "7361": {
+      "city": "Ejstrupholm",
+      "kommune": "Ikast-Brande",
+      "region": "Region Midtjylland"
+    },
+    "7362": {
+      "city": "Hampen",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "7400": {
+      "city": "Herning",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "7430": {
+      "city": "Ikast",
+      "kommune": "Ikast-Brande",
+      "region": "Region Midtjylland"
+    },
+    "7441": {
+      "city": "Bording",
+      "kommune": "Ikast-Brande",
+      "region": "Region Midtjylland"
+    },
+    "7442": {
+      "city": "Engesvang",
+      "kommune": "Ikast-Brande",
+      "region": "Region Midtjylland"
+    },
+    "7451": {
+      "city": "Sunds",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "7470": {
+      "city": "Karup J",
+      "kommune": "Viborg",
+      "region": "Region Midtjylland"
+    },
+    "7480": {
+      "city": "Vildbjerg",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "7490": {
+      "city": "Aulum",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "7500": {
+      "city": "Holstebro",
+      "kommune": "Holstebro",
+      "region": "Region Midtjylland"
+    },
+    "7540": {
+      "city": "Haderup",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "7550": {
+      "city": "Sørvad",
+      "kommune": "Herning",
+      "region": "Region Midtjylland"
+    },
+    "7560": {
+      "city": "Hjerm",
+      "kommune": "Struer",
+      "region": "Region Midtjylland"
+    },
+    "7570": {
+      "city": "Vemb",
+      "kommune": "Holstebro",
+      "region": "Region Midtjylland"
+    },
+    "7600": {
+      "city": "Struer",
+      "kommune": "Struer",
+      "region": "Region Midtjylland"
+    },
+    "7620": {
+      "city": "Lemvig",
+      "kommune": "Lemvig",
+      "region": "Region Midtjylland"
+    },
+    "7650": {
+      "city": "Bøvlingbjerg",
+      "kommune": "Lemvig",
+      "region": "Region Midtjylland"
+    },
+    "7660": {
+      "city": "Bækmarksbro",
+      "kommune": "Lemvig",
+      "region": "Region Midtjylland"
+    },
+    "7673": {
+      "city": "Harboøre",
+      "kommune": "Lemvig",
+      "region": "Region Midtjylland"
+    },
+    "7680": {
+      "city": "Thyborøn",
+      "kommune": "Lemvig",
+      "region": "Region Midtjylland"
+    },
+    "7700": {
+      "city": "Thisted",
+      "kommune": "Thisted",
+      "region": "Region Nordjylland"
+    },
+    "7730": {
+      "city": "Hanstholm",
+      "kommune": "Thisted",
+      "region": "Region Nordjylland"
+    },
+    "7741": {
+      "city": "Frøstrup",
+      "kommune": "Thisted",
+      "region": "Region Nordjylland"
+    },
+    "7742": {
+      "city": "Vesløs",
+      "kommune": "Thisted",
+      "region": "Region Nordjylland"
+    },
+    "7752": {
+      "city": "Snedsted",
+      "kommune": "Thisted",
+      "region": "Region Nordjylland"
+    },
+    "7755": {
+      "city": "Bedsted Thy",
+      "kommune": "Thisted",
+      "region": "Region Nordjylland"
+    },
+    "7760": {
+      "city": "Hurup Thy",
+      "kommune": "Thisted",
+      "region": "Region Nordjylland"
+    },
+    "7770": {
+      "city": "Vestervig",
+      "kommune": "Thisted",
+      "region": "Region Nordjylland"
+    },
+    "7790": {
+      "city": "Thyholm",
+      "kommune": "Struer",
+      "region": "Region Midtjylland"
+    },
+    "7800": {
+      "city": "Skive",
+      "kommune": "Skive",
+      "region": "Region Midtjylland"
+    },
+    "7830": {
+      "city": "Vinderup",
+      "kommune": "Holstebro",
+      "region": "Region Midtjylland"
+    },
+    "7840": {
+      "city": "Højslev",
+      "kommune": "Skive",
+      "region": "Region Midtjylland"
+    },
+    "7850": {
+      "city": "Stoholm Jyll",
+      "kommune": "Viborg",
+      "region": "Region Midtjylland"
+    },
+    "7860": {
+      "city": "Spøttrup",
+      "kommune": "Skive",
+      "region": "Region Midtjylland"
+    },
+    "7870": {
+      "city": "Roslev",
+      "kommune": "Skive",
+      "region": "Region Midtjylland"
+    },
+    "7884": {
+      "city": "Fur",
+      "kommune": "Skive",
+      "region": "Region Midtjylland"
+    },
+    "7900": {
+      "city": "Nykøbing M",
+      "kommune": "Morsø",
+      "region": "Region Nordjylland"
+    },
+    "7950": {
+      "city": "Erslev",
+      "kommune": "Morsø",
+      "region": "Region Nordjylland"
+    },
+    "7960": {
+      "city": "Karby",
+      "kommune": "Morsø",
+      "region": "Region Nordjylland"
+    },
+    "7970": {
+      "city": "Redsted M",
+      "kommune": "Morsø",
+      "region": "Region Nordjylland"
+    },
+    "7980": {
+      "city": "Vils",
+      "kommune": "Morsø",
+      "region": "Region Nordjylland"
+    },
+    "7990": {
+      "city": "Øster Assels",
+      "kommune": "Morsø",
+      "region": "Region Nordjylland"
+    },
+    "8000": {
+      "city": "Aarhus C",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8200": {
+      "city": "Aarhus N",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8210": {
+      "city": "Aarhus V",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8220": {
+      "city": "Brabrand",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8230": {
+      "city": "Åbyhøj",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8240": {
+      "city": "Risskov",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8250": {
+      "city": "Egå",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8260": {
+      "city": "Viby J",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8270": {
+      "city": "Højbjerg",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8300": {
+      "city": "Odder",
+      "kommune": "Odder",
+      "region": "Region Midtjylland"
+    },
+    "8305": {
+      "city": "Samsø",
+      "kommune": "Samsø",
+      "region": "Region Midtjylland"
+    },
+    "8310": {
+      "city": "Tranbjerg J",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8320": {
+      "city": "Mårslet",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8330": {
+      "city": "Beder",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8340": {
+      "city": "Malling",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8350": {
+      "city": "Hundslund",
+      "kommune": "Odder",
+      "region": "Region Midtjylland"
+    },
+    "8355": {
+      "city": "Solbjerg",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8361": {
+      "city": "Hasselager",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8362": {
+      "city": "Hørning",
+      "kommune": "Skanderborg",
+      "region": "Region Midtjylland"
+    },
+    "8370": {
+      "city": "Hadsten",
+      "kommune": "Favrskov",
+      "region": "Region Midtjylland"
+    },
+    "8380": {
+      "city": "Trige",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8381": {
+      "city": "Tilst",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8382": {
+      "city": "Hinnerup",
+      "kommune": "Favrskov",
+      "region": "Region Midtjylland"
+    },
+    "8400": {
+      "city": "Ebeltoft",
+      "kommune": "Syddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8410": {
+      "city": "Rønde",
+      "kommune": "Syddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8420": {
+      "city": "Knebel",
+      "kommune": "Syddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8444": {
+      "city": "Balle",
+      "kommune": "Syddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8450": {
+      "city": "Hammel",
+      "kommune": "Favrskov",
+      "region": "Region Midtjylland"
+    },
+    "8462": {
+      "city": "Harlev J",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8464": {
+      "city": "Galten",
+      "kommune": "Skanderborg",
+      "region": "Region Midtjylland"
+    },
+    "8471": {
+      "city": "Sabro",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8472": {
+      "city": "Sporup",
+      "kommune": "Favrskov",
+      "region": "Region Midtjylland"
+    },
+    "8500": {
+      "city": "Grenaa",
+      "kommune": "Norddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8520": {
+      "city": "Lystrup",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8530": {
+      "city": "Hjortshøj",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8541": {
+      "city": "Skødstrup",
+      "kommune": "Aarhus",
+      "region": "Region Midtjylland"
+    },
+    "8543": {
+      "city": "Hornslet",
+      "kommune": "Syddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8544": {
+      "city": "Mørke",
+      "kommune": "Syddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8550": {
+      "city": "Ryomgård",
+      "kommune": "Syddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8560": {
+      "city": "Kolind",
+      "kommune": "Syddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8570": {
+      "city": "Trustrup",
+      "kommune": "Norddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8581": {
+      "city": "Nimtofte",
+      "kommune": "Syddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8585": {
+      "city": "Glesborg",
+      "kommune": "Norddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8586": {
+      "city": "Ørum Djurs",
+      "kommune": "Norddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8592": {
+      "city": "Anholt",
+      "kommune": "Norddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8600": {
+      "city": "Silkeborg",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "8620": {
+      "city": "Kjellerup",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "8632": {
+      "city": "Lemming",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "8641": {
+      "city": "Sorring",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "8643": {
+      "city": "Ans By",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "8653": {
+      "city": "Them",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "8654": {
+      "city": "Bryrup",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "8660": {
+      "city": "Skanderborg",
+      "kommune": "Skanderborg",
+      "region": "Region Midtjylland"
+    },
+    "8670": {
+      "city": "Låsby",
+      "kommune": "Skanderborg",
+      "region": "Region Midtjylland"
+    },
+    "8680": {
+      "city": "Ry",
+      "kommune": "Skanderborg",
+      "region": "Region Midtjylland"
+    },
+    "8700": {
+      "city": "Horsens",
+      "kommune": "Horsens",
+      "region": "Region Midtjylland"
+    },
+    "8721": {
+      "city": "Daugård",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "8722": {
+      "city": "Hedensted",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "8723": {
+      "city": "Løsning",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "8732": {
+      "city": "Hovedgård",
+      "kommune": "Horsens",
+      "region": "Region Midtjylland"
+    },
+    "8740": {
+      "city": "Brædstrup",
+      "kommune": "Horsens",
+      "region": "Region Midtjylland"
+    },
+    "8751": {
+      "city": "Gedved",
+      "kommune": "Horsens",
+      "region": "Region Midtjylland"
+    },
+    "8752": {
+      "city": "Østbirk",
+      "kommune": "Horsens",
+      "region": "Region Midtjylland"
+    },
+    "8762": {
+      "city": "Flemming",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "8763": {
+      "city": "Rask Mølle",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "8765": {
+      "city": "Klovborg",
+      "kommune": "Ikast-Brande",
+      "region": "Region Midtjylland"
+    },
+    "8766": {
+      "city": "Nørre Snede",
+      "kommune": "Ikast-Brande",
+      "region": "Region Midtjylland"
+    },
+    "8781": {
+      "city": "Stenderup",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "8783": {
+      "city": "Hornsyld",
+      "kommune": "Hedensted",
+      "region": "Region Midtjylland"
+    },
+    "8800": {
+      "city": "Viborg",
+      "kommune": "Viborg",
+      "region": "Region Midtjylland"
+    },
+    "8830": {
+      "city": "Tjele",
+      "kommune": "Viborg",
+      "region": "Region Midtjylland"
+    },
+    "8831": {
+      "city": "Løgstrup",
+      "kommune": "Viborg",
+      "region": "Region Midtjylland"
+    },
+    "8832": {
+      "city": "Skals",
+      "kommune": "Viborg",
+      "region": "Region Midtjylland"
+    },
+    "8840": {
+      "city": "Rødkærsbro",
+      "kommune": "Viborg",
+      "region": "Region Midtjylland"
+    },
+    "8850": {
+      "city": "Bjerringbro",
+      "kommune": "Viborg",
+      "region": "Region Midtjylland"
+    },
+    "8860": {
+      "city": "Ulstrup",
+      "kommune": "Favrskov",
+      "region": "Region Midtjylland"
+    },
+    "8870": {
+      "city": "Langå",
+      "kommune": "Favrskov",
+      "region": "Region Midtjylland"
+    },
+    "8881": {
+      "city": "Thorsø",
+      "kommune": "Favrskov",
+      "region": "Region Midtjylland"
+    },
+    "8882": {
+      "city": "Fårvang",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "8883": {
+      "city": "Gjern",
+      "kommune": "Silkeborg",
+      "region": "Region Midtjylland"
+    },
+    "8900": {
+      "city": "Randers C",
+      "kommune": "Randers",
+      "region": "Region Midtjylland"
+    },
+    "8920": {
+      "city": "Randers NV",
+      "kommune": "Randers",
+      "region": "Region Midtjylland"
+    },
+    "8930": {
+      "city": "Randers NØ",
+      "kommune": "Randers",
+      "region": "Region Midtjylland"
+    },
+    "8940": {
+      "city": "Randers SV",
+      "kommune": "Randers",
+      "region": "Region Midtjylland"
+    },
+    "8950": {
+      "city": "Ørsted",
+      "kommune": "Norddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8960": {
+      "city": "Randers SØ",
+      "kommune": "Randers",
+      "region": "Region Midtjylland"
+    },
+    "8961": {
+      "city": "Allingåbro",
+      "kommune": "Norddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8963": {
+      "city": "Auning",
+      "kommune": "Norddjurs",
+      "region": "Region Midtjylland"
+    },
+    "8970": {
+      "city": "Havndal",
+      "kommune": "Randers",
+      "region": "Region Midtjylland"
+    },
+    "8981": {
+      "city": "Spentrup",
+      "kommune": "Randers",
+      "region": "Region Midtjylland"
+    },
+    "8983": {
+      "city": "Gjerlev J",
+      "kommune": "Randers",
+      "region": "Region Midtjylland"
+    },
+    "8990": {
+      "city": "Fårup",
+      "kommune": "Randers",
+      "region": "Region Midtjylland"
+    },
+    "9000": {
+      "city": "Aalborg",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9200": {
+      "city": "Aalborg SV",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9210": {
+      "city": "Aalborg SØ",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9220": {
+      "city": "Aalborg Øst",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9230": {
+      "city": "Svenstrup J",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9240": {
+      "city": "Nibe",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9260": {
+      "city": "Gistrup",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9270": {
+      "city": "Klarup",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9280": {
+      "city": "Storvorde",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9293": {
+      "city": "Kongerslev",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9300": {
+      "city": "Sæby",
+      "kommune": "Frederikshavn",
+      "region": "Region Nordjylland"
+    },
+    "9310": {
+      "city": "Vodskov",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9320": {
+      "city": "Hjallerup",
+      "kommune": "Brønderslev",
+      "region": "Region Nordjylland"
+    },
+    "9330": {
+      "city": "Dronninglund",
+      "kommune": "Brønderslev",
+      "region": "Region Nordjylland"
+    },
+    "9340": {
+      "city": "Asaa",
+      "kommune": "Brønderslev",
+      "region": "Region Nordjylland"
+    },
+    "9352": {
+      "city": "Dybvad",
+      "kommune": "Frederikshavn",
+      "region": "Region Nordjylland"
+    },
+    "9362": {
+      "city": "Gandrup",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9370": {
+      "city": "Hals",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9380": {
+      "city": "Vestbjerg",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9381": {
+      "city": "Sulsted",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9382": {
+      "city": "Tylstrup",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9400": {
+      "city": "Nørresundby",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9430": {
+      "city": "Vadum",
+      "kommune": "Aalborg",
+      "region": "Region Nordjylland"
+    },
+    "9440": {
+      "city": "Aabybro",
+      "kommune": "Jammerbugt",
+      "region": "Region Nordjylland"
+    },
+    "9460": {
+      "city": "Brovst",
+      "kommune": "Jammerbugt",
+      "region": "Region Nordjylland"
+    },
+    "9480": {
+      "city": "Løkken",
+      "kommune": "Hjørring",
+      "region": "Region Nordjylland"
+    },
+    "9490": {
+      "city": "Pandrup",
+      "kommune": "Jammerbugt",
+      "region": "Region Nordjylland"
+    },
+    "9492": {
+      "city": "Blokhus",
+      "kommune": "Jammerbugt",
+      "region": "Region Nordjylland"
+    },
+    "9493": {
+      "city": "Saltum",
+      "kommune": "Jammerbugt",
+      "region": "Region Nordjylland"
+    },
+    "9500": {
+      "city": "Hobro",
+      "kommune": "Mariagerfjord",
+      "region": "Region Nordjylland"
+    },
+    "9510": {
+      "city": "Arden",
+      "kommune": "Mariagerfjord",
+      "region": "Region Nordjylland"
+    },
+    "9520": {
+      "city": "Skørping",
+      "kommune": "Rebild",
+      "region": "Region Nordjylland"
+    },
+    "9530": {
+      "city": "Støvring",
+      "kommune": "Rebild",
+      "region": "Region Nordjylland"
+    },
+    "9541": {
+      "city": "Suldrup",
+      "kommune": "Rebild",
+      "region": "Region Nordjylland"
+    },
+    "9550": {
+      "city": "Mariager",
+      "kommune": "Mariagerfjord",
+      "region": "Region Nordjylland"
+    },
+    "9560": {
+      "city": "Hadsund",
+      "kommune": "Mariagerfjord",
+      "region": "Region Nordjylland"
+    },
+    "9574": {
+      "city": "Bælum",
+      "kommune": "Rebild",
+      "region": "Region Nordjylland"
+    },
+    "9575": {
+      "city": "Terndrup",
+      "kommune": "Rebild",
+      "region": "Region Nordjylland"
+    },
+    "9600": {
+      "city": "Aars",
+      "kommune": "Vesthimmerlands",
+      "region": "Region Nordjylland"
+    },
+    "9610": {
+      "city": "Nørager",
+      "kommune": "Rebild",
+      "region": "Region Nordjylland"
+    },
+    "9620": {
+      "city": "Aalestrup",
+      "kommune": "Vesthimmerlands",
+      "region": "Region Nordjylland"
+    },
+    "9631": {
+      "city": "Gedsted",
+      "kommune": "Vesthimmerlands",
+      "region": "Region Nordjylland"
+    },
+    "9632": {
+      "city": "Møldrup",
+      "kommune": "Viborg",
+      "region": "Region Midtjylland"
+    },
+    "9640": {
+      "city": "Farsø",
+      "kommune": "Vesthimmerlands",
+      "region": "Region Nordjylland"
+    },
+    "9670": {
+      "city": "Løgstør",
+      "kommune": "Vesthimmerlands",
+      "region": "Region Nordjylland"
+    },
+    "9681": {
+      "city": "Ranum",
+      "kommune": "Vesthimmerlands",
+      "region": "Region Nordjylland"
+    },
+    "9690": {
+      "city": "Fjerritslev",
+      "kommune": "Jammerbugt",
+      "region": "Region Nordjylland"
+    },
+    "9700": {
+      "city": "Brønderslev",
+      "kommune": "Brønderslev",
+      "region": "Region Nordjylland"
+    },
+    "9740": {
+      "city": "Jerslev J",
+      "kommune": "Brønderslev",
+      "region": "Region Nordjylland"
+    },
+    "9750": {
+      "city": "Østervrå",
+      "kommune": "Frederikshavn",
+      "region": "Region Nordjylland"
+    },
+    "9760": {
+      "city": "Vrå",
+      "kommune": "Hjørring",
+      "region": "Region Nordjylland"
+    },
+    "9800": {
+      "city": "Hjørring",
+      "kommune": "Hjørring",
+      "region": "Region Nordjylland"
+    },
+    "9830": {
+      "city": "Tårs",
+      "kommune": "Hjørring",
+      "region": "Region Nordjylland"
+    },
+    "9850": {
+      "city": "Hirtshals",
+      "kommune": "Hjørring",
+      "region": "Region Nordjylland"
+    },
+    "9870": {
+      "city": "Sindal",
+      "kommune": "Hjørring",
+      "region": "Region Nordjylland"
+    },
+    "9881": {
+      "city": "Bindslev",
+      "kommune": "Hjørring",
+      "region": "Region Nordjylland"
+    },
+    "9900": {
+      "city": "Frederikshavn",
+      "kommune": "Frederikshavn",
+      "region": "Region Nordjylland"
+    },
+    "9940": {
+      "city": "Læsø",
+      "kommune": "Læsø",
+      "region": "Region Nordjylland"
+    },
+    "9970": {
+      "city": "Strandby",
+      "kommune": "Frederikshavn",
+      "region": "Region Nordjylland"
+    },
+    "9981": {
+      "city": "Jerup",
+      "kommune": "Frederikshavn",
+      "region": "Region Nordjylland"
+    },
+    "9982": {
+      "city": "Ålbæk",
+      "kommune": "Frederikshavn",
+      "region": "Region Nordjylland"
+    },
+    "9990": {
+      "city": "Skagen",
+      "kommune": "Frederikshavn",
+      "region": "Region Nordjylland"
+    }
+  }
+}

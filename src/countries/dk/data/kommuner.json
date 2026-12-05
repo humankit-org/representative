@@ -1,0 +1,594 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "http://data.information.dk/open/dagi/geojson/dagi-500-kommuner.geojson (DAGI 1:500.000)",
+  "kommuner": [
+    {
+      "code": "0165",
+      "name": "Albertslund",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0201",
+      "name": "Allerød",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0420",
+      "name": "Assens",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0151",
+      "name": "Ballerup",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0530",
+      "name": "Billund",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0400",
+      "name": "Bornholm",
+      "region": "Region Hovedstaden",
+      "storkreds": "Bornholms Storkreds"
+    },
+    {
+      "code": "0153",
+      "name": "Brøndby",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0810",
+      "name": "Brønderslev",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0155",
+      "name": "Dragør",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Storkreds"
+    },
+    {
+      "code": "0240",
+      "name": "Egedal",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0561",
+      "name": "Esbjerg",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0563",
+      "name": "Fanø",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0710",
+      "name": "Favrskov",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    },
+    {
+      "code": "0320",
+      "name": "Faxe",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0210",
+      "name": "Fredensborg",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0607",
+      "name": "Fredericia",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0147",
+      "name": "Frederiksberg",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Storkreds"
+    },
+    {
+      "code": "0813",
+      "name": "Frederikshavn",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0250",
+      "name": "Frederikssund",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0190",
+      "name": "Furesø",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0430",
+      "name": "Faaborg-Midtfyn",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0157",
+      "name": "Gentofte",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0159",
+      "name": "Gladsaxe",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0161",
+      "name": "Glostrup",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0253",
+      "name": "Greve",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0270",
+      "name": "Gribskov",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0376",
+      "name": "Guldborgsund",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0510",
+      "name": "Haderslev",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0260",
+      "name": "Halsnæs",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0766",
+      "name": "Hedensted",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    },
+    {
+      "code": "0217",
+      "name": "Helsingør",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0163",
+      "name": "Herlev",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0657",
+      "name": "Herning",
+      "region": "Region Midtjylland",
+      "storkreds": "Vestjyllands Storkreds"
+    },
+    {
+      "code": "0219",
+      "name": "Hillerød",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0860",
+      "name": "Hjørring",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0316",
+      "name": "Holbæk",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0661",
+      "name": "Holstebro",
+      "region": "Region Midtjylland",
+      "storkreds": "Vestjyllands Storkreds"
+    },
+    {
+      "code": "0615",
+      "name": "Horsens",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    },
+    {
+      "code": "0167",
+      "name": "Hvidovre",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0169",
+      "name": "Høje Taastrup",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0223",
+      "name": "Hørsholm",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0756",
+      "name": "Ikast-Brande",
+      "region": "Region Midtjylland",
+      "storkreds": "Vestjyllands Storkreds"
+    },
+    {
+      "code": "0183",
+      "name": "Ishøj",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0849",
+      "name": "Jammerbugt",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0326",
+      "name": "Kalundborg",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0440",
+      "name": "Kerteminde",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0621",
+      "name": "Kolding",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0101",
+      "name": "København",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Storkreds"
+    },
+    {
+      "code": "0259",
+      "name": "Køge",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0482",
+      "name": "Langeland",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0350",
+      "name": "Lejre",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0665",
+      "name": "Lemvig",
+      "region": "Region Midtjylland",
+      "storkreds": "Vestjyllands Storkreds"
+    },
+    {
+      "code": "0360",
+      "name": "Lolland",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0173",
+      "name": "Lyngby-Taarbæk",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0825",
+      "name": "Læsø",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0846",
+      "name": "Mariagerfjord",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0410",
+      "name": "Middelfart",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0773",
+      "name": "Morsø",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0707",
+      "name": "Norddjurs",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    },
+    {
+      "code": "0480",
+      "name": "Nordfyns",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0450",
+      "name": "Nyborg",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0370",
+      "name": "Næstved",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0727",
+      "name": "Odder",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    },
+    {
+      "code": "0461",
+      "name": "Odense",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0306",
+      "name": "Odsherred",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0730",
+      "name": "Randers",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    },
+    {
+      "code": "0840",
+      "name": "Rebild",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0760",
+      "name": "Ringkøbing-Skjern",
+      "region": "Region Midtjylland",
+      "storkreds": "Vestjyllands Storkreds"
+    },
+    {
+      "code": "0329",
+      "name": "Ringsted",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0265",
+      "name": "Roskilde",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0230",
+      "name": "Rudersdal",
+      "region": "Region Hovedstaden",
+      "storkreds": "Nordsjællands Storkreds"
+    },
+    {
+      "code": "0175",
+      "name": "Rødovre",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0741",
+      "name": "Samsø",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    },
+    {
+      "code": "0740",
+      "name": "Silkeborg",
+      "region": "Region Midtjylland",
+      "storkreds": "Vestjyllands Storkreds"
+    },
+    {
+      "code": "0746",
+      "name": "Skanderborg",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    },
+    {
+      "code": "0779",
+      "name": "Skive",
+      "region": "Region Midtjylland",
+      "storkreds": "Vestjyllands Storkreds"
+    },
+    {
+      "code": "0330",
+      "name": "Slagelse",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0269",
+      "name": "Solrød",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0340",
+      "name": "Sorø",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0336",
+      "name": "Stevns",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0671",
+      "name": "Struer",
+      "region": "Region Midtjylland",
+      "storkreds": "Vestjyllands Storkreds"
+    },
+    {
+      "code": "0479",
+      "name": "Svendborg",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0706",
+      "name": "Syddjurs",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    },
+    {
+      "code": "0540",
+      "name": "Sønderborg",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0787",
+      "name": "Thisted",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0550",
+      "name": "Tønder",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0185",
+      "name": "Tårnby",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Storkreds"
+    },
+    {
+      "code": "0187",
+      "name": "Vallensbæk",
+      "region": "Region Hovedstaden",
+      "storkreds": "Københavns Omegns Storkreds"
+    },
+    {
+      "code": "0573",
+      "name": "Varde",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0575",
+      "name": "Vejen",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0630",
+      "name": "Vejle",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0820",
+      "name": "Vesthimmerlands",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0791",
+      "name": "Viborg",
+      "region": "Region Midtjylland",
+      "storkreds": "Vestjyllands Storkreds"
+    },
+    {
+      "code": "0390",
+      "name": "Vordingborg",
+      "region": "Region Sjælland",
+      "storkreds": "Sjællands Storkreds"
+    },
+    {
+      "code": "0492",
+      "name": "Ærø",
+      "region": "Region Syddanmark",
+      "storkreds": "Fyns Storkreds"
+    },
+    {
+      "code": "0580",
+      "name": "Aabenraa",
+      "region": "Region Syddanmark",
+      "storkreds": "Sydjyllands Storkreds"
+    },
+    {
+      "code": "0851",
+      "name": "Aalborg",
+      "region": "Region Nordjylland",
+      "storkreds": "Nordjyllands Storkreds"
+    },
+    {
+      "code": "0751",
+      "name": "Aarhus",
+      "region": "Region Midtjylland",
+      "storkreds": "Østjyllands Storkreds"
+    }
+  ]
+}

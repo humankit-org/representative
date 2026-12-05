@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "https://en.wikipedia.org/wiki/List_of_members_of_the_European_Parliament_for_Denmark,_2024%E2%80%932029",
+  "note": "manual term snapshot; EP API has no country filter",
+  "meps": [
+    {
+      "id": "christel-schaldemose",
+      "name": "Christel Schaldemose",
+      "party": "Social Democrats (S)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "niels-fuglsang",
+      "name": "Niels Fuglsang",
+      "party": "Social Democrats (S)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "marianne-vind",
+      "name": "Marianne Vind",
+      "party": "Social Democrats (S)",
+      "epGroup": "S&D"
+    },
+    {
+      "id": "sigrid-friis",
+      "name": "Sigrid Friis",
+      "party": "Social Liberal Party (RV)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "niels-flemming-hansen",
+      "name": "Niels Flemming Hansen",
+      "party": "Conservative People's Party (KF)",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "kira-marie-peter-hansen",
+      "name": "Kira Marie Peter-Hansen",
+      "party": "Socialist People's Party (SF)",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "villy-s-vndal",
+      "name": "Villy Søvndal",
+      "party": "Socialist People's Party (SF)",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "rasmus-nordqvis",
+      "name": "Rasmus Nordqvist",
+      "party": "Socialist People's Party (SF)",
+      "epGroup": "Greens/EFA"
+    },
+    {
+      "id": "henrik-dahl",
+      "name": "Henrik Dahl",
+      "party": "Liberal Alliance (LA)",
+      "epGroup": "EPP"
+    },
+    {
+      "id": "stine-bosse",
+      "name": "Stine Bosse",
+      "party": "Moderaterne (M)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "anders-vistisen",
+      "name": "Anders Vistisen",
+      "party": "Danish People's Party (DF)",
+      "epGroup": "PfE"
+    },
+    {
+      "id": "morten-l-kkegaard",
+      "name": "Morten Løkkegaard",
+      "party": "Venstre (V)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "asger-christensen",
+      "name": "Asger Christensen",
+      "party": "Venstre (V)",
+      "epGroup": "RE"
+    },
+    {
+      "id": "kristoffer-storm",
+      "name": "Kristoffer Storm",
+      "party": "Denmark Democrats (DD)",
+      "epGroup": "ECR"
+    },
+    {
+      "id": "per-clausen",
+      "name": "Per Clausen",
+      "party": "Red–Green Alliance (Ø)",
+      "epGroup": "GUE/NGL"
+    }
+  ]
+}

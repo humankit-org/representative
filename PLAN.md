@@ -1,0 +1,144 @@
+# Plan
+
+A website that answers "who represents me?" from a postcode and a country.
+
+For Denmark: your mayor, the members of the Folketing elected in your storkreds,
+the government, and Denmark's MEPs.
+
+## Why this shape
+
+Three decisions drive everything else.
+
+**1. "Your representative" is a lie for some tiers, so the model says so.**
+Danish MPs are elected per *storkreds*, not per kommune. A postcode gives you a
+storkreds containing ~20–27 MPs, and Denmark uses personal votes, so there is no
+single "your MP". Likewise all 15 Danish MEPs are elected nationally and
+represent every Dane equally. Every official therefore carries a
+`scope: "district" | "at-large"` field, and the UI never pretends otherwise.
+
+**2. The ~5-per-category cap is a UI affordance, not a data rule.**
+Truncating in the data layer would silently hide someone's actual MP. The
+resolver returns the full set; `OfficialGroupSection` collapses it and offers
+"show all".
+
+**3. Geography is checked-in data, not a runtime API.**
+DAWA — the address API every Danish tutorial uses — was shut down in 2026, and
+its successor Dataforsyningen now requires time-limited keys and moved platform
+on 30 November 2026. The geographic spine is small and static, so it ships as
+JSON. No key, no rate limit, no outage, no migration.
+
+## Data sources
+
+Verified live when written, not copied from docs.
+
+| Tier | Source | Auth | Result |
+| --- | --- | --- | --- |
+| Postcode → kommune → region | [DAGI](http://data.information.dk/open/dagi/) 1:500.000 + point-in-polygon | none | 1,569 postcodes |
+| Kommune → storkreds | [Valgkredse i Danmark](https://da.wikipedia.org/wiki/Valgkredse_i_Danmark) | none | 98/98 |
+| Mayor | Wikidata SPARQL `P6` on `Q2177636` | none | 98/98 |
+| Folketing + ministers | `oda.ft.dk/api` (OData) | none | 194 records |
+| MEPs | EP term list (see caveat) | none | 15/15 |
+
+Caveats, recorded rather than hidden:
+
+- **ODA is messy.** Party, constituency and ministerial role live inside an
+  HTML/XML string in `biografi`, not structured columns. Constituency is missing
+  for some members, so 190 of 194 carry a storkreds. The four without are the
+  Greenland and Faroe members, which is correct.
+- **ODA has no "current member" flag.** `<formattedTitle>Medlem af
+  Folketinget` + `<status>1</status>` yields 194 against 179 seats. Ministers
+  keep a member record while a substitute sits, which explains most of the gap.
+  The refresh script reports the count so drift is visible.
+- **The EP open data API has no country filter.** `?country=`, `?memberCountry=`
+  and `?countryCode=` are accepted and ignored; `/mandates` and `/organizations`
+  return 404. MEPs are therefore a small manual term snapshot, refreshed only
+  after a European election or replacement.
+- **14 coastal postcodes** fall outside the simplified kommune polygons and are
+  assigned by nearest municipality. Counted in the refresh report.
+- **Ministers are derived from Folketing records**, so a minister appointed from
+  outside the Folketing would be missing from the government group.
+- **Google's Civic Information API** `representativeInfoByAddress` was turned
+  down on 30 April 2025. That is why the US is not in scope.
+
+## Architecture
+
+```
+src/
+  core/
+    types.ts            # Official, Category, Scope, Geography, ResolveResult
+    groups.ts           # category order, copy, VISIBLE_LIMIT, buildGroups()
+    registry.ts         # supported countries + resolve() entry point
+  countries/
+    dk/
+      index.ts          # implements CountryModule
+      geography.ts      # postcode lookup, kommune lookup
+      officials/
+        municipal.ts    # mayor
+        national.ts     # MPs per storkreds + current ministers
+      data/             # committed snapshots
+    eu/
+      index.ts          # Danish MEPs, at-large
+      data/
+  components/
+    OfficialCard.tsx
+    OfficialGroupSection.tsx
+  app/                  # Next.js App Router, /api/resolve
+scripts/
+  refresh-dk.mjs
+  refresh-eu.mjs
+  verify.mjs
+tests/
+  resolver.test.ts
+```
+
+The rule that keeps this scalable: **country modules never format output for the
+UI, and the UI never knows a country exists.** A module exposes typed lookups;
+`core/registry.ts` assembles the categories in a fixed order. Adding a country
+means adding a folder and one line in `registry.ts`.
+
+The minister list currently lives in `officials/national.ts` rather than its own
+file, because ministers are derived from the same ODA records. Split it when a
+country has a separate government data source.
+
+## Stack
+
+- Next.js 16 (App Router) + React 19 + TypeScript
+- Plain CSS, no UI framework
+- Vitest for resolver tests; `scripts/verify.mjs` for data invariants
+- Refresh scripts are plain `.mjs`, so `node scripts/refresh-dk.mjs` needs no
+  build step
+- No database. Snapshots in git make staleness reviewable in a diff, which
+  matters more right now than query flexibility.
+
+## Status
+
+**v0 — Denmark. Done.**
+- [x] Static geography: postcode → kommune → region → storkreds
+- [x] Resolver with fixed category order and provenance on every record
+- [x] Mayor, Folketing, government, MEP sources
+- [x] UI: postcode input, grouped results, show-all, source links
+- [x] Resolver tests and data invariants
+- [ ] Region chair (no reliable free source found; needs a manual seed)
+- [ ] Constituency for the 4 Greenland/Faroe members (they sit outside storkredse)
+
+**v1 — trust**
+- [ ] GitHub Action running `refresh-dk.mjs` monthly, opening a PR with the diff
+- [ ] Show `source` and `updatedAt` on the card itself, not only the footer
+- [ ] Snapshot fixtures for a handful of postcodes, so upstream reshuffles fail CI
+
+**v2 — second country**
+- [ ] US federal via Congress.gov, state via Open States
+- [ ] The local tier is the wall: no national API for US mayors
+- [ ] Extract shared concepts only after two countries exist
+
+**Later**
+- Database if history or audit becomes a requirement
+- Address-level precision (street + number) if a licensed geocoder is acceptable
+- Localisation: the UI is English with Danish institutional names
+
+## Conventions
+
+- Category order is fixed: local → regional → national → government → supranational.
+- Every `Official` carries `source` and `updatedAt`. No exceptions.
+- Anything approximated is labelled or counted in a refresh report.
+- No source is called at request time for geography.
