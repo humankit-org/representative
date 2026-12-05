@@ -1,0 +1,23 @@
+import type { CountryMeta } from "./types";
+
+/**
+ * Metadata for the country selector and the resolver's error messages.
+ *
+ * Deliberately data-free: the API can list countries, and validate input,
+ * without importing any country's datasets. The country modules spread their
+ * entry from here, so this stays the single source of truth.
+ */
+export const COUNTRY_META = {
+  dk: {
+    code: "dk",
+    label: "Denmark",
+    postcodePlaceholder: "Postcode, e.g. 2100",
+    postcodeHint: "Danish postcodes are four digits, for example 2100 or 8000.",
+  },
+  de: {
+    code: "de",
+    label: "Germany",
+    postcodePlaceholder: "Postcode, e.g. 10117",
+    postcodeHint: "German postcodes are five digits, for example 10117 or 80331.",
+  },
+} as const satisfies Record<string, CountryMeta>;

@@ -4,20 +4,6 @@
  */
 
 /**
- * - local         municipality (kommune)
- * - regional      region
- * - national      parliament
- * - government    ministers
- * - supranational EU
- */
-export type Category =
-  | "local"
-  | "regional"
-  | "national"
-  | "government"
-  | "supranational";
-
-/**
  * Whether the official is tied to the user's district, or represents the whole
  * country. Danish MPs are elected per storkreds; MEPs are elected nationally.
  * The UI must not imply one-to-one representation for at-large officials.
@@ -34,9 +20,10 @@ export interface Official {
   id: string;
   name: string;
   role: string;
-  category: Category;
   scope: Scope;
   party?: string;
+  /** Party logo thumbnail, resolved at refresh time. */
+  partyLogoUrl?: string;
   /** The area they were elected for, when scope is "district". */
   constituency?: string;
   photoUrl?: string;
@@ -66,8 +53,20 @@ export interface Geography {
   districts: GeoFact[];
 }
 
+/**
+ * A tier of government, owned by the country that uses it. France can declare
+ * commune/département/région; the US can declare city/county/state. The core
+ * never needs to know the list.
+ */
+export interface Level {
+  id: string;
+  label: string;
+  blurb: string;
+}
+
 export interface OfficialGroup {
-  category: Category;
+  /** Matches the Level.id this group belongs to. */
+  id: string;
   title: string;
   blurb: string;
   officials: Official[];
@@ -96,17 +95,34 @@ export type ResolveOutcome =
   | { ok: true; result: ResolveResult }
   | { ok: false; reason: FailureReason; message: string };
 
-export interface CountryModule {
+export interface Suggestion {
+  postcode: string;
+  /** Primary line, e.g. "2100 · København Ø". */
+  label: string;
+  /** Secondary line, e.g. the municipality or state. */
+  detail?: string;
+}
+
+/**
+ * Everything needed to render the country selector, without loading any
+ * country's dataset.
+ */
+export interface CountryMeta {
   code: string;
   label: string;
   /** Placeholder for the postcode field. */
   postcodePlaceholder: string;
   /** Shown when the input cannot be parsed. */
   postcodeHint: string;
-  /** Example postcodes offered in the UI. */
-  examples: string[];
+}
+
+export interface CountryModule extends CountryMeta {
+  /** Ordered tiers of government. The UI renders one panel per level. */
+  levels: Level[];
   /** Returns a canonical postcode, or null when unparseable. */
   normalizePostcode(input: string): string | null;
+  /** Autocomplete for the postcode field. Returns [] for short queries. */
+  suggest(query: string, limit?: number): Suggestion[];
   /** Returns null when the postcode is well-formed but unknown. */
   resolve(postcode: string): {
     geography: Geography;

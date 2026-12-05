@@ -2,582 +2,582 @@
   "generatedAt": "2026-12-05",
   "source": "abgeordnetenwatch.de API v2 (CC0)",
   "period": "EU-Parlament 2024 - 2029",
-  "note": "abgeordnetenwatch lists the German delegation only (96 seats)",
+  "note": "abgeordnetenwatch lists the German delegation only (96 seats); party is national party · EP group",
   "meps": [
     {
       "id": "174079",
       "name": "Alexander Jungbluth",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/alexander-jungbluth"
     },
     {
       "id": "178017",
       "name": "Alexander Sell",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/alexander-sell"
     },
     {
       "id": "164985",
       "name": "Alexandra Geese",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/alexandra-geese"
     },
     {
       "id": "181062",
       "name": "Alexandra Mehnert",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/alexandra-mehnert"
     },
     {
       "id": "174151",
       "name": "Andrea Wechsler",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/andrea-wechsler"
     },
     {
       "id": "108386",
       "name": "Andreas Glück",
-      "party": "Renew",
+      "party": "FDP · Renew",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/andreas-glueck"
     },
     {
       "id": "28891",
       "name": "Andreas Schwab",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/andreas-schwab"
     },
     {
       "id": "28892",
       "name": "Angelika Niebler",
-      "party": "EVP",
+      "party": "CSU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/angelika-niebler"
     },
     {
       "id": "180765",
       "name": "Anja Arndt",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/anja-arndt"
     },
     {
       "id": "164981",
       "name": "Anna Cavazzini",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/anna-cavazzini"
     },
     {
       "id": "124065",
       "name": "Arno Bausemer",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/arno-bausemer"
     },
     {
       "id": "29014",
       "name": "Axel Voss",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/axel-voss"
     },
     {
       "id": "29018",
       "name": "Bernd Lange",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/bernd-lange"
     },
     {
       "id": "29022",
       "name": "Birgit Sippel",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/birgit-sippel"
     },
     {
       "id": "29381",
       "name": "Christian Doleschal",
-      "party": "EVP",
+      "party": "CSU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/christian-doleschal"
     },
     {
       "id": "28893",
       "name": "Christian Ehler",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/christian-ehler"
     },
     {
       "id": "145774",
       "name": "Christine Anderson",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/christine-anderson"
     },
     {
       "id": "181462",
       "name": "Christine Singer",
-      "party": "Renew",
+      "party": "FREIE WÄHLER · Renew",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/christine-singer"
     },
     {
       "id": "165464",
       "name": "Damian Boeselager",
-      "party": "Grüne/EFA",
+      "party": "Volt · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/damian-boeselager"
     },
     {
       "id": "164987",
       "name": "Daniel Freund",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/daniel-freund"
     },
     {
       "id": "28975",
       "name": "David McAllister",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/david-mcallister"
     },
     {
       "id": "165794",
       "name": "Delara Burkhardt",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/delara-burkhardt"
     },
     {
       "id": "29356",
       "name": "Dennis Radtke",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/dennis-radtke"
     },
     {
       "id": "119906",
       "name": "Engin Eroglu",
-      "party": "Renew",
+      "party": "FREIE WÄHLER · Renew",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/engin-eroglu"
     },
     {
       "id": "145940",
       "name": "Erik Marquardt",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/erik-marquardt"
     },
     {
       "id": "29050",
       "name": "Fabio De Masi",
-      "party": "fraktionslos",
+      "party": "BSW · fraktionslos",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/fabio-de-masi"
     },
     {
       "id": "181256",
       "name": "Friedrich Pürner",
-      "party": "fraktionslos",
+      "party": "parteilos · fraktionslos",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/friedrich-puerner"
     },
     {
       "id": "165790",
       "name": "Gabriele Bischoff",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/gabriele-bischoff"
     },
     {
       "id": "145942",
       "name": "Hannah Neumann",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/hannah-neumann"
     },
     {
       "id": "175982",
       "name": "Hans Neuhoff",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/hans-neuhoff"
     },
     {
       "id": "28916",
       "name": "Heinz Michael Gahler",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/heinz-michael-gahler"
     },
     {
       "id": "117485",
       "name": "Hildegard Bentele",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/hildegard-bentele"
     },
     {
       "id": "180763",
       "name": "Irmhild Boßdorf",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/irmhild-bossdorf"
     },
     {
       "id": "136108",
       "name": "Jan-Christoph Oetjen",
-      "party": "Renew",
+      "party": "FDP · Renew",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/jan-christoph-oetjen"
     },
     {
       "id": "181255",
       "name": "Jan-Peter Warnke",
-      "party": "fraktionslos",
+      "party": "BSW · fraktionslos",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/jan-peter-warnke"
     },
     {
       "id": "29071",
       "name": "Jens Geier",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/jens-geier"
     },
     {
       "id": "29485",
       "name": "Jens Gieseke",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/jens-gieseke"
     },
     {
       "id": "175254",
       "name": "Joachim Streit",
-      "party": "Renew",
+      "party": "FREIE WÄHLER · Renew",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/joachim-streit"
     },
     {
       "id": "121507",
       "name": "Jutta Paulus",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/jutta-paulus"
     },
     {
       "id": "179388",
       "name": "Kai Tegethoff",
-      "party": "Grüne/EFA",
+      "party": "Volt · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/kai-tegethoff"
     },
     {
       "id": "79466",
       "name": "Katarina Barley",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/katarina-barley"
     },
     {
       "id": "136164",
       "name": "Katrin Langensiepen",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/katrin-langensiepen"
     },
     {
       "id": "165050",
       "name": "Lena Düpont",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/lena-duepont"
     },
     {
       "id": "181197",
       "name": "Lukas Sieper",
-      "party": "Renew",
+      "party": "PdF · Renew",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/lukas-sieper"
     },
     {
       "id": "28910",
       "name": "Manfred Weber",
-      "party": "EVP",
+      "party": "CSU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/manfred-weber"
     },
     {
       "id": "165113",
       "name": "Manuela Ripa",
-      "party": "EVP",
+      "party": "ÖDP · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/manuela-ripa"
     },
     {
       "id": "121142",
       "name": "Marc Jongen",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/marc-jongen"
     },
     {
       "id": "28995",
       "name": "Maria Noichl",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/maria-noichl"
     },
     {
       "id": "137564",
       "name": "Marie-Agnes Strack-Zimmermann",
-      "party": "Renew",
+      "party": "FDP · Renew",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/marie-agnes-strack-zimmermann"
     },
     {
       "id": "181000",
       "name": "Marie-Sophie Christ",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/marie-sophie-christ"
     },
     {
       "id": "31390",
       "name": "Marion Walsmann",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/marion-walsmann"
     },
     {
       "id": "165153",
       "name": "Markus Buchheit",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/markus-buchheit"
     },
     {
       "id": "28911",
       "name": "Markus Ferber",
-      "party": "EVP",
+      "party": "CSU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/markus-ferber"
     },
     {
       "id": "180855",
       "name": "Martin Günther",
-      "party": "The Left",
+      "party": "Die Linke · The Left",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/martin-guenther"
     },
     {
       "id": "28973",
       "name": "Martin Häusling",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/martin-haeusling"
     },
     {
       "id": "29542",
       "name": "Martin Schirdewan",
-      "party": "The Left",
+      "party": "Die Linke · The Left",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/martin-schirdewan"
     },
     {
       "id": "29879",
       "name": "Martin Sonneborn",
-      "party": "fraktionslos",
+      "party": "Die PARTEI · fraktionslos",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/martin-sonneborn"
     },
     {
       "id": "159589",
       "name": "Mary Khan-Hohloch",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/mary-khan-hohloch"
     },
     {
       "id": "165798",
       "name": "Matthias Ecke",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/matthias-ecke"
     },
     {
       "id": "164983",
       "name": "Michael Bloss",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/michael-bloss"
     },
     {
       "id": "181254",
       "name": "Michael von der Schulenburg",
-      "party": "fraktionslos",
+      "party": "BSW · fraktionslos",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/michael-von-der-schulenburg"
     },
     {
       "id": "29097",
       "name": "Monika Hohlmeier",
-      "party": "EVP",
+      "party": "CSU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/monika-hohlmeier"
     },
     {
       "id": "121756",
       "name": "Moritz Körner",
-      "party": "Renew",
+      "party": "FDP · Renew",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/moritz-koerner"
     },
     {
       "id": "181379",
       "name": "Nela Riehl",
-      "party": "Grüne/EFA",
+      "party": "Volt · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/nela-riehl"
     },
     {
       "id": "29099",
       "name": "Niclas Herbst",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/niclas-herbst"
     },
     {
       "id": "165405",
       "name": "Niels Geuking",
-      "party": "EVP",
+      "party": "FAMILIEN-PARTEI · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/niels-geuking"
     },
     {
       "id": "29046",
       "name": "Norbert Herhammer",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/norbert-herhammer"
     },
     {
       "id": "29680",
       "name": "Norbert Lins",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/norbert-lins"
     },
     {
       "id": "181313",
       "name": "Oliver Schenk",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/oliver-schenk"
     },
     {
       "id": "130597",
       "name": "Özlem Demirel",
-      "party": "The Left",
+      "party": "Die Linke · The Left",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/oezlem-demirel"
     },
     {
       "id": "28898",
       "name": "Peter Liese",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/peter-liese"
     },
     {
       "id": "29478",
       "name": "Petr Bystron",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/petr-bystron"
     },
     {
       "id": "110265",
       "name": "Ralf Seekatz",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/ralf-seekatz"
     },
     {
       "id": "139272",
       "name": "Rasmus Andresen",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/rasmus-andresen"
     },
     {
       "id": "170148",
       "name": "René Aust",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/rene-aust"
     },
     {
       "id": "125373",
       "name": "René Repasi",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/rene-repasi"
     },
     {
       "id": "146868",
       "name": "Robert Gabel",
-      "party": "The Left",
+      "party": "Tierschutzpartei · The Left",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/robert-gabel"
     },
     {
       "id": "29112",
       "name": "Ruth Firmenich",
-      "party": "fraktionslos",
+      "party": "BSW · fraktionslos",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/ruth-firmenich"
     },
     {
       "id": "29113",
       "name": "Sabine Verheyen",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/sabine-verheyen"
     },
     {
       "id": "180770",
       "name": "Sabrina Repp",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/sabrina-repp"
     },
     {
       "id": "164982",
       "name": "Sergey Lagodinsky",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/sergey-lagodinsky"
     },
     {
       "id": "181477",
       "name": "Sibylle Berg",
-      "party": "fraktionslos",
+      "party": "Die PARTEI · fraktionslos",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/sibylle-berg"
     },
     {
       "id": "31286",
       "name": "Siegbert Droese",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/siegbert-droese"
     },
     {
       "id": "130703",
       "name": "Stefan Berger",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/stefan-berger"
     },
     {
       "id": "181250",
       "name": "Stefan Köhler",
-      "party": "EVP",
+      "party": "CSU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/stefan-koehler"
     },
     {
       "id": "29507",
       "name": "Sven Simon",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/sven-simon"
     },
     {
       "id": "165647",
       "name": "Svenja Hahn",
-      "party": "Renew",
+      "party": "FDP · Renew",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/svenja-hahn"
     },
     {
       "id": "29528",
       "name": "Terry Reintke",
-      "party": "Grüne/EFA",
+      "party": "BÜNDNIS 90/­DIE GRÜNEN · Grüne/EFA",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/terry-reintke"
     },
     {
       "id": "181253",
       "name": "Thomas Geisel",
-      "party": "fraktionslos",
+      "party": "parteilos · fraktionslos",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/thomas-geisel"
     },
     {
       "id": "127175",
       "name": "Tiemo Wölken",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/tiemo-woelken"
     },
     {
       "id": "180771",
       "name": "Tobias Cremer",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/tobias-cremer"
     },
     {
       "id": "180764",
       "name": "Tomasz Froelich",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/tomasz-froelich"
     },
     {
       "id": "28902",
       "name": "Udo Bullmann",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/udo-bullmann"
     },
     {
       "id": "181274",
       "name": "Verena Mertens",
-      "party": "EVP",
+      "party": "CDU · EVP",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/verena-mertens"
     },
     {
       "id": "165795",
       "name": "Vivien Costanzo",
-      "party": "S&D",
+      "party": "SPD · S&D",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/vivien-costanzo"
     },
     {
       "id": "140828",
       "name": "Volker Schnurrbusch",
-      "party": "ESN",
+      "party": "AfD · ESN",
       "sourceUrl": "https://www.abgeordnetenwatch.de/profile/volker-schnurrbusch"
     }
   ]

@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata P154 via Wikimedia Commons Special:FilePath; ?width=64 thumbnails",
+  "note": "Only URLs that returned an image are included. Aliases are country-specific.",
+  "aliases": {
+    "Social Democrats (S)": "Socialdemokratiet",
+    "Social Liberal Party (RV)": "Radikale Venstre",
+    "Conservative People's Party (KF)": "Det Konservative Folkeparti",
+    "Danish People's Party (DF)": "Dansk Folkeparti",
+    "Red–Green Alliance (Ø)": "Enhedslisten",
+    "Socialist People's Party (SF)": "Socialistisk Folkeparti",
+    "Liberal Alliance (LA)": "Liberal Alliance",
+    "Moderaterne (M)": "Moderaterne",
+    "Denmark Democrats (DD)": "Danmarksdemokraterne",
+    "Venstre (V)": "Venstre"
+  },
+  "logos": {
+    "Socialdemokratiet": "https://commons.wikimedia.org/wiki/Special:FilePath/Socialdemokratiet%20symbol%20(2014%E2%80%93present).svg?width=64",
+    "Venstre": "https://commons.wikimedia.org/wiki/Special:FilePath/Venstre%20logo%20(2019%E2%80%93present).svg?width=64",
+    "Moderaterne": "https://commons.wikimedia.org/wiki/Special:FilePath/Moderaterne%20listebogstav%20logo.svg?width=64",
+    "Socialistisk Folkeparti": "https://commons.wikimedia.org/wiki/Special:FilePath/SF%20-%20Socialistiske%20Folkeparti.svg?width=64",
+    "Danmarksdemokraterne": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20the%20Denmark%20Democrats.svg?width=64",
+    "Liberal Alliance": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20the%20Liberal%20Alliance%20(Denmark).svg?width=64",
+    "Det Konservative Folkeparti": "https://commons.wikimedia.org/wiki/Special:FilePath/Det%20Konservative%20Folkepartis%20logo.svg?width=64",
+    "Enhedslisten": "https://commons.wikimedia.org/wiki/Special:FilePath/Enhedslisten-Logo-markoer-768x138-1.png?width=64",
+    "Radikale Venstre": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20the%20Danish%20Social%20Liberal%20Party.svg?width=64",
+    "Dansk Folkeparti": "https://commons.wikimedia.org/wiki/Special:FilePath/Dansk%20Folkeparti%20new%20small%20logo%2010%202023%20positive.svg?width=64",
+    "Alternativet": "https://commons.wikimedia.org/wiki/Special:FilePath/Alternativet%20logo%202025.svg?width=64",
+    "Nye Borgerlige": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20Nye%20Borgerlige.png?width=64",
+    "Borgernes Parti": "https://commons.wikimedia.org/wiki/Special:FilePath/Borgernes%20Parti%20logo.svg?width=64",
+    "Inuit Ataqatigiit": "https://commons.wikimedia.org/wiki/Special:FilePath/Inuit%20Ataqatigiit%20logo2020%20png-600x600.png?width=64",
+    "Javnaðarflokkurin": "https://commons.wikimedia.org/wiki/Special:FilePath/SDP%20Regular.svg?width=64",
+    "Sambandsflokkurin": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20the%20Union%20Party%20(Faroe%20Islands%2C%202020).svg?width=64",
+    "Framsókn": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20the%20Progress%20(Faroe%20Islands).svg?width=64",
+    "Naleraq": "https://commons.wikimedia.org/wiki/Special:FilePath/Naleraq%20Logo.svg?width=64"
+  }
+}

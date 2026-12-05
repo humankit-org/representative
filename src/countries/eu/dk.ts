@@ -1,4 +1,5 @@
 import type { Official } from "@/core/types";
+import { logoFor } from "@/countries/dk/parties";
 import mepsData from "./data/meps-dk.json";
 
 interface MepRecord {
@@ -22,9 +23,9 @@ export function danishMeps(): Official[] {
       id: `eu:dk:${mep.id}`,
       name: mep.name,
       role: "Member of the European Parliament",
-      category: "supranational",
       scope: "at-large",
       party: `${mep.party} · ${mep.epGroup}`,
+      partyLogoUrl: logoFor(mep.party),
       constituency: "All of Denmark",
       sourceUrl: SOURCE_URL,
       source: "European Parliament term list",

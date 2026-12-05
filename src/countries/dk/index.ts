@@ -1,7 +1,14 @@
-import type { CountryModule } from "@/core/types";
+import type { CountryModule, Level, Suggestion } from "@/core/types";
 import { buildGroups } from "@/core/groups";
+import { COUNTRY_META } from "@/core/country-meta";
 import { danishMeps } from "@/countries/eu";
-import { findKommune, KOMMUNE_SOURCE, lookupPostcode, POSTCODE_SOURCE } from "./geography";
+import {
+  findKommune,
+  KOMMUNE_SOURCE,
+  lookupPostcode,
+  POSTCODE_SOURCE,
+  POSTCODES,
+} from "./geography";
 import { MAYOR_SOURCE, mayorFor } from "./officials/municipal";
 import {
   currentMinisters,
@@ -10,12 +17,34 @@ import {
   membersForStorkreds,
 } from "./officials/national";
 
+const LEVELS: Level[] = [
+  {
+    id: "local",
+    label: "Your municipality",
+    blurb: "Elected for your kommune.",
+  },
+  {
+    id: "national",
+    label: "The Folketing",
+    blurb:
+      "Elected in your storkreds. Denmark uses personal votes, so no single MP is yours alone — these are the ones your area can vote for.",
+  },
+  {
+    id: "government",
+    label: "The government",
+    blurb: "Ministers appointed from the parties in government.",
+  },
+  {
+    id: "supranational",
+    label: "European Parliament",
+    blurb:
+      "Denmark elects 15 MEPs nationally. Every one of them represents you, regardless of where you live.",
+  },
+];
+
 export const dk: CountryModule = {
-  code: "dk",
-  label: "Denmark",
-  postcodePlaceholder: "Postcode, e.g. 2100",
-  postcodeHint: "Danish postcodes are four digits, for example 2100 or 8000.",
-  examples: ["2100", "8000", "5000", "9000"],
+  ...COUNTRY_META.dk,
+  levels: LEVELS,
 
   normalizePostcode(input) {
     const trimmed = input.trim();
@@ -24,6 +53,26 @@ export const dk: CountryModule = {
     // Tolerate "DK-2100" and "2100 København Ø".
     const match = trimmed.match(/(?:^|\D)(\d{4})(?:\D|$)/);
     return match ? match[1] : null;
+  },
+
+  suggest(query, limit = 8) {
+    const q = query.trim().toLowerCase();
+    if (q.length < 2) return [];
+
+    const prefix: Suggestion[] = [];
+    const contains: Suggestion[] = [];
+
+    for (const [postcode, entry] of Object.entries(POSTCODES.postcodes)) {
+      const suggestion = {
+        postcode,
+        label: `${postcode} · ${entry.city}`,
+        detail: entry.kommune,
+      };
+      if (postcode.startsWith(q)) prefix.push(suggestion);
+      else if (entry.city.toLowerCase().includes(q)) contains.push(suggestion);
+    }
+
+    return [...prefix, ...contains].slice(0, limit);
   },
 
   resolve(postcode) {
@@ -44,7 +93,7 @@ export const dk: CountryModule = {
         ],
         districts: storkreds ? [{ label: "Storkreds", value: storkreds }] : [],
       },
-      groups: buildGroups({
+      groups: buildGroups(LEVELS, {
         local: mayor ? [mayor] : [],
         national: membersForStorkreds(storkreds ?? undefined),
         government: currentMinisters(),

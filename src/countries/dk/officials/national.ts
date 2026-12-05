@@ -1,4 +1,5 @@
 import type { Official } from "@/core/types";
+import { logoFor } from "../parties";
 import folketingData from "../data/folketing.json";
 
 export interface MemberRecord {
@@ -27,9 +28,9 @@ function toOfficial(member: MemberRecord, role: string): Official {
     id: `dk:oda:aktor:${member.id}`,
     name: member.name,
     role,
-    category: "national",
     scope: "district",
     party: member.party ?? undefined,
+    partyLogoUrl: logoFor(member.party),
     constituency: member.storkreds ?? undefined,
     photoUrl: member.photoUrl ?? undefined,
     contact: member.email ? { email: member.email } : undefined,
@@ -52,7 +53,6 @@ export function currentMinisters(): Official[] {
   return MEMBERS.filter((member) => member.minister)
     .map((member) => ({
       ...toOfficial(member, member.minister as string),
-      category: "government" as const,
       scope: "at-large" as const,
       constituency: undefined,
     }))

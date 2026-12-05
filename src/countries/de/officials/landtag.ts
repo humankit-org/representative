@@ -1,4 +1,5 @@
 import type { Official } from "@/core/types";
+import { logoFor } from "../parties";
 import landtagData from "../data/landtag.json";
 
 export interface LandtagRecord {
@@ -34,9 +35,9 @@ export function landtagMembersForState(state: string): Official[] {
         id: `de:abgeordnetenwatch:${member.id}`,
         name: member.name,
         role: "Member of the Landtag",
-        category: "regional",
         scope: "district",
         party: member.party ?? undefined,
+        partyLogoUrl: logoFor(member.party),
         constituency: member.constituencyName
           ? `${member.constituencyName}, ${state}`
           : `${state} state list`,

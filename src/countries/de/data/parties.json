@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata P154 via Wikimedia Commons Special:FilePath; ?width=64 thumbnails",
+  "note": "Only URLs that returned an image are included. Aliases are country-specific.",
+  "aliases": {
+    "CDU/CSU": "CDU",
+    "GRÜNE": "BÜNDNIS 90/DIE GRÜNEN",
+    "The Left": "Die Linke",
+    "BIW": "Bürger in Wut",
+    "Sozialdemokratische Partei Deutschlands": "SPD",
+    "Christlich Demokratische Union Deutschlands": "CDU",
+    "Christlich-Soziale Union in Bayern": "CSU",
+    "Alternative für Deutschland": "AfD",
+    "Freie Demokratische Partei": "FDP",
+    "Bündnis Sahra Wagenknecht": "BSW",
+    "Südschleswigscher Wählerverband": "SSW",
+    "Bündnis 90/Die Grünen": "BÜNDNIS 90/DIE GRÜNEN"
+  },
+  "logos": {
+    "CDU": "https://commons.wikimedia.org/wiki/Special:FilePath/CDU%20Logo%202023.svg?width=64",
+    "CSU": "https://commons.wikimedia.org/wiki/Special:FilePath/CSU%20Logo%202021.svg?width=64",
+    "SPD": "https://commons.wikimedia.org/wiki/Special:FilePath/SPD-Logo%202022%20(rot).svg?width=64",
+    "BÜNDNIS 90/DIE GRÜNEN": "https://commons.wikimedia.org/wiki/Special:FilePath/B90Gruene%20RGB%20aufTanne.svg?width=64",
+    "AfD": "https://commons.wikimedia.org/wiki/Special:FilePath/AfD%20Logo%202021.svg?width=64",
+    "Die Linke": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Die%20Linke%20(2023).svg?width=64",
+    "FDP": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20der%20FDP%202026.svg?width=64",
+    "BSW": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%BCndnis%20Sahra%20Wagenknecht%20logo.svg?width=64",
+    "SSW": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%BCdschleswigscher%20W%C3%A4hlerverband%2C%20Logo.svg?width=64",
+    "FREIE WÄHLER": "https://commons.wikimedia.org/wiki/Special:FilePath/FreieW%C3%A4hlerBayernLogo2020.svg?width=64",
+    "Bürger in Wut": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%BCrger%20in%20Wut%20Logo.svg?width=64"
+  }
+}

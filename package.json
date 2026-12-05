@@ -11,7 +11,8 @@
     "verify": "node scripts/verify.mjs",
     "refresh:dk": "node scripts/refresh-dk.mjs",
     "refresh:de": "node scripts/refresh-de.mjs",
-    "refresh:eu": "node scripts/refresh-eu.mjs"
+    "refresh:eu": "node scripts/refresh-eu.mjs",
+    "refresh:parties": "node scripts/refresh-party-logos.mjs"
   },
   "dependencies": {
     "next": "^16.5.0",

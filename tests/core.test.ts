@@ -1,0 +1,22 @@
+import { describe, expect, it } from "vitest";
+import { resolve, supportedCountries } from "@/core/registry";
+import { COUNTRY_META } from "@/core/country-meta";
+
+describe("registry", () => {
+  it("advertises both countries from metadata alone", () => {
+    expect(supportedCountries().map((country) => country.code)).toEqual(["dk", "de"]);
+    expect(COUNTRY_META.dk.postcodeHint).toContain("four digits");
+    expect(COUNTRY_META.de.postcodeHint).toContain("five digits");
+  });
+
+  it("rejects unsupported countries", async () => {
+    const outcome = await resolve("2100", "us");
+    expect(outcome.ok).toBe(false);
+    if (!outcome.ok) expect(outcome.reason).toBe("unsupported_country");
+  });
+
+  it("defaults to Denmark", async () => {
+    const outcome = await resolve("2100");
+    expect(outcome.ok).toBe(true);
+  });
+});

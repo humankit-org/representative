@@ -8,7 +8,7 @@ export async function GET(request: Request) {
   const postcode = params.get("postcode") ?? "";
   const country = params.get("country") ?? "dk";
 
-  const outcome = resolve(postcode, country);
+  const outcome = await resolve(postcode, country);
   return NextResponse.json(outcome, { status: outcome.ok ? 200 : 400 });
 }
 

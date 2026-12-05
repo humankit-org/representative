@@ -65,32 +65,43 @@ Caveats, recorded rather than hidden:
 ```
 src/
   core/
-    types.ts            # Official, Category, Scope, Geography, ResolveResult
-    groups.ts           # category order, copy (+ per-country overrides)
-    registry.ts         # supported countries + resolve() entry point
+    types.ts            # Level, Official, Scope, Geography, ResolveResult
+    country-meta.ts     # static, data-free country metadata for the selector
+    groups.ts           # buildGroups() over country-declared levels
+    registry.ts         # lazy loaders + resolve()/suggest()
+    party.ts            # logo lookup against a country's party map
   countries/
     dk/                 # Denmark: 98 kommuner, Folketing, mayors
     de/                 # Germany: 16 states, Bundestag, Landtage, executive
     eu/                 # shared MEP data, one module per member state
   components/
-    OfficialCard.tsx
-    OfficialGroupSection.tsx
+    OfficialPanel.tsx
+    OfficialRow.tsx
   app/                  # Next.js App Router, /api/resolve, /api/countries
 scripts/
   refresh-dk.mjs
   refresh-de.mjs
   refresh-eu.mjs
+  refresh-party-logos.mjs
   verify.mjs
 docs/
+  adding-a-country.md   # the contract and checklist for a new country
   germany.md            # research, decisions and checklist for Germany
+  ui.md                 # UI revamp notes
 tests/
-  resolver.test.ts
+  core.test.ts
+  dk.test.ts
+  de.test.ts
 ```
 
 The rule that keeps this scalable: **country modules never format output for the
-UI, and the UI never knows a country exists.** A module exposes typed lookups;
-`core/registry.ts` assembles the categories in a fixed order. Adding a country
-means adding a folder and one line in `registry.ts`.
+UI, and the UI never knows a country exists.** A module declares its own ordered
+levels and returns typed officials; the UI renders one panel per level, left to
+right. Country data is loaded lazily, so the selector does not parse any dataset
+and a request only loads the country it asks for.
+
+Adding a country touches exactly two core lines — one metadata entry and one lazy
+loader. See [docs/adding-a-country.md](./docs/adding-a-country.md).
 
 The minister list currently lives in `officials/national.ts` rather than its own
 file, because ministers are derived from the same ODA records. Split it when a
@@ -110,7 +121,7 @@ country has a separate government data source.
 
 **v0 — Denmark. Done.**
 - [x] Static geography: postcode → kommune → region → storkreds
-- [x] Resolver with fixed category order and provenance on every record
+- [x] Resolver with country-declared level order and provenance on every record
 - [x] Mayor, Folketing, government, MEP sources
 - [x] UI: postcode input, grouped results, show-all, source links
 - [x] Resolver tests and data invariants

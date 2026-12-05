@@ -22,7 +22,6 @@ export function mayorFor(kommune: string): Official | null {
     id: `dk:wikidata:${mayor.wikidataId}`,
     name: mayor.name,
     role: `Mayor of ${kommune}`,
-    category: "local",
     scope: "district",
     constituency: kommune,
     sourceUrl: `https://www.wikidata.org/wiki/${mayor.wikidataId}`,

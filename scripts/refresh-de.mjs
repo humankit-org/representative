@@ -354,24 +354,39 @@ async function meps() {
     `parliament_period=${EU_PERIOD}&type=mandate`,
   );
 
-  const members = raw.map((mandate) => ({
-    id: String(mandate.politician?.id ?? mandate.id),
-    name: mandate.politician?.label ?? mandate.label,
-    party: stripParens(mandate.fraction_membership?.[0]?.fraction?.label) || null,
-    sourceUrl: mandate.politician?.abgeordnetenwatch_url
-      ? mandate.politician.abgeordnetenwatch_url.replace(
-          "api.abgeordnetenwatch.de",
-          "www.abgeordnetenwatch.de",
-        )
-      : null,
-  }));
+  const members = [];
+  for (const mandate of raw) {
+    const id = mandate.politician?.id;
+    let national = null;
+
+    // The mandate only carries the EP group. The national party lives on the
+    // politician record, so fetch it — 96 requests, cached for an hour.
+    if (id) {
+      const politician = await json(`${API}/politicians/${id}`);
+      national = politician.data?.party?.label ?? null;
+    }
+
+    const group = stripParens(mandate.fraction_membership?.[0]?.fraction?.label);
+
+    members.push({
+      id: String(id ?? mandate.id),
+      name: mandate.politician?.label ?? mandate.label,
+      party: [national, group].filter(Boolean).join(" · ") || null,
+      sourceUrl: mandate.politician?.abgeordnetenwatch_url
+        ? mandate.politician.abgeordnetenwatch_url.replace(
+            "api.abgeordnetenwatch.de",
+            "www.abgeordnetenwatch.de",
+          )
+        : null,
+    });
+  }
 
   return {
     file: {
       generatedAt: GENERATED_AT,
       source: "abgeordnetenwatch.de API v2 (CC0)",
       period: "EU-Parlament 2024 - 2029",
-      note: "abgeordnetenwatch lists the German delegation only (96 seats)",
+      note: "abgeordnetenwatch lists the German delegation only (96 seats); party is national party · EP group",
       meps: members.sort((a, b) => a.name.localeCompare(b.name, "de")),
     },
     report: { meps: members.length },

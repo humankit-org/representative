@@ -1,4 +1,5 @@
 import type { Official } from "@/core/types";
+import { logoFor } from "../parties";
 import bundestagData from "../data/bundestag.json";
 
 export interface MemberRecord {
@@ -33,9 +34,9 @@ function toOfficial(
     id: `de:abgeordnetenwatch:${member.id}`,
     name: member.name,
     role,
-    category: "national",
     scope,
     party: member.party ?? undefined,
+    partyLogoUrl: logoFor(member.party),
     constituency,
     sourceUrl: member.sourceUrl ?? undefined,
     source: "abgeordnetenwatch (CC0)",

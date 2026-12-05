@@ -1,7 +1,8 @@
-import type { CountryModule, Official } from "@/core/types";
+import type { CountryModule, Level, Official, Suggestion } from "@/core/types";
 import { buildGroups } from "@/core/groups";
+import { COUNTRY_META } from "@/core/country-meta";
 import { germanMeps } from "@/countries/eu";
-import { GEOGRAPHY_SOURCE, lookupPostcode, overlapDetail } from "./geography";
+import { GEOGRAPHY, GEOGRAPHY_SOURCE, lookupPostcode, overlapDetail } from "./geography";
 import {
   BUNDESTAG_PERIOD,
   BUNDESTAG_SOURCE,
@@ -16,12 +17,36 @@ import {
   statePremier,
 } from "./officials/executive";
 
+const LEVELS: Level[] = [
+  {
+    id: "state",
+    label: "Your state",
+    blurb:
+      "Your Minister-President and the members of your state's Landtag. Landtag members are listed for the whole state, not your district.",
+  },
+  {
+    id: "national",
+    label: "The Bundestag",
+    blurb:
+      "Your directly elected constituency member, plus the members elected from your state's list. Germany has 630 seats.",
+  },
+  {
+    id: "government",
+    label: "Federal executive",
+    blurb:
+      "The Chancellor heads the government; the Federal President is the head of state. The full cabinet is not listed.",
+  },
+  {
+    id: "supranational",
+    label: "European Parliament",
+    blurb:
+      "Germany elects 96 MEPs. Every one of them represents you, regardless of where you live.",
+  },
+];
+
 export const de: CountryModule = {
-  code: "de",
-  label: "Germany",
-  postcodePlaceholder: "Postcode, e.g. 10117",
-  postcodeHint: "German postcodes are five digits, for example 10117 or 80331.",
-  examples: ["10117", "80331", "20095", "04109"],
+  ...COUNTRY_META.de,
+  levels: LEVELS,
 
   normalizePostcode(input) {
     const trimmed = input.trim();
@@ -30,6 +55,20 @@ export const de: CountryModule = {
     // Tolerate "D-10117" and "10117 Berlin".
     const match = trimmed.match(/(?:^|\D)(\d{5})(?:\D|$)/);
     return match ? match[1] : null;
+  },
+
+  suggest(query, limit = 8) {
+    const q = query.trim();
+    if (q.length < 2) return [];
+
+    const out: Suggestion[] = [];
+    for (const [postcode, entry] of Object.entries(GEOGRAPHY.postcodes)) {
+      if (!postcode.startsWith(q)) continue;
+      const detail = [entry.landtag?.state, entry.bundestag.name].filter(Boolean).join(" · ");
+      out.push({ postcode, label: postcode, detail: detail || undefined });
+      if (out.length >= limit) break;
+    }
+    return out;
   },
 
   resolve(postcode) {
@@ -84,36 +123,12 @@ export const de: CountryModule = {
             : []),
         ],
       },
-      groups: buildGroups(
-        {
-          regional,
-          national,
-          government,
-          supranational: germanMeps(),
-        },
-        {
-          regional: {
-            title: "Your state",
-            blurb:
-              "Your Minister-President and the members of your state's Landtag. Landtag members are listed for the whole state, not your district.",
-          },
-          national: {
-            title: "The Bundestag",
-            blurb:
-              "Your directly elected constituency member, plus the members elected from your state's list. Germany has 630 seats.",
-          },
-          government: {
-            title: "Federal executive",
-            blurb:
-              "The Chancellor heads the government; the Federal President is the head of state. The full cabinet is not listed.",
-          },
-          supranational: {
-            title: "European Parliament",
-            blurb:
-              "Germany elects 96 MEPs. Every one of them represents you, regardless of where you live.",
-          },
-        },
-      ),
+      groups: buildGroups(LEVELS, {
+        state: regional,
+        national,
+        government,
+        supranational: germanMeps(),
+      }),
       meta: {
         generatedAt: GEOGRAPHY_SOURCE.generatedAt,
         sources: [

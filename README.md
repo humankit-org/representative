@@ -34,6 +34,7 @@ API key, rate limit or outage risk at request time.
 npm run refresh:dk # postcodes, kommuner, Folketing, mayors
 npm run refresh:de # Wahlkreise, Bundestag, Landtage, MEPs, executive
 npm run refresh:eu # Danish MEPs for the current term
+npm run refresh:parties # party logos, per country, verified
 ```
 
 Both refresh scripts print a coverage report and fail loudly when an invariant
@@ -44,17 +45,18 @@ bypass the cache.
 ## Layout
 
 ```
-src/core        country-agnostic types, category order, resolve()
+src/core        country-agnostic types, levels, lazy loading, resolve()
 src/countries   one folder per country, plus shared eu/
 src/app         Next.js routes and UI
 scripts         data refresh and invariant checks
-tests           resolver behaviour
-docs            per-country research and checklists
+tests           core + one test file per country
+docs            contract, per-country research, UI notes
 ```
 
-The UI imports from `src/core` only. A country module returns typed officials;
-it never formats anything for display. Each country may override the default
-group titles and descriptions, which are written for Denmark.
+The UI imports from `src/core` only. A country module declares its own ordered
+levels and returns typed officials; it never formats anything for display. There
+are no Denmark-specific defaults left in core — every country supplies its own
+level labels and blurbs. See [docs/adding-a-country.md](./docs/adding-a-country.md).
 
 `GET /api/countries` lists the supported countries, their postcode hints and
 example postcodes. `GET /api/resolve?postcode=…&country=…` returns the result.

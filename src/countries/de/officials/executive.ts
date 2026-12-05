@@ -22,17 +22,12 @@ export const EXECUTIVE_SOURCE = {
   generatedAt: UPDATED_AT,
 };
 
-function toOfficial(
-  person: Person | null,
-  role: string,
-  category: Official["category"],
-): Official | null {
+function toOfficial(person: Person | null, role: string): Official | null {
   if (!person) return null;
   return {
     id: `de:wikidata:${person.wikidataId}`,
     name: person.name,
     role,
-    category,
     scope: "at-large",
     constituency: "Germany",
     sourceUrl: `https://www.wikidata.org/wiki/${person.wikidataId}`,
@@ -42,15 +37,15 @@ function toOfficial(
 }
 
 export function federalChancellor(): Official | null {
-  return toOfficial(DATA.chancellor, "Federal Chancellor", "government");
+  return toOfficial(DATA.chancellor, "Federal Chancellor");
 }
 
 export function federalPresident(): Official | null {
-  return toOfficial(DATA.president, "Federal President", "government");
+  return toOfficial(DATA.president, "Federal President");
 }
 
 export function statePremier(state: string): Official | null {
-  const premier = toOfficial(DATA.premiers[state], "Minister-President", "regional");
+  const premier = toOfficial(DATA.premiers[state], "Minister-President");
   if (!premier) return null;
   return {
     ...premier,

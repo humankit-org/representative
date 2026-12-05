@@ -1,22 +1,35 @@
-import type { CountryModule, ResolveOutcome } from "./types";
-import { dk } from "@/countries/dk";
-import { de } from "@/countries/de";
+import type {
+  CountryMeta,
+  CountryModule,
+  ResolveOutcome,
+  Suggestion,
+} from "./types";
+import { COUNTRY_META } from "./country-meta";
 
-/** The single place a new country is registered. */
-export const registry: Record<string, CountryModule> = { dk, de };
+/**
+ * Country modules are loaded on demand. Nothing here imports a country's data,
+ * so the selector stays instant and a request only parses the dataset it needs.
+ */
+const LOADERS: Record<string, () => Promise<CountryModule>> = {
+  dk: () => import("@/countries/dk").then((module) => module.dk),
+  de: () => import("@/countries/de").then((module) => module.de),
+};
 
-export function supportedCountries() {
-  return Object.values(registry).map((module) => ({
-    code: module.code,
-    label: module.label,
-    postcodePlaceholder: module.postcodePlaceholder,
-    postcodeHint: module.postcodeHint,
-    examples: module.examples,
-  }));
+/** Metadata only — safe to call without loading any country data. */
+export function supportedCountries(): CountryMeta[] {
+  return Object.values(COUNTRY_META);
 }
 
-export function resolve(postcodeInput: string, countryCode = "dk"): ResolveOutcome {
-  const module = registry[countryCode];
+export async function getCountry(code: string): Promise<CountryModule | null> {
+  const load = LOADERS[code];
+  return load ? load() : null;
+}
+
+export async function resolve(
+  postcodeInput: string,
+  countryCode = "dk",
+): Promise<ResolveOutcome> {
+  const module = await getCountry(countryCode);
 
   if (!module) {
     return {
@@ -50,4 +63,13 @@ export function resolve(postcodeInput: string, countryCode = "dk"): ResolveOutco
       ...resolved,
     },
   };
+}
+
+export async function suggest(
+  query: string,
+  countryCode = "dk",
+  limit = 8,
+): Promise<Suggestion[]> {
+  const module = await getCountry(countryCode);
+  return module ? module.suggest(query, limit) : [];
 }
