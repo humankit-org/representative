@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata (P35 monarch, P6 Prime Minister)",
+  "monarch": {
+    "name": "Willem-Alexander",
+    "wikidataId": "Q154952"
+  },
+  "primeMinister": {
+    "name": "Rob Jetten",
+    "wikidataId": "Q28860866",
+    "party": "D66"
+  }
+}

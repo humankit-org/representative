@@ -115,6 +115,26 @@ const PARTIES = {
     "Green Party": "GPLogoStackGreenForWeb.jpg",
     "Reform UK": "Logo of the Reform UK.svg",
   },
+  nl: {
+    D66: "D66 logo (2019–present).svg",
+    VVD: "VVD logo (2020–present).svg",
+    PRO: "Progressief Nederland logo liggend.svg",
+    PVV: "Parti pour la liberte logo November 2024.png",
+    CDA: "CDA logo 2021.svg",
+    JA21: "JA21 logo.svg",
+    FVD: "FVD logo.svg",
+    DENK: "DENK logo (2020–present).svg",
+    PvdD: "Party for the Animals logo.svg",
+    BBB: "BoerBurgerBeweging logo.svg",
+    SP: "Socialistische Partij (nl 2006) Logo.svg",
+    ChristenUnie: "ChristianUnion logo 2019.png",
+    SGP: "SGP logo (2016–present).svg",
+    "50PLUS": "50PLUS (nl) Logo.svg",
+    Volt: "Logo of Volt.svg",
+    PvdA: "PvdA logo (2018–present).svg",
+    GL: "GroenLinks.svg",
+    NSC: "Nieuw Sociaal Contract logo.svg",
+  },
 };
 
 // observed label -> canonical label
@@ -175,6 +195,7 @@ const ALIASES = {
   es: {},
   pl: {},
   gb: {},
+  nl: {},
 };
 
 function url(file) {

@@ -259,17 +259,27 @@ Conservative Party and Plaid Cymru have no hotlinkable logo, so they fall back
 to text.
 
 ### 6. Netherlands
-- [ ] Research and verify sources live
-- [ ] Postcode → gemeente
-- [ ] Tweede Kamer
-- [ ] Government
-- [ ] European Parliament (31)
-- [ ] Party logos
-- [ ] Register, tests
-- [ ] Verify, build
+- [x] Research and verify sources live
+- [x] Postcode → gemeente
+- [x] Tweede Kamer
+- [x] Government
+- [x] European Parliament (31)
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
 
-Note: the Tweede Kamer is elected from one national constituency, so there is no
-district-level MP mapping to build.
+Done: 4,073 PC4 postcodes, 342 municipalities, 150 MPs, 31 MEPs, 18 party
+logos. Three panels: Tweede Kamer → Government → European Parliament.
+
+Notes: the Tweede Kamer is elected from one national constituency, so all 150
+members are listed as at-large. Postcodes resolve at PC4 level (the four digits;
+the two letters are ignored). Geography comes from the CBS 2026 PC6-to-
+municipality table, aggregated to PC4; provinces come from the PDOK
+Locatieserver. 19 PC4 areas span municipalities; the one with the most addresses
+is shown. Members carry official Tweede Kamer photos and profile links. Municipal
+and provincial councils, and appointed mayors, are not included. PvdA, GroenLinks
+and NSC appear only in the European Parliament delegation, because the current
+Tweede Kamer has different factions.
 
 ### 7. United States
 - [ ] Research and verify sources live

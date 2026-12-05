@@ -4,3 +4,4 @@ export { frenchMeps } from "./fr";
 export { italianMeps } from "./it";
 export { spanishMeps } from "./es";
 export { polishMeps } from "./pl";
+export { dutchMeps } from "./nl";

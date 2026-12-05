@@ -50,4 +50,11 @@ export const COUNTRY_META = {
     postcodePlaceholder: "Postcode, e.g. SW1A 1AA",
     postcodeHint: "UK postcodes look like SW1A 1AA or M1 1AE.",
   },
+  nl: {
+    code: "nl",
+    label: "Netherlands",
+    postcodePlaceholder: "Postcode, e.g. 1012 AB",
+    postcodeHint:
+      "Dutch postcodes are four digits followed by two letters, e.g. 1012 AB. The four digits alone also work.",
+  },
 } as const satisfies Record<string, CountryMeta>;

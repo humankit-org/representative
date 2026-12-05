@@ -229,6 +229,47 @@ for (const [sector, constituency] of Object.entries(gbKnown)) {
   );
 }
 
+// --- Netherlands -------------------------------------------------------------
+
+const NL = join(HERE, "..", "src", "countries", "nl", "data");
+const EU = join(HERE, "..", "src", "countries", "eu", "data");
+const nlGeo = await read(NL, "geography.json");
+const nlMembers = await read(NL, "members.json");
+const nlExecutive = await read(NL, "executive.json");
+const nlMeps = await read(EU, "meps-nl.json");
+
+check(Object.keys(nlGeo.postcodes).length > 4000, "NL: expected >4,000 PC4 postcodes");
+check(nlMembers.members.length === 150, `NL: expected 150 MPs, got ${nlMembers.members.length}`);
+check(nlMeps.meps.length === 31, `NL: expected 31 MEPs, got ${nlMeps.meps.length}`);
+check(Boolean(nlExecutive.monarch), "NL: expected a monarch");
+check(Boolean(nlExecutive.primeMinister), "NL: expected a Prime Minister");
+
+const nlKnown = {
+  "1012": ["Amsterdam", "Noord-Holland"],
+  "2511": ["'s-Gravenhage", "Zuid-Holland"],
+  "9711": ["Groningen", "Groningen"],
+  "3512": ["Utrecht", "Utrecht"],
+  "5611": ["Eindhoven", "Noord-Brabant"],
+};
+for (const [pc4, [municipality, province]] of Object.entries(nlKnown)) {
+  const entry = nlGeo.postcodes[pc4];
+  check(
+    entry?.municipality === municipality,
+    `NL: postcode ${pc4} should be ${municipality}, got ${entry?.municipality}`,
+  );
+  check(
+    entry?.province === province,
+    `NL: postcode ${pc4} should be in ${province}, got ${entry?.province}`,
+  );
+}
+
+const nlMunicipalities = new Set(
+  Object.values(nlGeo.postcodes).map((entry) => entry.municipality),
+);
+const nlProvinces = new Set(Object.values(nlGeo.postcodes).map((entry) => entry.province));
+check(nlMunicipalities.size > 300, `NL: expected >300 municipalities, got ${nlMunicipalities.size}`);
+check(nlProvinces.size === 12, `NL: expected 12 provinces, got ${nlProvinces.size}`);
+
 const deStates = new Set(
   Object.values(geo.postcodes)
     .map((entry) => entry.landtag?.state)
@@ -286,3 +327,4 @@ console.log(`  IT: ${Object.keys(itGeo.postcodes).length} CAPs, ${Object.values(
 console.log(`  ES: ${Object.keys(esGeo.postcodes).length} postcodes, ${Object.values(esDeputies.byProvince).flat().length} deputies, ${Object.values(esSenators.byProvince).flat().length} senators, ${Object.keys(esMayors.byName).length} mayors, ${esMeps.meps.length} MEPs`);
 console.log(`  PL: ${Object.keys(plGeo.postcodes).length} postcodes, ${Object.values(plDeputies.byVoivodeship).flat().length} deputies, ${Object.values(plSenators.byVoivodeship).flat().length} senators, ${plMeps.meps.length} MEPs`);
 console.log(`  GB: ${Object.keys(gbGeo.sectors).length} sectors, ${Object.values(gbMembers.byConstituency).flat().length} MPs`);
+console.log(`  NL: ${Object.keys(nlGeo.postcodes).length} PC4 postcodes, ${nlMembers.members.length} MPs, ${nlMeps.meps.length} MEPs, ${nlMunicipalities.size} municipalities, ${nlProvinces.size} provinces`);
