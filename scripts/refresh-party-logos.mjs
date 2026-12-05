@@ -135,6 +135,10 @@ const PARTIES = {
     GL: "GroenLinks.svg",
     NSC: "Nieuw Sociaal Contract logo.svg",
   },
+  us: {
+    Democratic: "Democratic Party (United States) logo (traditional).svg",
+    Republican: "Republican Party (United States) logo (traditional).svg",
+  },
 };
 
 // observed label -> canonical label
@@ -196,6 +200,7 @@ const ALIASES = {
   pl: {},
   gb: {},
   nl: {},
+  us: {},
 };
 
 function url(file) {

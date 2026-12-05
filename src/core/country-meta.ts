@@ -57,4 +57,11 @@ export const COUNTRY_META = {
     postcodeHint:
       "Dutch postcodes are four digits followed by two letters, e.g. 1012 AB. The four digits alone also work.",
   },
+  us: {
+    code: "us",
+    label: "United States",
+    postcodePlaceholder: "ZIP code, e.g. 94103",
+    postcodeHint:
+      "US ZIP codes are five digits, e.g. 94103. ZIP+4 is accepted. The 50 states and DC are covered; territories are not yet.",
+  },
 } as const satisfies Record<string, CountryMeta>;

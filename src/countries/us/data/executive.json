@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata (P6 President, P1308 Vice President)",
+  "president": {
+    "name": "Donald Trump",
+    "wikidataId": "Q22686",
+    "party": "Republican",
+    "role": "President",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Donald_Trump"
+  },
+  "vicePresident": {
+    "name": "JD Vance",
+    "wikidataId": "Q28935729",
+    "party": "Republican",
+    "role": "Vice President",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg/330px-March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceUrl": "https://en.wikipedia.org/wiki/JD_Vance"
+  }
+}

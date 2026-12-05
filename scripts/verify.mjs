@@ -270,6 +270,60 @@ const nlProvinces = new Set(Object.values(nlGeo.postcodes).map((entry) => entry.
 check(nlMunicipalities.size > 300, `NL: expected >300 municipalities, got ${nlMunicipalities.size}`);
 check(nlProvinces.size === 12, `NL: expected 12 provinces, got ${nlProvinces.size}`);
 
+// --- United States -----------------------------------------------------------
+
+const US = join(HERE, "..", "src", "countries", "us", "data");
+const usGeo = await read(US, "geography.json");
+const usCongress = await read(US, "congress.json");
+const usLegislators = await read(US, "legislators.json");
+const usGovernors = await read(US, "governors.json");
+const usExecutive = await read(US, "executive.json");
+
+check(Object.keys(usGeo.zctas).length > 33000, "US: expected >33,000 ZCTAs");
+check(
+  usLegislators.legislators.length >= 7000,
+  `US: expected >7,000 state legislators, got ${usLegislators.legislators.length}`,
+);
+check(
+  usCongress.house.length + usCongress.vacancies.length === 436,
+  `US: expected 436 House seats for the 50 states + DC, got ${usCongress.house.length} members and ${usCongress.vacancies.length} vacancies`,
+);
+check(usCongress.senate.length === 100, `US: expected 100 senators, got ${usCongress.senate.length}`);
+check(usGovernors.governors.length === 51, `US: expected 51 governors/mayor, got ${usGovernors.governors.length}`);
+check(Boolean(usExecutive.president), "US: expected a President");
+check(Boolean(usExecutive.vicePresident), "US: expected a Vice President");
+
+const usZcta = (zip) => {
+  const raw = usGeo.zctas[zip];
+  if (!raw) return null;
+  return {
+    states: raw[0].split(","),
+    cd: raw[3].map((index) => usGeo.districts[index][2]),
+    sd: raw[4].map((index) => usGeo.districts[index][2]),
+    hd: raw[5].map((index) => usGeo.districts[index][2]),
+  };
+};
+
+const usKnown = {
+  "94103": { states: ["CA"], cd: "CA-11", sd: "Senate 11", hd: "Assembly 17" },
+  "10001": { states: ["NY"], cd: "NY-12", sd: "Senate 28", hd: "Assembly 75" },
+  "20001": { states: ["DC"], cd: "DC-AL", sd: "Ward 1", hd: null },
+  "68102": { states: ["NE"], cd: "NE-2", sd: "Legislature 7", hd: null },
+  "03301": { states: ["NH"], cd: "NH-2", sd: "Senate 15", hd: "House Merrimack 4" },
+};
+for (const [zip, expected] of Object.entries(usKnown)) {
+  const entry = usZcta(zip);
+  check(Boolean(entry), `US: ZIP ${zip} should resolve`);
+  if (!entry) continue;
+  check(
+    entry.states.join(",") === expected.states.join(","),
+    `US: ZIP ${zip} should be in ${expected.states.join(",")}, got ${entry.states.join(",")}`,
+  );
+  check(entry.cd.includes(expected.cd), `US: ZIP ${zip} should include ${expected.cd}`);
+  check(entry.sd.includes(expected.sd), `US: ZIP ${zip} should include ${expected.sd}`);
+  if (expected.hd) check(entry.hd.includes(expected.hd), `US: ZIP ${zip} should include ${expected.hd}`);
+}
+
 const deStates = new Set(
   Object.values(geo.postcodes)
     .map((entry) => entry.landtag?.state)
@@ -328,3 +382,4 @@ console.log(`  ES: ${Object.keys(esGeo.postcodes).length} postcodes, ${Object.va
 console.log(`  PL: ${Object.keys(plGeo.postcodes).length} postcodes, ${Object.values(plDeputies.byVoivodeship).flat().length} deputies, ${Object.values(plSenators.byVoivodeship).flat().length} senators, ${plMeps.meps.length} MEPs`);
 console.log(`  GB: ${Object.keys(gbGeo.sectors).length} sectors, ${Object.values(gbMembers.byConstituency).flat().length} MPs`);
 console.log(`  NL: ${Object.keys(nlGeo.postcodes).length} PC4 postcodes, ${nlMembers.members.length} MPs, ${nlMeps.meps.length} MEPs, ${nlMunicipalities.size} municipalities, ${nlProvinces.size} provinces`);
+console.log(`  US: ${Object.keys(usGeo.zctas).length} ZCTAs, ${usCongress.house.length} House members + ${usCongress.vacancies.length} vacancies, ${usCongress.senate.length} senators, ${usLegislators.legislators.length} state legislators, ${usGovernors.governors.length} governors/mayor`);

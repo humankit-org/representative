@@ -282,18 +282,32 @@ and NSC appear only in the European Parliament delegation, because the current
 Tweede Kamer has different factions.
 
 ### 7. United States
-- [ ] Research and verify sources live
-- [ ] ZIP → congressional district
-- [ ] House of Representatives
-- [ ] Senate
-- [ ] President
-- [ ] State officials (scope decision)
-- [ ] Party logos
-- [ ] Register, tests
-- [ ] Verify, build
+- [x] Research and verify sources live
+- [x] ZIP → congressional district
+- [x] House of Representatives
+- [x] Senate
+- [x] President
+- [x] State officials (governor + legislature)
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
 
-Risk: ZIPs split across districts; Congress.gov requires an API key; state
-legislatures need Open States (key).
+Done: 33,642 ZCTAs, 433 House members plus 3 vacancies, 100 senators,
+7,336 state legislators, 51 governors/mayor, 2 party logos. Five panels:
+State legislature → Governor → U.S. House → U.S. Senate → President.
+
+Notes: geography comes from the Census 2020 ZCTA relationship files — the 119th
+Congress, 2024 state legislative districts, and county/place. State legislators
+come from Open States; the House roster from the House Clerk XML; the Senate
+from the Senate contact XML; photos from the Congress.gov API (`CONGRESS_API_KEY`
+in `.env`). Governors are parsed from Wikipedia, and the President and Vice
+President from Wikidata. ZIPs are approximated by ZCTAs, and a ZIP can span
+districts, so every covering district is listed. New Hampshire floterial House
+districts are matched by county (a documented over-list). Maine's two tribal
+representatives and DC's at-large council members are listed for every ZIP in
+the state/district. Three House seats were vacant at the snapshot date (CA-34,
+FL-20, TX-23); the vacancy is stated in the data note. The 50 states and DC are
+covered; U.S. territories are not yet.
 
 ### 8. Canada
 - [ ] Research and verify sources live

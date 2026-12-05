@@ -1,0 +1,10 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata P154 via Wikimedia Commons Special:FilePath; ?width=64 thumbnails",
+  "note": "Only URLs that returned an image are included. Aliases are country-specific.",
+  "aliases": {},
+  "logos": {
+    "Democratic": "https://commons.wikimedia.org/wiki/Special:FilePath/Democratic%20Party%20(United%20States)%20logo%20(traditional).svg?width=64",
+    "Republican": "https://commons.wikimedia.org/wiki/Special:FilePath/Republican%20Party%20(United%20States)%20logo%20(traditional).svg?width=64"
+  }
+}

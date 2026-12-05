@@ -1,0 +1,414 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikipedia — List of current United States governors",
+  "governors": [
+    {
+      "state": "AL",
+      "name": "Kay Ivey",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Kay_Ivey_%282026%29.jpg/120px-Kay_Ivey_%282026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kay_Ivey"
+    },
+    {
+      "state": "AK",
+      "name": "Mike Dunleavy",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mike_Dunleavy_by_Gage_Skidmore.jpg/120px-Mike_Dunleavy_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Dunleavy_(politician)"
+    },
+    {
+      "state": "AZ",
+      "name": "Katie Hobbs",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Katie_Hobbs_by_Gage_Skidmore_6.jpg/120px-Katie_Hobbs_by_Gage_Skidmore_6.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Katie_Hobbs"
+    },
+    {
+      "state": "AR",
+      "name": "Sarah Huckabee Sanders",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Governor_Sarah_Huckabee_Sanders_%28cropped%29_%28cropped%29.jpg/120px-Governor_Sarah_Huckabee_Sanders_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sarah_Huckabee_Sanders"
+    },
+    {
+      "state": "CA",
+      "name": "Gavin Newsom",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Gavin_Newsom_2026_%28cropped_3x4_2%29.jpg/120px-Gavin_Newsom_2026_%28cropped_3x4_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gavin_Newsom"
+    },
+    {
+      "state": "CO",
+      "name": "Jared Polis",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Governor_Jared_Polis_2023_%28cropped%29_%28cropped%29.jpg/120px-Governor_Jared_Polis_2023_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jared_Polis"
+    },
+    {
+      "state": "CT",
+      "name": "Ned Lamont",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Connecticut_Governor_Ned_Lamont_%28cropped%29.jpg/120px-Connecticut_Governor_Ned_Lamont_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ned_Lamont"
+    },
+    {
+      "state": "DE",
+      "name": "Matt Meyer",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Delmarva_Chicken_Association_Booster_BBQ_-_55313846273_%28cropped%29.jpg/120px-Delmarva_Chicken_Association_Booster_BBQ_-_55313846273_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Meyer"
+    },
+    {
+      "state": "FL",
+      "name": "Ron DeSantis",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ron_DeSantis_%2853455112690%29_%28cropped%29.png/120px-Ron_DeSantis_%2853455112690%29_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ron_DeSantis"
+    },
+    {
+      "state": "GA",
+      "name": "Brian Kemp",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DAZ_1544PS_%28cropped%29.jpg/120px-DAZ_1544PS_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brian_Kemp"
+    },
+    {
+      "state": "HI",
+      "name": "Josh Green",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Josh_Green_Official_Photo_2022_%28cropped%29_%28cropped%29.jpg/120px-Josh_Green_Official_Photo_2022_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josh_Green_(politician)"
+    },
+    {
+      "state": "ID",
+      "name": "Brad Little",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Brad_Little_official_photo_%28cropped%29.jpg/120px-Brad_Little_official_photo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Little"
+    },
+    {
+      "state": "IL",
+      "name": "JB Pritzker",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/JB_Pritzker_2026_%28cropped_3x4%29.jpg/120px-JB_Pritzker_2026_%28cropped_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/JB_Pritzker"
+    },
+    {
+      "state": "IN",
+      "name": "Mike Braun",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Governor_Mike_Braun_DHS.jpg/120px-Governor_Mike_Braun_DHS.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Braun"
+    },
+    {
+      "state": "IA",
+      "name": "Kim Reynolds",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kim_Reynolds_%2853462197855%29_%28cropped%29_%28cropped%29.jpg/120px-Kim_Reynolds_%2853462197855%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Reynolds"
+    },
+    {
+      "state": "KS",
+      "name": "Laura Kelly",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Laura_Kelly_official_photo_%28cropped%29.jpg/120px-Laura_Kelly_official_photo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Laura_Kelly"
+    },
+    {
+      "state": "KY",
+      "name": "Andy Beshear",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/AndyBeshear2025_%28cropped%29.jpg/120px-AndyBeshear2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andy_Beshear"
+    },
+    {
+      "state": "LA",
+      "name": "Jeff Landry",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jeff_Landry_in_2025_%28cropped%29.jpg/120px-Jeff_Landry_in_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jeff_Landry"
+    },
+    {
+      "state": "ME",
+      "name": "Janet Mills",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Janet_Mills_in_2019.jpg/120px-Janet_Mills_in_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Janet_Mills"
+    },
+    {
+      "state": "MD",
+      "name": "Wes Moore",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wes_Moore_in_February_2025.jpg/120px-Wes_Moore_in_February_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wes_Moore"
+    },
+    {
+      "state": "MA",
+      "name": "Maura Healey",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Maura_Healey_54502293075_%281%29.jpg/120px-Maura_Healey_54502293075_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maura_Healey"
+    },
+    {
+      "state": "MI",
+      "name": "Gretchen Whitmer",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2025_Gretchen_Whitmer_%28cropped%29.jpg/120px-2025_Gretchen_Whitmer_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gretchen_Whitmer"
+    },
+    {
+      "state": "MN",
+      "name": "Tim Walz",
+      "party": "Democratic–Farmer–Labor{{cite news |last=Erlandson |first=Henry |date=January 25, 2020 |title=Why is Minnesota&apos;s Democratic Party called the DFL? |url=https://www.startribune.com/why-is-minnesota-s-democratic-party-called-the-dfl/565228002/ |work=[[Star Tribune]] |location=Minneapolis |accessdate=May 3, 2024 |archive-date=January 30, 2024 |archive-url=https://web.archive.org/web/20240130171637/https://www.startribune.com/why-is-minnesota-s-democratic-party-called-the-dfl/565228002/ |url-status=live}}&lt;/ref>\"},\"group\":{\"wt\":\"note\"}},\"i\":0}}]}'>[note 1]",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/TimWalz2025.jpg/120px-TimWalz2025.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tim_Walz"
+    },
+    {
+      "state": "MS",
+      "name": "Tate Reeves",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Tate_Reeves_2019_%28cropped%29.jpg/120px-Tate_Reeves_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tate_Reeves"
+    },
+    {
+      "state": "MO",
+      "name": "Mike Kehoe",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mike_Kehoe_2025_%28croppedfurther%29.jpg/120px-Mike_Kehoe_2025_%28croppedfurther%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Kehoe"
+    },
+    {
+      "state": "MT",
+      "name": "Greg Gianforte",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Greg_Gianforte_in_Taiwan_%28cropped%29.jpg/120px-Greg_Gianforte_in_Taiwan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Greg_Gianforte"
+    },
+    {
+      "state": "NE",
+      "name": "Jim Pillen",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Jim_Pillen_2023_%28cropped%29.jpg/120px-Jim_Pillen_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Pillen"
+    },
+    {
+      "state": "NV",
+      "name": "Joe Lombardo",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Joe_Lombardo_by_Gage_Skidmore_%283x4_cropped%29.jpg/120px-Joe_Lombardo_by_Gage_Skidmore_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Lombardo"
+    },
+    {
+      "state": "NH",
+      "name": "Kelly Ayotte",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NH_Governor_Kelly_Ayotte_%28December_11%2C_2025%29.jpg/120px-NH_Governor_Kelly_Ayotte_%28December_11%2C_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kelly_Ayotte"
+    },
+    {
+      "state": "NJ",
+      "name": "Mikie Sherrill",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gov._Mikie_Sherril_%28cropped%29.jpg/120px-Gov._Mikie_Sherril_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mikie_Sherrill"
+    },
+    {
+      "state": "NM",
+      "name": "Michelle Lujan Grisham",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Michelle_Lujan_Grisham_2021.jpg/120px-Michelle_Lujan_Grisham_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michelle_Lujan_Grisham"
+    },
+    {
+      "state": "NY",
+      "name": "Kathy Hochul",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Kathy_Hochul%2C_17_May_2024_%28cropped%29.jpg/120px-Kathy_Hochul%2C_17_May_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kathy_Hochul"
+    },
+    {
+      "state": "NC",
+      "name": "Josh Stein",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Secretary_Turner_Meeting_with_Josh_Stein%2C_Governor_of_North_Carolina_-_54519013726_%28cropped%29_%28cropped%29.jpg/120px-Secretary_Turner_Meeting_with_Josh_Stein%2C_Governor_of_North_Carolina_-_54519013726_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josh_Stein"
+    },
+    {
+      "state": "ND",
+      "name": "Kelly Armstrong",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kelly_Armstrong_%28cropped%29.jpg/120px-Kelly_Armstrong_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kelly_Armstrong"
+    },
+    {
+      "state": "OH",
+      "name": "Mike DeWine",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Gov-Mike-DeWine_%28cropped%29.jpg/120px-Gov-Mike-DeWine_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mike_DeWine"
+    },
+    {
+      "state": "OK",
+      "name": "Kevin Stitt",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Kevin_Stitt_%2852251950006%29_%28cropped%29.jpg/120px-Kevin_Stitt_%2852251950006%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kevin_Stitt"
+    },
+    {
+      "state": "OR",
+      "name": "Tina Kotek",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tina_Kotek%2C_2021_%28cropped%29.jpg/120px-Tina_Kotek%2C_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tina_Kotek"
+    },
+    {
+      "state": "PA",
+      "name": "Josh Shapiro",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Josh_Shapiro_2023_%283x4%29.jpg/120px-Josh_Shapiro_2023_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josh_Shapiro"
+    },
+    {
+      "state": "RI",
+      "name": "Dan McKee",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/RI_Governor_Daniel_McKee.jpg/120px-RI_Governor_Daniel_McKee.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dan_McKee"
+    },
+    {
+      "state": "SC",
+      "name": "Henry McMaster",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Governor_Henry_McMaster_%28crop%29.jpg/120px-Governor_Henry_McMaster_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_McMaster"
+    },
+    {
+      "state": "SD",
+      "name": "Larry Rhoden",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Larry_Rhoden_2025_%28cropped%29.jpg/120px-Larry_Rhoden_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Larry_Rhoden"
+    },
+    {
+      "state": "TN",
+      "name": "Bill Lee",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Hob_Nob_on_the_State_Line_with_Tennessee_Governor_Bill_Lee%2C_Bristol_%28cropped%29.jpg/120px-Hob_Nob_on_the_State_Line_with_Tennessee_Governor_Bill_Lee%2C_Bristol_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Lee_(Tennessee_politician)"
+    },
+    {
+      "state": "TX",
+      "name": "Greg Abbott",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Greg_Abbott_at_NASA_2024_%28cropped%29.jpg/120px-Greg_Abbott_at_NASA_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Greg_Abbott"
+    },
+    {
+      "state": "UT",
+      "name": "Spencer Cox",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Spencer_Cox_in_2024_%28cropped%29.jpg/120px-Spencer_Cox_in_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spencer_Cox"
+    },
+    {
+      "state": "VT",
+      "name": "Phil Scott",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Phil_Scott_2019_%283x4_cropped%29.png/120px-Phil_Scott_2019_%283x4_cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Phil_Scott"
+    },
+    {
+      "state": "VA",
+      "name": "Abigail Spanberger",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Rep._Abigail_Spanberger_-_118th_Congress_%283x4_cropped%29.jpg/120px-Rep._Abigail_Spanberger_-_118th_Congress_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abigail_Spanberger"
+    },
+    {
+      "state": "WA",
+      "name": "Bob Ferguson",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Bob_Ferguson_at_his_2023_Shrimp_Feed_02_%28cropped%29.jpg/120px-Bob_Ferguson_at_his_2023_Shrimp_Feed_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Ferguson_(politician)"
+    },
+    {
+      "state": "WV",
+      "name": "Patrick Morrisey",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Governor_Patrick_Morrisey_in_2025.jpg/120px-Governor_Patrick_Morrisey_in_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Patrick_Morrisey"
+    },
+    {
+      "state": "WI",
+      "name": "Tony Evers",
+      "party": "Democratic",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tony_Evers_%28cropped%29.jpg/120px-Tony_Evers_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Evers"
+    },
+    {
+      "state": "WY",
+      "name": "Mark Gordon",
+      "party": "Republican",
+      "role": "Governor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mark_Gordon_of_Wyoming.jpg/120px-Mark_Gordon_of_Wyoming.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Gordon"
+    },
+    {
+      "state": "DC",
+      "name": "Muriel Bowser",
+      "party": "Democratic",
+      "role": "Mayor",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Muriel_Bowser_official_photo_%28cropped%29.jpg/120px-Muriel_Bowser_official_photo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muriel_Bowser"
+    }
+  ]
+}
