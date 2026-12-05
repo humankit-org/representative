@@ -106,6 +106,15 @@ const PARTIES = {
     "Polska 2050": "Logo of the Poland 2050 (2023).svg",
     "Nowa Lewica": "Nowa Lewica 2023.svg",
   },
+  gb: {
+    Labour: "Labour Party Wordmark.svg",
+    "Liberal Democrats": {
+      url: "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8e/Liberal_Democrats_ballot_logo.svg/500px-Liberal_Democrats_ballot_logo.svg.png",
+    },
+    "Scottish National Party": "Scottish National Party Logo.svg",
+    "Green Party": "GPLogoStackGreenForWeb.jpg",
+    "Reform UK": "Logo of the Reform UK.svg",
+  },
 };
 
 // observed label -> canonical label
@@ -165,6 +174,7 @@ const ALIASES = {
   it: {},
   es: {},
   pl: {},
+  gb: {},
 };
 
 function url(file) {

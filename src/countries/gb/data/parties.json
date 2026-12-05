@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata P154 via Wikimedia Commons Special:FilePath; ?width=64 thumbnails",
+  "note": "Only URLs that returned an image are included. Aliases are country-specific.",
+  "aliases": {},
+  "logos": {
+    "Labour": "https://commons.wikimedia.org/wiki/Special:FilePath/Labour%20Party%20Wordmark.svg?width=64",
+    "Liberal Democrats": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8e/Liberal_Democrats_ballot_logo.svg/500px-Liberal_Democrats_ballot_logo.svg.png",
+    "Scottish National Party": "https://commons.wikimedia.org/wiki/Special:FilePath/Scottish%20National%20Party%20Logo.svg?width=64",
+    "Green Party": "https://commons.wikimedia.org/wiki/Special:FilePath/GPLogoStackGreenForWeb.jpg?width=64",
+    "Reform UK": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20the%20Reform%20UK.svg?width=64"
+  }
+}

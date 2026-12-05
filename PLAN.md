@@ -239,16 +239,24 @@ Confederation have no reliably hotlinkable logo, so they fall back to text. The
 local tier is absent: no national open dataset for the ~2,500 gmina mayors.
 
 ### 5. Great Britain
-- [ ] Research and verify sources live
-- [ ] Postcode → constituency / local authority
-- [ ] House of Commons
-- [ ] Government
-- [ ] Party logos
-- [ ] Register, tests
-- [ ] Verify, build
+- [x] Research and verify sources live
+- [x] Postcode → constituency
+- [x] House of Commons
+- [x] Government
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
 
-Note: no EU tier. Sources look strong: `postcodes.io` and the Parliament
-Members API.
+Done: 10,849 postcode sectors, 650 MPs, 5 party logos. Two panels: House of
+Commons → Government.
+
+Notes: full postcodes are too many to snapshot, so the mySociety 2025 lookup is
+aggregated to postcode **sectors** (SW1A 1) and joined to constituency names via
+a bulk postcodes.io lookup. MPs come from the Parliament Members API with
+official photos. Great Britain only — Northern Ireland is excluded. There is no
+EU tier, and no local tier (no national dataset of council leaders). The
+Conservative Party and Plaid Cymru have no hotlinkable logo, so they fall back
+to text.
 
 ### 6. Netherlands
 - [ ] Research and verify sources live

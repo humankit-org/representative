@@ -44,4 +44,10 @@ export const COUNTRY_META = {
     postcodePlaceholder: "Kod pocztowy, e.g. 00-001",
     postcodeHint: "Polish postcodes are five digits in the form 00-001.",
   },
+  gb: {
+    code: "gb",
+    label: "Great Britain",
+    postcodePlaceholder: "Postcode, e.g. SW1A 1AA",
+    postcodeHint: "UK postcodes look like SW1A 1AA or M1 1AE.",
+  },
 } as const satisfies Record<string, CountryMeta>;

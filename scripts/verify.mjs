@@ -202,6 +202,33 @@ for (const [code, voivodeship] of Object.entries(plKnown)) {
   );
 }
 
+// --- Great Britain -----------------------------------------------------------
+
+const GB = join(HERE, "..", "src", "countries", "gb", "data");
+const gbGeo = await read(GB, "geography.json");
+const gbMembers = await read(GB, "members.json");
+
+check(Object.keys(gbGeo.sectors).length > 10000, "GB: expected >10,000 postcode sectors");
+check(
+  Object.values(gbMembers.byConstituency).flat().length === 650,
+  "GB: expected 650 MPs",
+);
+check(Object.keys(gbMembers.byConstituency).length === 650, "GB: expected 650 constituencies");
+
+const gbKnown = {
+  "SW1A 1": "Cities of London and Westminster",
+  "M1 1": "Manchester Central",
+  "EH1 1": "Edinburgh East and Musselburgh",
+  "CF10 1": "Cardiff South and Penarth",
+  "B1 1": "Birmingham Ladywood",
+};
+for (const [sector, constituency] of Object.entries(gbKnown)) {
+  check(
+    gbGeo.sectors[sector]?.constituency === constituency,
+    `GB: sector ${sector} should be ${constituency}`,
+  );
+}
+
 const deStates = new Set(
   Object.values(geo.postcodes)
     .map((entry) => entry.landtag?.state)
@@ -258,3 +285,4 @@ console.log(`  FR: ${Object.keys(frGeo.postcodes).length} postcodes, ${Object.ke
 console.log(`  IT: ${Object.keys(itGeo.postcodes).length} CAPs, ${Object.values(itDeputies.byRegion).flat().length} deputies, ${Object.values(itSenators.byRegion).flat().length} senators, ${Object.keys(itMayors.byCode).length} mayors, ${itMeps.meps.length} MEPs`);
 console.log(`  ES: ${Object.keys(esGeo.postcodes).length} postcodes, ${Object.values(esDeputies.byProvince).flat().length} deputies, ${Object.values(esSenators.byProvince).flat().length} senators, ${Object.keys(esMayors.byName).length} mayors, ${esMeps.meps.length} MEPs`);
 console.log(`  PL: ${Object.keys(plGeo.postcodes).length} postcodes, ${Object.values(plDeputies.byVoivodeship).flat().length} deputies, ${Object.values(plSenators.byVoivodeship).flat().length} senators, ${plMeps.meps.length} MEPs`);
+console.log(`  GB: ${Object.keys(gbGeo.sectors).length} sectors, ${Object.values(gbMembers.byConstituency).flat().length} MPs`);

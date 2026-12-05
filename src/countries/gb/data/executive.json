@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata (P35 monarch, P6 Prime Minister)",
+  "monarch": {
+    "name": "Charles III",
+    "wikidataId": "Q43274"
+  },
+  "primeMinister": {
+    "name": "Andy Burnham",
+    "wikidataId": "Q269909"
+  }
+}
