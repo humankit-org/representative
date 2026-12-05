@@ -1,6 +1,6 @@
 // Builds the per-country party logo maps from Wikidata P154.
 //
-//   node scripts/refresh-party-logos.mjs
+//   node scripts/refresh-party-logos.mjs [country]
 //
 // Logos live on Wikimedia Commons, so we only store a thumbnail URL. Every URL
 // is requested before it is written, and anything that fails is dropped rather
@@ -152,6 +152,17 @@ const PARTIES = {
     "Ontario Liberal": "OLP Logo 2024.png",
     UCP: "UCP 2023 Logo.png",
   },
+  no: {
+    Arbeiderpartiet: "Arbeiderpartiets logo i 2025.png",
+    Høyre: "Logo of the Conservative Party of Norway.svg",
+    Fremskrittspartiet: "Fremskrittspartiet logo.svg",
+    "Sosialistisk Venstreparti": "Sosialistisk Venstreparti logo.svg",
+    Senterpartiet: "Senterpartiet Teillogo.svg",
+    Venstre: "Venstre logo 2023.svg",
+    "Kristelig Folkeparti": "2025 logo of the Christian Democratic Party (Norway).svg",
+    "Miljøpartiet De Grønne": "MDG Logo 2025.svg",
+    Rødt: "Rødt logo (bokmål).svg",
+  },
 };
 
 // observed label -> canonical label
@@ -215,6 +226,7 @@ const ALIASES = {
   nl: {},
   us: {},
   ca: {},
+  no: {},
 };
 
 function url(file) {
@@ -226,8 +238,10 @@ function url(file) {
 }
 
 const failures = [];
+const onlyCountry = process.argv[2];
 
 for (const [country, parties] of Object.entries(PARTIES)) {
+  if (onlyCountry && country !== onlyCountry) continue;
   const logos = {};
 
   for (const [party, file] of Object.entries(parties)) {

@@ -71,4 +71,10 @@ export const COUNTRY_META = {
     postcodeHint:
       "Canadian postal codes look like M5V 3A8. There is no autocomplete list; type the full code.",
   },
+  no: {
+    code: "no",
+    label: "Norway",
+    postcodePlaceholder: "Postcode, e.g. 0150",
+    postcodeHint: "Norwegian postcodes are four digits, for example 0150 or 5003.",
+  },
 } as const satisfies Record<string, CountryMeta>;

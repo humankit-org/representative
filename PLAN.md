@@ -366,15 +366,39 @@ cannot be resolved, the provincial panel is omitted rather than filled with
 stale data.
 
 ### 9. Norway
-- [ ] Research and verify sources live
-- [ ] Postcode → kommune
-- [ ] Stortinget
-- [ ] Government
-- [ ] Party logos
-- [ ] Register, tests
-- [ ] Verify, build
+- [x] Research and verify sources live
+- [x] Postcode → kommune
+- [x] Stortinget
+- [x] Government
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
 
-Note: no EU tier. `data.stortinget.no` looks strong.
+Done: 5,112 postcodes from Bring, 357 municipalities, 15 counties, 169
+Storting members in 19 multi-member constituencies, 20 ministers plus King
+Haakon VIII, 9 party logos, 4 panels: Municipality → County → Storting →
+Government. Oslo shows 3 panels because its mayor also serves as county mayor;
+Svalbard and Jan Mayen show the government only.
+
+Notes: Norway is a **snapshot** country. `scripts/refresh-no.mjs` pulls the
+postcode register from Bring, the municipality-to-constituency table from SSB
+KLASS (classification 543, correspondence table 2215), current members and the
+cabinet from Stortinget's open data, the current mayors and county mayors from
+Wikipedia's 2023–2027 lists, and the monarch from Wikidata. Postcodes map to the
+municipality that serves them; mayors are elected indirectly by the municipal
+council, county mayors by the county council.
+
+The Storting's 19 constituencies follow the pre-2020 counties, not the current
+15 counties. A municipality can therefore sit in a different constituency than
+its current county: Hamar is in Innlandet but votes in Hedmark, and Bergen is in
+Vestland but votes in Hordaland. SSB's correspondence table handles this rather
+than assuming the county prefix.
+
+Norway is not in the EU, so there is no European Parliament tier. Municipal and
+county councils are not listed member by member; only the mayor and county mayor
+are included. Storting substitutes are included while ministers are on leave.
+Svalbard and Jan Mayen postcodes have no fixed constituency because residents
+vote where they last lived; those postcodes show the national government only.
 
 ### 10. Sweden
 - [ ] Research and verify sources live

@@ -1,0 +1,2210 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikipedia — Liste over ordførere i Norge 2023–2027; Liste over Norges fylkesordførere",
+  "mayors": {
+    "1101": {
+      "name": "Anja Hovland",
+      "party": "Høyre",
+      "municipality": "Eigersund",
+      "county": "Rogaland"
+    },
+    "1103": {
+      "name": "Tormod Wilson Losnedal",
+      "party": "Høyre",
+      "municipality": "Stavanger",
+      "county": "Rogaland"
+    },
+    "1106": {
+      "name": "Nils Konrad Bua",
+      "party": "Høyre",
+      "municipality": "Haugesund",
+      "county": "Rogaland"
+    },
+    "1108": {
+      "name": "Kenny Rettore",
+      "party": "Høyre",
+      "municipality": "Sandnes",
+      "county": "Rogaland"
+    },
+    "1111": {
+      "name": "Bjørn-Inge Mydland",
+      "party": "Senterpartiet",
+      "municipality": "Sokndal",
+      "county": "Rogaland"
+    },
+    "1112": {
+      "name": "Gro Helleland",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Lund",
+      "county": "Rogaland"
+    },
+    "1114": {
+      "name": "Tone Vaule",
+      "party": "Arbeiderpartiet",
+      "municipality": "Bjerkreim",
+      "county": "Rogaland"
+    },
+    "1119": {
+      "name": "Andreas Bjorland",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Hå",
+      "county": "Rogaland"
+    },
+    "1120": {
+      "name": "Kjetil Maudal",
+      "party": "Fremskrittspartiet",
+      "municipality": "Klepp",
+      "county": "Rogaland"
+    },
+    "1121": {
+      "name": "Andreas Vollsund",
+      "party": "Høyre",
+      "municipality": "Time",
+      "county": "Rogaland"
+    },
+    "1122": {
+      "name": "Frode Fjeldsbø",
+      "party": "Arbeiderpartiet",
+      "municipality": "Gjesdal",
+      "county": "Rogaland"
+    },
+    "1124": {
+      "name": "Janne Stangeland Rege",
+      "party": "Høyre",
+      "municipality": "Sola",
+      "county": "Rogaland"
+    },
+    "1127": {
+      "name": "Jarle Bø",
+      "party": "Senterpartiet",
+      "municipality": "Randaberg",
+      "county": "Rogaland"
+    },
+    "1130": {
+      "name": "Irene Heng Lauvsnes",
+      "party": "Høyre",
+      "municipality": "Strand",
+      "county": "Rogaland"
+    },
+    "1133": {
+      "name": "Anita Husøy Riskedal",
+      "party": "Senterpartiet",
+      "municipality": "Hjelmeland",
+      "county": "Rogaland"
+    },
+    "1134": {
+      "name": "Mads Drange",
+      "party": "Arbeiderpartiet",
+      "municipality": "Suldal",
+      "county": "Rogaland"
+    },
+    "1135": {
+      "name": "Håvard Handeland",
+      "party": "Arbeiderpartiet",
+      "municipality": "Sauda",
+      "county": "Rogaland"
+    },
+    "1144": {
+      "name": "Kjell André Nordbø",
+      "party": "Bygdeliste",
+      "municipality": "Kvitsøy",
+      "county": "Rogaland"
+    },
+    "1145": {
+      "name": "Egil Våge",
+      "party": "Senterpartiet",
+      "municipality": "Bokn",
+      "county": "Rogaland"
+    },
+    "1146": {
+      "name": "Monika Lindanger",
+      "party": "Høyre",
+      "municipality": "Tysvær",
+      "county": "Rogaland"
+    },
+    "1149": {
+      "name": "Leiv Arne Marhaug",
+      "party": "Høyre",
+      "municipality": "Karmøy",
+      "county": "Rogaland"
+    },
+    "1151": {
+      "name": "Marte Eide Klovning",
+      "party": "Utsiralista",
+      "municipality": "Utsira",
+      "county": "Rogaland"
+    },
+    "1160": {
+      "name": "Ole Johan Vierdal",
+      "party": "Senterpartiet",
+      "municipality": "Vindafjord",
+      "county": "Rogaland"
+    },
+    "1505": {
+      "name": "Kjell Neergaard",
+      "party": "Arbeiderpartiet",
+      "municipality": "Kristiansund",
+      "county": "Møre og Romsdal"
+    },
+    "1506": {
+      "name": "Trygve Grydeland",
+      "party": "Høyre",
+      "municipality": "Molde",
+      "county": "Møre og Romsdal"
+    },
+    "1508": {
+      "name": "Håkon Lykkebø Strand",
+      "party": "Fremskrittspartiet",
+      "municipality": "Ålesund",
+      "county": "Møre og Romsdal"
+    },
+    "1511": {
+      "name": "Paul Sindre Vedeld",
+      "party": "Senterpartiet",
+      "municipality": "Vanylven",
+      "county": "Møre og Romsdal"
+    },
+    "1514": {
+      "name": "Dag Arne Vaagen",
+      "party": "Høyre",
+      "municipality": "Sande",
+      "county": "Møre og Romsdal"
+    },
+    "1515": {
+      "name": "Ann-Kathrin Storøy",
+      "party": "Høyre",
+      "municipality": "Herøy",
+      "county": "Møre og Romsdal"
+    },
+    "1516": {
+      "name": "Stian Skorgen Scheide",
+      "party": "Høyre",
+      "municipality": "Ulstein",
+      "county": "Møre og Romsdal"
+    },
+    "1517": {
+      "name": "Bernt Brandal",
+      "party": "Folkelista",
+      "municipality": "Hareid",
+      "county": "Møre og Romsdal"
+    },
+    "1520": {
+      "name": "Per Are Sørheim",
+      "party": "Høyre",
+      "municipality": "Ørsta",
+      "county": "Møre og Romsdal"
+    },
+    "1525": {
+      "name": "Einar Arve Nordang",
+      "party": "Høyre",
+      "municipality": "Stranda",
+      "county": "Møre og Romsdal"
+    },
+    "1528": {
+      "name": "Olav Harald Ulstein",
+      "party": "Fremskrittspartiet",
+      "municipality": "Sykkylven",
+      "county": "Møre og Romsdal"
+    },
+    "1531": {
+      "name": "Turid Humlen",
+      "party": "Høyre",
+      "municipality": "Sula",
+      "county": "Møre og Romsdal"
+    },
+    "1532": {
+      "name": "Kenneth Langvatn",
+      "party": "Høyre",
+      "municipality": "Giske",
+      "county": "Møre og Romsdal"
+    },
+    "1535": {
+      "name": "Randi Bergundhaugen",
+      "party": "Høyre",
+      "municipality": "Vestnes",
+      "county": "Møre og Romsdal"
+    },
+    "1539": {
+      "name": "Yvonne Wold",
+      "party": "Sosialistisk Venstreparti",
+      "municipality": "Rauma",
+      "county": "Møre og Romsdal"
+    },
+    "1547": {
+      "name": "Helge Kjøll jr.",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Aukra",
+      "county": "Møre og Romsdal"
+    },
+    "1554": {
+      "name": "Ingrid Ovidie Rangønes",
+      "party": "Arbeiderpartiet",
+      "municipality": "Averøy",
+      "county": "Møre og Romsdal"
+    },
+    "1557": {
+      "name": "Knut Sjømæling",
+      "party": "Senterpartiet",
+      "municipality": "Gjemnes",
+      "county": "Møre og Romsdal"
+    },
+    "1560": {
+      "name": "Ingrid Waagen",
+      "party": "Senterpartiet",
+      "municipality": "Tingvoll",
+      "county": "Møre og Romsdal"
+    },
+    "1563": {
+      "name": "Ståle Refstie",
+      "party": "Arbeiderpartiet",
+      "municipality": "Sunndal",
+      "county": "Møre og Romsdal"
+    },
+    "1566": {
+      "name": "Hugo Pedersen",
+      "party": "Senterpartiet",
+      "municipality": "Surnadal",
+      "county": "Møre og Romsdal"
+    },
+    "1573": {
+      "name": "Svein Roksvåg",
+      "party": "Senterpartiet",
+      "municipality": "Smøla",
+      "county": "Møre og Romsdal"
+    },
+    "1576": {
+      "name": "Hanne-Berit Brekken",
+      "party": "Arbeiderpartiet",
+      "municipality": "Aure",
+      "county": "Møre og Romsdal"
+    },
+    "1577": {
+      "name": "Sølvi Dimmen",
+      "party": "Senterpartiet",
+      "municipality": "Volda",
+      "county": "Møre og Romsdal"
+    },
+    "1578": {
+      "name": "Terese Jemtegård Moen",
+      "party": "Senterpartiet",
+      "municipality": "Fjord",
+      "county": "Møre og Romsdal"
+    },
+    "1579": {
+      "name": "Nils Christian Harnes",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Hustadvika",
+      "county": "Møre og Romsdal"
+    },
+    "1580": {
+      "name": "Vebjørn Krogsæter",
+      "party": "Senterpartiet",
+      "municipality": "Haram",
+      "county": "Møre og Romsdal"
+    },
+    "1804": {
+      "name": "Odd Emil Ingebrigtsen",
+      "party": "Høyre",
+      "municipality": "Bodø",
+      "county": "Nordland"
+    },
+    "1806": {
+      "name": "Rune Edvardsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Narvik",
+      "county": "Nordland"
+    },
+    "1811": {
+      "name": "Frode Næsvold",
+      "party": "Arbeiderpartiet",
+      "municipality": "Bindal",
+      "county": "Nordland"
+    },
+    "1812": {
+      "name": "Gunder Strømberg",
+      "party": "Tverpolitisk liste",
+      "municipality": "Sømna",
+      "county": "Nordland"
+    },
+    "1813": {
+      "name": "Siv Aglen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Brønnøy",
+      "county": "Nordland"
+    },
+    "1815": {
+      "name": "Jon Albert Floa",
+      "party": "Senterpartiet",
+      "municipality": "Vega",
+      "county": "Nordland"
+    },
+    "1816": {
+      "name": "Bjørg Ireen Fønnebø",
+      "party": "Arbeiderpartiet",
+      "municipality": "Vevelstad",
+      "county": "Nordland"
+    },
+    "1818": {
+      "name": "Elbjørg Larsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Herøy",
+      "county": "Nordland"
+    },
+    "1820": {
+      "name": "Peter Talseth",
+      "party": "Senterpartiet",
+      "municipality": "Alstahaug",
+      "county": "Nordland"
+    },
+    "1822": {
+      "name": "Sten Rino Bonsaksen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Leirfjord",
+      "county": "Nordland"
+    },
+    "1824": {
+      "name": "Rune Krutå",
+      "party": "Arbeiderpartiet",
+      "municipality": "Vefsn",
+      "county": "Nordland"
+    },
+    "1825": {
+      "name": "Raymond Fagerli",
+      "party": "Senterpartiet",
+      "municipality": "Grane",
+      "county": "Nordland"
+    },
+    "1826": {
+      "name": "Sølvi Andersen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Hattfjelldal",
+      "county": "Nordland"
+    },
+    "1827": {
+      "name": "John Erik Skjellnes Johansen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Dønna",
+      "county": "Nordland"
+    },
+    "1828": {
+      "name": "Hanne Davidsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Nesna",
+      "county": "Nordland"
+    },
+    "1832": {
+      "name": "Paul Asphaug",
+      "party": "Senterpartiet",
+      "municipality": "Hemnes",
+      "county": "Nordland"
+    },
+    "1833": {
+      "name": "Geir Waage",
+      "party": "Arbeiderpartiet",
+      "municipality": "Rana",
+      "county": "Nordland"
+    },
+    "1834": {
+      "name": "Håkon Lund",
+      "party": "Høyre",
+      "municipality": "Lurøy",
+      "county": "Nordland"
+    },
+    "1835": {
+      "name": "Trond Vegard Sletten",
+      "party": "Arbeiderpartiet",
+      "municipality": "Træna",
+      "county": "Nordland"
+    },
+    "1836": {
+      "name": "Inger Dagmar Monsen",
+      "party": "Fellesliste Ap/KrF",
+      "municipality": "Rødøy",
+      "county": "Nordland"
+    },
+    "1837": {
+      "name": "Sigurd Stormo",
+      "party": "Arbeiderpartiet",
+      "municipality": "Meløy",
+      "county": "Nordland"
+    },
+    "1838": {
+      "name": "Bjørn Magne Pedersen",
+      "party": "Høyre",
+      "municipality": "Gildeskål",
+      "county": "Nordland"
+    },
+    "1839": {
+      "name": "Andrè Kristoffersen",
+      "party": "Senterpartiet",
+      "municipality": "Beiarn",
+      "county": "Nordland"
+    },
+    "1840": {
+      "name": "Runar Løvdal Jensen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Saltdal",
+      "county": "Nordland"
+    },
+    "1841": {
+      "name": "Marlen Rendall Berg",
+      "party": "Senterpartiet",
+      "municipality": "Fauske",
+      "county": "Nordland"
+    },
+    "1845": {
+      "name": "Kolbjørn Mathisen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Sørfold",
+      "county": "Nordland"
+    },
+    "1848": {
+      "name": "Aase Refsnes",
+      "party": "Sosialistisk Venstreparti",
+      "municipality": "Steigen",
+      "county": "Nordland"
+    },
+    "1851": {
+      "name": "Hugo Bongard Jacobsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Lødingen",
+      "county": "Nordland"
+    },
+    "1853": {
+      "name": "Terje Bartholsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Evenes",
+      "county": "Nordland"
+    },
+    "1856": {
+      "name": "Elisabeth Mikalsen",
+      "party": "Samarbeidslista",
+      "municipality": "Røst",
+      "county": "Nordland"
+    },
+    "1857": {
+      "name": "Susan Berg Kristiansen",
+      "party": "Værøylista",
+      "municipality": "Værøy",
+      "county": "Nordland"
+    },
+    "1859": {
+      "name": "Einar Benjaminsen",
+      "party": "Distriktsliste",
+      "municipality": "Flakstad",
+      "county": "Nordland"
+    },
+    "1860": {
+      "name": "Jonny Finstad",
+      "party": "Høyre",
+      "municipality": "Vestvågøy",
+      "county": "Nordland"
+    },
+    "1865": {
+      "name": "Vidar Thom Benjaminsen",
+      "party": "Høyre",
+      "municipality": "Vågan",
+      "county": "Nordland"
+    },
+    "1866": {
+      "name": "Kjell-Børge Freiberg",
+      "party": "Høyre",
+      "municipality": "Hadsel",
+      "county": "Nordland"
+    },
+    "1867": {
+      "name": "Sture Pedersen",
+      "party": "Høyre",
+      "municipality": "Bø",
+      "county": "Nordland"
+    },
+    "1868": {
+      "name": "Elisabeth Sørdahl",
+      "party": "Høyre",
+      "municipality": "Øksnes",
+      "county": "Nordland"
+    },
+    "1870": {
+      "name": "Grete Ellingsen",
+      "party": "Høyre",
+      "municipality": "Sortland",
+      "county": "Nordland"
+    },
+    "1871": {
+      "name": "Kjell-Are Johansen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Andøy",
+      "county": "Nordland"
+    },
+    "1874": {
+      "name": "Hanna Sverdrup",
+      "party": "Moskenes Fellesliste",
+      "municipality": "Moskenes",
+      "county": "Nordland"
+    },
+    "1875": {
+      "name": "Britt Kristoffersen Løksa",
+      "party": "Senterpartiet",
+      "municipality": "Hamarøy",
+      "county": "Nordland"
+    },
+    "3101": {
+      "name": "Fredrik Holm",
+      "party": "Høyre",
+      "municipality": "Halden",
+      "county": "Østfold"
+    },
+    "3103": {
+      "name": "Simen Nord",
+      "party": "Høyre",
+      "municipality": "Moss",
+      "county": "Østfold"
+    },
+    "3105": {
+      "name": "Magnus Arnesen",
+      "party": "Høyre",
+      "municipality": "Sarpsborg",
+      "county": "Østfold"
+    },
+    "3107": {
+      "name": "Arne Sekkelsten",
+      "party": "Høyre",
+      "municipality": "Fredrikstad",
+      "county": "Østfold"
+    },
+    "3110": {
+      "name": "Mona Vauger",
+      "party": "Arbeiderpartiet",
+      "municipality": "Hvaler",
+      "county": "Østfold"
+    },
+    "3112": {
+      "name": "René Rafshol",
+      "party": "Høyre",
+      "municipality": "Råde",
+      "county": "Østfold"
+    },
+    "3114": {
+      "name": "Reidar Kaabbel",
+      "party": "Senterpartiet",
+      "municipality": "Våler",
+      "county": "Østfold"
+    },
+    "3116": {
+      "name": "Cecilie Agnalt",
+      "party": "Arbeiderpartiet",
+      "municipality": "Skiptvet",
+      "county": "Østfold"
+    },
+    "3118": {
+      "name": "Svend Saxe Frøshaug",
+      "party": "Senterpartiet",
+      "municipality": "Indre Østfold",
+      "county": "Østfold"
+    },
+    "3120": {
+      "name": "Karoline Fjeldstad",
+      "party": "Senterpartiet",
+      "municipality": "Rakkestad",
+      "county": "Østfold"
+    },
+    "3122": {
+      "name": "Kjersti Nythe Nilsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Marker",
+      "county": "Østfold"
+    },
+    "3124": {
+      "name": "Håkon Tolsby",
+      "party": "Senterpartiet",
+      "municipality": "Aremark",
+      "county": "Østfold"
+    },
+    "3201": {
+      "name": "Lisbeth Hammer Krog",
+      "party": "Høyre",
+      "municipality": "Bærum",
+      "county": "Akershus"
+    },
+    "3203": {
+      "name": "Lene Conradi",
+      "party": "Høyre",
+      "municipality": "Asker",
+      "county": "Akershus"
+    },
+    "3205": {
+      "name": "Kjartan Berland",
+      "party": "Høyre",
+      "municipality": "Lillestrøm",
+      "county": "Akershus"
+    },
+    "3207": {
+      "name": "Cecilie Dahl-Jørgensen Pind",
+      "party": "Høyre",
+      "municipality": "Nordre Follo",
+      "county": "Akershus"
+    },
+    "3209": {
+      "name": "Ståle Lien Hansen",
+      "party": "Fremskrittspartiet",
+      "municipality": "Ullensaker",
+      "county": "Akershus"
+    },
+    "3212": {
+      "name": "Cathrine Kjenner Forsland",
+      "party": "Arbeiderpartiet",
+      "municipality": "Nesodden",
+      "county": "Akershus"
+    },
+    "3214": {
+      "name": "Sigbjørn Odden",
+      "party": "Høyre",
+      "municipality": "Frogn",
+      "county": "Akershus"
+    },
+    "3216": {
+      "name": "Tom Anders Ludvigsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Vestby",
+      "county": "Akershus"
+    },
+    "3218": {
+      "name": "Bengt Nøst-Klemmetsen",
+      "party": "Høyre",
+      "municipality": "Ås",
+      "county": "Akershus"
+    },
+    "3220": {
+      "name": "Christopher Leiknes",
+      "party": "Arbeiderpartiet",
+      "municipality": "Enebakk",
+      "county": "Akershus"
+    },
+    "3222": {
+      "name": "Amine Mabel Andresen",
+      "party": "Høyre",
+      "municipality": "Lørenskog",
+      "county": "Akershus"
+    },
+    "3224": {
+      "name": "Gro Langdalen",
+      "party": "Høyre",
+      "municipality": "Rælingen",
+      "county": "Akershus"
+    },
+    "3226": {
+      "name": "Roger Evjen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Aurskog-Høland",
+      "county": "Akershus"
+    },
+    "3228": {
+      "name": "Tove Nyhus",
+      "party": "Fremskrittspartiet",
+      "municipality": "Nes",
+      "county": "Akershus"
+    },
+    "3230": {
+      "name": "Karl-Arne Johannessen",
+      "party": "Høyre",
+      "municipality": "Gjerdrum",
+      "county": "Akershus"
+    },
+    "3232": {
+      "name": "Rune Winum",
+      "party": "Høyre",
+      "municipality": "Nittedal",
+      "county": "Akershus"
+    },
+    "3234": {
+      "name": "Harald Tyrdal",
+      "party": "Arbeiderpartiet",
+      "municipality": "Lunner",
+      "county": "Akershus"
+    },
+    "3236": {
+      "name": "Morten Lafton",
+      "party": "Arbeiderpartiet",
+      "municipality": "Jevnaker",
+      "county": "Akershus"
+    },
+    "3238": {
+      "name": "Christian Bendz",
+      "party": "Høyre",
+      "municipality": "Nannestad",
+      "county": "Akershus"
+    },
+    "3240": {
+      "name": "Nina Kristengård",
+      "party": "Høyre",
+      "municipality": "Eidsvoll",
+      "county": "Akershus"
+    },
+    "3242": {
+      "name": "Paul Johan Moltzau",
+      "party": "Senterpartiet",
+      "municipality": "Hurdal",
+      "county": "Akershus"
+    },
+    "3301": {
+      "name": "Kjell Arne Hermansen",
+      "party": "Høyre",
+      "municipality": "Drammen",
+      "county": "Buskerud"
+    },
+    "3303": {
+      "name": "Line Spiten",
+      "party": "Høyre",
+      "municipality": "Kongsberg",
+      "county": "Buskerud"
+    },
+    "3305": {
+      "name": "Hilde Karin Vollmerhaus",
+      "party": "Arbeiderpartiet",
+      "municipality": "Ringerike",
+      "county": "Buskerud"
+    },
+    "3310": {
+      "name": "Syver Leivestad",
+      "party": "Høyre",
+      "municipality": "Hole",
+      "county": "Buskerud"
+    },
+    "3312": {
+      "name": "Kjetil Kivle",
+      "party": "Høyre",
+      "municipality": "Lier",
+      "county": "Buskerud"
+    },
+    "3314": {
+      "name": "Adrian Wilhelm Kjølø Tollefsen",
+      "party": "Høyre",
+      "municipality": "Øvre Eiker",
+      "county": "Buskerud"
+    },
+    "3316": {
+      "name": "Sunni Grøndahl Aamodt",
+      "party": "Senterpartiet",
+      "municipality": "Modum",
+      "county": "Buskerud"
+    },
+    "3318": {
+      "name": "Andreas Kagiavas Torp",
+      "party": "Høyre",
+      "municipality": "Krødsherad",
+      "county": "Buskerud"
+    },
+    "3320": {
+      "name": "Merete Høntorp Gandrud",
+      "party": "Arbeiderpartiet",
+      "municipality": "Flå",
+      "county": "Buskerud"
+    },
+    "3322": {
+      "name": "Anne Kari Eriksen",
+      "party": "Senterpartiet",
+      "municipality": "Nesbyen",
+      "county": "Buskerud"
+    },
+    "3324": {
+      "name": "Heidi Granli",
+      "party": "Arbeiderpartiet",
+      "municipality": "Gol",
+      "county": "Buskerud"
+    },
+    "3326": {
+      "name": "Pål Terje Rørby",
+      "party": "Senterpartiet",
+      "municipality": "Hemsedal",
+      "county": "Buskerud"
+    },
+    "3328": {
+      "name": "Jørund Li",
+      "party": "Høyre",
+      "municipality": "Ål",
+      "county": "Buskerud"
+    },
+    "3330": {
+      "name": "Sigrid Simensen Ilsøy",
+      "party": "Senterpartiet",
+      "municipality": "Hol",
+      "county": "Buskerud"
+    },
+    "3332": {
+      "name": "Vebjørn Aasand Seljord",
+      "party": "Senterpartiet",
+      "municipality": "Sigdal",
+      "county": "Buskerud"
+    },
+    "3334": {
+      "name": "Oda Bakke Fosen",
+      "party": "Høyre",
+      "municipality": "Flesberg",
+      "county": "Buskerud"
+    },
+    "3336": {
+      "name": "Øystein Morten",
+      "party": "Arbeiderpartiet",
+      "municipality": "Rollag",
+      "county": "Buskerud"
+    },
+    "3338": {
+      "name": "Oddvar Svendsen",
+      "party": "Fremskrittspartiet",
+      "municipality": "Nore og Uvdal",
+      "county": "Buskerud"
+    },
+    "3401": {
+      "name": "Elin Såheim Bjørkli",
+      "party": "Arbeiderpartiet",
+      "municipality": "Kongsvinger",
+      "county": "Innlandet"
+    },
+    "3403": {
+      "name": "Vigdis Stensby",
+      "party": "BBL",
+      "municipality": "Hamar",
+      "county": "Innlandet"
+    },
+    "3405": {
+      "name": "Hans Olav Sundfør",
+      "party": "Høyre",
+      "municipality": "Lillehammer",
+      "county": "Innlandet"
+    },
+    "3407": {
+      "name": "Anne Bjertnæs",
+      "party": "Høyre",
+      "municipality": "Gjøvik",
+      "county": "Innlandet"
+    },
+    "3411": {
+      "name": "Kai Ove Berg",
+      "party": "Høyre",
+      "municipality": "Ringsaker",
+      "county": "Innlandet"
+    },
+    "3412": {
+      "name": "Marte Larsen Tønseth",
+      "party": "Senterpartiet",
+      "municipality": "Løten",
+      "county": "Innlandet"
+    },
+    "3413": {
+      "name": "Bjarne Højsgaard Christiansen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Stange",
+      "county": "Innlandet"
+    },
+    "3414": {
+      "name": "Odd Kjetil Østvand-Sløtte",
+      "party": "Arbeiderpartiet",
+      "municipality": "Nord-Odal",
+      "county": "Innlandet"
+    },
+    "3415": {
+      "name": "Knut Hvithammer",
+      "party": "Arbeiderpartiet",
+      "municipality": "Sør-Odal",
+      "county": "Innlandet"
+    },
+    "3416": {
+      "name": "Kamilla Thue",
+      "party": "Arbeiderpartiet",
+      "municipality": "Eidskog",
+      "county": "Innlandet"
+    },
+    "3417": {
+      "name": "Rune Grenberg",
+      "party": "Arbeiderpartiet",
+      "municipality": "Grue",
+      "county": "Innlandet"
+    },
+    "3418": {
+      "name": "Einar Toverud",
+      "party": "Senterpartiet",
+      "municipality": "Åsnes",
+      "county": "Innlandet"
+    },
+    "3419": {
+      "name": "Harry Vinje",
+      "party": "Høyre",
+      "municipality": "Våler",
+      "county": "Innlandet"
+    },
+    "3420": {
+      "name": "Lillian Skjærvik",
+      "party": "Arbeiderpartiet",
+      "municipality": "Elverum",
+      "county": "Innlandet"
+    },
+    "3421": {
+      "name": "Turid Backe-Viken",
+      "party": "Arbeiderpartiet",
+      "municipality": "Trysil",
+      "county": "Innlandet"
+    },
+    "3422": {
+      "name": "Ole Erik Hørstad",
+      "party": "Høyre",
+      "municipality": "Åmot",
+      "county": "Innlandet"
+    },
+    "3423": {
+      "name": "Linda Otnes Henriksen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Stor-Elvdal",
+      "county": "Innlandet"
+    },
+    "3424": {
+      "name": "Linda Døsen Stubsveen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Rendalen",
+      "county": "Innlandet"
+    },
+    "3425": {
+      "name": "Tor Erik Skramstad",
+      "party": "Høyre",
+      "municipality": "Engerdal",
+      "county": "Innlandet"
+    },
+    "3426": {
+      "name": "Bjørnar Tollan Jordet",
+      "party": "Sosialistisk Venstreparti",
+      "municipality": "Tolga",
+      "county": "Innlandet"
+    },
+    "3427": {
+      "name": "Merete Myhre Moen",
+      "party": "Senterpartiet",
+      "municipality": "Tynset",
+      "county": "Innlandet"
+    },
+    "3428": {
+      "name": "Mona Murud",
+      "party": "Senterpartiet",
+      "municipality": "Alvdal",
+      "county": "Innlandet"
+    },
+    "3429": {
+      "name": "Kristin Langtjernet",
+      "party": "Arbeiderpartiet",
+      "municipality": "Folldal",
+      "county": "Innlandet"
+    },
+    "3430": {
+      "name": "Ivar Torvidsson Midtdal",
+      "party": "Senterpartiet",
+      "municipality": "Os",
+      "county": "Innlandet"
+    },
+    "3431": {
+      "name": "Magne Vorkinn",
+      "party": "Senterpartiet",
+      "municipality": "Dovre",
+      "county": "Innlandet"
+    },
+    "3432": {
+      "name": "Mariann Skotte",
+      "party": "Senterpartiet",
+      "municipality": "Lesja",
+      "county": "Innlandet"
+    },
+    "3433": {
+      "name": "Edel Kveen",
+      "party": "Senterpartiet",
+      "municipality": "Skjåk",
+      "county": "Innlandet"
+    },
+    "3434": {
+      "name": "Kristian Frisvold",
+      "party": "Bygdeliste",
+      "municipality": "Lom",
+      "county": "Innlandet"
+    },
+    "3435": {
+      "name": "Harald Sve Bjørndal",
+      "party": "Bygdeliste",
+      "municipality": "Vågå",
+      "county": "Innlandet"
+    },
+    "3436": {
+      "name": "Anne Marie Olstad",
+      "party": "Arbeiderpartiet",
+      "municipality": "Nord-Fron",
+      "county": "Innlandet"
+    },
+    "3437": {
+      "name": "Eldri Siem",
+      "party": "Senterpartiet",
+      "municipality": "Sel",
+      "county": "Innlandet"
+    },
+    "3438": {
+      "name": "Ole Tvete Muriteigen",
+      "party": "Senterpartiet",
+      "municipality": "Sør-Fron",
+      "county": "Innlandet"
+    },
+    "3439": {
+      "name": "Arne Fossmo",
+      "party": "Arbeiderpartiet",
+      "municipality": "Ringebu",
+      "county": "Innlandet"
+    },
+    "3440": {
+      "name": "Anne Marie Sveipe",
+      "party": "Høyre",
+      "municipality": "Øyer",
+      "county": "Innlandet"
+    },
+    "3441": {
+      "name": "Anette Musdalslien",
+      "party": "Senterpartiet",
+      "municipality": "Gausdal",
+      "county": "Innlandet"
+    },
+    "3442": {
+      "name": "Bror Helgestad",
+      "party": "Senterpartiet",
+      "municipality": "Østre Toten",
+      "county": "Innlandet"
+    },
+    "3443": {
+      "name": "Tonje Bergum Jahr",
+      "party": "Arbeiderpartiet",
+      "municipality": "Vestre Toten",
+      "county": "Innlandet"
+    },
+    "3446": {
+      "name": "Gunn Elisabeth Alm Thoresen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Gran",
+      "county": "Innlandet"
+    },
+    "3447": {
+      "name": "Roger Fløttum",
+      "party": "Arbeiderpartiet",
+      "municipality": "Søndre Land",
+      "county": "Innlandet"
+    },
+    "3448": {
+      "name": "Ola Tore Dokken",
+      "party": "Senterpartiet",
+      "municipality": "Nordre Land",
+      "county": "Innlandet"
+    },
+    "3449": {
+      "name": "Marit Hougsrud",
+      "party": "Senterpartiet",
+      "municipality": "Sør-Aurdal",
+      "county": "Innlandet"
+    },
+    "3450": {
+      "name": "Linda M Robøle",
+      "party": "Senterpartiet",
+      "municipality": "Etnedal",
+      "county": "Innlandet"
+    },
+    "3451": {
+      "name": "Knut Arne Fjelltun",
+      "party": "Senterpartiet",
+      "municipality": "Nord-Aurdal",
+      "county": "Innlandet"
+    },
+    "3452": {
+      "name": "Haldor Ødegård",
+      "party": "Senterpartiet",
+      "municipality": "Vestre Slidre",
+      "county": "Innlandet"
+    },
+    "3453": {
+      "name": "Bjarne Budal",
+      "party": "Arbeiderpartiet",
+      "municipality": "Øystre Slidre",
+      "county": "Innlandet"
+    },
+    "3454": {
+      "name": "Jørand Ødegård Lunde",
+      "party": "Tverrpolitisk liste",
+      "municipality": "Vang",
+      "county": "Innlandet"
+    },
+    "3901": {
+      "name": "Christina Maria Bratli",
+      "party": "Arbeiderpartiet",
+      "municipality": "Horten",
+      "county": "Vestfold"
+    },
+    "3903": {
+      "name": "Alf Johan Svele",
+      "party": "Høyre",
+      "municipality": "Holmestrand",
+      "county": "Vestfold"
+    },
+    "3905": {
+      "name": "Frank Pedersen",
+      "party": "Høyre",
+      "municipality": "Tønsberg",
+      "county": "Vestfold"
+    },
+    "3907": {
+      "name": "Bjørn Ole Gleditsch",
+      "party": "Høyre",
+      "municipality": "Sandefjord",
+      "county": "Vestfold"
+    },
+    "3909": {
+      "name": "Birgitte Gulla Løken",
+      "party": "Høyre",
+      "municipality": "Larvik",
+      "county": "Vestfold"
+    },
+    "3911": {
+      "name": "Tom Mello",
+      "party": "Høyre",
+      "municipality": "Færder",
+      "county": "Vestfold"
+    },
+    "4001": {
+      "name": "Janicke Andreassen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Porsgrunn",
+      "county": "Telemark"
+    },
+    "4003": {
+      "name": "Marius Roheim Aarvold",
+      "party": "Høyre",
+      "municipality": "Skien",
+      "county": "Telemark"
+    },
+    "4005": {
+      "name": "Gry Fuglestveit",
+      "party": "Arbeiderpartiet",
+      "municipality": "Notodden",
+      "county": "Telemark"
+    },
+    "4010": {
+      "name": "Elisabeth Hammer",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Siljan",
+      "county": "Telemark"
+    },
+    "4012": {
+      "name": "Petter Jørgensen",
+      "party": "Fremskrittspartiet",
+      "municipality": "Bamble",
+      "county": "Telemark"
+    },
+    "4014": {
+      "name": "Charlotte Therkelsen",
+      "party": "Rødt",
+      "municipality": "Kragerø",
+      "county": "Telemark"
+    },
+    "4016": {
+      "name": "Stina Anlaug Sætre",
+      "party": "Senterpartiet",
+      "municipality": "Drangedal",
+      "county": "Telemark"
+    },
+    "4018": {
+      "name": "Linda Therese Thorstensen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Nome",
+      "county": "Telemark"
+    },
+    "4020": {
+      "name": "Siri Blichfeldt Dyrland",
+      "party": "Senterpartiet",
+      "municipality": "Midt-Telemark",
+      "county": "Telemark"
+    },
+    "4022": {
+      "name": "Solveig Sundbø Abrahamsen",
+      "party": "Høyre",
+      "municipality": "Seljord",
+      "county": "Telemark"
+    },
+    "4024": {
+      "name": "Bengt Halvard Odden",
+      "party": "Arbeiderpartiet",
+      "municipality": "Hjartdal",
+      "county": "Telemark"
+    },
+    "4026": {
+      "name": "Kathrine Haatvedt",
+      "party": "Arbeiderpartiet",
+      "municipality": "Tinn",
+      "county": "Telemark"
+    },
+    "4028": {
+      "name": "Tarjei Draugedal",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Kviteseid",
+      "county": "Telemark"
+    },
+    "4030": {
+      "name": "Ian Parry-Jones",
+      "party": "Senterpartiet",
+      "municipality": "Nissedal",
+      "county": "Telemark"
+    },
+    "4032": {
+      "name": "Erik Skjervagen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Fyresdal",
+      "county": "Telemark"
+    },
+    "4034": {
+      "name": "Jarand Felland",
+      "party": "Senterpartiet",
+      "municipality": "Tokke",
+      "county": "Telemark"
+    },
+    "4036": {
+      "name": "Jon Rikard Kleven",
+      "party": "Senterpartiet",
+      "municipality": "Vinje",
+      "county": "Telemark"
+    },
+    "4201": {
+      "name": "Kai Magne Strat",
+      "party": "Høyre",
+      "municipality": "Risør",
+      "county": "Agder"
+    },
+    "4202": {
+      "name": "Beate Skretting",
+      "party": "Høyre",
+      "municipality": "Grimstad",
+      "county": "Agder"
+    },
+    "4203": {
+      "name": "Robert C. Nordli",
+      "party": "Arbeiderpartiet",
+      "municipality": "Arendal",
+      "county": "Agder"
+    },
+    "4204": {
+      "name": "Mathias Bernander",
+      "party": "Høyre",
+      "municipality": "Kristiansand",
+      "county": "Agder"
+    },
+    "4205": {
+      "name": "Paal Pedersen",
+      "party": "Høyre",
+      "municipality": "Lindesnes",
+      "county": "Agder"
+    },
+    "4206": {
+      "name": "Ingrid Merethe Williamsen",
+      "party": "Fremskrittspartiet",
+      "municipality": "Farsund",
+      "county": "Agder"
+    },
+    "4207": {
+      "name": "Torbjørn Klungland",
+      "party": "Fremskrittspartiet",
+      "municipality": "Flekkefjord",
+      "county": "Agder"
+    },
+    "4211": {
+      "name": "Steinar Pedersen",
+      "party": "Høyre",
+      "municipality": "Gjerstad",
+      "county": "Agder"
+    },
+    "4212": {
+      "name": "Kjetil Torp",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Vegårshei",
+      "county": "Agder"
+    },
+    "4213": {
+      "name": "Marianne Landaas",
+      "party": "Høyre",
+      "municipality": "Tvedestrand",
+      "county": "Agder"
+    },
+    "4214": {
+      "name": "Inger-Lene Håland",
+      "party": "Arbeiderpartiet",
+      "municipality": "Froland",
+      "county": "Agder"
+    },
+    "4215": {
+      "name": "Einar Holmer-Hoven",
+      "party": "Høyre",
+      "municipality": "Lillesand",
+      "county": "Agder"
+    },
+    "4216": {
+      "name": "Arild Windsland",
+      "party": "Høyre",
+      "municipality": "Birkenes",
+      "county": "Agder"
+    },
+    "4217": {
+      "name": "Hans Fredrik Tangen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Åmli",
+      "county": "Agder"
+    },
+    "4218": {
+      "name": "Jan André Myhren",
+      "party": "Høyre",
+      "municipality": "Iveland",
+      "county": "Agder"
+    },
+    "4219": {
+      "name": "Morten Haraldstad",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Evje og Hornnes",
+      "county": "Agder"
+    },
+    "4220": {
+      "name": "Runar Granheim",
+      "party": "Arbeiderpartiet",
+      "municipality": "Bygland",
+      "county": "Agder"
+    },
+    "4221": {
+      "name": "Lars Tarald Myrum",
+      "party": "Senterpartiet",
+      "municipality": "Valle",
+      "county": "Agder"
+    },
+    "4222": {
+      "name": "Hans Blattmann",
+      "party": "Arbeiderpartiet",
+      "municipality": "Bykle",
+      "county": "Agder"
+    },
+    "4223": {
+      "name": "Nils Olav Larsen",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Vennesla",
+      "county": "Agder"
+    },
+    "4224": {
+      "name": "Inger Lise Lund Stulien",
+      "party": "Arbeiderpartiet",
+      "municipality": "Åseral",
+      "county": "Agder"
+    },
+    "4225": {
+      "name": "Unni Nilsen Husøy",
+      "party": "Fremskrittspartiet",
+      "municipality": "Lyngdal",
+      "county": "Agder"
+    },
+    "4226": {
+      "name": "Jan Petter Gysland",
+      "party": "Høyre",
+      "municipality": "Hægebostad",
+      "county": "Agder"
+    },
+    "4227": {
+      "name": "Per Sverre Kvinlaug",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Kvinesdal",
+      "county": "Agder"
+    },
+    "4228": {
+      "name": "Jonny Liland",
+      "party": "Arbeiderpartiet",
+      "municipality": "Sirdal",
+      "county": "Agder"
+    },
+    "4601": {
+      "name": "Marit Warncke",
+      "party": "Høyre",
+      "municipality": "Bergen",
+      "county": "Vestland"
+    },
+    "4602": {
+      "name": "Bengt Solheim-Olsen",
+      "party": "Høyre",
+      "municipality": "Kinn",
+      "county": "Vestland"
+    },
+    "4611": {
+      "name": "Mette Heidi Bergsvåg Ekrheim",
+      "party": "Senterpartiet",
+      "municipality": "Etne",
+      "county": "Vestland"
+    },
+    "4612": {
+      "name": "André Mundal Haukås",
+      "party": "Høyre",
+      "municipality": "Sveio",
+      "county": "Vestland"
+    },
+    "4613": {
+      "name": "Morten Helland",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Bømlo",
+      "county": "Vestland"
+    },
+    "4614": {
+      "name": "Sigbjørn Framnes",
+      "party": "Fremskrittspartiet",
+      "municipality": "Stord",
+      "county": "Vestland"
+    },
+    "4615": {
+      "name": "Wenche Tislevoll",
+      "party": "Høyre",
+      "municipality": "Fitjar",
+      "county": "Vestland"
+    },
+    "4616": {
+      "name": "Synnøve Bakke",
+      "party": "Arbeiderpartiet",
+      "municipality": "Tysnes",
+      "county": "Vestland"
+    },
+    "4617": {
+      "name": "Vegard Bjørnevik",
+      "party": "Høyre",
+      "municipality": "Kvinnherad",
+      "county": "Vestland"
+    },
+    "4618": {
+      "name": "Roald Aga Haug",
+      "party": "Arbeiderpartiet",
+      "municipality": "Ullensvang",
+      "county": "Vestland"
+    },
+    "4619": {
+      "name": "Timo Knoch",
+      "party": "Arbeiderpartiet",
+      "municipality": "Eidfjord",
+      "county": "Vestland"
+    },
+    "4620": {
+      "name": "Jens Olav Holven",
+      "party": "Senterpartiet",
+      "municipality": "Ulvik",
+      "county": "Vestland"
+    },
+    "4621": {
+      "name": "Tonje Såkvitne",
+      "party": "Senterpartiet",
+      "municipality": "Voss",
+      "county": "Vestland"
+    },
+    "4622": {
+      "name": "Torgeir Næss",
+      "party": "Arbeiderpartiet",
+      "municipality": "Kvam",
+      "county": "Vestland"
+    },
+    "4623": {
+      "name": "Karl Bård Kollbotn",
+      "party": "Fremskrittspartiet",
+      "municipality": "Samnanger",
+      "county": "Vestland"
+    },
+    "4624": {
+      "name": "Terje Søviknes",
+      "party": "Fremskrittspartiet",
+      "municipality": "Bjørnafjorden",
+      "county": "Vestland"
+    },
+    "4625": {
+      "name": "Bente Kari Sletten Taranger",
+      "party": "Høyre",
+      "municipality": "Austevoll",
+      "county": "Vestland"
+    },
+    "4626": {
+      "name": "Tom Georg Indrevik",
+      "party": "Høyre",
+      "municipality": "Øygarden",
+      "county": "Vestland"
+    },
+    "4627": {
+      "name": "Yngve Magnus Fosse",
+      "party": "Høyre",
+      "municipality": "Askøy",
+      "county": "Vestland"
+    },
+    "4628": {
+      "name": "Hege Eide Vik",
+      "party": "Senterpartiet",
+      "municipality": "Vaksdal",
+      "county": "Vestland"
+    },
+    "4629": {
+      "name": "Linda Neset",
+      "party": "Solrenningslista",
+      "municipality": "Modalen",
+      "county": "Vestland"
+    },
+    "4630": {
+      "name": "Lars Fjeldstad",
+      "party": "Senterpartiet",
+      "municipality": "Osterøy",
+      "county": "Vestland"
+    },
+    "4631": {
+      "name": "Sara Hamre Sekkingstad",
+      "party": "Senterpartiet",
+      "municipality": "Alver",
+      "county": "Vestland"
+    },
+    "4632": {
+      "name": "Morten Sognnes",
+      "party": "Høyre",
+      "municipality": "Austrheim",
+      "county": "Vestland"
+    },
+    "4633": {
+      "name": "Stian Herøy",
+      "party": "Høyre",
+      "municipality": "Fedje",
+      "county": "Vestland"
+    },
+    "4634": {
+      "name": "Erlend Kvamsdal",
+      "party": "Høyre",
+      "municipality": "Masfjorden",
+      "county": "Vestland"
+    },
+    "4635": {
+      "name": "May-Lynn Osland",
+      "party": "Arbeiderpartiet",
+      "municipality": "Gulen",
+      "county": "Vestland"
+    },
+    "4636": {
+      "name": "Gunn Åmdal Mongstad",
+      "party": "Senterpartiet",
+      "municipality": "Solund",
+      "county": "Vestland"
+    },
+    "4637": {
+      "name": "Kjell Eide",
+      "party": "Arbeiderpartiet",
+      "municipality": "Hyllestad",
+      "county": "Vestland"
+    },
+    "4638": {
+      "name": "Petter Sortland",
+      "party": "Arbeiderpartiet",
+      "municipality": "Høyanger",
+      "county": "Vestland"
+    },
+    "4639": {
+      "name": "Roy Egil Stadheim",
+      "party": "Arbeiderpartiet",
+      "municipality": "Vik",
+      "county": "Vestland"
+    },
+    "4640": {
+      "name": "Stig Ove Ølmheim",
+      "party": "Arbeiderpartiet",
+      "municipality": "Sogndal",
+      "county": "Vestland"
+    },
+    "4641": {
+      "name": "Kjell Bøe Bjørgum",
+      "party": "Arbeiderpartiet",
+      "municipality": "Aurland",
+      "county": "Vestland"
+    },
+    "4642": {
+      "name": "Audun Mo",
+      "party": "Arbeiderpartiet",
+      "municipality": "Lærdal",
+      "county": "Vestland"
+    },
+    "4643": {
+      "name": "Christian Sønstlien",
+      "party": "Arbeiderpartiet",
+      "municipality": "Årdal",
+      "county": "Vestland"
+    },
+    "4644": {
+      "name": "Andreas Wollnick Wiese",
+      "party": "Senterpartiet",
+      "municipality": "Luster",
+      "county": "Vestland"
+    },
+    "4645": {
+      "name": "Ole André Klausen",
+      "party": "Høyre",
+      "municipality": "Askvoll",
+      "county": "Vestland"
+    },
+    "4646": {
+      "name": "Leif Jarle Espedal",
+      "party": "Arbeiderpartiet",
+      "municipality": "Fjaler",
+      "county": "Vestland"
+    },
+    "4647": {
+      "name": "Jenny Følling",
+      "party": "Senterpartiet",
+      "municipality": "Sunnfjord",
+      "county": "Vestland"
+    },
+    "4648": {
+      "name": "Anne Kristin Førde",
+      "party": "Arbeiderpartiet",
+      "municipality": "Bremanger",
+      "county": "Vestland"
+    },
+    "4649": {
+      "name": "Sigurd Erlend Reksnes",
+      "party": "Senterpartiet",
+      "municipality": "Stad",
+      "county": "Vestland"
+    },
+    "4650": {
+      "name": "Arnar Kvernevik",
+      "party": "Arbeiderpartiet",
+      "municipality": "Gloppen",
+      "county": "Vestland"
+    },
+    "4651": {
+      "name": "Per Atle Kjøllesdal",
+      "party": "Senterpartiet",
+      "municipality": "Stryn",
+      "county": "Vestland"
+    },
+    "5001": {
+      "name": "Kent Thomas Ranum",
+      "party": "Høyre",
+      "municipality": "Trondheim",
+      "county": "Trøndelag"
+    },
+    "5006": {
+      "name": "Gunnar Thorsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Steinkjer",
+      "county": "Trøndelag"
+    },
+    "5007": {
+      "name": "Amund Lein",
+      "party": "Høyre",
+      "municipality": "Namsos",
+      "county": "Trøndelag"
+    },
+    "5014": {
+      "name": "Kristin Furunes Strømskag",
+      "party": "Høyre",
+      "municipality": "Frøya",
+      "county": "Trøndelag"
+    },
+    "5020": {
+      "name": "Håvard Strand",
+      "party": "Bygdeliste",
+      "municipality": "Osen",
+      "county": "Trøndelag"
+    },
+    "5021": {
+      "name": "Elisabeth Hals",
+      "party": "Venstre",
+      "municipality": "Oppdal",
+      "county": "Trøndelag"
+    },
+    "5022": {
+      "name": "Per Arne Lium",
+      "party": "Senterpartiet",
+      "municipality": "Rennebu",
+      "county": "Trøndelag"
+    },
+    "5025": {
+      "name": "Sadmira Buljubasic",
+      "party": "Arbeiderpartiet",
+      "municipality": "Røros",
+      "county": "Trøndelag"
+    },
+    "5026": {
+      "name": "Dag Knudsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Holtålen",
+      "county": "Trøndelag"
+    },
+    "5027": {
+      "name": "Trude Heggdal",
+      "party": "Arbeiderpartiet",
+      "municipality": "Midtre Gauldal",
+      "county": "Trøndelag"
+    },
+    "5028": {
+      "name": "Einar Gimse-Syrstad",
+      "party": "Arbeiderpartiet",
+      "municipality": "Melhus",
+      "county": "Trøndelag"
+    },
+    "5029": {
+      "name": "Per Gunnar Lofgren",
+      "party": "Senterpartiet",
+      "municipality": "Skaun",
+      "county": "Trøndelag"
+    },
+    "5031": {
+      "name": "Eugen Gravningen Sørmo",
+      "party": "Høyre",
+      "municipality": "Malvik",
+      "county": "Trøndelag"
+    },
+    "5032": {
+      "name": "Lars Sletne",
+      "party": "Arbeiderpartiet",
+      "municipality": "Selbu",
+      "county": "Trøndelag"
+    },
+    "5033": {
+      "name": "Jens Arne Kvello",
+      "party": "Senterpartiet",
+      "municipality": "Tydal",
+      "county": "Trøndelag"
+    },
+    "5034": {
+      "name": "Gjøran Sandvik",
+      "party": "Senterpartiet",
+      "municipality": "Meråker",
+      "county": "Trøndelag"
+    },
+    "5035": {
+      "name": "Siv Sætran",
+      "party": "Senterpartiet",
+      "municipality": "Stjørdal",
+      "county": "Trøndelag"
+    },
+    "5036": {
+      "name": "Frode Revhaug",
+      "party": "Høyre",
+      "municipality": "Frosta",
+      "county": "Trøndelag"
+    },
+    "5037": {
+      "name": "Anita Ravlo Sand",
+      "party": "Senterpartiet",
+      "municipality": "Levanger",
+      "county": "Trøndelag"
+    },
+    "5038": {
+      "name": "Knut Snorre Sandnes",
+      "party": "Høyre",
+      "municipality": "Verdal",
+      "county": "Trøndelag"
+    },
+    "5041": {
+      "name": "Arnt Einar Bardal",
+      "party": "Senterpartiet",
+      "municipality": "Snåsa",
+      "county": "Trøndelag"
+    },
+    "5042": {
+      "name": "Tor Erling Inderdal",
+      "party": "Senterpartiet",
+      "municipality": "Lierne",
+      "county": "Trøndelag"
+    },
+    "5043": {
+      "name": "Kennet Tømmermo Reitan",
+      "party": "Samarbeidslista",
+      "municipality": "Røyrvik",
+      "county": "Trøndelag"
+    },
+    "5044": {
+      "name": "Elisabeth Vollmo Bjørhusdal",
+      "party": "Bygdeliste",
+      "municipality": "Namsskogan",
+      "county": "Trøndelag"
+    },
+    "5045": {
+      "name": "Ann Jeanett Klinkenberg",
+      "party": "Arbeiderpartiet",
+      "municipality": "Grong",
+      "county": "Trøndelag"
+    },
+    "5046": {
+      "name": "Ole Joar Flaat",
+      "party": "Senterpartiet",
+      "municipality": "Høylandet",
+      "county": "Trøndelag"
+    },
+    "5047": {
+      "name": "Hege Kristin Kværnø Saugen",
+      "party": "Senterpartiet",
+      "municipality": "Overhalla",
+      "county": "Trøndelag"
+    },
+    "5049": {
+      "name": "Olav Jørgen Bjørkås",
+      "party": "Senterpartiet",
+      "municipality": "Flatanger",
+      "county": "Trøndelag"
+    },
+    "5052": {
+      "name": "Svein Pettersen",
+      "party": "Senterpartiet",
+      "municipality": "Leka",
+      "county": "Trøndelag"
+    },
+    "5053": {
+      "name": "Unn-Elisabeth Tronstad Kristiansen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Inderøy",
+      "county": "Trøndelag"
+    },
+    "5054": {
+      "name": "Oskar Småvik",
+      "party": "Høyre",
+      "municipality": "Indre Fosen",
+      "county": "Trøndelag"
+    },
+    "5055": {
+      "name": "Marit Liabø Sandvik",
+      "party": "Arbeiderpartiet",
+      "municipality": "Heim",
+      "county": "Trøndelag"
+    },
+    "5056": {
+      "name": "John Lernes",
+      "party": "Arbeiderpartiet",
+      "municipality": "Hitra",
+      "county": "Trøndelag"
+    },
+    "5057": {
+      "name": "Hallgeir Grøntvedt",
+      "party": "Senterpartiet",
+      "municipality": "Ørland",
+      "county": "Trøndelag"
+    },
+    "5058": {
+      "name": "Erling Iversen",
+      "party": "Senterpartiet",
+      "municipality": "Åfjord",
+      "county": "Trøndelag"
+    },
+    "5059": {
+      "name": "Hanne Nyhus",
+      "party": "Arbeiderpartiet",
+      "municipality": "Orkland",
+      "county": "Trøndelag"
+    },
+    "5060": {
+      "name": "Amund Hellesø",
+      "party": "Arbeiderpartiet",
+      "municipality": "Nærøysund",
+      "county": "Trøndelag"
+    },
+    "5061": {
+      "name": "Mildrid Kattem Aune",
+      "party": "Senterpartiet",
+      "municipality": "Rindal",
+      "county": "Trøndelag"
+    },
+    "5501": {
+      "name": "Gunnar Wilhelmsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Tromsø",
+      "county": "Troms"
+    },
+    "5503": {
+      "name": "Else Marie Stenhaug",
+      "party": "Arbeiderpartiet",
+      "municipality": "Harstad",
+      "county": "Troms"
+    },
+    "5510": {
+      "name": "Birger Holand",
+      "party": "Senterpartiet",
+      "municipality": "Kvæfjord",
+      "county": "Troms"
+    },
+    "5512": {
+      "name": "Robin Ridderseth",
+      "party": "Tverrpolitisk liste",
+      "municipality": "Tjeldsund",
+      "county": "Troms"
+    },
+    "5514": {
+      "name": "Jim Kristiansen",
+      "party": "Høyre",
+      "municipality": "Ibestad",
+      "county": "Troms"
+    },
+    "5516": {
+      "name": "Anita Karlsen",
+      "party": "Senterpartiet",
+      "municipality": "Gratangen",
+      "county": "Troms"
+    },
+    "5518": {
+      "name": "Hege Beate Myrseth Rollmoen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Lavangen",
+      "county": "Troms"
+    },
+    "5520": {
+      "name": "Toralf Heimdal",
+      "party": "Senterpartiet",
+      "municipality": "Bardu",
+      "county": "Troms"
+    },
+    "5522": {
+      "name": "Simon Løvhaug",
+      "party": "Senterpartiet",
+      "municipality": "Salangen",
+      "county": "Troms"
+    },
+    "5524": {
+      "name": "Martin Nymo",
+      "party": "Høyre",
+      "municipality": "Målselv",
+      "county": "Troms"
+    },
+    "5526": {
+      "name": "Jan-Eirik Nordahl",
+      "party": "Arbeiderpartiet",
+      "municipality": "Sørreisa",
+      "county": "Troms"
+    },
+    "5528": {
+      "name": "Kjell-Sverre Myrvoll",
+      "party": "Senterpartiet",
+      "municipality": "Dyrøy",
+      "county": "Troms"
+    },
+    "5530": {
+      "name": "Geir Inge Sivertsen",
+      "party": "Høyre",
+      "municipality": "Senja",
+      "county": "Troms"
+    },
+    "5532": {
+      "name": "Laila Monica Johannessen",
+      "party": "Senterpartiet",
+      "municipality": "Balsfjord",
+      "county": "Troms"
+    },
+    "5534": {
+      "name": "Mona Benjaminsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Karlsøy",
+      "county": "Troms"
+    },
+    "5536": {
+      "name": "Eirik Larsen",
+      "party": "Folkelista",
+      "municipality": "Lyngen",
+      "county": "Troms"
+    },
+    "5538": {
+      "name": "Geir Varvik",
+      "party": "Høyre",
+      "municipality": "Storfjord",
+      "county": "Troms"
+    },
+    "5540": {
+      "name": "Bernt Eirik Isaksen Lyngstad",
+      "party": "Arbeiderpartiet",
+      "municipality": "Kåfjord",
+      "county": "Troms"
+    },
+    "5542": {
+      "name": "Ørjan Albrigtsen",
+      "party": "Kristelig Folkeparti",
+      "municipality": "Skjervøy",
+      "county": "Troms"
+    },
+    "5544": {
+      "name": "Hilde Nyvoll",
+      "party": "Arbeiderpartiet",
+      "municipality": "Nordreisa",
+      "county": "Troms"
+    },
+    "5546": {
+      "name": "Kai Petter Johansen",
+      "party": "Sosialistisk Venstreparti",
+      "municipality": "Kvænangen",
+      "county": "Troms"
+    },
+    "5601": {
+      "name": "Monica Nielsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Alta",
+      "county": "Finnmark"
+    },
+    "5603": {
+      "name": "Terje Rogde",
+      "party": "Høyre",
+      "municipality": "Hammerfest",
+      "county": "Finnmark"
+    },
+    "5605": {
+      "name": "Magnus Mæland",
+      "party": "Høyre",
+      "municipality": "Sør-Varanger",
+      "county": "Finnmark"
+    },
+    "5607": {
+      "name": "Wenche Pedersen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Vadsø",
+      "county": "Finnmark"
+    },
+    "5610": {
+      "name": "Kjell Olav Guttorm",
+      "party": "Arbeiderpartiet",
+      "municipality": "Karasjok",
+      "county": "Finnmark"
+    },
+    "5612": {
+      "name": "Anders S. Buljo",
+      "party": "Flyttsamelista",
+      "municipality": "Kautokeino",
+      "county": "Finnmark"
+    },
+    "5614": {
+      "name": "Cato Kristiansen",
+      "party": "Sosialistisk Venstreparti",
+      "municipality": "Loppa",
+      "county": "Finnmark"
+    },
+    "5616": {
+      "name": "Lars Hustad",
+      "party": "Sammen for Sørøya",
+      "municipality": "Hasvik",
+      "county": "Finnmark"
+    },
+    "5618": {
+      "name": "Ingrid Majala",
+      "party": "Bygdelista",
+      "municipality": "Måsøy",
+      "county": "Finnmark"
+    },
+    "5620": {
+      "name": "Jan Morten Hansen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Nordkapp",
+      "county": "Finnmark"
+    },
+    "5622": {
+      "name": "Jo Inge Hesjevik",
+      "party": "Høyre",
+      "municipality": "Porsanger",
+      "county": "Finnmark"
+    },
+    "5624": {
+      "name": "Kristin Johnsen",
+      "party": "Arbeiderpartiet",
+      "municipality": "Lebesby",
+      "county": "Finnmark"
+    },
+    "5626": {
+      "name": "Ragnhild Vassvik",
+      "party": "Arbeiderpartiet",
+      "municipality": "Gamvik",
+      "county": "Finnmark"
+    },
+    "5628": {
+      "name": "Jon Erland Balto",
+      "party": "Senterpartiet",
+      "municipality": "Tana",
+      "county": "Finnmark"
+    },
+    "5630": {
+      "name": "Rolf Laupstad",
+      "party": "Arbeiderpartiet",
+      "municipality": "Berlevåg",
+      "county": "Finnmark"
+    },
+    "5632": {
+      "name": "Øyvind Hauken",
+      "party": "Båtsfjordlista",
+      "municipality": "Båtsfjord",
+      "county": "Finnmark"
+    },
+    "5634": {
+      "name": "Tor Erik Labahå",
+      "party": "Senterpartiet",
+      "municipality": "Vardø",
+      "county": "Finnmark"
+    },
+    "5636": {
+      "name": "Berit Ranveig Nilssen",
+      "party": "FTSSH",
+      "municipality": "Nesseby",
+      "county": "Finnmark"
+    },
+    "0301": {
+      "name": "Anne Lindboe",
+      "party": "Høyre",
+      "municipality": "Oslo",
+      "county": "Oslo"
+    }
+  },
+  "countyMayors": {
+    "Agder": {
+      "name": "Arne Thomassen",
+      "party": "Høyre"
+    },
+    "Akershus": {
+      "name": "Thomas Sjøvold",
+      "party": "Høyre"
+    },
+    "Buskerud": {
+      "name": "Tore Opdal Hansen",
+      "party": "Høyre"
+    },
+    "Finnmark": {
+      "name": "Hans-Jacob Bønå",
+      "party": "Høyre"
+    },
+    "Innlandet": {
+      "name": "Thomas Breen",
+      "party": "Arbeiderpartiet"
+    },
+    "Møre og Romsdal": {
+      "name": "Anders Riise",
+      "party": "Høyre"
+    },
+    "Nordland": {
+      "name": "Eivind Holst",
+      "party": "Høyre"
+    },
+    "Oslo": {
+      "name": "Anne Lindboe",
+      "party": "Høyre"
+    },
+    "Rogaland": {
+      "name": "Ole Ueland",
+      "party": "Høyre"
+    },
+    "Telemark": {
+      "name": "Sven Tore Løkslid",
+      "party": "Arbeiderpartiet"
+    },
+    "Troms": {
+      "name": "Kristina Torbergsen",
+      "party": "Arbeiderpartiet"
+    },
+    "Trøndelag": {
+      "name": "Thomas Iver Hallem",
+      "party": "Senterpartiet"
+    },
+    "Vestfold": {
+      "name": "Anne Strømøy",
+      "party": "Høyre"
+    },
+    "Vestland": {
+      "name": "Jon Askeland",
+      "party": "Senterpartiet"
+    },
+    "Østfold": {
+      "name": "Sindre Martinsen Evje",
+      "party": "Arbeiderpartiet"
+    }
+  }
+}

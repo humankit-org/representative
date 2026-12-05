@@ -1,0 +1,212 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Stortinget open data (regjering); Wikidata P35 (monarch)",
+  "king": {
+    "name": "Haakon VIII",
+    "wikidataId": "Q165241",
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Haakon%20VIII%20arrives%20Stortinget%2003%20%281x3%20cropped%29.jpg?width=330",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haakon_VIII"
+  },
+  "ministers": [
+    {
+      "id": "JGS",
+      "name": "Jonas Gahr Støre",
+      "title": "Statsminister",
+      "role": "Prime Minister",
+      "department": "Statsministerens kontor",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=JGS&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=JGS"
+    },
+    {
+      "id": "JANVES",
+      "name": "Jan Christian Vestre",
+      "title": "Helse- og omsorgsminister",
+      "role": "Minister of Health and Care Services",
+      "department": "Helse- og omsorgsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=JANVES&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=JANVES"
+    },
+    {
+      "id": "JES",
+      "name": "Jens Stoltenberg",
+      "title": "Finansminister",
+      "role": "Minister of Finance",
+      "department": "Finansdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=JES&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=JES"
+    },
+    {
+      "id": "EBE",
+      "name": "Espen Barth Eide",
+      "title": "Utenriksminister",
+      "role": "Minister of Foreign Affairs",
+      "department": "Utenriksdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=EBE&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=EBE"
+    },
+    {
+      "id": "TELA",
+      "name": "Terje Aasland",
+      "title": "Energiminister",
+      "role": "Minister of Energy",
+      "department": "Energidepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=TELA&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=TELA"
+    },
+    {
+      "id": "LBF",
+      "name": "Lubna Boby Jaffery",
+      "title": "Kultur- og likestillingsminister",
+      "role": "Minister of Culture and Equality",
+      "department": "Kultur- og likestillingsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=LBF&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=LBF"
+    },
+    {
+      "id": "BJRSKJ",
+      "name": "Bjørnar Skjæran",
+      "title": "Kommunal- og distriktsminister",
+      "role": "Minister of Local Government and Regional Development",
+      "department": "Kommunal- og distriktsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=BJRSKJ&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=BJRSKJ"
+    },
+    {
+      "id": "CTM",
+      "name": "Cecilie Myrseth",
+      "title": "Næringsminister",
+      "role": "Minister of Trade and Industry",
+      "department": "Nærings- og fiskeridepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=CTM&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=CTM"
+    },
+    {
+      "id": "KARNOR",
+      "name": "Kari Nessa Nordtun",
+      "title": "Kunnskapsminister",
+      "role": "Minister of Education",
+      "department": "Kunnskapsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=KARNOR&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=KARNOR"
+    },
+    {
+      "id": "NSSMAR",
+      "name": "Marianne Sivertsen Næss",
+      "title": "Fiskeri- og havminister",
+      "role": "Minister of Fisheries and the Sea",
+      "department": "Nærings- og fiskeridepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=NSSMAR&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=NSSMAR"
+    },
+    {
+      "id": "TORSAN",
+      "name": "Tore Onshuus Sandvik",
+      "title": "Forsvarsminister",
+      "role": "Minister of Defence",
+      "department": "Forsvarsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=TORSAN&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=TORSAN"
+    },
+    {
+      "id": "ASTAAS",
+      "name": "Astri Aas-Hansen",
+      "title": "Justis- og beredskapsminister",
+      "role": "Minister of Justice and Public Security",
+      "department": "Justis- og beredskapsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=ASTAAS&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=ASTAAS"
+    },
+    {
+      "id": "KJSE",
+      "name": "Kjersti Stenseng",
+      "title": "Arbeids- og inkluderingsminister",
+      "role": "Minister of Labour and Social Inclusion",
+      "department": "Arbeids- og inkluderingsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=KJSE&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=KJSE"
+    },
+    {
+      "id": "SIGAAS",
+      "name": "Sigrun Aasland",
+      "title": "Klima- og miljøminister",
+      "role": "Minister of Climate and the Environment",
+      "department": "Klima- og miljødepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=SIGAAS&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=SIGAAS"
+    },
+    {
+      "id": "AAUK",
+      "name": "Åsmund Aukrust",
+      "title": "Utviklingsminister",
+      "role": "Minister of International Development",
+      "department": "Utenriksdepartementet, utviklingssaker",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=AAUK&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=AAUK"
+    },
+    {
+      "id": "LVA",
+      "name": "Lene Vågslid",
+      "title": "Barne- og familieminister",
+      "role": "Minister of Children and Families",
+      "department": "Barne- og familiedepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=LVA&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=LVA"
+    },
+    {
+      "id": "NKS",
+      "name": "Nils Kristen Sandtrøen",
+      "title": "Landbruks- og matminister",
+      "role": "Minister of Agriculture and Food",
+      "department": "Landbruks- og matdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=NKS&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=NKS"
+    },
+    {
+      "id": "EILFUG",
+      "name": "Eileen Fugelsnes",
+      "title": "Forsknings- og høyere utdanningsminister",
+      "role": "Minister of Research and Higher Education",
+      "department": "Kunnskapsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=EILFUG&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=EILFUG"
+    },
+    {
+      "id": "TMI",
+      "name": "Torgeir Micaelsen",
+      "title": "Digitaliserings- og forvaltningsminister",
+      "role": "Minister of Digitalisation and Public Administration",
+      "department": "Digitaliserings- og forvaltningsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=TMI&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=TMI"
+    },
+    {
+      "id": "KAMGUN",
+      "name": "Kamzy Gunaratnam",
+      "title": "Samferdselsminister",
+      "role": "Minister of Transport",
+      "department": "Samferdselsdepartementet",
+      "party": "Arbeiderpartiet",
+      "photoUrl": "https://data.stortinget.no/eksport/personbilde?personid=KAMGUN&storrelse=middels",
+      "sourceUrl": "https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=KAMGUN"
+    }
+  ]
+}

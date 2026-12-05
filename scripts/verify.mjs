@@ -369,6 +369,99 @@ const missingQcCodes = caMnas.mnas.filter((mna) => !qcCodes.has(mna.code));
 check(missingQcCodes.length === 0, `CA: ${missingQcCodes.length} Quebec MNAs reference unknown ridings`);
 check(Object.keys(caParties.logos).length >= 10, "CA: expected at least 10 party logos");
 
+// --- Norway ------------------------------------------------------------------
+
+const NO = join(HERE, "..", "src", "countries", "no", "data");
+const noPostcodes = await read(NO, "postcodes.json");
+const noMayors = await read(NO, "mayors.json");
+const noStorting = await read(NO, "storting.json");
+const noExecutive = await read(NO, "executive.json");
+const noParties = await read(NO, "parties.json");
+
+check(
+  Object.keys(noPostcodes.postcodes).length === 5112,
+  `NO: expected 5,112 postcodes, got ${Object.keys(noPostcodes.postcodes).length}`,
+);
+check(
+  Object.keys(noMayors.mayors).length === 357,
+  `NO: expected 357 mayors, got ${Object.keys(noMayors.mayors).length}`,
+);
+check(
+  Object.keys(noMayors.countyMayors).length === 15,
+  `NO: expected 15 county mayors, got ${Object.keys(noMayors.countyMayors).length}`,
+);
+check(
+  noStorting.members.length === 169,
+  `NO: expected 169 Storting members, got ${noStorting.members.length}`,
+);
+const noConstituencies = new Set(noStorting.members.map((member) => member.constituency));
+check(
+  noConstituencies.size === 19,
+  `NO: expected 19 Storting constituencies, got ${noConstituencies.size}`,
+);
+check(
+  noExecutive.ministers.length === 20,
+  `NO: expected 20 ministers, got ${noExecutive.ministers.length}`,
+);
+check(noExecutive.king.name === "Haakon VIII", `NO: expected King Haakon VIII, got ${noExecutive.king.name}`);
+check(
+  noExecutive.ministers.some(
+    (minister) => minister.name === "Jonas Gahr Støre" && minister.title === "Statsminister",
+  ),
+  "NO: expected Jonas Gahr Støre as Statsminister",
+);
+check(Object.keys(noParties.logos).length === 9, "NO: expected 9 party logos");
+
+const noSpecial = new Set(["2100", "2211"]);
+const noMissingMayor = Object.values(noPostcodes.postcodes).filter(
+  (entry) => !noSpecial.has(entry.municipalityCode) && !noMayors.mayors[entry.municipalityCode],
+);
+check(noMissingMayor.length === 0, `NO: ${noMissingMayor.length} postcodes have no mayor`);
+const noMissingConstituency = Object.values(noPostcodes.postcodes).filter(
+  (entry) => !noSpecial.has(entry.municipalityCode) && !entry.constituency,
+);
+check(
+  noMissingConstituency.length === 0,
+  `NO: ${noMissingConstituency.length} postcodes have no Storting constituency`,
+);
+const noPostcodeMunicipalities = new Set(
+  Object.values(noPostcodes.postcodes)
+    .map((entry) => entry.municipalityCode)
+    .filter((code) => !noSpecial.has(code)),
+);
+check(
+  noPostcodeMunicipalities.size === 357,
+  `NO: expected postcodes in 357 municipalities, got ${noPostcodeMunicipalities.size}`,
+);
+
+const noKnown = {
+  "0150": ["Oslo", "Oslo", "Oslo"],
+  "2317": ["Hamar", "Innlandet", "Hedmark"],
+  "5003": ["Bergen", "Vestland", "Hordaland"],
+  "7010": ["Trondheim", "Trøndelag", "Sør-Trøndelag"],
+};
+for (const [code, [municipality, county, constituency]] of Object.entries(noKnown)) {
+  const entry = noPostcodes.postcodes[code];
+  check(Boolean(entry), `NO: postcode ${code} should resolve`);
+  if (!entry) continue;
+  check(entry.municipality === municipality, `NO: postcode ${code} should be ${municipality}`);
+  check(entry.county === county, `NO: postcode ${code} should be in ${county}`);
+  check(
+    entry.constituency === constituency,
+    `NO: postcode ${code} should be in ${constituency}, got ${entry.constituency}`,
+  );
+}
+check(
+  noMayors.mayors["0301"]?.name === "Anne Lindboe" && noMayors.mayors["0301"]?.party === "Høyre",
+  "NO: expected Oslo mayor Anne Lindboe (Høyre)",
+);
+check(
+  noMayors.countyMayors.Vestland?.name === "Jon Askeland",
+  "NO: expected Vestland county mayor Jon Askeland",
+);
+check(noPostcodes.postcodes["9170"]?.constituency === null, "NO: Svalbard has no fixed constituency");
+
+
 const deStates = new Set(
   Object.values(geo.postcodes)
     .map((entry) => entry.landtag?.state)
@@ -429,3 +522,4 @@ console.log(`  GB: ${Object.keys(gbGeo.sectors).length} sectors, ${Object.values
 console.log(`  NL: ${Object.keys(nlGeo.postcodes).length} PC4 postcodes, ${nlMembers.members.length} MPs, ${nlMeps.meps.length} MEPs, ${nlMunicipalities.size} municipalities, ${nlProvinces.size} provinces`);
 console.log(`  US: ${Object.keys(usGeo.zctas).length} ZCTAs, ${usCongress.house.length} House members + ${usCongress.vacancies.length} vacancies, ${usCongress.senate.length} senators, ${usLegislators.legislators.length} state legislators, ${usGovernors.governors.length} governors/mayor, ${usMayors.mayors.length} local mayors`);
 console.log(`  CA: live Represent API, ${caMnas.mnas.length} Quebec MNAs + ${caMnas.vacancies.length} vacancy, ${caMap.features.length} Quebec riding polygons, ${Object.keys(caParties.logos).length} party logos`);
+console.log(`  NO: ${Object.keys(noPostcodes.postcodes).length} postcodes, ${Object.keys(noMayors.mayors).length} mayors, ${Object.keys(noMayors.countyMayors).length} county mayors, ${noStorting.members.length} Storting members, ${noExecutive.ministers.length} ministers, ${Object.keys(noParties.logos).length} party logos`);
