@@ -1,0 +1,2560 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Congreso de los Diputados (XV legislatura) via CongresoAbierto",
+  "byProvince": {
+    "Lugo": [
+      {
+        "id": "160",
+        "name": "Cristina Abades Martínez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Lugo"
+      },
+      {
+        "id": "349",
+        "name": "Francisco José Conde López",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Lugo"
+      },
+      {
+        "id": "161",
+        "name": "Jaime Eduardo de Olano Vela",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Lugo"
+      },
+      {
+        "id": "377",
+        "name": "Patricia Otero Rodríguez",
+        "party": "PsdeG-PSOE",
+        "group": "GP Socialista",
+        "province": "Lugo"
+      }
+    ],
+    "Madrid": [
+      {
+        "id": "311",
+        "name": "Agustín Santos Maraver",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Madrid"
+      },
+      {
+        "id": "346",
+        "name": "Alberto Núñez Feijóo",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "393",
+        "name": "Alda Recas Martín",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Madrid"
+      },
+      {
+        "id": "348",
+        "name": "Aurora Nacarino-Brabo Jiménez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "258",
+        "name": "Borja Sémper Pascual",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "259",
+        "name": "Carlos Aragonés Mendiguchía",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "266",
+        "name": "Carlos García Adanero",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "225",
+        "name": "Carlos Martín Urriza",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Madrid"
+      },
+      {
+        "id": "315",
+        "name": "Cayetana Álvarez de Toledo Peralta-Ramos",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "271",
+        "name": "Cristina Narbona Ruiz",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "374",
+        "name": "Edurne Uriarte Bengoechea",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "253",
+        "name": "Félix Bolaños García",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "325",
+        "name": "Francisco Javier Ortega Smith-Molina",
+        "party": "VOX",
+        "group": "GP Mixto",
+        "province": "Madrid"
+      },
+      {
+        "id": "381",
+        "name": "Guillermo Hita Téllez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "262",
+        "name": "Ione Belarra Urteaga",
+        "party": "SUMAR",
+        "group": "GP Mixto",
+        "province": "Madrid"
+      },
+      {
+        "id": "191",
+        "name": "Isaura Leal Fernández",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "270",
+        "name": "Jaime Miguel De los Santos González",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "355",
+        "name": "Javier Rodríguez Palacios",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "373",
+        "name": "José Enrique Núñez Guijarro",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "324",
+        "name": "Manuel Cobo Vega",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "283",
+        "name": "María de la Cabeza Ruiz Solás",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Madrid"
+      },
+      {
+        "id": "281",
+        "name": "María del Mar Sánchez Sierra",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "404",
+        "name": "María Elvira Rodríguez Herrer",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "341",
+        "name": "María Eugenia Carballedo Berlanga",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "344",
+        "name": "María José Rodríguez de Millán Parro",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Madrid"
+      },
+      {
+        "id": "384",
+        "name": "María Sainz Martín",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "347",
+        "name": "Marta Varela Pazos",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "181",
+        "name": "Miguel Ángel Quintanilla Navarro",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "236",
+        "name": "Pedro Muñoz Abrines",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Madrid"
+      },
+      {
+        "id": "189",
+        "name": "Pedro Sánchez Pérez-Castejón",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "229",
+        "name": "Rafael Simancas Simancas",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "371",
+        "name": "Rocío Aguirre Gil de Biedma",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Madrid"
+      },
+      {
+        "id": "317",
+        "name": "Santiago Abascal Conde",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Madrid"
+      },
+      {
+        "id": "338",
+        "name": "Teslem Andala Ubbi",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Madrid"
+      },
+      {
+        "id": "390",
+        "name": "Vicente Montávez Aguillaume",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "357",
+        "name": "Víctor Gutiérrez Santiago",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Madrid"
+      },
+      {
+        "id": "342",
+        "name": "Yolanda Díaz Pérez",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Madrid"
+      }
+    ],
+    "Melilla": [
+      {
+        "id": "69",
+        "name": "Sofía Acedo Reyes",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Melilla"
+      }
+    ],
+    "Segovia": [
+      {
+        "id": "64",
+        "name": "José Luis Aceves Galindo",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Segovia"
+      },
+      {
+        "id": "44",
+        "name": "María Cuesta Rodríguez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Segovia"
+      },
+      {
+        "id": "45",
+        "name": "Pablo Pérez Coronado",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Segovia"
+      }
+    ],
+    "Pontevedra": [
+      {
+        "id": "42",
+        "name": "Irene Garrido Valenzuela",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Pontevedra"
+      },
+      {
+        "id": "382",
+        "name": "Juan Andrés Bayón Rolo",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Pontevedra"
+      },
+      {
+        "id": "396",
+        "name": "Luis Antonio Gómez Piña",
+        "party": "PsdeG-PSOE",
+        "group": "GP Socialista",
+        "province": "Pontevedra"
+      },
+      {
+        "id": "139",
+        "name": "María Adrio Taracido",
+        "party": "PsdeG-PSOE",
+        "group": "GP Socialista",
+        "province": "Pontevedra"
+      },
+      {
+        "id": "129",
+        "name": "Modesto Pose Mesura",
+        "party": "PsdeG-PSOE",
+        "group": "GP Socialista",
+        "province": "Pontevedra"
+      },
+      {
+        "id": "199",
+        "name": "Pedro Puy Fraga",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Pontevedra"
+      },
+      {
+        "id": "310",
+        "name": "Verónica Martínez Barbero",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Pontevedra"
+      }
+    ],
+    "Gipuzkoa": [
+      {
+        "id": "290",
+        "name": "Jon Iñarritu García",
+        "party": "EH Bildu",
+        "group": "GP Euskal Herria Bildu",
+        "province": "Gipuzkoa"
+      },
+      {
+        "id": "305",
+        "name": "Joseba Andoni Agirretxea Urresti",
+        "party": "EAJ-PNV",
+        "group": "GP Vasco (EAJ-PNV)",
+        "province": "Gipuzkoa"
+      },
+      {
+        "id": "113",
+        "name": "María Luisa García Gurrutxaga",
+        "party": "PSE-EE (PSOE)",
+        "group": "GP Socialista",
+        "province": "Gipuzkoa"
+      },
+      {
+        "id": "303",
+        "name": "Maribel Vaquero Montero",
+        "party": "EAJ-PNV",
+        "group": "GP Vasco (EAJ-PNV)",
+        "province": "Gipuzkoa"
+      },
+      {
+        "id": "300",
+        "name": "Mertxe Aizpurua Arzallus",
+        "party": "EH Bildu",
+        "group": "GP Euskal Herria Bildu",
+        "province": "Gipuzkoa"
+      },
+      {
+        "id": "112",
+        "name": "Rafaela Romero Pozo",
+        "party": "PSE-EE (PSOE)",
+        "group": "GP Socialista",
+        "province": "Gipuzkoa"
+      }
+    ],
+    "Barcelona": [
+      {
+        "id": "172",
+        "name": "Agustín Parra Gallego",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Barcelona"
+      },
+      {
+        "id": "327",
+        "name": "Aina Vidal Sáez",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Barcelona"
+      },
+      {
+        "id": "358",
+        "name": "Alba Soldevilla Novials",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "388",
+        "name": "Andrea Canelo Matito",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "94",
+        "name": "Arnau Ramírez Carner",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "372",
+        "name": "Candela López Tagliafico",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Barcelona"
+      },
+      {
+        "id": "331",
+        "name": "Carina Mejías Sánchez",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Barcelona"
+      },
+      {
+        "id": "106",
+        "name": "Carmen Andrés Añón",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "136",
+        "name": "Cristina Agüera Gago",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Barcelona"
+      },
+      {
+        "id": "329",
+        "name": "Eloi Badia Casas",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Barcelona"
+      },
+      {
+        "id": "23",
+        "name": "Ferran Verdejo Vicente",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "222",
+        "name": "Francesc-Marc Álvaro Vidal",
+        "party": "ERC",
+        "group": "GP Republicano",
+        "province": "Barcelona"
+      },
+      {
+        "id": "21",
+        "name": "Francisco Aranda Vargas",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "312",
+        "name": "Gabriel Rufián Romero",
+        "party": "ERC",
+        "group": "GP Republicano",
+        "province": "Barcelona"
+      },
+      {
+        "id": "328",
+        "name": "Gerardo Pisarello Prados",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Barcelona"
+      },
+      {
+        "id": "352",
+        "name": "Ignasi Conesa Coma",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "35",
+        "name": "José Zaragoza Alonso",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "389",
+        "name": "Josep Pagès i Massó",
+        "party": "JxCAT-JUNTS",
+        "group": "GP Junts per Catalunya",
+        "province": "Barcelona"
+      },
+      {
+        "id": "369",
+        "name": "Josep Paré Aregall",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "18",
+        "name": "Juan Carlos Jerez Antequera",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "52",
+        "name": "Juan José Aizcorbe Torra",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Barcelona"
+      },
+      {
+        "id": "272",
+        "name": "Lídia Guinart Moreno",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "174",
+        "name": "Llanos De Luna Tobarra",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Barcelona"
+      },
+      {
+        "id": "19",
+        "name": "María Mercè Perea i Conillas",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "241",
+        "name": "Míriam Nogueras i Camero",
+        "party": "JxCAT-JUNTS",
+        "group": "GP Junts per Catalunya",
+        "province": "Barcelona"
+      },
+      {
+        "id": "173",
+        "name": "Nacho Martín Blanco",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Barcelona"
+      },
+      {
+        "id": "387",
+        "name": "Oriol Almirón Ruiz",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Barcelona"
+      },
+      {
+        "id": "243",
+        "name": "Pilar Calvo Gómez",
+        "party": "JxCAT-JUNTS",
+        "group": "GP Junts per Catalunya",
+        "province": "Barcelona"
+      },
+      {
+        "id": "223",
+        "name": "Pilar Vallugera Balañà",
+        "party": "ERC",
+        "group": "GP Republicano",
+        "province": "Barcelona"
+      },
+      {
+        "id": "101",
+        "name": "Santi Rodríguez Serra",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Barcelona"
+      },
+      {
+        "id": "224",
+        "name": "Teresa Jordà i Roura",
+        "party": "ERC",
+        "group": "GP Republicano",
+        "province": "Barcelona"
+      },
+      {
+        "id": "397",
+        "name": "Viviane Ogou i Corbi",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Barcelona"
+      }
+    ],
+    "Jaén": [
+      {
+        "id": "75",
+        "name": "Ana Cobo Carmona",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Jaén"
+      },
+      {
+        "id": "4",
+        "name": "Francisco José Alcaraz Martos",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Jaén"
+      },
+      {
+        "id": "131",
+        "name": "Juan Diego Requena Ruiz",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Jaén"
+      },
+      {
+        "id": "40",
+        "name": "Juan Francisco Serrano Martínez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Jaén"
+      },
+      {
+        "id": "368",
+        "name": "María Torres Tejada",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Jaén"
+      }
+    ],
+    "León": [
+      {
+        "id": "31",
+        "name": "Andrea Fernández Benéitez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "León"
+      },
+      {
+        "id": "28",
+        "name": "Ester Muñoz de la Iglesia",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "León"
+      },
+      {
+        "id": "252",
+        "name": "Javier Alfonso Cendón",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "León"
+      },
+      {
+        "id": "30",
+        "name": "Silvia Franco González",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "León"
+      }
+    ],
+    "Valencia": [
+      {
+        "id": "164",
+        "name": "Àgueda Micó Micó",
+        "party": "SUMAR",
+        "group": "GP Mixto",
+        "province": "Valencia"
+      },
+      {
+        "id": "165",
+        "name": "Alberto Ibáñez Mezquita",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Valencia"
+      },
+      {
+        "id": "254",
+        "name": "Alma Alfonso Silvestre",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Valencia"
+      },
+      {
+        "id": "407",
+        "name": "Ana González Herdaro",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Valencia"
+      },
+      {
+        "id": "67",
+        "name": "Belén Hoyo Juliá",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Valencia"
+      },
+      {
+        "id": "159",
+        "name": "Carlos Flores Juberías",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Valencia"
+      },
+      {
+        "id": "218",
+        "name": "Carmen Martínez Ramírez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Valencia"
+      },
+      {
+        "id": "385",
+        "name": "Cristina Moreno Borrás",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Valencia"
+      },
+      {
+        "id": "246",
+        "name": "Esperanza Reynal Reillo",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Valencia"
+      },
+      {
+        "id": "406",
+        "name": "Evarist Aznar Teruel",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Valencia"
+      },
+      {
+        "id": "248",
+        "name": "Fernando De Rosa Torner",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Valencia"
+      },
+      {
+        "id": "117",
+        "name": "Ignacio Gil Lázaro",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Valencia"
+      },
+      {
+        "id": "220",
+        "name": "Marta Trenzano Rubio",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Valencia"
+      },
+      {
+        "id": "166",
+        "name": "Nahuel González López",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Valencia"
+      },
+      {
+        "id": "219",
+        "name": "Vicent Manuel Sarrià Morell",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Valencia"
+      },
+      {
+        "id": "364",
+        "name": "Víctor Camino Miñana",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Valencia"
+      }
+    ],
+    "Toledo": [
+      {
+        "id": "7",
+        "name": "Agustín Conde Bajén",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Toledo"
+      },
+      {
+        "id": "366",
+        "name": "Jesús Mayoral Pérez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Toledo"
+      },
+      {
+        "id": "184",
+        "name": "José Manuel Velasco Retamosa",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Toledo"
+      },
+      {
+        "id": "263",
+        "name": "Manuel Mariscal Zabala",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Toledo"
+      },
+      {
+        "id": "183",
+        "name": "María Pilar Alía Aguado",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Toledo"
+      },
+      {
+        "id": "232",
+        "name": "Sergio Gutiérrez Prieto",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Toledo"
+      }
+    ],
+    "Cáceres": [
+      {
+        "id": "55",
+        "name": "Carlos Javier Floriano Corrales",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cáceres"
+      },
+      {
+        "id": "100",
+        "name": "César Joaquín Ramos Esteban",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Cáceres"
+      },
+      {
+        "id": "47",
+        "name": "Cristina Teniente Sánchez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cáceres"
+      },
+      {
+        "id": "367",
+        "name": "Emilia Almodóvar Sánchez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Cáceres"
+      }
+    ],
+    "Tarragona": [
+      {
+        "id": "62",
+        "name": "Andreu Martín Martínez",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Tarragona"
+      },
+      {
+        "id": "269",
+        "name": "Fèlix Alonso Cantorné",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Tarragona"
+      },
+      {
+        "id": "77",
+        "name": "Jordi Salvador i Duch",
+        "party": "ERC",
+        "group": "GP Republicano",
+        "province": "Tarragona"
+      },
+      {
+        "id": "244",
+        "name": "Josep Maria Cruset Domènech",
+        "party": "JxCAT-JUNTS",
+        "group": "GP Junts per Catalunya",
+        "province": "Tarragona"
+      },
+      {
+        "id": "383",
+        "name": "María Elisa Vedrina Conesa",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Tarragona"
+      },
+      {
+        "id": "171",
+        "name": "Valle Mellado Sierra",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Tarragona"
+      }
+    ],
+    "Huesca": [
+      {
+        "id": "334",
+        "name": "Ana Isabel Alós López",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Huesca"
+      },
+      {
+        "id": "178",
+        "name": "Begoña Nasarre Oliva",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Huesca"
+      },
+      {
+        "id": "115",
+        "name": "Javier José Folch Blanc",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Huesca"
+      }
+    ],
+    "Bizkaia": [
+      {
+        "id": "143",
+        "name": "Beatriz Álvarez Fanjul",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "400",
+        "name": "Gabriel Blanco Arrúe",
+        "party": "PSE-EE (PSOE)",
+        "group": "GP Socialista",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "309",
+        "name": "Idoia Sagastizabal Unzetabarrenetxea",
+        "party": "EAJ-PNV",
+        "group": "GP Vasco (EAJ-PNV)",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "87",
+        "name": "Lander Martínez Hierro",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "291",
+        "name": "Marije Fullaondo la Cruz",
+        "party": "EH Bildu",
+        "group": "GP Euskal Herria Bildu",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "399",
+        "name": "Nerea Renteria Lasanta",
+        "party": "EAJ-PNV",
+        "group": "GP Vasco (EAJ-PNV)",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "287",
+        "name": "Oskar Matute García de Jalón",
+        "party": "EH Bildu",
+        "group": "GP Euskal Herria Bildu",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "120",
+        "name": "Patxi López Álvarez",
+        "party": "PSE-EE (PSOE)",
+        "group": "GP Socialista",
+        "province": "Bizkaia"
+      }
+    ],
+    "Santa Cruz de Tenerife": [
+      {
+        "id": "391",
+        "name": "Ainhoa Molina León",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "134",
+        "name": "Alicia Álvarez González",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "38",
+        "name": "Cristina Valido García",
+        "party": "CCa",
+        "group": "GP Mixto",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "359",
+        "name": "Esther Rodríguez Suárez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "394",
+        "name": "Jonay Quintero Hernández",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "156",
+        "name": "Juan Antonio Rojas Manrique",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "155",
+        "name": "Laura María Lima García",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Santa Cruz de Tenerife"
+      }
+    ],
+    "Cantabria": [
+      {
+        "id": "124",
+        "name": "Emilio Jesús Del Valle Rodríguez",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Cantabria"
+      },
+      {
+        "id": "107",
+        "name": "Félix De las Cuevas Cortés",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cantabria"
+      },
+      {
+        "id": "141",
+        "name": "Javier Noriega Gómez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cantabria"
+      },
+      {
+        "id": "321",
+        "name": "Noelia Cobo Pérez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Cantabria"
+      },
+      {
+        "id": "403",
+        "name": "Pablo Antuñano Colina",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Cantabria"
+      }
+    ],
+    "Sevilla": [
+      {
+        "id": "140",
+        "name": "Alfonso Rodríguez Gómez de Celis",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Sevilla"
+      },
+      {
+        "id": "410",
+        "name": "Brígida Pachón Martín",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Sevilla"
+      },
+      {
+        "id": "157",
+        "name": "Engracia Rivera Arias",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Sevilla"
+      },
+      {
+        "id": "268",
+        "name": "Francisco Sierra Caballero",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Sevilla"
+      },
+      {
+        "id": "353",
+        "name": "José Losada Fernández",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Sevilla"
+      },
+      {
+        "id": "9",
+        "name": "Juan Bravo Baena",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Sevilla"
+      },
+      {
+        "id": "15",
+        "name": "María Carmen Castilla Álvarez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Sevilla"
+      },
+      {
+        "id": "307",
+        "name": "María de los Reyes Romero Vilches",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Sevilla"
+      },
+      {
+        "id": "319",
+        "name": "María Soledad Cruz-Guzmán García",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Sevilla"
+      },
+      {
+        "id": "175",
+        "name": "Rafael Benigno Belmonte Gómez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Sevilla"
+      },
+      {
+        "id": "89",
+        "name": "Ricardo Tarno Blanco",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Sevilla"
+      },
+      {
+        "id": "103",
+        "name": "Trinidad Carmen Argota Castro",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Sevilla"
+      }
+    ],
+    "Asturias": [
+      {
+        "id": "340",
+        "name": "Esther Llamazares Domingo",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Asturias"
+      },
+      {
+        "id": "193",
+        "name": "José María Figaredo Álvarez-Sala",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Asturias"
+      },
+      {
+        "id": "82",
+        "name": "María Mercedes Fernández González",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Asturias"
+      },
+      {
+        "id": "386",
+        "name": "Mercedes Otero García",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Asturias"
+      },
+      {
+        "id": "122",
+        "name": "Rafael Cofiño Fernández",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Asturias"
+      },
+      {
+        "id": "195",
+        "name": "Roberto García Morís",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Asturias"
+      },
+      {
+        "id": "163",
+        "name": "Silverio Argüelles García",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Asturias"
+      }
+    ],
+    "Cádiz": [
+      {
+        "id": "249",
+        "name": "Blanca Armario González",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Cádiz"
+      },
+      {
+        "id": "86",
+        "name": "Esther Gil de Reboleño Lastortres",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Cádiz"
+      },
+      {
+        "id": "409",
+        "name": "Inmaculada Marín Aparicio",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cádiz"
+      },
+      {
+        "id": "68",
+        "name": "Juan Carlos Ruiz Boix",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Cádiz"
+      },
+      {
+        "id": "361",
+        "name": "Mª Isabel Moreno Fernández",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Cádiz"
+      },
+      {
+        "id": "48",
+        "name": "Macarena Lorente Anaya",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cádiz"
+      },
+      {
+        "id": "72",
+        "name": "María Carmen Sánchez Díaz",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Cádiz"
+      },
+      {
+        "id": "206",
+        "name": "Miguel Ángel Sastre Uyá",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cádiz"
+      },
+      {
+        "id": "74",
+        "name": "Pedro Ignacio Gallardo Barrena",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cádiz"
+      }
+    ],
+    "Illes Balears": [
+      {
+        "id": "402",
+        "name": "Carlos Simarro Vicens",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "185",
+        "name": "Francina Armengol Socias",
+        "party": "PSIB-PSOE",
+        "group": "GP Socialista",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "132",
+        "name": "Joan Mesquida Mayans",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "207",
+        "name": "Jorge Campos Asensi",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "188",
+        "name": "José Vicente Marí Bosó",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "186",
+        "name": "Milena Herrera García",
+        "party": "PSIB-PSOE",
+        "group": "GP Socialista",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "190",
+        "name": "Pepe Mercadal Baquero",
+        "party": "PSIB-PSOE",
+        "group": "GP Socialista",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "192",
+        "name": "Vicenç Vidal Matas",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Illes Balears"
+      }
+    ],
+    "Ávila": [
+      {
+        "id": "1",
+        "name": "Héctor Palencia Rubio",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Ávila"
+      },
+      {
+        "id": "96",
+        "name": "Manuel Arribas Maroto",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Ávila"
+      },
+      {
+        "id": "51",
+        "name": "Patricia Rodríguez Calleja",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Ávila"
+      }
+    ],
+    "Castellón": [
+      {
+        "id": "316",
+        "name": "Alberto Asarta Cuevas",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Castellón"
+      },
+      {
+        "id": "108",
+        "name": "Alberto Fabra Part",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Castellón"
+      },
+      {
+        "id": "54",
+        "name": "Artemi Rallo Lombarte",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Castellón"
+      },
+      {
+        "id": "109",
+        "name": "Óscar Clavell López",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Castellón"
+      },
+      {
+        "id": "58",
+        "name": "Susana Ros Martínez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Castellón"
+      }
+    ],
+    "Alicante": [
+      {
+        "id": "296",
+        "name": "Alejandro Soler Mur",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Alicante"
+      },
+      {
+        "id": "217",
+        "name": "César Sánchez Pérez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Alicante"
+      },
+      {
+        "id": "104",
+        "name": "David García Gomis",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Alicante"
+      },
+      {
+        "id": "211",
+        "name": "Joaquín Melgarejo Moreno",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Alicante"
+      },
+      {
+        "id": "53",
+        "name": "José María Sánchez García",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Alicante"
+      },
+      {
+        "id": "210",
+        "name": "Julia Parra Aparicio",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Alicante"
+      },
+      {
+        "id": "273",
+        "name": "Lázaro Azorín Salar",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Alicante"
+      },
+      {
+        "id": "216",
+        "name": "Macarena Montesinos de Miguel",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Alicante"
+      },
+      {
+        "id": "39",
+        "name": "María Araceli Poblador Pacheco",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Alicante"
+      },
+      {
+        "id": "170",
+        "name": "Patricia Blanquer Alcaraz",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Alicante"
+      },
+      {
+        "id": "212",
+        "name": "Sandra Pascual Rocamora",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Alicante"
+      },
+      {
+        "id": "92",
+        "name": "Txema Guijarro García",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Alicante"
+      }
+    ],
+    "Álava": [
+      {
+        "id": "378",
+        "name": "Carmelo Barrio Baroja",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Álava"
+      },
+      {
+        "id": "17",
+        "name": "Daniel Senderos Oraá",
+        "party": "PSE-EE (PSOE)",
+        "group": "GP Socialista",
+        "province": "Álava"
+      },
+      {
+        "id": "306",
+        "name": "Mikel Legarda Uriarte",
+        "party": "EAJ-PNV",
+        "group": "GP Vasco (EAJ-PNV)",
+        "province": "Álava"
+      },
+      {
+        "id": "398",
+        "name": "Mikel Otero Gabirondo",
+        "party": "EH Bildu",
+        "group": "GP Euskal Herria Bildu",
+        "province": "Álava"
+      }
+    ],
+    "Zaragoza": [
+      {
+        "id": "408",
+        "name": "Laura Vergara Román",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Zaragoza"
+      },
+      {
+        "id": "297",
+        "name": "Luis María Beamonte Mesa",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Zaragoza"
+      },
+      {
+        "id": "411",
+        "name": "María Elena Bondía Pinós",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Zaragoza"
+      },
+      {
+        "id": "370",
+        "name": "Marta Gracia Blanco",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Zaragoza"
+      },
+      {
+        "id": "14",
+        "name": "Pedro Fernández Hernández",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Zaragoza"
+      },
+      {
+        "id": "395",
+        "name": "Raúl Cuevas Larrosa",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Zaragoza"
+      },
+      {
+        "id": "362",
+        "name": "Víctor Javier Ruiz de Diego",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Zaragoza"
+      }
+    ],
+    "Ciudad Real": [
+      {
+        "id": "65",
+        "name": "Carmen Fúnez de Gregorio",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Ciudad Real"
+      },
+      {
+        "id": "365",
+        "name": "Cristina López Zamora",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Ciudad Real"
+      },
+      {
+        "id": "208",
+        "name": "Enrique Belda Pérez-Pedrero",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Ciudad Real"
+      },
+      {
+        "id": "98",
+        "name": "Gonzalo Redondo Cárdenas",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Ciudad Real"
+      },
+      {
+        "id": "294",
+        "name": "Ricardo Chamorro Delmo",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Ciudad Real"
+      }
+    ],
+    "Málaga": [
+      {
+        "id": "345",
+        "name": "Carlos Hernández Quero",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Málaga"
+      },
+      {
+        "id": "84",
+        "name": "Cristóbal Garre Murcia",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Málaga"
+      },
+      {
+        "id": "209",
+        "name": "Elías Bendodo Benasayag",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Málaga"
+      },
+      {
+        "id": "264",
+        "name": "Ignacio López Cano",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Málaga"
+      },
+      {
+        "id": "88",
+        "name": "Isabel Gema Pérez Recuerda",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Málaga"
+      },
+      {
+        "id": "8",
+        "name": "Isabel María Pérez Ortiz",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Málaga"
+      },
+      {
+        "id": "78",
+        "name": "Juan Antonio Valero Morales",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Málaga"
+      },
+      {
+        "id": "5",
+        "name": "María de las Nieves Ramírez Moreno",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Málaga"
+      },
+      {
+        "id": "76",
+        "name": "María del Mar Vázquez Jiménez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Málaga"
+      },
+      {
+        "id": "85",
+        "name": "Mario Cortés Carballo",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Málaga"
+      },
+      {
+        "id": "293",
+        "name": "Patricia Rueda Perelló",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Málaga"
+      }
+    ],
+    "Salamanca": [
+      {
+        "id": "24",
+        "name": "David Serrada Pariente",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Salamanca"
+      },
+      {
+        "id": "118",
+        "name": "José Antonio Bermúdez de Castro Fernández",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Salamanca"
+      },
+      {
+        "id": "151",
+        "name": "María Jesús Moro Almaraz",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Salamanca"
+      },
+      {
+        "id": "150",
+        "name": "Pedro Samuel Martín García",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Salamanca"
+      }
+    ],
+    "Girona": [
+      {
+        "id": "111",
+        "name": "Blanca Cercas Mena",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Girona"
+      },
+      {
+        "id": "392",
+        "name": "Etna Estrems Fayos",
+        "party": "ERC",
+        "group": "GP Republicano",
+        "province": "Girona"
+      },
+      {
+        "id": "242",
+        "name": "Josep Maria Cervera Pinart",
+        "party": "JxCAT-JUNTS",
+        "group": "GP Junts per Catalunya",
+        "province": "Girona"
+      },
+      {
+        "id": "332",
+        "name": "Júlia Boada Danés",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Girona"
+      },
+      {
+        "id": "110",
+        "name": "Marc Lamuà Estañol",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Girona"
+      },
+      {
+        "id": "245",
+        "name": "Marta Madrenas i Mir",
+        "party": "JxCAT-JUNTS",
+        "group": "GP Junts per Catalunya",
+        "province": "Girona"
+      }
+    ],
+    "Murcia": [
+      {
+        "id": "231",
+        "name": "Caridad Rives Arcayna",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Murcia"
+      },
+      {
+        "id": "405",
+        "name": "Irene Jódar Pérez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Murcia"
+      },
+      {
+        "id": "145",
+        "name": "Isabel María Borrego Cortés",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Murcia"
+      },
+      {
+        "id": "292",
+        "name": "Javier Sánchez Serna",
+        "party": "SUMAR",
+        "group": "GP Mixto",
+        "province": "Murcia"
+      },
+      {
+        "id": "182",
+        "name": "Joaquín Martínez Salmerón",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Murcia"
+      },
+      {
+        "id": "318",
+        "name": "Joaquín Robles López",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Murcia"
+      },
+      {
+        "id": "339",
+        "name": "Juan Luis Pedreño Molina",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Murcia"
+      },
+      {
+        "id": "203",
+        "name": "Lourdes Méndez Monasterio",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Murcia"
+      },
+      {
+        "id": "351",
+        "name": "Mirian Guardiola Salmerón",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Murcia"
+      },
+      {
+        "id": "119",
+        "name": "Violante Tomás Olivares",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Murcia"
+      }
+    ],
+    "Soria": [
+      {
+        "id": "11",
+        "name": "Luis Alfonso Rey de las Heras",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Soria"
+      },
+      {
+        "id": "2",
+        "name": "Tomás Cabezón Casas",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Soria"
+      }
+    ],
+    "Navarra": [
+      {
+        "id": "105",
+        "name": "Adriana Maldonado López",
+        "party": "PSN-PSOE",
+        "group": "GP Socialista",
+        "province": "Navarra"
+      },
+      {
+        "id": "149",
+        "name": "Alberto Catalán Higueras",
+        "party": "UPN",
+        "group": "GP Mixto",
+        "province": "Navarra"
+      },
+      {
+        "id": "288",
+        "name": "Isabel Pozueta Fernández",
+        "party": "EH Bildu",
+        "group": "GP Euskal Herria Bildu",
+        "province": "Navarra"
+      },
+      {
+        "id": "401",
+        "name": "Iván Cacho Isla",
+        "party": "PSN-PSOE",
+        "group": "GP Socialista",
+        "province": "Navarra"
+      },
+      {
+        "id": "148",
+        "name": "Sergio Sayas López",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Navarra"
+      }
+    ],
+    "Valladolid": [
+      {
+        "id": "282",
+        "name": "Eduardo Carazo Hermoso",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Valladolid"
+      },
+      {
+        "id": "91",
+        "name": "Luisa Sanz Martínez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Valladolid"
+      },
+      {
+        "id": "234",
+        "name": "María de las Mercedes Cantalapiedra Álvarez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Valladolid"
+      },
+      {
+        "id": "90",
+        "name": "Óscar Puente Santiago",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Valladolid"
+      },
+      {
+        "id": "61",
+        "name": "Pablo Sáez Alonso-Muñumer",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Valladolid"
+      }
+    ],
+    "Badajoz": [
+      {
+        "id": "298",
+        "name": "Alfonso Carlos Macías Gata",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Badajoz"
+      },
+      {
+        "id": "299",
+        "name": "Antonio Cavacasillas Rodríguez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Badajoz"
+      },
+      {
+        "id": "194",
+        "name": "Ignacio Hoces Íñiguez",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Badajoz"
+      },
+      {
+        "id": "228",
+        "name": "Juan Antonio González Gracia",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Badajoz"
+      },
+      {
+        "id": "49",
+        "name": "Maribel García López",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Badajoz"
+      }
+    ],
+    "Ceuta": [
+      {
+        "id": "162",
+        "name": "Javier Celaya Brey",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Ceuta"
+      }
+    ],
+    "Teruel": [
+      {
+        "id": "130",
+        "name": "Herminio Rufino Sancho Íñiguez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Teruel"
+      },
+      {
+        "id": "277",
+        "name": "José Alberto Herrero Bono",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Teruel"
+      },
+      {
+        "id": "276",
+        "name": "Raquel Clemente Muñoz",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Teruel"
+      }
+    ],
+    "Las Palmas": [
+      {
+        "id": "133",
+        "name": "Ada Santana Aguilera",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "256",
+        "name": "Andrés Alberto Rodríguez Almeida",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "152",
+        "name": "Carlos Alberto Sánchez Ojeda",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "255",
+        "name": "Guillermo Mariscal Anaya",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "235",
+        "name": "Jimena Delgado-Taramona Hernández",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "142",
+        "name": "Luc Andre Diouf Dioh",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "187",
+        "name": "María Dolores Corujo Berriel",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "33",
+        "name": "Noemí Santana Perera",
+        "party": "SUMAR",
+        "group": "GP Mixto",
+        "province": "Las Palmas"
+      }
+    ],
+    "Córdoba": [
+      {
+        "id": "363",
+        "name": "Alberto Mayoral de Lamo",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Córdoba"
+      },
+      {
+        "id": "260",
+        "name": "Bartolomé Madrid Olmo",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Córdoba"
+      },
+      {
+        "id": "125",
+        "name": "Enrique Fernando Santiago Romero",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "Córdoba"
+      },
+      {
+        "id": "70",
+        "name": "José Ramírez del Río",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Córdoba"
+      },
+      {
+        "id": "71",
+        "name": "María Isabel Prieto Serrano",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Córdoba"
+      },
+      {
+        "id": "154",
+        "name": "Rafaela Crespín Rubio",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Córdoba"
+      }
+    ],
+    "Huelva": [
+      {
+        "id": "43",
+        "name": "Bella Verano Domínguez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Huelva"
+      },
+      {
+        "id": "168",
+        "name": "Gabriel Cruz Santana",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Huelva"
+      },
+      {
+        "id": "25",
+        "name": "Manuel García Félix",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Huelva"
+      },
+      {
+        "id": "167",
+        "name": "María Luisa Faneca López",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Huelva"
+      },
+      {
+        "id": "214",
+        "name": "Tomás Fernández Ríos",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Huelva"
+      }
+    ],
+    "Granada": [
+      {
+        "id": "12",
+        "name": "Carlos Rojas García",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Granada"
+      },
+      {
+        "id": "121",
+        "name": "Jacobo González-Robatto Perote",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Granada"
+      },
+      {
+        "id": "128",
+        "name": "José Antonio Rodríguez Salas",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Granada"
+      },
+      {
+        "id": "60",
+        "name": "María Lourdes Ramírez Martín",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Granada"
+      },
+      {
+        "id": "169",
+        "name": "Martina Velarde Gómez",
+        "party": "SUMAR",
+        "group": "GP Mixto",
+        "province": "Granada"
+      },
+      {
+        "id": "376",
+        "name": "Olvido De la Rosa Baena",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Granada"
+      },
+      {
+        "id": "350",
+        "name": "Pablo Hispán Iglesias de Ussel",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Granada"
+      }
+    ],
+    "Almería": [
+      {
+        "id": "213",
+        "name": "Ana Martínez Labella",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Almería"
+      },
+      {
+        "id": "81",
+        "name": "Inés Plaza García",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Almería"
+      },
+      {
+        "id": "354",
+        "name": "Juan Antonio Lorenzo Cazorla",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Almería"
+      },
+      {
+        "id": "177",
+        "name": "Maribel Sánchez Torregrosa",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Almería"
+      },
+      {
+        "id": "202",
+        "name": "Rafael Antonio Hernando Fraile",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Almería"
+      },
+      {
+        "id": "284",
+        "name": "Rocío De Meer Méndez",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Almería"
+      }
+    ],
+    "Ourense": [
+      {
+        "id": "196",
+        "name": "Ana Belén Vázquez Blanco",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Ourense"
+      },
+      {
+        "id": "32",
+        "name": "Celso Luis Delgado Arce",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Ourense"
+      },
+      {
+        "id": "146",
+        "name": "Margarita Martín Rodríguez",
+        "party": "PsdeG-PSOE",
+        "group": "GP Socialista",
+        "province": "Ourense"
+      },
+      {
+        "id": "197",
+        "name": "Rosa Quintana Carballo",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Ourense"
+      }
+    ],
+    "La Rioja": [
+      {
+        "id": "314",
+        "name": "Concepción Gamarra Ruiz-Clavijo",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "La Rioja"
+      },
+      {
+        "id": "116",
+        "name": "Elisa Garrido Jiménez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "La Rioja"
+      },
+      {
+        "id": "99",
+        "name": "Javier Merino Martínez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "La Rioja"
+      },
+      {
+        "id": "50",
+        "name": "Raúl Díaz Marín",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "La Rioja"
+      }
+    ],
+    "Zamora": [
+      {
+        "id": "29",
+        "name": "Antidio Fagúndez Campo",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Zamora"
+      },
+      {
+        "id": "34",
+        "name": "Elvira Velasco Morillo",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Zamora"
+      },
+      {
+        "id": "46",
+        "name": "Óscar Ramajo Prada",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Zamora"
+      }
+    ],
+    "A Coruña": [
+      {
+        "id": "27",
+        "name": "Álvaro Pérez López",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "A Coruña"
+      },
+      {
+        "id": "412",
+        "name": "Diego Taibo Monelos",
+        "party": "PsdeG-PSOE",
+        "group": "GP Socialista",
+        "province": "A Coruña"
+      },
+      {
+        "id": "375",
+        "name": "Manuel Lago Peñas",
+        "party": "SUMAR",
+        "group": "GP Plurinacional SUMAR",
+        "province": "A Coruña"
+      },
+      {
+        "id": "380",
+        "name": "María Montserrat García Chavarría",
+        "party": "PsdeG-PSOE",
+        "group": "GP Socialista",
+        "province": "A Coruña"
+      },
+      {
+        "id": "200",
+        "name": "Marta González Vázquez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "A Coruña"
+      },
+      {
+        "id": "26",
+        "name": "Miguel Tellado Filgueira",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "A Coruña"
+      },
+      {
+        "id": "238",
+        "name": "Néstor Rego Candamil",
+        "party": "BNG",
+        "group": "GP Mixto",
+        "province": "A Coruña"
+      },
+      {
+        "id": "198",
+        "name": "Tristana María Moraleja Gómez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "A Coruña"
+      }
+    ],
+    "Lleida": [
+      {
+        "id": "79",
+        "name": "Amador Marqués Atés",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Lleida"
+      },
+      {
+        "id": "221",
+        "name": "Inés Granollers Cunillera",
+        "party": "ERC",
+        "group": "GP Republicano",
+        "province": "Lleida"
+      },
+      {
+        "id": "239",
+        "name": "Isidre Gavin i Valls",
+        "party": "JxCAT-JUNTS",
+        "group": "GP Junts per Catalunya",
+        "province": "Lleida"
+      },
+      {
+        "id": "80",
+        "name": "Montse Mínguez García",
+        "party": "PSC-PSOE",
+        "group": "GP Socialista",
+        "province": "Lleida"
+      }
+    ],
+    "Burgos": [
+      {
+        "id": "93",
+        "name": "Álvaro Morales Álvarez",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Burgos"
+      },
+      {
+        "id": "180",
+        "name": "Ángel Ibáñez Hernando",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Burgos"
+      },
+      {
+        "id": "95",
+        "name": "Esther Peña Camarero",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Burgos"
+      },
+      {
+        "id": "204",
+        "name": "María Sandra Moneo Díez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Burgos"
+      }
+    ],
+    "Albacete": [
+      {
+        "id": "102",
+        "name": "Antonio Martínez Gómez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Albacete"
+      },
+      {
+        "id": "215",
+        "name": "Carmen Navarro Lacoba",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Albacete"
+      },
+      {
+        "id": "138",
+        "name": "Emilio Sáez Cruz",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Albacete"
+      },
+      {
+        "id": "137",
+        "name": "Isabel Iniesta Egido",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Albacete"
+      }
+    ],
+    "Cuenca": [
+      {
+        "id": "41",
+        "name": "Beatriz Jiménez Linuesa",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cuenca"
+      },
+      {
+        "id": "16",
+        "name": "Daniel Pérez Osma",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Cuenca"
+      },
+      {
+        "id": "10",
+        "name": "Luis Carlos Sahuquillo García",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Cuenca"
+      }
+    ],
+    "Guadalajara": [
+      {
+        "id": "176",
+        "name": "Alberto Rojo Blas",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Guadalajara"
+      },
+      {
+        "id": "73",
+        "name": "Ángel López Maraver",
+        "party": "VOX",
+        "group": "GP VOX",
+        "province": "Guadalajara"
+      },
+      {
+        "id": "59",
+        "name": "Antonio Román Jasanada",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Guadalajara"
+      }
+    ],
+    "Palencia": [
+      {
+        "id": "63",
+        "name": "María Luz Martínez Seijo",
+        "party": "PSOE",
+        "group": "GP Socialista",
+        "province": "Palencia"
+      },
+      {
+        "id": "323",
+        "name": "Miguel Ángel Paniagua Núñez",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Palencia"
+      },
+      {
+        "id": "320",
+        "name": "Milagros Marcos Ortega",
+        "party": "PP",
+        "group": "GP Popular en el Congreso",
+        "province": "Palencia"
+      }
+    ]
+  }
+}

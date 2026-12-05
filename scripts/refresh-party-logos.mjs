@@ -89,6 +89,18 @@ const PARTIES = {
       url: "https://upload.wikimedia.org/wikipedia/it/d/d0/Noi_Moderati_-_logo_%28Italy%2C_2022-2023%29.png",
     },
   },
+  es: {
+    "Partido Popular": "Logo del PP (2022).svg",
+    PSOE: "Logo PSOE 41 Congreso.svg",
+    Vox: "VOX logo.svg",
+    Sumar: "Sumar logo.svg",
+    Podemos: "Logo de Podemos (2022).svg",
+    ERC: "ERC logo 2025.svg",
+    PNV: "Logo PNV 2025.svg",
+    BNG: "BNG logo.svg",
+    "Coalición Canaria": "Coalición Canaria.svg",
+    UPN: "Logo UPN 2017.svg",
+  },
 };
 
 // observed label -> canonical label
@@ -146,6 +158,7 @@ const ALIASES = {
     "Communist Party (PCF)": "Parti communiste français",
   },
   it: {},
+  es: {},
 };
 
 function url(file) {

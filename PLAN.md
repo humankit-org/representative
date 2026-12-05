@@ -197,18 +197,25 @@ chosen. Senate party labels come from the election list on the Wikipedia
 membership table.
 
 ### 3. Spain
-- [ ] Research and verify sources live
-- [ ] Postcode → municipio / provincia / comunidad
-- [ ] Congreso de los Diputados
-- [ ] Senado
-- [ ] Government
-- [ ] European Parliament (61)
-- [ ] Party logos
-- [ ] Register, tests
-- [ ] Verify, build
+- [x] Research and verify sources live
+- [x] Postcode → municipio / provincia
+- [x] Congreso de los Diputados
+- [x] Senado
+- [x] Government
+- [x] European Parliament (61)
+- [x] Party logos
+- [x] Register, tests
+- [x] Verify, build
 
-Note: the first two digits of a Spanish postcode are the province, which makes
-the district mapping much easier than France or Italy.
+Done: 10,797 postcodes, 8,132 municipios, 350 deputies, 208 elected senators,
+753 mayors (Wikidata best-effort), 61 MEPs, 10 party logos.
+
+Notes: the Congress site blocks automated downloads (Akamai 403), so deputies
+come from the CongresoAbierto mirror and senators from the Wikipedia membership
+table. Provinces are derived from the INE municipality code, not the postcode
+prefix, and bilingual/island constituency names are aliased. Mayors are
+best-effort; Barcelona is seeded explicitly because the capped Wikidata query
+drops it. Senators appointed by the autonomous communities are excluded.
 
 ### 4. Poland
 - [ ] Research and verify sources live

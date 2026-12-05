@@ -1,0 +1,1566 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "es.wikipedia.org — Senadores de la XV legislatura",
+  "byProvince": {
+    "Ceuta": [
+      {
+        "id": "ceuta:abdelhakimabdesalamallal",
+        "name": "Abdelhakim Abdesalam Al Lal",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ceuta"
+      },
+      {
+        "id": "ceuta:cristinadiazmoreno",
+        "name": "Cristina Díaz Moreno",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ceuta"
+      }
+    ],
+    "Burgos": [
+      {
+        "id": "burgos:franciscojavierlacallelacalle",
+        "name": "Francisco Javier Lacalle Lacalle",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Burgos"
+      },
+      {
+        "id": "burgos:miguelangeladriangutierrez",
+        "name": "Miguel Ángel Adrián Gutiérrez",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Burgos"
+      },
+      {
+        "id": "burgos:raquelgonzalezbenito",
+        "name": "Raquel González Benito",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Burgos"
+      },
+      {
+        "id": "burgos:salvadordeforondavaquero",
+        "name": "Salvador de Foronda Vaquero",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Burgos"
+      }
+    ],
+    "Bizkaia": [
+      {
+        "id": "bizkaia:igotzlopeztorre",
+        "name": "Igotz López Torre",
+        "party": "EAJ-PNV",
+        "group": "GPV",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "bizkaia:josemariaoleagazalvidea",
+        "name": "José María Oleaga Zalvidea",
+        "party": "PSE-EE",
+        "group": "GPS",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "bizkaia:mariadoloresetxanovarela",
+        "name": "María Dolores Etxano Varela",
+        "party": "EAJ-PNV",
+        "group": "GPV",
+        "province": "Bizkaia"
+      },
+      {
+        "id": "bizkaia:nereaahedoceza",
+        "name": "Nerea Ahedo Ceza",
+        "party": "EAJ-PNV",
+        "group": "GPV",
+        "province": "Bizkaia"
+      }
+    ],
+    "Palencia": [
+      {
+        "id": "palencia:carlosalfonsopolancorebolleda",
+        "name": "Carlos Alfonso Polanco Rebolleda",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Palencia"
+      },
+      {
+        "id": "palencia:jorgedomingomartinezantolin",
+        "name": "Jorge Domingo Martínez Antolín",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Palencia"
+      },
+      {
+        "id": "palencia:mariajoseortegagomez",
+        "name": "María José Ortega Gómez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Palencia"
+      },
+      {
+        "id": "palencia:rosamariaaldeagomez",
+        "name": "Rosa María Aldea Gómez",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Palencia"
+      }
+    ],
+    "Alicante": [
+      {
+        "id": "alicante:agustinalmodobarbarcelo",
+        "name": "Agustín Almodóbar Barceló",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Alicante"
+      },
+      {
+        "id": "alicante:anamartinezzaragoza",
+        "name": "Ana Martínez Zaragoza",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Alicante"
+      },
+      {
+        "id": "alicante:evaortizvilella",
+        "name": "Eva Ortiz Vilella",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Alicante"
+      },
+      {
+        "id": "alicante:mariadoloresestevejuan",
+        "name": "María Dolores Esteve Juan",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Alicante"
+      }
+    ],
+    "Valladolid": [
+      {
+        "id": "valladolid:jesusjuliocarnerogarcia",
+        "name": "Jesús Julio Carnero García",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Valladolid"
+      },
+      {
+        "id": "valladolid:joseangelalonsoperez",
+        "name": "José Ángel Alonso Pérez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Valladolid"
+      },
+      {
+        "id": "valladolid:josejavierizquierdoroncero",
+        "name": "José Javier Izquierdo Roncero",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Valladolid"
+      },
+      {
+        "id": "valladolid:mariaarenalesserranoarguello",
+        "name": "María Arenales Serrano Argüello",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Valladolid"
+      }
+    ],
+    "La Rioja": [
+      {
+        "id": "larioja:carlosyecoraroca",
+        "name": "Carlos Yécora Roca",
+        "party": "PP",
+        "group": "GPP",
+        "province": "La Rioja"
+      },
+      {
+        "id": "larioja:concepcionandreurodriguez",
+        "name": "Concepción Andreu Rodríguez",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "La Rioja"
+      },
+      {
+        "id": "larioja:luismartinezportillosubero",
+        "name": "Luis Martínez-Portillo Subero",
+        "party": "PP",
+        "group": "GPP",
+        "province": "La Rioja"
+      },
+      {
+        "id": "larioja:mariadelmarsanmartinibarra",
+        "name": "María del Mar San Martín Ibarra",
+        "party": "PP",
+        "group": "GPP",
+        "province": "La Rioja"
+      }
+    ],
+    "Soria": [
+      {
+        "id": "soria:javierantoncacho",
+        "name": "Javier Antón Cacho",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Soria"
+      },
+      {
+        "id": "soria:javierjimenezsantamaria",
+        "name": "Javier Jiménez Santamaría",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Soria"
+      },
+      {
+        "id": "soria:josemanuelhernandogarcia",
+        "name": "José Manuel Hernando García",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Soria"
+      },
+      {
+        "id": "soria:mariacristinarubioblasco",
+        "name": "María Cristina Rubio Blasco",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Soria"
+      }
+    ],
+    "Jaén": [
+      {
+        "id": "jaen:franciscojavierbermudezcarrillo",
+        "name": "Francisco Javier Bermúdez Carrillo",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Jaén"
+      },
+      {
+        "id": "jaen:franciscojaviermarquessanchez",
+        "name": "Francisco Javier Marqués Sánchez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Jaén"
+      },
+      {
+        "id": "jaen:joselatorreruiz",
+        "name": "José Latorre Ruiz",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Jaén"
+      },
+      {
+        "id": "jaen:mariolaarandagarcia",
+        "name": "Mariola Aranda García",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Jaén"
+      }
+    ],
+    "Zaragoza": [
+      {
+        "id": "zaragoza:josemanuelarandalassa",
+        "name": "José Manuel Aranda Lassa",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Zaragoza"
+      },
+      {
+        "id": "zaragoza:luisafernandarudiubeda",
+        "name": "Luisa Fernanda Rudi Úbeda",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Zaragoza"
+      },
+      {
+        "id": "zaragoza:mariadelrociodivarconde",
+        "name": "María del Rocío Divar Conde",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Zaragoza"
+      },
+      {
+        "id": "zaragoza:miguelcarmelodalmaublanco",
+        "name": "Miguel Carmelo Dalmau Blanco",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Zaragoza"
+      }
+    ],
+    "Pontevedra": [
+      {
+        "id": "pontevedra:josecrespoiglesias",
+        "name": "José Crespo Iglesias",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Pontevedra"
+      },
+      {
+        "id": "pontevedra:mariadelcarmensilvarego",
+        "name": "María del Carmen Silva Rego",
+        "party": "PSdeG-PSOE",
+        "group": "GPS",
+        "province": "Pontevedra"
+      },
+      {
+        "id": "pontevedra:mariajosepardopumar",
+        "name": "María José Pardo Pumar",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Pontevedra"
+      },
+      {
+        "id": "pontevedra:nidiamariaarevalogomez",
+        "name": "Nidia María Arévalo Gómez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Pontevedra"
+      }
+    ],
+    "Santa Cruz de Tenerife": [
+      {
+        "id": "santacruzdetenerife:anicetojavierarmasgonzalez",
+        "name": "Aniceto Javier Armas González",
+        "party": "AHI",
+        "group": "GPPLU",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "santacruzdetenerife:emiliojosenavarrocastanedo",
+        "name": "Emilio José Navarro Castanedo",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "santacruzdetenerife:fabianchineacorrea",
+        "name": "Fabián Chinea Correa",
+        "party": "ASG",
+        "group": "GPIC",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "santacruzdetenerife:kiliansanchezsanjuan",
+        "name": "Kilian Sánchez San Juan",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "santacruzdetenerife:martaarochacorrea",
+        "name": "Marta Arocha Correa",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Santa Cruz de Tenerife"
+      },
+      {
+        "id": "santacruzdetenerife:pedromanuelmartindominguez",
+        "name": "Pedro Manuel Martín Domínguez",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Santa Cruz de Tenerife"
+      }
+    ],
+    "Málaga": [
+      {
+        "id": "malaga:angelluisgonzalezmunoz",
+        "name": "Ángel Luis González Muñoz",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Málaga"
+      },
+      {
+        "id": "malaga:josealbertoarmijonavas",
+        "name": "José Alberto Armijo Navas",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Málaga"
+      },
+      {
+        "id": "malaga:luciayevesleal",
+        "name": "Lucía Yeves Leal",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Málaga"
+      },
+      {
+        "id": "malaga:rafaelgranadosruiz",
+        "name": "Rafael Granados Ruiz",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Málaga"
+      }
+    ],
+    "Salamanca": [
+      {
+        "id": "salamanca:bienvenidodearribasanchez",
+        "name": "Bienvenido de Arriba Sánchez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Salamanca"
+      },
+      {
+        "id": "salamanca:estherbasiliadelbriogonzalez",
+        "name": "Esther Basilia del Brío González",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Salamanca"
+      },
+      {
+        "id": "salamanca:gonzalojesusroblesorozco",
+        "name": "Gonzalo Jesús Robles Orozco",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Salamanca"
+      },
+      {
+        "id": "salamanca:mariaelenadiegocastellanos",
+        "name": "María Elena Diego Castellanos",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Salamanca"
+      }
+    ],
+    "Sevilla": [
+      {
+        "id": "sevilla:antoniogutierrezlimones",
+        "name": "Antonio Gutiérrez Limones",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Sevilla"
+      },
+      {
+        "id": "sevilla:antoniomunozmartinez",
+        "name": "Antonio Muñoz Martínez",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Sevilla"
+      },
+      {
+        "id": "sevilla:evapatriciabuenocampanario",
+        "name": "Eva Patricia Bueno Campanario",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Sevilla"
+      },
+      {
+        "id": "sevilla:juanmanuelavilagutierrez",
+        "name": "Juan Manuel Ávila Gutiérrez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Sevilla"
+      }
+    ],
+    "Granada": [
+      {
+        "id": "granada:franciscojoaquincamachoborrego",
+        "name": "Francisco Joaquín Camacho Borrego",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Granada"
+      },
+      {
+        "id": "granada:joseentrenaavila",
+        "name": "José Entrena Ávila",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Granada"
+      },
+      {
+        "id": "granada:mariaevamartinperez",
+        "name": "María Eva Martín Pérez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Granada"
+      },
+      {
+        "id": "granada:vicenteazpitarteperez",
+        "name": "Vicente Azpitarte Pérez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Granada"
+      }
+    ],
+    "Girona": [
+      {
+        "id": "girona:consolcantenysarboli",
+        "name": "Consol Cantenys Arbolí",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Girona"
+      },
+      {
+        "id": "girona:joanbaptistabagueiroura",
+        "name": "Joan Baptista Bagué i Roura",
+        "party": "JxCat",
+        "group": "GPPLU",
+        "province": "Girona"
+      },
+      {
+        "id": "girona:luisablanchfulcara",
+        "name": "Luisa Blanch Fulcarà",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Girona"
+      },
+      {
+        "id": "girona:martinsanspairuto",
+        "name": "Martín Sans Pairutó",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Girona"
+      }
+    ],
+    "Lleida": [
+      {
+        "id": "lleida:dionisonamartin",
+        "name": "Dionís Oña Martín",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Lleida"
+      },
+      {
+        "id": "lleida:janpomeslopez",
+        "name": "Jan Pomés López",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Lleida"
+      },
+      {
+        "id": "lleida:pasiongadorromerogarcia",
+        "name": "Pasión Gádor Romero García",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Lleida"
+      },
+      {
+        "id": "lleida:sarabailacardanuy",
+        "name": "Sara Bailac Ardanuy",
+        "party": "ERC",
+        "group": "GPERB",
+        "province": "Lleida"
+      }
+    ],
+    "Castellón": [
+      {
+        "id": "castellon:carmenballesterfeliu",
+        "name": "Carmen Ballester Feliu",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Castellón"
+      },
+      {
+        "id": "castellon:jaumellorensmonzonis",
+        "name": "Jaume Llorens Monzonís",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Castellón"
+      },
+      {
+        "id": "castellon:mariaamparomarcogual",
+        "name": "María Amparo Marco Gual",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Castellón"
+      },
+      {
+        "id": "castellon:mariasusanamarquesescoin",
+        "name": "María Susana Marqués Escoín",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Castellón"
+      }
+    ],
+    "Lugo": [
+      {
+        "id": "lugo:cesaralejandromogozaro",
+        "name": "César Alejandro Mogo Zaro",
+        "party": "PSdeG-PSOE",
+        "group": "GPS",
+        "province": "Lugo"
+      },
+      {
+        "id": "lugo:josemanuelbalseiroorol",
+        "name": "José Manuel Balseiro Orol",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Lugo"
+      },
+      {
+        "id": "lugo:josemanuelbarreirofernandez",
+        "name": "José Manuel Barreiro Fernández",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Lugo"
+      },
+      {
+        "id": "lugo:juancarlosserranolopez",
+        "name": "Juan Carlos Serrano López",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Lugo"
+      }
+    ],
+    "Zamora": [
+      {
+        "id": "zamora:fernandomartinezmaillotoribio",
+        "name": "Fernando Martínez-Maíllo Toribio",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Zamora"
+      },
+      {
+        "id": "zamora:josefernandezblanco",
+        "name": "José Fernández Blanco",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Zamora"
+      },
+      {
+        "id": "zamora:josemariabarriostejero",
+        "name": "José María Barrios Tejero",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Zamora"
+      },
+      {
+        "id": "zamora:nataliauceroperez",
+        "name": "Natalia Ucero Pérez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Zamora"
+      }
+    ],
+    "Huesca": [
+      {
+        "id": "huesca:anamariabeltranvillalva",
+        "name": "Ana María Beltrán Villalva",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Huesca"
+      },
+      {
+        "id": "huesca:javiercampoymonreal",
+        "name": "Javier Campoy Monreal",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Huesca"
+      },
+      {
+        "id": "huesca:melaniamursangra",
+        "name": "Melania Mur Sangrá",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Huesca"
+      },
+      {
+        "id": "huesca:miguelgraciaferrer",
+        "name": "Miguel Gracia Ferrer",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Huesca"
+      }
+    ],
+    "Murcia": [
+      {
+        "id": "murcia:antonialopezmoya",
+        "name": "Antonia López Moya",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Murcia"
+      },
+      {
+        "id": "murcia:antonioluengozapata",
+        "name": "Antonio Luengo Zapata",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Murcia"
+      },
+      {
+        "id": "murcia:franciscomartinbernabeperez",
+        "name": "Francisco Martín Bernabé Pérez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Murcia"
+      },
+      {
+        "id": "murcia:inmaculadasanchezroca",
+        "name": "Inmaculada Sánchez Roca",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Murcia"
+      }
+    ],
+    "Teruel": [
+      {
+        "id": "teruel:carlosluisboneamela",
+        "name": "Carlos Luis Boné Amela",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Teruel"
+      },
+      {
+        "id": "teruel:mariacarmenisabelpobosanchez",
+        "name": "María Carmen Isabel Pobo Sánchez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Teruel"
+      },
+      {
+        "id": "teruel:mariaemmabujsanchez",
+        "name": "María Emma Buj Sánchez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Teruel"
+      },
+      {
+        "id": "teruel:mariajosevillalvachavarria",
+        "name": "María José Villalva Chavarría",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Teruel"
+      }
+    ],
+    "Cuenca": [
+      {
+        "id": "cuenca:alejojoaquinmirandadelarraarnaiz",
+        "name": "Alejo Joaquín Miranda de Larra Arnaiz",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cuenca"
+      },
+      {
+        "id": "cuenca:benjaminprietovalencia",
+        "name": "Benjamín Prieto Valencia",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cuenca"
+      },
+      {
+        "id": "cuenca:carmentorralbavaliente",
+        "name": "Carmen Torralba Valiente",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Cuenca"
+      },
+      {
+        "id": "cuenca:mariajesusbonilladominguez",
+        "name": "María Jesús Bonilla Domínguez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cuenca"
+      }
+    ],
+    "Albacete": [
+      {
+        "id": "albacete:amparotorresvalencoso",
+        "name": "Amparo Torres Valencoso",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Albacete"
+      },
+      {
+        "id": "albacete:miriamgarcianavarro",
+        "name": "Miriam García Navarro",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Albacete"
+      },
+      {
+        "id": "albacete:pilarmilagrosrojonoguera",
+        "name": "Pilar Milagros Rojo Noguera",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Albacete"
+      },
+      {
+        "id": "albacete:simonvalentinbuenovargas",
+        "name": "Simón Valentín Bueno Vargas",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Albacete"
+      }
+    ],
+    "Navarra": [
+      {
+        "id": "navarra:antoniomagdalenoalegria",
+        "name": "Antonio Magdaleno Alegría",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Navarra"
+      },
+      {
+        "id": "navarra:javierremirezapesteguia",
+        "name": "Javier Remírez Apesteguía",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Navarra"
+      },
+      {
+        "id": "navarra:mariamarcaballeromartinez",
+        "name": "María Mar Caballero Martínez",
+        "party": "UPN",
+        "group": "GPMX",
+        "province": "Navarra"
+      },
+      {
+        "id": "navarra:nuriamedinasantos",
+        "name": "Nuria Medina Santos",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Navarra"
+      }
+    ],
+    "Ávila": [
+      {
+        "id": "avila:aliciagarciarodriguez",
+        "name": "Alicia García Rodríguez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ávila"
+      },
+      {
+        "id": "avila:jesuscaroadanero",
+        "name": "Jesús Caro Adanero",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Ávila"
+      },
+      {
+        "id": "avila:juanpablomartinmartin",
+        "name": "Juan Pablo Martín Martín",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ávila"
+      },
+      {
+        "id": "avila:piedadsanchezgarcia",
+        "name": "Piedad Sánchez García",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ávila"
+      }
+    ],
+    "A Coruña": [
+      {
+        "id": "acoruna:manuelmirasfranqueira",
+        "name": "Manuel Mirás Franqueira",
+        "party": "PSdeG-PSOE",
+        "group": "GPS",
+        "province": "A Coruña"
+      },
+      {
+        "id": "acoruna:manuelsantosruizrivas",
+        "name": "Manuel Santos Ruiz Rivas",
+        "party": "PP",
+        "group": "GPP",
+        "province": "A Coruña"
+      },
+      {
+        "id": "acoruna:rosamariagallegoneira",
+        "name": "Rosa María Gallego Neira",
+        "party": "PP",
+        "group": "GPP",
+        "province": "A Coruña"
+      },
+      {
+        "id": "acoruna:veronicamariacasalmiguez",
+        "name": "Verónica María Casal Míguez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "A Coruña"
+      }
+    ],
+    "Córdoba": [
+      {
+        "id": "cordoba:cristinacasanuevajimenez",
+        "name": "Cristina Casanueva Jiménez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Córdoba"
+      },
+      {
+        "id": "cordoba:fernandopriegochacon",
+        "name": "Fernando Priego Chacón",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Córdoba"
+      },
+      {
+        "id": "cordoba:lorenaguerrasanchez",
+        "name": "Lorena Guerra Sánchez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Córdoba"
+      },
+      {
+        "id": "cordoba:mariadelosangeleslunamorales",
+        "name": "María de los Ángeles Luna Morales",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Córdoba"
+      }
+    ],
+    "Cantabria": [
+      {
+        "id": "cantabria:elenacastillolopez",
+        "name": "Elena Castillo López",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cantabria"
+      },
+      {
+        "id": "cantabria:juancarlosgarciadiego",
+        "name": "Juan Carlos García Diego",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cantabria"
+      },
+      {
+        "id": "cantabria:secundinocasoroiz",
+        "name": "Secundino Caso Roiz",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Cantabria"
+      },
+      {
+        "id": "cantabria:severianoangelcuestaalonso",
+        "name": "Severiano Ángel Cuesta Alonso",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cantabria"
+      }
+    ],
+    "Almería": [
+      {
+        "id": "almeria:antoniomartinezrodriguez",
+        "name": "Antonio Martínez Rodríguez",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Almería"
+      },
+      {
+        "id": "almeria:carmenbelenlopezzapata",
+        "name": "Carmen Belén López Zapata",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Almería"
+      },
+      {
+        "id": "almeria:juanjosematarisaez",
+        "name": "Juan José Matarí Sáez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Almería"
+      },
+      {
+        "id": "almeria:miguelangelcastellonrubio",
+        "name": "Miguel Ángel Castellón Rubio",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Almería"
+      }
+    ],
+    "Guadalajara": [
+      {
+        "id": "guadalajara:aracelimartinezesteban",
+        "name": "Araceli Martínez Esteban",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Guadalajara"
+      },
+      {
+        "id": "guadalajara:lucascastillorodriguez",
+        "name": "Lucas Castillo Rodríguez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Guadalajara"
+      },
+      {
+        "id": "guadalajara:mariamontserratrivasdelatorre",
+        "name": "María Montserrat Rivas de la Torre",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Guadalajara"
+      },
+      {
+        "id": "guadalajara:mariapatriciozafra",
+        "name": "María Patricio Zafra",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Guadalajara"
+      }
+    ],
+    "Barcelona": [
+      {
+        "id": "barcelona:elenavilagomez",
+        "name": "Elena Vila Gómez",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Barcelona"
+      },
+      {
+        "id": "barcelona:gabrielcolomegarcia",
+        "name": "Gabriel Colomé García",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Barcelona"
+      },
+      {
+        "id": "barcelona:joanjosepqueraltjimenez",
+        "name": "Joan Josep Queralt Jiménez",
+        "party": "ERC",
+        "group": "GPERB",
+        "province": "Barcelona"
+      },
+      {
+        "id": "barcelona:manuelcruzrodriguez",
+        "name": "Manuel Cruz Rodríguez",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Barcelona"
+      }
+    ],
+    "Valencia": [
+      {
+        "id": "valencia:cristinamorenofernandez",
+        "name": "Cristina Moreno Fernández",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Valencia"
+      },
+      {
+        "id": "valencia:esteladelcarmendarocasmarin",
+        "name": "Estela del Carmen Darocas Marín",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Valencia"
+      },
+      {
+        "id": "valencia:juanantoniosagredomarco",
+        "name": "Juan Antonio Sagredo Marco",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Valencia"
+      },
+      {
+        "id": "valencia:luisjaviersantamariaruiz",
+        "name": "Luis Javier Santamaría Ruiz",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Valencia"
+      }
+    ],
+    "Gipuzkoa": [
+      {
+        "id": "gipuzkoa:gorkaelejabarrietadiaz",
+        "name": "Gorka Elejabarrieta Díaz",
+        "party": "EH Bildu",
+        "group": "GPERB",
+        "province": "Gipuzkoa"
+      },
+      {
+        "id": "gipuzkoa:luisjesusuribeetxebarriaapalategi",
+        "name": "Luis Jesús Uribe-Etxebarria Apalategi",
+        "party": "EAJ-PNV",
+        "group": "GPV",
+        "province": "Gipuzkoa"
+      },
+      {
+        "id": "gipuzkoa:mariozubiagagarate",
+        "name": "Mario Zubiaga Garate",
+        "party": "EH Bildu",
+        "group": "GPERB",
+        "province": "Gipuzkoa"
+      },
+      {
+        "id": "gipuzkoa:olaiaduartelopez",
+        "name": "Olaia Duarte López",
+        "party": "EH Bildu",
+        "group": "GPERB",
+        "province": "Gipuzkoa"
+      }
+    ],
+    "Álava": [
+      {
+        "id": "alava:adolfolandervera",
+        "name": "Adolfo Lander Vera",
+        "party": "PSE-EE",
+        "group": "GPS",
+        "province": "Álava"
+      },
+      {
+        "id": "alava:josuestarronaelizondo",
+        "name": "Josu Estarrona Elizondo",
+        "party": "EH Bildu",
+        "group": "GPERB",
+        "province": "Álava"
+      },
+      {
+        "id": "alava:juliamarialiberalliberal",
+        "name": "Julia María Liberal Liberal",
+        "party": "PSE-EE",
+        "group": "GPS",
+        "province": "Álava"
+      },
+      {
+        "id": "alava:paulaaliciasomalogarcia",
+        "name": "Paula Alicia Somalo García",
+        "party": "PSE-EE",
+        "group": "GPS",
+        "province": "Álava"
+      }
+    ],
+    "Las Palmas": [
+      {
+        "id": "laspalmas:franciscomanuelfajardopalarea",
+        "name": "Francisco Manuel Fajardo Palarea",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "laspalmas:jaimemoralesgarcia",
+        "name": "Jaime Morales García",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "laspalmas:martajorginasaavedradomenech",
+        "name": "Marta Jorgina Saavedra Doménech",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "laspalmas:palomahernandezcerezo",
+        "name": "Paloma Hernández Cerezo",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Las Palmas"
+      },
+      {
+        "id": "laspalmas:ramonmoralesquesada",
+        "name": "Ramón Morales Quesada",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Las Palmas"
+      }
+    ],
+    "Asturias": [
+      {
+        "id": "asturias:josemanuelfernandezdiaz",
+        "name": "José Manuel Fernández Díaz",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Asturias"
+      },
+      {
+        "id": "asturias:mariafernandezalvarez",
+        "name": "María Fernández Álvarez",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Asturias"
+      },
+      {
+        "id": "asturias:mariateresamalladadecastro",
+        "name": "María Teresa Mallada de Castro",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Asturias"
+      },
+      {
+        "id": "asturias:pelayogonzalezmenendez",
+        "name": "Pelayo González Menéndez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Asturias"
+      }
+    ],
+    "Ourense": [
+      {
+        "id": "ourense:franciscojosefernandezperez",
+        "name": "Francisco José Fernández Pérez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ourense"
+      },
+      {
+        "id": "ourense:mariadelcarmenleytecoello",
+        "name": "María del Carmen Leyte Coello",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ourense"
+      },
+      {
+        "id": "ourense:rafaelrodriguezvillarino",
+        "name": "Rafael Rodríguez Villarino",
+        "party": "PSdeG-PSOE",
+        "group": "GPS",
+        "province": "Ourense"
+      },
+      {
+        "id": "ourense:rosamariasanchezgandara",
+        "name": "Rosa María Sánchez Gándara",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ourense"
+      }
+    ],
+    "Illes Balears": [
+      {
+        "id": "illesbalears:cristobalmarquespalliser",
+        "name": "Cristóbal Marqués Palliser",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "illesbalears:juanjoferrermartinez",
+        "name": "Juanjo Ferrer Martínez",
+        "party": "Independiente",
+        "group": "GPIC",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "illesbalears:mariasalomcoll",
+        "name": "María Salom Coll",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "illesbalears:martinangeltorresvalls",
+        "name": "Martín Ángel Torres Valls",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Illes Balears"
+      },
+      {
+        "id": "illesbalears:perejoanponssampietro",
+        "name": "Pere Joan Pons Sampietro",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Illes Balears"
+      }
+    ],
+    "Madrid": [
+      {
+        "id": "madrid:josemanuelfrancopardo",
+        "name": "José Manuel Franco Pardo",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Madrid"
+      },
+      {
+        "id": "madrid:palomamartinmartin",
+        "name": "Paloma Martín Martín",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Madrid"
+      },
+      {
+        "id": "madrid:pedromanuelrollanojeda",
+        "name": "Pedro Manuel Rollán Ojeda",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Madrid"
+      },
+      {
+        "id": "madrid:piogarciaescuderomarquez",
+        "name": "Pío García-Escudero Márquez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Madrid"
+      }
+    ],
+    "Segovia": [
+      {
+        "id": "segovia:juanjosesanzvitorio",
+        "name": "Juan José Sanz Vitorio",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Segovia"
+      },
+      {
+        "id": "segovia:mariaangelesgarciaherrero",
+        "name": "María Ángeles García Herrero",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Segovia"
+      },
+      {
+        "id": "segovia:mariadelliriomartingarcia",
+        "name": "María del Lirio Martín García",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Segovia"
+      },
+      {
+        "id": "segovia:palomainessanzjeronimo",
+        "name": "Paloma Inés Sanz Jerónimo",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Segovia"
+      }
+    ],
+    "León": [
+      {
+        "id": "leon:antoniosilvanrodriguez",
+        "name": "Antonio Silván Rodríguez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "León"
+      },
+      {
+        "id": "leon:jorgegarciavega",
+        "name": "Jorge García Vega",
+        "party": "PP",
+        "group": "GPP",
+        "province": "León"
+      },
+      {
+        "id": "leon:mariaasuncionmayofernandez",
+        "name": "María Asunción Mayo Fernández",
+        "party": "PP",
+        "group": "GPP",
+        "province": "León"
+      },
+      {
+        "id": "leon:salvadorvidalvarela",
+        "name": "Salvador Vidal Varela",
+        "party": "PSOE",
+        "group": "GPIC",
+        "province": "León"
+      }
+    ],
+    "Cádiz": [
+      {
+        "id": "cadiz:alfonsocarlosmoscosogonzalez",
+        "name": "Alfonso Carlos Moscoso González",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Cádiz"
+      },
+      {
+        "id": "cadiz:joseignaciolandalucecalleja",
+        "name": "José Ignacio Landaluce Calleja",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cádiz"
+      },
+      {
+        "id": "cadiz:mariadelcarmenperezbecerra",
+        "name": "María del Carmen Pérez Becerra",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cádiz"
+      },
+      {
+        "id": "cadiz:mariajosegarciapelayojurado",
+        "name": "María José García-Pelayo Jurado",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cádiz"
+      }
+    ],
+    "Tarragona": [
+      {
+        "id": "tarragona:jordigaseniblanch",
+        "name": "Jordi Gaseni Blanch",
+        "party": "ERC",
+        "group": "GPERB",
+        "province": "Tarragona"
+      },
+      {
+        "id": "tarragona:josemanueldelavegacarrera",
+        "name": "José Manuel De la Vega Carrera",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Tarragona"
+      },
+      {
+        "id": "tarragona:mariosolersantos",
+        "name": "Mario Soler Santos",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Tarragona"
+      },
+      {
+        "id": "tarragona:nuriaroviracostas",
+        "name": "Núria Rovira Costas",
+        "party": "PSC",
+        "group": "GPS",
+        "province": "Tarragona"
+      }
+    ],
+    "Huelva": [
+      {
+        "id": "huelva:amarohuelvabetanzos",
+        "name": "Amaro Huelva Betanzos",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Huelva"
+      },
+      {
+        "id": "huelva:carmeloromerohernandez",
+        "name": "Carmelo Romero Hernández",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Huelva"
+      },
+      {
+        "id": "huelva:juanmanuelgonzalezcamacho",
+        "name": "Juan Manuel González Camacho",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Huelva"
+      },
+      {
+        "id": "huelva:mariaeugenialimonbayo",
+        "name": "María Eugenia Limón Bayo",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Huelva"
+      }
+    ],
+    "Cáceres": [
+      {
+        "id": "caceres:mariadoloresmarcosmoyano",
+        "name": "María Dolores Marcos Moyano",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cáceres"
+      },
+      {
+        "id": "caceres:mariaisabelmorenoduque",
+        "name": "María Isabel Moreno Duque",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Cáceres"
+      },
+      {
+        "id": "caceres:miguelangelnacarinomuriel",
+        "name": "Miguel Ángel Nacarino Muriel",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Cáceres"
+      },
+      {
+        "id": "caceres:monicagradoscaro",
+        "name": "Mónica Grados Caro",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Cáceres"
+      }
+    ],
+    "Melilla": [
+      {
+        "id": "melilla:fernandoadolfogutierrezdiazdeotazu",
+        "name": "Fernando Adolfo Gutiérrez Díaz de Otazu",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Melilla"
+      },
+      {
+        "id": "melilla:isabelmariamorenomohamed",
+        "name": "Isabel María Moreno Mohamed",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Melilla"
+      }
+    ],
+    "Badajoz": [
+      {
+        "id": "badajoz:carmenpagadorlopez",
+        "name": "Carmen Pagador López",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Badajoz"
+      },
+      {
+        "id": "badajoz:joseantoniomonagoterraza",
+        "name": "José Antonio Monago Terraza",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Badajoz"
+      },
+      {
+        "id": "badajoz:mariateresamaciasmateos",
+        "name": "María Teresa Macías Mateos",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Badajoz"
+      },
+      {
+        "id": "badajoz:rafaeldamianlemusrubiales",
+        "name": "Rafael Damián Lemus Rubiales",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Badajoz"
+      }
+    ],
+    "Ciudad Real": [
+      {
+        "id": "ciudadreal:juliannievadelgado",
+        "name": "Julián Nieva Delgado",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Ciudad Real"
+      },
+      {
+        "id": "ciudadreal:leopoldojeronimosierragallardo",
+        "name": "Leopoldo Jerónimo Sierra Gallardo",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ciudad Real"
+      },
+      {
+        "id": "ciudadreal:rauldalmaciovaleromejia",
+        "name": "Raúl Dalmacio Valero Mejía",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ciudad Real"
+      },
+      {
+        "id": "ciudadreal:rosamariaromerosanchez",
+        "name": "Rosa María Romero Sánchez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Ciudad Real"
+      }
+    ],
+    "Toledo": [
+      {
+        "id": "toledo:israelrobertoperezjimenez",
+        "name": "Israel Roberto Pérez Jiménez",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Toledo"
+      },
+      {
+        "id": "toledo:josemanueltofinoperez",
+        "name": "José Manuel Tofiño Pérez",
+        "party": "PSOE",
+        "group": "GPS",
+        "province": "Toledo"
+      },
+      {
+        "id": "toledo:mariacarmenriolobosregadera",
+        "name": "María Carmen Riolobos Regadera",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Toledo"
+      },
+      {
+        "id": "toledo:vicentetiradoochoa",
+        "name": "Vicente Tirado Ochoa",
+        "party": "PP",
+        "group": "GPP",
+        "province": "Toledo"
+      }
+    ]
+  }
+}

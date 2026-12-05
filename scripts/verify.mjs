@@ -136,6 +136,40 @@ for (const [code, region] of Object.entries(itKnown)) {
   );
 }
 
+// --- Spain --------------------------------------------------------------------
+
+const ES = join(HERE, "..", "src", "countries", "es", "data");
+const esGeo = await read(ES, "geography.json");
+const esDeputies = await read(ES, "deputies.json");
+const esSenators = await read(ES, "senators.json");
+const esMayors = await read(ES, "mayors.json");
+const esMeps = await read(join(HERE, "..", "src", "countries", "eu", "data"), "meps-es.json");
+
+check(Object.keys(esGeo.postcodes).length > 10000, "ES: expected >10,000 postcodes");
+check(
+  Object.values(esDeputies.byProvince).flat().length === 350,
+  "ES: expected 350 deputies",
+);
+check(
+  Object.values(esSenators.byProvince).flat().length === 208,
+  "ES: expected 208 elected senators",
+);
+check(esMeps.meps.length === 61, `ES: expected 61 MEPs, got ${esMeps.meps.length}`);
+check(Object.keys(esMayors.byName).length > 700, "ES: expected >700 mayors");
+
+const esKnown = {
+  "28001": "Madrid",
+  "08001": "Barcelona",
+  "41001": "Sevilla",
+  "46001": "Valencia",
+};
+for (const [code, province] of Object.entries(esKnown)) {
+  check(
+    esGeo.postcodes[code]?.municipios?.[0]?.province === province,
+    `ES: postcode ${code} should be in ${province}, got ${esGeo.postcodes[code]?.municipios?.[0]?.province}`,
+  );
+}
+
 const deStates = new Set(
   Object.values(geo.postcodes)
     .map((entry) => entry.landtag?.state)
@@ -190,3 +224,4 @@ console.log(`  DK: ${Object.keys(postcodes.postcodes).length} postcodes, ${kommu
 console.log(`  DE: ${Object.keys(geo.postcodes).length} postcodes, ${deStates.size} states, ${bundestag.members.length} Bundestag, ${landtag.members.length} Landtag, ${meps.meps.length} MEPs`);
 console.log(`  FR: ${Object.keys(frGeo.postcodes).length} postcodes, ${Object.keys(frDeputies.byCirco).length} deputies, ${Object.values(frSenators.byDepartment).flat().length} senators, ${Object.keys(frMayors.byCommune).length} mayors, ${frMeps.meps.length} MEPs`);
 console.log(`  IT: ${Object.keys(itGeo.postcodes).length} CAPs, ${Object.values(itDeputies.byRegion).flat().length} deputies, ${Object.values(itSenators.byRegion).flat().length} senators, ${Object.keys(itMayors.byCode).length} mayors, ${itMeps.meps.length} MEPs`);
+console.log(`  ES: ${Object.keys(esGeo.postcodes).length} postcodes, ${Object.values(esDeputies.byProvince).flat().length} deputies, ${Object.values(esSenators.byProvince).flat().length} senators, ${Object.keys(esMayors.byName).length} mayors, ${esMeps.meps.length} MEPs`);

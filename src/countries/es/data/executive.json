@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata (P35 King, P6 Prime Minister)",
+  "king": {
+    "name": "Felipe VI de España",
+    "wikidataId": "Q191045"
+  },
+  "primeMinister": {
+    "name": "Pedro Sánchez",
+    "wikidataId": "Q6070218"
+  }
+}

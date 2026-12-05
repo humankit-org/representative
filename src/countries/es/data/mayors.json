@@ -1,0 +1,3018 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "Wikidata P6 on Spanish municipalities (best effort)",
+  "byName": {
+    "barcelona": {
+      "name": "Jaume Collboni",
+      "wikidataId": "Q11927262"
+    },
+    "madrid": {
+      "name": "José Luis Martínez-Almeida",
+      "wikidataId": "Q29636954"
+    },
+    "villardelarzobispo": {
+      "name": "María Carmen Porter Jarrín",
+      "wikidataId": "Q14139664"
+    },
+    "murelaga": {
+      "name": "Mikel Ansotegui Jayo",
+      "wikidataId": "Q14131863"
+    },
+    "ortuella": {
+      "name": "Saulo Nebreda Trebejo",
+      "wikidataId": "Q14133370"
+    },
+    "barrica": {
+      "name": "José Madariaga Martín",
+      "wikidataId": "Q14131926"
+    },
+    "almazan": {
+      "name": "José Antonio de Miguel Nieto",
+      "wikidataId": "Q14119414"
+    },
+    "burguete": {
+      "name": "Jose Irigaray Gil",
+      "wikidataId": "Q14089917"
+    },
+    "cordoba": {
+      "name": "José María Bellido",
+      "wikidataId": "Q64626529"
+    },
+    "melilla": {
+      "name": "Eduardo de Castro González",
+      "wikidataId": "Q64627309"
+    },
+    "toledo": {
+      "name": "Milagros Tolón",
+      "wikidataId": "Q20087023"
+    },
+    "valladolid": {
+      "name": "Jesús Julio Carnero",
+      "wikidataId": "Q6452315"
+    },
+    "palencia": {
+      "name": "Alfonso Polanco",
+      "wikidataId": "Q4333326"
+    },
+    "bilbao": {
+      "name": "Juan María Aburto",
+      "wikidataId": "Q5951349"
+    },
+    "sevilla": {
+      "name": "José Luis Sanz Ruiz",
+      "wikidataId": "Q14119009"
+    },
+    "getafe": {
+      "name": "Sara Hernández",
+      "wikidataId": "Q19647462"
+    },
+    "granada": {
+      "name": "Marifrán Carazo",
+      "wikidataId": "Q60830321"
+    },
+    "valencia": {
+      "name": "María José Català",
+      "wikidataId": "Q4891079"
+    },
+    "palmademallorca": {
+      "name": "Jaime Martínez Llabrés",
+      "wikidataId": "Q61998499"
+    },
+    "malaga": {
+      "name": "Francisco de la Torre Prados",
+      "wikidataId": "Q255442"
+    },
+    "burgos": {
+      "name": "Daniel de la Rosa",
+      "wikidataId": "Q64628715"
+    },
+    "pamplona": {
+      "name": "Cristina Ibarrola",
+      "wikidataId": "Q116153070"
+    },
+    "zaragoza": {
+      "name": "Natalia Chueca",
+      "wikidataId": "Q118836337"
+    },
+    "sansebastian": {
+      "name": "Jon Insausti",
+      "wikidataId": "Q54370221"
+    },
+    "alcorcon": {
+      "name": "Natalia de Andrés",
+      "wikidataId": "Q19763042"
+    },
+    "q10400": {
+      "name": "María del Mar Vázquez Agüero",
+      "wikidataId": "Q96775269"
+    },
+    "campaspero": {
+      "name": "Julio César García Hernando",
+      "wikidataId": "Q14127282"
+    },
+    "silla": {
+      "name": "Vicent Zaragozá Alberola",
+      "wikidataId": "Q47164114"
+    },
+    "picasent": {
+      "name": "María Concepción García Ferrer",
+      "wikidataId": "Q14138158"
+    },
+    "guadalajara": {
+      "name": "Alberto Rojo Blas",
+      "wikidataId": "Q64592726"
+    },
+    "alicante": {
+      "name": "Luis Barcala",
+      "wikidataId": "Q51997376"
+    },
+    "huesca": {
+      "name": "Lorena Orduna",
+      "wikidataId": "Q120503117"
+    },
+    "laspalmasdegrancanaria": {
+      "name": "Carolina Darias San Sebastián",
+      "wikidataId": "Q5753193"
+    },
+    "mirandadeebro": {
+      "name": "Aitana Hernando",
+      "wikidataId": "Q20644676"
+    },
+    "soria": {
+      "name": "Carlos Martínez Mínguez",
+      "wikidataId": "Q5750881"
+    },
+    "ponferrada": {
+      "name": "Marco Morala",
+      "wikidataId": "Q116867996"
+    },
+    "murcia": {
+      "name": "José Ballesta",
+      "wikidataId": "Q20683287"
+    },
+    "santander": {
+      "name": "Gema Igual Ortiz",
+      "wikidataId": "Q27840113"
+    },
+    "huelva": {
+      "name": "Pilar Miranda Plata",
+      "wikidataId": "Q116258416"
+    },
+    "villarreal": {
+      "name": "José Benlloch Fernández",
+      "wikidataId": "Q3729185"
+    },
+    "jerezdelafrontera": {
+      "name": "María José García-Pelayo Jurado",
+      "wikidataId": "Q5687854"
+    },
+    "mislata": {
+      "name": "Carlos Fernández Bielsa",
+      "wikidataId": "Q14137642"
+    },
+    "lalineadelaconcepcion": {
+      "name": "José Juan Franco Rodríguez",
+      "wikidataId": "Q57750857"
+    },
+    "nerja": {
+      "name": "José Alberto Armijo Navas",
+      "wikidataId": "Q14089395"
+    },
+    "torrox": {
+      "name": "Francisco Muñoz Rico",
+      "wikidataId": "Q14089605"
+    },
+    "moclinejo": {
+      "name": "Antonio Muñoz Anaya",
+      "wikidataId": "Q14089382"
+    },
+    "ronda": {
+      "name": "María Paz Fernández Lobato",
+      "wikidataId": "Q14089419"
+    },
+    "alcaucin": {
+      "name": "Domingo Lozano Gámez",
+      "wikidataId": "Q14089158"
+    },
+    "canetelareal": {
+      "name": "Ana Ruiz",
+      "wikidataId": "Q116046439"
+    },
+    "chirivella": {
+      "name": "Ricard Barberà Guillem",
+      "wikidataId": "Q28854045"
+    },
+    "almansa": {
+      "name": "Francisco Javier Núñez Núñez",
+      "wikidataId": "Q14017729"
+    },
+    "vitoria": {
+      "name": "Maider Etxebarria",
+      "wikidataId": "Q61854828"
+    },
+    "merida": {
+      "name": "Antonio Rodríguez Osuna",
+      "wikidataId": "Q20968337"
+    },
+    "santacruzdetenerife": {
+      "name": "Patricia Hernández Gutiérrez",
+      "wikidataId": "Q17155043"
+    },
+    "teruel": {
+      "name": "Emma Buj Sánchez",
+      "wikidataId": "Q25081838"
+    },
+    "loscerralbos": {
+      "name": "Andrés Gómez",
+      "wikidataId": "Q2532256"
+    },
+    "castellondelaplana": {
+      "name": "Begoña Carrasco García",
+      "wikidataId": "Q119837554"
+    },
+    "ciudadreal": {
+      "name": "Eva María Masías",
+      "wikidataId": "Q110295609"
+    },
+    "cuenca": {
+      "name": "Juan Ávila Francés",
+      "wikidataId": "Q5953749"
+    },
+    "caceres": {
+      "name": "Luis Salaya",
+      "wikidataId": "Q64682480"
+    },
+    "badajoz": {
+      "name": "Francisco Javier Fragoso Martínez",
+      "wikidataId": "Q14032413"
+    },
+    "jaen": {
+      "name": "Julio Millán Muñoz",
+      "wikidataId": "Q64624716"
+    },
+    "cadiz": {
+      "name": "Bruno García de León",
+      "wikidataId": "Q97124347"
+    },
+    "avila": {
+      "name": "Jesús Manuel Sánchez Cabrera",
+      "wikidataId": "Q47458546"
+    },
+    "salamanca": {
+      "name": "Carlos Manuel García Carbayo",
+      "wikidataId": "Q61855150"
+    },
+    "zamora": {
+      "name": "Francisco Guarido",
+      "wikidataId": "Q20089965"
+    },
+    "brazuelo": {
+      "name": "Manuel Fernandez Pereira",
+      "wikidataId": "Q14086747"
+    },
+    "berlangadelbierzo": {
+      "name": "César Álvarez Rodríguez",
+      "wikidataId": "Q14086735"
+    },
+    "cabrerosdelrio": {
+      "name": "Matias Llorente Liebana",
+      "wikidataId": "Q14086762"
+    },
+    "bercianosdelrealcamino": {
+      "name": "Celeste Huerta",
+      "wikidataId": "Q14086732"
+    },
+    "buron": {
+      "name": "Porfirio Diez Casado",
+      "wikidataId": "Q14086753"
+    },
+    "bercianosdelparamo": {
+      "name": "Maria Milagros Beneitez Barragan",
+      "wikidataId": "Q14086728"
+    },
+    "gandia": {
+      "name": "José Manuel Prieto Part",
+      "wikidataId": "Q109662395"
+    },
+    "millares": {
+      "name": "Higinio Pérez Pla",
+      "wikidataId": "Q14137599"
+    },
+    "ayora": {
+      "name": "Jose Vicente Anaya Roig",
+      "wikidataId": "Q14134968"
+    },
+    "quesa": {
+      "name": "Jesús Miguel Requena Mut",
+      "wikidataId": "Q14138502"
+    },
+    "arancon": {
+      "name": "Gregorio García Martín",
+      "wikidataId": "Q14119478"
+    },
+    "agreda": {
+      "name": "Jesús Manuel Alonso Jiménez",
+      "wikidataId": "Q14119191"
+    },
+    "montehermoso": {
+      "name": "Carlos Javier Labrador Pulido",
+      "wikidataId": "Q14058945"
+    },
+    "cubillosdelsil": {
+      "name": "Antonio Cuellas García",
+      "wikidataId": "Q123754268"
+    },
+    "iguena": {
+      "name": "Antonio Alider Presa Iglesias",
+      "wikidataId": "Q14086968"
+    },
+    "nocedadelbierzo": {
+      "name": "Manuel Gómez Arias",
+      "wikidataId": "Q14087023"
+    },
+    "castropodame": {
+      "name": "Josefa Álvarez Fernández",
+      "wikidataId": "Q107273001"
+    },
+    "paramodelsil": {
+      "name": "Ángel Calvo Fernández",
+      "wikidataId": "Q14087049"
+    },
+    "molinaseca": {
+      "name": "Alfonso Arias Balboa",
+      "wikidataId": "Q14087016"
+    },
+    "congosto": {
+      "name": "José Antonio Velasco Fernández",
+      "wikidataId": "Q14086845"
+    },
+    "folgosodelaribera": {
+      "name": "José Antonio García Rodríguez",
+      "wikidataId": "Q14086937"
+    },
+    "alcaladehenares": {
+      "name": "Judit Piquet Flores",
+      "wikidataId": "Q107551094"
+    },
+    "siguenza": {
+      "name": "María Jesús Merino Poyo",
+      "wikidataId": "Q70942046"
+    },
+    "sagunto": {
+      "name": "Darío Moreno Lerga",
+      "wikidataId": "Q107222550"
+    },
+    "viver": {
+      "name": "María Nieves Simón Campos",
+      "wikidataId": "Q64849497"
+    },
+    "lorca": {
+      "name": "Francisco Jódar",
+      "wikidataId": "Q8962464"
+    },
+    "mahon": {
+      "name": "Héctor Pons Riudavets",
+      "wikidataId": "Q103841016"
+    },
+    "adra": {
+      "name": "Enrique Hernando Martínez",
+      "wikidataId": "Q14024091"
+    },
+    "sosdelreycatolico": {
+      "name": "Jesús María Iso Echegoyen",
+      "wikidataId": "Q14113263"
+    },
+    "sinarcas": {
+      "name": "María José Clemente Ramírez",
+      "wikidataId": "Q44007924"
+    },
+    "brihuega": {
+      "name": "Luis Manuel Viejo",
+      "wikidataId": "Q20871794"
+    },
+    "sieteaguas": {
+      "name": "Teresa Hernández Requena",
+      "wikidataId": "Q14139071"
+    },
+    "formentera": {
+      "name": "Jaume Ferrer Ribas",
+      "wikidataId": "Q11684565"
+    },
+    "torresdealcanadre": {
+      "name": "Roberto Ángel Guillermo Sabate Encuentra",
+      "wikidataId": "Q14084955"
+    },
+    "valdeganga": {
+      "name": "Fermín Gómez Sarrión",
+      "wikidataId": "Q14019321"
+    },
+    "mahora": {
+      "name": "Antonio Martínez Gómez",
+      "wikidataId": "Q14018538"
+    },
+    "elbonillo": {
+      "name": "Juan Gil Gutiérrez",
+      "wikidataId": "Q14017900"
+    },
+    "sancristobaldelalaguna": {
+      "name": "Fernando Clavijo Batlle",
+      "wikidataId": "Q5859396"
+    },
+    "fuenlabrada": {
+      "name": "Francisco Javier Ayala Ortega",
+      "wikidataId": "Q47794872"
+    },
+    "colmenarviejo": {
+      "name": "Carlos Blázquez Rodríguez",
+      "wikidataId": "Q131742638"
+    },
+    "manzanareselreal": {
+      "name": "Óscar Cerezal Orellana",
+      "wikidataId": "Q14088731"
+    },
+    "navalafuente": {
+      "name": "Miguel Méndez Martiáñez",
+      "wikidataId": "Q14088776"
+    },
+    "burjasot": {
+      "name": "Rafa García García",
+      "wikidataId": "Q24199473"
+    },
+    "gilet": {
+      "name": "Salvador Costa Escrivà",
+      "wikidataId": "Q47194943"
+    },
+    "telde": {
+      "name": "María del Carmen Castellano Rodríguez",
+      "wikidataId": "Q14100405"
+    },
+    "elroyo": {
+      "name": "José Raúl Gómez Lamuedra",
+      "wikidataId": "Q94282944"
+    },
+    "reyero": {
+      "name": "Gregorio Alonso Gonzalez",
+      "wikidataId": "Q14087100"
+    },
+    "laercina": {
+      "name": "Ignacio Robles Garcia",
+      "wikidataId": "Q14086916"
+    },
+    "larobla": {
+      "name": "Angel Suarez Suarez",
+      "wikidataId": "Q14087115"
+    },
+    "santacolombadecurueno": {
+      "name": "Avelina Martinez Suarez",
+      "wikidataId": "Q14087156"
+    },
+    "santamariadelmontedecea": {
+      "name": "Ricardo Rodríguez Fernández",
+      "wikidataId": "Q14087174"
+    },
+    "sancristobaldelapolantera": {
+      "name": "Francisco Manuel Ramos Villares",
+      "wikidataId": "Q14087134"
+    },
+    "canadarosal": {
+      "name": "José Losada Fernández",
+      "wikidataId": "Q14117863"
+    },
+    "tocina": {
+      "name": "Francisco José Calvo Pozo",
+      "wikidataId": "Q14118993"
+    },
+    "lacampana": {
+      "name": "Manuel Fernández Oviedo",
+      "wikidataId": "Q14117831"
+    },
+    "villaverdedelrio": {
+      "name": "Santiago Jimenez Torres",
+      "wikidataId": "Q14119129"
+    },
+    "villanuevadelrioyminas": {
+      "name": "Miguel Ángel Barrio González",
+      "wikidataId": "Q116216088"
+    },
+    "lascabezasdesanjuan": {
+      "name": "José Solano Caballero",
+      "wikidataId": "Q136746096"
+    },
+    "carmona": {
+      "name": "Juan Manuel Ávila Gutiérrez",
+      "wikidataId": "Q14117877"
+    },
+    "caspe": {
+      "name": "Maria Pilar Herrero Poblador",
+      "wikidataId": "Q14110600"
+    },
+    "santamariadelparamo": {
+      "name": "Miguel Ángel del Egido Llanes",
+      "wikidataId": "Q14087178"
+    },
+    "santaelenadejamuz": {
+      "name": "Jorge Fernández González",
+      "wikidataId": "Q14087165"
+    },
+    "sanjustodelavega": {
+      "name": "Juan Carlos Rodríguez Rubio",
+      "wikidataId": "Q14087144"
+    },
+    "leganes": {
+      "name": "Santiago Llorente Gutiérrez",
+      "wikidataId": "Q24567412"
+    },
+    "torrebaja": {
+      "name": "Octavio Gomez Luis",
+      "wikidataId": "Q14139336"
+    },
+    "quintanaycongosto": {
+      "name": "Vicente Martínez Turrado",
+      "wikidataId": "Q14087094"
+    },
+    "matallanadetorio": {
+      "name": "Ivan Donoso Lucas",
+      "wikidataId": "Q14087010"
+    },
+    "pego": {
+      "name": "Enrique Moll Briones",
+      "wikidataId": "Q15411501"
+    },
+    "sedavi": {
+      "name": "Josep Ferran Baixauli Chornet",
+      "wikidataId": "Q29964274"
+    },
+    "masanasa": {
+      "name": "Vicente Salvador Pastor Codoñer",
+      "wikidataId": "Q14137556"
+    },
+    "godelleta": {
+      "name": "Salvador Enrique Marín Clemente",
+      "wikidataId": "Q14136928"
+    },
+    "villardelolmo": {
+      "name": "Lucila Toledo Moreno",
+      "wikidataId": "Q14089136"
+    },
+    "cofrentes": {
+      "name": "Raúl Mateo Ángel Balufo",
+      "wikidataId": "Q14136289"
+    },
+    "sanmartindeboniches": {
+      "name": "Antonio Pérez Sánchez",
+      "wikidataId": "Q14072964"
+    },
+    "santacruzdemoya": {
+      "name": "Ángel Antón Moliner",
+      "wikidataId": "Q14072993"
+    },
+    "santamariadelosllanos": {
+      "name": "Anselmo Salido Vera",
+      "wikidataId": "Q14073008"
+    },
+    "sanpedropalmiches": {
+      "name": "Enrique Peñalver Chumillas",
+      "wikidataId": "Q14072978"
+    },
+    "muruzabal": {
+      "name": "Francisco Javier Arraiza Azparren",
+      "wikidataId": "Q14090982"
+    },
+    "ador": {
+      "name": "Joan Faus Vitòria",
+      "wikidataId": "Q14133898"
+    },
+    "olocau": {
+      "name": "Antonio Ropero Morales",
+      "wikidataId": "Q14137940"
+    },
+    "villanuevadelaconcepcion": {
+      "name": "Gonzalo Sánchez Hoyos",
+      "wikidataId": "Q14145354"
+    },
+    "zarzalejo": {
+      "name": "Rafael Herranz Ventura",
+      "wikidataId": "Q14089151"
+    },
+    "lucillo": {
+      "name": "Pedro de Cabo Martínez",
+      "wikidataId": "Q14086988"
+    },
+    "cimanesdelavega": {
+      "name": "Dionisio Zamora Ramos",
+      "wikidataId": "Q14086836"
+    },
+    "cebronesdelrio": {
+      "name": "Pedro Gallego Priego",
+      "wikidataId": "Q14086830"
+    },
+    "tudela": {
+      "name": "Alejandro Toquero Gil",
+      "wikidataId": "Q98456408"
+    },
+    "aguilas": {
+      "name": "Cristóbal Casado",
+      "wikidataId": "Q138665822"
+    },
+    "alora": {
+      "name": "José Sánchez Moreno",
+      "wikidataId": "Q14089188"
+    },
+    "gargantalaolla": {
+      "name": "Casimiro Herrero Gomez",
+      "wikidataId": "Q14057348"
+    },
+    "campotejar": {
+      "name": "José Luis Ferrán Ibáñez",
+      "wikidataId": "Q14077963"
+    },
+    "alanis": {
+      "name": "Cecilio Fuentes de la Fuente",
+      "wikidataId": "Q14117525"
+    },
+    "elcubodedonsancho": {
+      "name": "Emiliano Muñoz Corral",
+      "wikidataId": "Q14104111"
+    },
+    "castrojeriz": {
+      "name": "María Beatriz Francés Pérez",
+      "wikidataId": "Q14046049"
+    },
+    "camponaraya": {
+      "name": "Fernando Lopez Rellan",
+      "wikidataId": "Q14086780"
+    },
+    "ituerodeazaba": {
+      "name": "Benedicto Carballo Gris",
+      "wikidataId": "Q14104954"
+    },
+    "canals": {
+      "name": "Nacho Mira Soriano",
+      "wikidataId": "Q119700485"
+    },
+    "lebrija": {
+      "name": "María José Fernández Muñoz",
+      "wikidataId": "Q14118399"
+    },
+    "palazuelosdeeresma": {
+      "name": "Jesús Nieto Martín",
+      "wikidataId": "Q14116338"
+    },
+    "villardieguadelaribera": {
+      "name": "Silvestre Antonio Fernando Fernando",
+      "wikidataId": "Q14145142"
+    },
+    "retuertadelbullaque": {
+      "name": "José Luis Gamero Comendador",
+      "wikidataId": "Q14069098"
+    },
+    "huertadevaldecarabanos": {
+      "name": "Pedro Miguel García del Rincón Luján",
+      "wikidataId": "Q14125732"
+    },
+    "ecija": {
+      "name": "Ricardo Gil-Toresano Riego",
+      "wikidataId": "Q14118119"
+    },
+    "chiclanadelafrontera": {
+      "name": "José María Román Guerrero",
+      "wikidataId": "Q5943471"
+    },
+    "losvillares": {
+      "name": "Francisco Jose Palacios Ruiz",
+      "wikidataId": "Q14085330"
+    },
+    "linares": {
+      "name": "Juan Fernández Gutiérrez",
+      "wikidataId": "Q14085169"
+    },
+    "villablanca": {
+      "name": "José Manuel Zamora de la Cruz",
+      "wikidataId": "Q14084237"
+    },
+    "humanesdemadrid": {
+      "name": "Ivan Morales Jr.",
+      "wikidataId": "Q1675582"
+    },
+    "campisabalos": {
+      "name": "Pedro José María de Pablo Ricote",
+      "wikidataId": "Q14080700"
+    },
+    "elrecuenco": {
+      "name": "Paulino Collada Ruiz",
+      "wikidataId": "Q14083190"
+    },
+    "radadeharo": {
+      "name": "Francisco Arjona Torrijos",
+      "wikidataId": "Q14072823"
+    },
+    "pueblalarga": {
+      "name": "Rafael Soler Vert",
+      "wikidataId": "Q14138282"
+    },
+    "puebladealmenara": {
+      "name": "Luis Miguel Bustos Sánchez",
+      "wikidataId": "Q14072765"
+    },
+    "navalperaldepinares": {
+      "name": "José Luis Bartolomé Herranz",
+      "wikidataId": "Q14030021"
+    },
+    "belmezdelamoraleda": {
+      "name": "Pedro Justicia Herrera",
+      "wikidataId": "Q14085054"
+    },
+    "arrigorriaga": {
+      "name": "Asier Albizua Manrique",
+      "wikidataId": "Q14131776"
+    },
+    "villanuevadeaezcoa": {
+      "name": "César Del Río Bayonés",
+      "wikidataId": "Q17198627"
+    },
+    "q284894": {
+      "name": "Mario Padilla Maldonado",
+      "wikidataId": "Q14025920"
+    },
+    "zafrilla": {
+      "name": "Juanma Delgado",
+      "wikidataId": "Q2327879"
+    },
+    "banuelosdebureba": {
+      "name": "Jesús María Viadas García",
+      "wikidataId": "Q14045197"
+    },
+    "cardenosa": {
+      "name": "Jose Sansegundo Garcinuño",
+      "wikidataId": "Q14028229"
+    },
+    "santacruzdelazarza": {
+      "name": "Román Muñoz Sánchez",
+      "wikidataId": "Q14126525"
+    },
+    "ondara": {
+      "name": "José Ramiro Pastor",
+      "wikidataId": "Q43375160"
+    },
+    "illora": {
+      "name": "Francisco Jose Domene Rodriguez",
+      "wikidataId": "Q14078732"
+    },
+    "orgiva": {
+      "name": "Raúl Orellana",
+      "wikidataId": "Q6101350"
+    },
+    "tabernesdevalldigna": {
+      "name": "Lara Romero Giner",
+      "wikidataId": "Q97573136"
+    },
+    "casasdegarcimolina": {
+      "name": "Mariano Montesinos Muñoz",
+      "wikidataId": "Q14071172"
+    },
+    "requena": {
+      "name": "Mario Delgado",
+      "wikidataId": "Q42766954"
+    },
+    "sargentesdelalora": {
+      "name": "Leoncio Ruiz Peña",
+      "wikidataId": "Q14051143"
+    },
+    "olmosdeesgueva": {
+      "name": "Noelia Mato del Olmo",
+      "wikidataId": "Q110536782"
+    },
+    "vadillo": {
+      "name": "Rafael Emilio Lopez Barrio",
+      "wikidataId": "Q14121226"
+    },
+    "alique": {
+      "name": "Amparo Bretín Zornoza",
+      "wikidataId": "Q20871370"
+    },
+    "goizueta": {
+      "name": "Pablo Miranda Taberna",
+      "wikidataId": "Q14090299"
+    },
+    "villardompardo": {
+      "name": "Francisco Lopez Gay",
+      "wikidataId": "Q14085327"
+    },
+    "laguardia": {
+      "name": "José Manuel Amezaga Cuende",
+      "wikidataId": "Q14015775"
+    },
+    "abaran": {
+      "name": "Jesús Molina Izquierdo",
+      "wikidataId": "Q14089642"
+    },
+    "villanuevadelajara": {
+      "name": "Mercedes Herreras Fogarty",
+      "wikidataId": "Q14073590"
+    },
+    "abla": {
+      "name": "Antonio Fernández",
+      "wikidataId": "Q106254205"
+    },
+    "ablitas": {
+      "name": "Carmelo Arriazu",
+      "wikidataId": "Q98381755"
+    },
+    "trujillo": {
+      "name": "José Antonio Redondo Rodríguez",
+      "wikidataId": "Q5938064"
+    },
+    "almorox": {
+      "name": "Julia Notario Escudero",
+      "wikidataId": "Q14125160"
+    },
+    "bunuel": {
+      "name": "María Teresa Espinosa Sáenz",
+      "wikidataId": "Q142242620"
+    },
+    "ubeda": {
+      "name": "Antonia Olivares Martínez",
+      "wikidataId": "Q28028493"
+    },
+    "loja": {
+      "name": "Francisco Joaquin Camacho Borrego",
+      "wikidataId": "Q14078925"
+    },
+    "totana": {
+      "name": "Isabel Maria Sanchez Ruiz",
+      "wikidataId": "Q14089754"
+    },
+    "lecrin": {
+      "name": "Salvador Ramírez Góngora",
+      "wikidataId": "Q14078885"
+    },
+    "nogueras": {
+      "name": "Francisco Royo Soriano",
+      "wikidataId": "Q14124184"
+    },
+    "taravilla": {
+      "name": "Dolores Escalera Martínez",
+      "wikidataId": "Q14083225"
+    },
+    "fuentetojar": {
+      "name": "María Fermina Muñoz Bermudez",
+      "wikidataId": "Q14085910"
+    },
+    "adeje": {
+      "name": "Jose Miguel Rodriguez Fraga",
+      "wikidataId": "Q14108563"
+    },
+    "ademuz": {
+      "name": "Fernando Soriano Antón",
+      "wikidataId": "Q14133877"
+    },
+    "losllanosdearidane": {
+      "name": "Maria Noelia Garcia Leal",
+      "wikidataId": "Q14108918"
+    },
+    "alpuente": {
+      "name": "Itziar Méndez Serra",
+      "wikidataId": "Q135486237"
+    },
+    "real": {
+      "name": "Alejandro Blasco Sánchez",
+      "wikidataId": "Q14138617"
+    },
+    "tarancon": {
+      "name": "José Manuel López Carrizo",
+      "wikidataId": "Q87085903"
+    },
+    "lagunadeduero": {
+      "name": "Luis Mariano Minguela",
+      "wikidataId": "Q9025195"
+    },
+    "algardepalancia": {
+      "name": "Juan Emilio Lostado Gasco",
+      "wikidataId": "Q14134604"
+    },
+    "jaraizdelavera": {
+      "name": "José Bonifacio Sánchez Cruz",
+      "wikidataId": "Q14058154"
+    },
+    "aldaya": {
+      "name": "Guillermo Luján Valero",
+      "wikidataId": "Q47146577"
+    },
+    "alovera": {
+      "name": "María Purificación Tortuero Pliego",
+      "wikidataId": "Q14080309"
+    },
+    "calzadadevaldunciel": {
+      "name": "Román Javier Hernández Calvo",
+      "wikidataId": "Q14103251"
+    },
+    "guadalaviar": {
+      "name": "Begoña Garcia Belenchon",
+      "wikidataId": "Q14123823"
+    },
+    "navasderiofrio": {
+      "name": "María del Pilar Reques Heras",
+      "wikidataId": "Q14116134"
+    },
+    "canaveruelas": {
+      "name": "Gregorio Villamil de las Heras",
+      "wikidataId": "Q14070989"
+    },
+    "villarcayodemerindaddecastillalavieja": {
+      "name": "María de las Mercedes Alzola Allende",
+      "wikidataId": "Q14053915"
+    },
+    "benifato": {
+      "name": "David Blanes Fracés",
+      "wikidataId": "Q14020050"
+    },
+    "acedera": {
+      "name": "Diego Collado Ciudad",
+      "wikidataId": "Q14032061"
+    },
+    "sanlorenzodeelescorial": {
+      "name": "José Luis Fernández-Quejo del Pozo",
+      "wikidataId": "Q14088896"
+    },
+    "miajadas": {
+      "name": "Juan Luis Isidro Girón",
+      "wikidataId": "Q14058730"
+    },
+    "gorafe": {
+      "name": "Miguel Pérez Navarro",
+      "wikidataId": "Q14078536"
+    },
+    "puentelareina": {
+      "name": "Oihan Mendo Goñi",
+      "wikidataId": "Q98649171"
+    },
+    "tubilladellago": {
+      "name": "Pedro Sánchez",
+      "wikidataId": "Q6070218"
+    },
+    "pinodeloro": {
+      "name": "Jesús Ángel Antón Rodríguez",
+      "wikidataId": "Q14143021"
+    },
+    "porcuna": {
+      "name": "Miguel Antonio Moreno Lorente",
+      "wikidataId": "Q14085208"
+    },
+    "almenaradeadaja": {
+      "name": "Jesús Antonio Martín Alberto",
+      "wikidataId": "Q14127087"
+    },
+    "gatadegorgos": {
+      "name": "Josep Francesc Signes Costa",
+      "wikidataId": "Q116798302"
+    },
+    "almaluez": {
+      "name": "Pedro Ernesto Pascual López",
+      "wikidataId": "Q14119384"
+    },
+    "quintanadelmarco": {
+      "name": "Manuel de las Heras Chana",
+      "wikidataId": "Q14087091"
+    },
+    "sanmillandeloscaballeros": {
+      "name": "José Alberto García Rodríguez",
+      "wikidataId": "Q14087147"
+    },
+    "cubillasderueda": {
+      "name": "Agustina Álvarez Llamazares",
+      "wikidataId": "Q14086903"
+    },
+    "cea": {
+      "name": "Luis-Mario Portuguéz Pascual",
+      "wikidataId": "Q14086824"
+    },
+    "garrafedetorio": {
+      "name": "María del Carmen González Guinda",
+      "wikidataId": "Q27755804"
+    },
+    "santamariadeordas": {
+      "name": "Maria Milagros Gonzalez Diaz",
+      "wikidataId": "Q14087171"
+    },
+    "cuadros": {
+      "name": "Martín Marcos Martínez Barazón",
+      "wikidataId": "Q14086862"
+    },
+    "llamasdelaribera": {
+      "name": "Benito Sevilla Diez",
+      "wikidataId": "Q14086985"
+    },
+    "riello": {
+      "name": "Manuel Rodriguez Diez",
+      "wikidataId": "Q14087109"
+    },
+    "palaciosdelavalduerna": {
+      "name": "Maximina Dominguez Guerra",
+      "wikidataId": "Q14087043"
+    },
+    "castrocalbon": {
+      "name": "Luis Antonio Cenador Perez",
+      "wikidataId": "Q14086811"
+    },
+    "carrocera": {
+      "name": "Ricardo Muñiz Viñayo",
+      "wikidataId": "Q14086795"
+    },
+    "muriasdeparedes": {
+      "name": "Maria del Carmen Mallo Alvarez",
+      "wikidataId": "Q14087020"
+    },
+    "riosecodetapia": {
+      "name": "Maria Trinidad Garcia Arias",
+      "wikidataId": "Q14087112"
+    },
+    "santacristinadevalmadrigal": {
+      "name": "Ceferino Revilla González",
+      "wikidataId": "Q14087162"
+    },
+    "grajaldecampos": {
+      "name": "Francisco Espinosa López",
+      "wikidataId": "Q14086959"
+    },
+    "santamariadelaisla": {
+      "name": "Camilo Dominguez Trigas",
+      "wikidataId": "Q14087168"
+    },
+    "campodevillavidel": {
+      "name": "Constancio Cañas Santos",
+      "wikidataId": "Q14086777"
+    },
+    "cremenes": {
+      "name": "Miguel Ángel Díez Alonso",
+      "wikidataId": "Q14086854"
+    },
+    "cimanesdeltejar": {
+      "name": "María Del Pilar Gancedo Castaño",
+      "wikidataId": "Q139732121"
+    },
+    "castilfale": {
+      "name": "Maria Purificacion del Valle Pellitero",
+      "wikidataId": "Q14086802"
+    },
+    "quintanadelcastillo": {
+      "name": "Emilio Francisco Cabeza Martínez",
+      "wikidataId": "Q14087088"
+    },
+    "campazas": {
+      "name": "Manuel Ramos Fernandez",
+      "wikidataId": "Q14086774"
+    },
+    "pajaresdelosoteros": {
+      "name": "Julio Cesar Fernandez Santos",
+      "wikidataId": "Q14087040"
+    },
+    "sanpedrobercianos": {
+      "name": "José Antonio Rodríguez Fernández",
+      "wikidataId": "Q14087150"
+    },
+    "santamarinadelrey": {
+      "name": "Francisco Javier Alvarez Alvarez",
+      "wikidataId": "Q14087181"
+    },
+    "cebanico": {
+      "name": "Manuel-Jesús Rodríguez Ortega",
+      "wikidataId": "Q14086827"
+    },
+    "castrillodelavalduerna": {
+      "name": "Elvira Araceli Florez Lopez",
+      "wikidataId": "Q14086808"
+    },
+    "pozuelodelparamo": {
+      "name": "Emilio García Molero",
+      "wikidataId": "Q14087067"
+    },
+    "pradodelaguzpena": {
+      "name": "Casiano Alejandro Alvarez Garcia",
+      "wikidataId": "Q14087070"
+    },
+    "matanzadelosoteros": {
+      "name": "Marcelo Alonso Perez",
+      "wikidataId": "Q14087013"
+    },
+    "tiebasmuruartedereta": {
+      "name": "Yolanda Obanos Irure",
+      "wikidataId": "Q14091935"
+    },
+    "santamarialarealdenieva": {
+      "name": "Jaime Pérez Esteban",
+      "wikidataId": "Q14116792"
+    },
+    "zafra": {
+      "name": "María Gloria Pons Fornelino",
+      "wikidataId": "Q14034891"
+    },
+    "zaharadelasierra": {
+      "name": "Juan María Nieto Sánchez",
+      "wikidataId": "Q14085463"
+    },
+    "santacolombadesomoza": {
+      "name": "José Miguel Nieto García",
+      "wikidataId": "Q14087159"
+    },
+    "cubillasdelosoteros": {
+      "name": "Gerardo García Nava",
+      "wikidataId": "Q14086886"
+    },
+    "mansillamayor": {
+      "name": "José Alberto Martínez Llorente",
+      "wikidataId": "Q97457569"
+    },
+    "gordoncillo": {
+      "name": "Urbano Seco Vallinas",
+      "wikidataId": "Q14086953"
+    },
+    "sanestebandenogales": {
+      "name": "Maria Consuelo Prieto Carracedo",
+      "wikidataId": "Q14087141"
+    },
+    "reguerasdearriba": {
+      "name": "Jose Luis Fuertes Miguelez",
+      "wikidataId": "Q14087097"
+    },
+    "luyego": {
+      "name": "Amador Ares Dios",
+      "wikidataId": "Q14086991"
+    },
+    "sanemiliano": {
+      "name": "Basilio Baltasar Barriada Álvarez",
+      "wikidataId": "Q14087138"
+    },
+    "marana": {
+      "name": "Omar Rodríguez Bulnes",
+      "wikidataId": "Q140698724"
+    },
+    "castrotierradevalmadrigal": {
+      "name": "Agustín Paniagua Bajo",
+      "wikidataId": "Q14086821"
+    },
+    "magazdecepeda": {
+      "name": "Maria de la O Maroto Gutierrez",
+      "wikidataId": "Q14086994"
+    },
+    "matadeondelosoteros": {
+      "name": "Miguel Angel Lozano Gonzalez",
+      "wikidataId": "Q14087007"
+    },
+    "castrillodecabrera": {
+      "name": "Tomás Blanco Voces",
+      "wikidataId": "Q14086805"
+    },
+    "gusendosdelosoteros": {
+      "name": "Juan Carlos Melon Melon",
+      "wikidataId": "Q14086962"
+    },
+    "chozasdeabajo": {
+      "name": "Roberto Lopez Luna",
+      "wikidataId": "Q14086833"
+    },
+    "roperuelosdelparamo": {
+      "name": "Manuel Alonso Alonso",
+      "wikidataId": "Q14087118"
+    },
+    "laalbuera": {
+      "name": "Manuel Antonio Díaz González",
+      "wikidataId": "Q14032131"
+    },
+    "zamudio": {
+      "name": "Igotz Lopez Torre",
+      "wikidataId": "Q14133728"
+    },
+    "zarauz": {
+      "name": "Xabier Txurruka",
+      "wikidataId": "Q124795277"
+    },
+    "torrente": {
+      "name": "Amparo Folgado Tonda",
+      "wikidataId": "Q19997761"
+    },
+    "cartagena": {
+      "name": "Noelia Arroyo",
+      "wikidataId": "Q59329108"
+    },
+    "lacuba": {
+      "name": "Félix Marín Andrés",
+      "wikidataId": "Q14123449"
+    },
+    "coslada": {
+      "name": "Ángel Viveros Gutiérrez",
+      "wikidataId": "Q6173559"
+    },
+    "ceanuri": {
+      "name": "Izaskun Sagarna Mendia",
+      "wikidataId": "Q14133776"
+    },
+    "elrosario": {
+      "name": "Macario Benitez Gil",
+      "wikidataId": "Q14109058"
+    },
+    "berlangadeduero": {
+      "name": "Jesús María del Carmelo Herrero González",
+      "wikidataId": "Q14119692"
+    },
+    "azpeitia": {
+      "name": "Nagore Alkorta",
+      "wikidataId": "Q120983433"
+    },
+    "albendiego": {
+      "name": "Jacinto Luengo Romero",
+      "wikidataId": "Q20871354"
+    },
+    "talaveradelareina": {
+      "name": "María Agustina García Élez",
+      "wikidataId": "Q47495950"
+    },
+    "llubi": {
+      "name": "Magdalena Perelló Frontera",
+      "wikidataId": "Q14035815"
+    },
+    "mostoles": {
+      "name": "Noelia Posse Gómez",
+      "wikidataId": "Q57309885"
+    },
+    "ayerbe": {
+      "name": "Carlos Jesus Marco Binue",
+      "wikidataId": "Q14084353"
+    },
+    "guernicayluno": {
+      "name": "Jose Maria Gorroño Echebarrieta",
+      "wikidataId": "Q12260694"
+    },
+    "villada": {
+      "name": "José Antonio Alonso Ciruelo",
+      "wikidataId": "Q14099027"
+    },
+    "villalobon": {
+      "name": "Gonzalo Mota Alario",
+      "wikidataId": "Q14099214"
+    },
+    "molinicos": {
+      "name": "José González Osuna",
+      "wikidataId": "Q14018587"
+    },
+    "almunecar": {
+      "name": "Trinidad Herrera Lorente",
+      "wikidataId": "Q6152744"
+    },
+    "sisante": {
+      "name": "José Laserna Pérez",
+      "wikidataId": "Q14073047"
+    },
+    "sotorribas": {
+      "name": "Carmen Torralba Valiente",
+      "wikidataId": "Q14073076"
+    },
+    "soleradegabaldon": {
+      "name": "Luis Miguel Redondo Pérez",
+      "wikidataId": "Q14073061"
+    },
+    "santamariadelval": {
+      "name": "Fernando Masegosa Ferrando",
+      "wikidataId": "Q14073033"
+    },
+    "irun": {
+      "name": "Cristina Laborda Albolea",
+      "wikidataId": "Q106560600"
+    },
+    "elpuertodesantamaria": {
+      "name": "Germán Beardo Caro",
+      "wikidataId": "Q64727919"
+    },
+    "alcaladelosgazules": {
+      "name": "Javier Pizarro",
+      "wikidataId": "Q131382768"
+    },
+    "cirauqui": {
+      "name": "Victoriano Goldaraz Carmona",
+      "wikidataId": "Q14090169"
+    },
+    "motril": {
+      "name": "Luisa María García Chamorro",
+      "wikidataId": "Q14079118"
+    },
+    "sanlucardebarrameda": {
+      "name": "Carmen Álvarez Marín",
+      "wikidataId": "Q135109766"
+    },
+    "puertollano": {
+      "name": "Miguel Ángel Ruiz",
+      "wikidataId": "Q131160164"
+    },
+    "utebo": {
+      "name": "Miguel Carmelo Dalmau Blanco",
+      "wikidataId": "Q14113631"
+    },
+    "torrevieja": {
+      "name": "Eduardo Jorge Dolón Sánchez",
+      "wikidataId": "Q14023906"
+    },
+    "tarifa": {
+      "name": "José Antonio Santos Perea",
+      "wikidataId": "Q136479780"
+    },
+    "orduna": {
+      "name": "Carlos Arranz Diego",
+      "wikidataId": "Q14133644"
+    },
+    "zufre": {
+      "name": "Félix Rodríguez Silva",
+      "wikidataId": "Q14084254"
+    },
+    "zuheros": {
+      "name": "Manuela Romero Camacho",
+      "wikidataId": "Q14086043"
+    },
+    "zuya": {
+      "name": "Unai Gutierrez Urquiza",
+      "wikidataId": "Q14016356"
+    },
+    "zumaya": {
+      "name": "Iñaki Castor Aguirrezabalaga Alcorta",
+      "wikidataId": "Q14084015"
+    },
+    "deya": {
+      "name": "Lluís Enric Apesteguia Ripoll",
+      "wikidataId": "Q51570739"
+    },
+    "valles": {
+      "name": "José Luis Herrero Postigo",
+      "wikidataId": "Q14139555"
+    },
+    "farajan": {
+      "name": "Fernando Fernández Bautista",
+      "wikidataId": "Q14089325"
+    },
+    "castellanosdezapardiel": {
+      "name": "José Raúl Gil Sastre",
+      "wikidataId": "Q14028330"
+    },
+    "salasdelosinfantes": {
+      "name": "Marta Pilar Arroyo Ortega",
+      "wikidataId": "Q14050416"
+    },
+    "valdesotos": {
+      "name": "Jaime Álvaro Tamayo González",
+      "wikidataId": "Q14083326"
+    },
+    "villanuevadeavila": {
+      "name": "Pedro García Díaz",
+      "wikidataId": "Q14031841"
+    },
+    "begijar": {
+      "name": "Damián Martínez Resola",
+      "wikidataId": "Q14085051"
+    },
+    "chimillas": {
+      "name": "Juan Manuel Ramiro Contreras",
+      "wikidataId": "Q14084551"
+    },
+    "fuentesdeandalucia": {
+      "name": "Francisco Martínez Cordero",
+      "wikidataId": "Q2532227"
+    },
+    "carbajo": {
+      "name": "María Rosario Bravo Vivas",
+      "wikidataId": "Q14056056"
+    },
+    "arrayadeoca": {
+      "name": "María Asunción Velasco Niño",
+      "wikidataId": "Q14045058"
+    },
+    "beniatjar": {
+      "name": "Raquel Calatayud Bataller",
+      "wikidataId": "Q14135267"
+    },
+    "masegoso": {
+      "name": "Pedro Iniesta Cuerda",
+      "wikidataId": "Q14018556"
+    },
+    "laperaleja": {
+      "name": "Miguel Ángel Usano Lorente",
+      "wikidataId": "Q14072498"
+    },
+    "valenciadedonjuan": {
+      "name": "Juan Martínez Majo",
+      "wikidataId": "Q14087262"
+    },
+    "elmanzano": {
+      "name": "María del Carmen Ruano Delgado",
+      "wikidataId": "Q14105192"
+    },
+    "burriana": {
+      "name": "Jorge Monferrer",
+      "wikidataId": "Q119933373"
+    },
+    "lupiana": {
+      "name": "María Blanca del Río Baños",
+      "wikidataId": "Q14082805"
+    },
+    "cutar": {
+      "name": "Francisco Javier Ruiz Merida",
+      "wikidataId": "Q14089318"
+    },
+    "santodomingodelasposadas": {
+      "name": "María Teresa Resina González",
+      "wikidataId": "Q14031406"
+    },
+    "manzanaldelbarco": {
+      "name": "Ana Isabel Baena Argüello",
+      "wikidataId": "Q14142081"
+    },
+    "baliarrain": {
+      "name": "Martzelino Dorronsoro Galarraga",
+      "wikidataId": "Q14083620"
+    },
+    "bugedo": {
+      "name": "Juan Manuel Ramos Avellaneda",
+      "wikidataId": "Q14045497"
+    },
+    "villamuelas": {
+      "name": "Julián Pérez Sonseca",
+      "wikidataId": "Q14126872"
+    },
+    "matilladeloscanosdelrio": {
+      "name": "Ciriaco Tardaguila García",
+      "wikidataId": "Q14105316"
+    },
+    "sanestebandelitera": {
+      "name": "Fernando Sabes Turmo",
+      "wikidataId": "Q14084831"
+    },
+    "fuentealbilla": {
+      "name": "Amparo Gómez Cuesta",
+      "wikidataId": "Q14018162"
+    },
+    "alcantara": {
+      "name": "Luis Mario Muñoz Nieto",
+      "wikidataId": "Q14054755"
+    },
+    "ahillones": {
+      "name": "Rosendo Durán Barragán",
+      "wikidataId": "Q14032097"
+    },
+    "villasexmir": {
+      "name": "María Milagros Puerta Rebuel",
+      "wikidataId": "Q14131265"
+    },
+    "miciecesdeojeda": {
+      "name": "Jerónimo Bravo Becerril",
+      "wikidataId": "Q14097191"
+    },
+    "aguilardecampoo": {
+      "name": "Maria Jose Ortega Gomez",
+      "wikidataId": "Q14095187"
+    },
+    "agulo": {
+      "name": "Nestor Julio López Pérez",
+      "wikidataId": "Q14108578"
+    },
+    "salvatierra": {
+      "name": "Ernesto Sainz Lanchares",
+      "wikidataId": "Q103876593"
+    },
+    "aguimes": {
+      "name": "Antonio Morales Mendez",
+      "wikidataId": "Q14099811"
+    },
+    "aunon": {
+      "name": "Ángel López Portal",
+      "wikidataId": "Q20871611"
+    },
+    "andosilla": {
+      "name": "Francisco Javier Sanz Itarte",
+      "wikidataId": "Q98635991"
+    },
+    "partidodelasierraentobalina": {
+      "name": "Luis María Gómez Arnáiz",
+      "wikidataId": "Q14048830"
+    },
+    "facheca": {
+      "name": "Ismael Vidal Soneira",
+      "wikidataId": "Q11926940"
+    },
+    "valdefresno": {
+      "name": "Jose Pellitero Alvarez",
+      "wikidataId": "Q14087232"
+    },
+    "tazacorte": {
+      "name": "Carmen Maria Acosta Acosta",
+      "wikidataId": "Q14109301"
+    },
+    "landete": {
+      "name": "Luis Peinado Sánchez",
+      "wikidataId": "Q14071954"
+    },
+    "moraledadezafayona": {
+      "name": "http://www.wikidata.org/.well-known/genid/815c52bc69869259a8bbe93364a4f6a1",
+      "wikidataId": "815c52bc69869259a8bbe93364a4f6a1"
+    },
+    "amoroto": {
+      "name": "Rafael Malaxechevarria Plaza",
+      "wikidataId": "Q14131630"
+    },
+    "majadahonda": {
+      "name": "José Luis Álvarez Ustarroz",
+      "wikidataId": "Q64657846"
+    },
+    "aldeadelobispo": {
+      "name": "Jacinto Pascua Pascua",
+      "wikidataId": "Q14102063"
+    },
+    "donhierro": {
+      "name": "Francisco Javier Hurtado Velázquez",
+      "wikidataId": "Q14114995"
+    },
+    "casasbuenas": {
+      "name": "Fidel Galan Diaz",
+      "wikidataId": "Q14125441"
+    },
+    "albalatdetaronchers": {
+      "name": "Maite Pérez Furió",
+      "wikidataId": "Q47186858"
+    },
+    "arabayonademogica": {
+      "name": "María del Pilar Vicente García",
+      "wikidataId": "Q14102469"
+    },
+    "perosillo": {
+      "name": "Roberto Domingo González",
+      "wikidataId": "Q14116387"
+    },
+    "lospalaciosyvillafranca": {
+      "name": "Juan Manuel Valle Chacón",
+      "wikidataId": "Q14118642"
+    },
+    "teror": {
+      "name": "Isabel Guerra",
+      "wikidataId": "Q9009382"
+    },
+    "roa": {
+      "name": "David Colinas Maté",
+      "wikidataId": "Q14050175"
+    },
+    "calvarrasadearriba": {
+      "name": "Julián Mateos Sánchez",
+      "wikidataId": "Q14103186"
+    },
+    "elmadrono": {
+      "name": "Antonio López Rubiano",
+      "wikidataId": "Q14118462"
+    },
+    "santacruzdelapalma": {
+      "name": "Sergio Carlos Matos",
+      "wikidataId": "Q14109185"
+    },
+    "barlovento": {
+      "name": "Jacob Anis Qadri Hijazo",
+      "wikidataId": "Q14108656"
+    },
+    "brenaalta": {
+      "name": "Jonathan de Felipe Lorenzo",
+      "wikidataId": "Q107141507"
+    },
+    "brenabaja": {
+      "name": "Borja Perez Sicilia",
+      "wikidataId": "Q14108689"
+    },
+    "fuencalientedelapalma": {
+      "name": "Gregorio Clemente Alonso Mendez",
+      "wikidataId": "Q14108771"
+    },
+    "garafia": {
+      "name": "Yeray Rodríguez Rodríguez",
+      "wikidataId": "Q14108805"
+    },
+    "puntagorda": {
+      "name": "Vicente Rodriguez Lorenzo",
+      "wikidataId": "Q14109012"
+    },
+    "puntallana": {
+      "name": "Víctor Manuel Guerra Hernández",
+      "wikidataId": "Q115607415"
+    },
+    "sanandresysauces": {
+      "name": "Francisco Javier Paz Exposito",
+      "wikidataId": "Q14109075"
+    },
+    "villademazo": {
+      "name": "Nieves Lady Barreto Hernandez",
+      "wikidataId": "Q14109429"
+    },
+    "alajar": {
+      "name": "Rafael Martín Bohórquez",
+      "wikidataId": "Q94694967"
+    },
+    "ambite": {
+      "name": "Eva Cruz Muñoz Martínez",
+      "wikidataId": "Q62127912"
+    },
+    "almaden": {
+      "name": "Siro Ramiro Nieto",
+      "wikidataId": "Q94996027"
+    },
+    "bugarra": {
+      "name": "Juan Manuel García Calduch",
+      "wikidataId": "Q14135724"
+    },
+    "algete": {
+      "name": "Cesáreo de la Puebla de Mesa",
+      "wikidataId": "Q14088476"
+    },
+    "ibiza": {
+      "name": "Rafa Triguero Costa",
+      "wikidataId": "Q119985042"
+    },
+    "amorebietaechano": {
+      "name": "David Latxaga Ugartemendia",
+      "wikidataId": "Q14131607"
+    },
+    "arevalo": {
+      "name": "Vidal Galicia Jaramillo",
+      "wikidataId": "Q14027675"
+    },
+    "sarinena": {
+      "name": "Francisco Villellas Lain",
+      "wikidataId": "Q14084855"
+    },
+    "amurrio": {
+      "name": "Txerra Molinuevo Laña",
+      "wikidataId": "Q123986693"
+    },
+    "aliud": {
+      "name": "Leocadio Álvarez Gómez",
+      "wikidataId": "Q14119350"
+    },
+    "baraona": {
+      "name": "Martín Ángel Casado Miranda",
+      "wikidataId": "Q14119558"
+    },
+    "algeciras": {
+      "name": "José Ignacio Landaluce",
+      "wikidataId": "Q5940537"
+    },
+    "medinaceli": {
+      "name": "Felipe Utrilla Dupré",
+      "wikidataId": "Q14120732"
+    },
+    "sansebastiandelosreyes": {
+      "name": "Narciso Romero",
+      "wikidataId": "Q46349082"
+    },
+    "marbella": {
+      "name": "María Ángeles Muñoz Uriol",
+      "wikidataId": "Q6173697"
+    },
+    "elburgodeosmaciudaddeosma": {
+      "name": "Antonio Pardo Capilla",
+      "wikidataId": "Q14119839"
+    },
+    "suellacabras": {
+      "name": "Mª Felicidad Gomez Lafuente",
+      "wikidataId": "Q14121195"
+    },
+    "yanguas": {
+      "name": "José Rico Martínez",
+      "wikidataId": "Q14121286"
+    },
+    "mallavia": {
+      "name": "Maria Milagros Mondragon Sagastagoia",
+      "wikidataId": "Q14133010"
+    },
+    "cortezubi": {
+      "name": "Domingo Bilbao Etxebarria",
+      "wikidataId": "Q14132786"
+    },
+    "zaldivar": {
+      "name": "Arantza Baigorri Belaza",
+      "wikidataId": "Q14133687"
+    },
+    "lujua": {
+      "name": "Bizente Arteagoitia Aurrekoetxea",
+      "wikidataId": "Q14132990"
+    },
+    "rigoitia": {
+      "name": "Iñaki Madariaga Otazua",
+      "wikidataId": "Q14132302"
+    },
+    "miravalles": {
+      "name": "Miren Izaskun Landaida Larizgoitia",
+      "wikidataId": "Q14133600"
+    },
+    "ajanguiz": {
+      "name": "Mikel Ander Zubizarreta Gonzalez-Rua",
+      "wikidataId": "Q14131563"
+    },
+    "gauteguizdearteaga": {
+      "name": "Juan Felix Naberan Ozamiz",
+      "wikidataId": "Q14132515"
+    },
+    "berriatua": {
+      "name": "Imanol Mugartegi Aranbarri",
+      "wikidataId": "Q14132031"
+    },
+    "gamizfica": {
+      "name": "Luis Lequerica Torrontegui",
+      "wikidataId": "Q14132454"
+    },
+    "ea": {
+      "name": "Juan Luis Landazabal Lamikiz",
+      "wikidataId": "Q14132180"
+    },
+    "guizaburuaga": {
+      "name": "Amaia Zabala Goikoetxea",
+      "wikidataId": "Q115707164"
+    },
+    "gordejuela": {
+      "name": "Iñaki Aretxederra Zurimendi",
+      "wikidataId": "Q14132593"
+    },
+    "echevarri": {
+      "name": "Lorenzo Oliva Santamaria",
+      "wikidataId": "Q14132326"
+    },
+    "villaro": {
+      "name": "Josu Basozabal Zamakona",
+      "wikidataId": "Q14131692"
+    },
+    "aranzazu": {
+      "name": "Begoña Llano Intxausti",
+      "wikidataId": "Q14131672"
+    },
+    "agost": {
+      "name": "Juan José Castelló Molina",
+      "wikidataId": "Q14019557"
+    },
+    "hijar": {
+      "name": "Luis Carlos Marquesan Forcen",
+      "wikidataId": "Q14123843"
+    },
+    "zizurmayor": {
+      "name": "Luis María Iriarte Larumbe",
+      "wikidataId": "Q9025211"
+    },
+    "trucios": {
+      "name": "José Manuel Coterón Fernández",
+      "wikidataId": "Q14133556"
+    },
+    "sopuerta": {
+      "name": "http://www.wikidata.org/.well-known/genid/18d41056350d6e9f3346fafb57360d21",
+      "wikidataId": "18d41056350d6e9f3346fafb57360d21"
+    },
+    "launion": {
+      "name": "Francisco Martín Bernabé Pérez",
+      "wikidataId": "Q14089760"
+    },
+    "plencia": {
+      "name": "Isabel Zarauza Norato",
+      "wikidataId": "Q14133412"
+    },
+    "munguia": {
+      "name": "Izaskun Uriagereka Legarreta",
+      "wikidataId": "Q14133203"
+    },
+    "arrazua": {
+      "name": "Josu Sabin Olano Irazabal",
+      "wikidataId": "Q14131732"
+    },
+    "valledetrapaga": {
+      "name": "Xabier Cuellar Cuadra",
+      "wikidataId": "Q14133664"
+    },
+    "cocentaina": {
+      "name": "Jordi Pla i Valor",
+      "wikidataId": "Q119853868"
+    },
+    "ereno": {
+      "name": "Joseba Zarragoikoetxea Zenicacelaya",
+      "wikidataId": "Q14132268"
+    },
+    "busturia": {
+      "name": "Miren Fatima Malaxetxebarria Nebreda",
+      "wikidataId": "Q14132095"
+    },
+    "castilloyelejabeitia": {
+      "name": "Alberto Etxebarria Gurtubai",
+      "wikidataId": "Q14131796"
+    },
+    "berango": {
+      "name": "Itziar Aginagalde Avedillo",
+      "wikidataId": "Q120742400"
+    },
+    "elorrio": {
+      "name": "Julene Lazkano",
+      "wikidataId": "Q119704401"
+    },
+    "valledeachondo": {
+      "name": "Rosa María Elizburu Oyanguren",
+      "wikidataId": "Q14131842"
+    },
+    "ermua": {
+      "name": "Beatriz Gámiz Mata",
+      "wikidataId": "Q130554816"
+    },
+    "abantoyciervana": {
+      "name": "Maite Etxebarria Azpiolea",
+      "wikidataId": "Q14131538"
+    },
+    "bedia": {
+      "name": "Aitor Sorriketa Larrea",
+      "wikidataId": "Q14131967"
+    },
+    "valdelacalzada": {
+      "name": "Pedro Inocente Noriega del Valle",
+      "wikidataId": "Q14034545"
+    },
+    "sepulveda": {
+      "name": "Francisco Notario Martín",
+      "wikidataId": "Q14116936"
+    },
+    "lauquiniz": {
+      "name": "Izaskun Urrutia Larrauri",
+      "wikidataId": "Q86461225"
+    },
+    "cenarruza": {
+      "name": "Jose Salbador Azpiazu Totorikaguena",
+      "wikidataId": "Q14133848"
+    },
+    "rincondelavictoria": {
+      "name": "Francisco Salado Escaño",
+      "wikidataId": "Q5867392"
+    },
+    "hermigua": {
+      "name": "María Solveida Clemente Rodríguez",
+      "wikidataId": "Q14108885"
+    },
+    "serrada": {
+      "name": "César López Pérez",
+      "wikidataId": "Q28070740"
+    },
+    "benifairodelavalldigna": {
+      "name": "Agustí Pascual Granell",
+      "wikidataId": "Q14135352"
+    },
+    "jaraco": {
+      "name": "Francisco Ángel Serralta Zaragozá",
+      "wikidataId": "Q15427089"
+    },
+    "bonreposymirambell": {
+      "name": "Rosella Antolí Santolària",
+      "wikidataId": "Q40126302"
+    },
+    "guadasuar": {
+      "name": "José Ribera Añó",
+      "wikidataId": "Q14136998"
+    },
+    "carlet": {
+      "name": "Laura Sáez Martínez",
+      "wikidataId": "Q131453716"
+    },
+    "alberique": {
+      "name": "Antonio Carratalà Mínguez",
+      "wikidataId": "Q14134111"
+    },
+    "masamagrell": {
+      "name": "Josep Lluís Galarza i Planes",
+      "wikidataId": "Q40125892"
+    },
+    "rafelcofer": {
+      "name": "María Carmen Pérez Llibrer",
+      "wikidataId": "Q14138543"
+    },
+    "calasparra": {
+      "name": "Jesus Navarro Jimenez",
+      "wikidataId": "Q14089680"
+    },
+    "rugat": {
+      "name": "Jorge Escriva Garcia",
+      "wikidataId": "Q14138846"
+    },
+    "castellonderugat": {
+      "name": "Antonio Esquinas Martinez",
+      "wikidataId": "Q90298583"
+    },
+    "tembleque": {
+      "name": "Jesús Fernández Clemente",
+      "wikidataId": "Q14126619"
+    },
+    "guarroman": {
+      "name": "Diego Migoya Ramírez",
+      "wikidataId": "Q14085122"
+    },
+    "beasdesegura": {
+      "name": "Sebastián Molina Herrera",
+      "wikidataId": "Q14085045"
+    },
+    "aledo": {
+      "name": "Simón Alcaraz Alcaraz",
+      "wikidataId": "Q14089658"
+    },
+    "elpinardeelhierro": {
+      "name": "Juan Miguel Padrón Brito",
+      "wikidataId": "Q14108978"
+    },
+    "alegriadealava": {
+      "name": "Joseba Koldo Garitagoitia Odria",
+      "wikidataId": "Q14015334"
+    },
+    "seguradeleon": {
+      "name": "Lorenzo Molina Medina",
+      "wikidataId": "Q14034263"
+    },
+    "lucainenadelastorres": {
+      "name": "Juan Herrera Segura",
+      "wikidataId": "Q14025312"
+    },
+    "bentarique": {
+      "name": "Dolores Laura Castro Orta",
+      "wikidataId": "Q14024746"
+    },
+    "bayarque": {
+      "name": "Ángeles Mirallas Jiménez",
+      "wikidataId": "Q14024646"
+    },
+    "laroya": {
+      "name": "Dolores Moreno Sobrino",
+      "wikidataId": "Q14025218"
+    },
+    "bayarcal": {
+      "name": "Jacinto Navarro Fernández",
+      "wikidataId": "Q14024627"
+    },
+    "instincion": {
+      "name": "Francisco Álex Bruque",
+      "wikidataId": "Q14025196"
+    },
+    "cobdar": {
+      "name": "José Fuentes Fernández",
+      "wikidataId": "Q14024886"
+    },
+    "armunadealmanzora": {
+      "name": "José Berruezo Padilla",
+      "wikidataId": "Q14024594"
+    },
+    "gergal": {
+      "name": "Antonia Contreras Ortega",
+      "wikidataId": "Q138807721"
+    },
+    "albanchez": {
+      "name": "Francisco Martínez García",
+      "wikidataId": "Q14024108"
+    },
+    "oluladelrio": {
+      "name": "Antonio Martínez Pascual",
+      "wikidataId": "Q14025503"
+    },
+    "felix": {
+      "name": "Baldomero Martínez Carretero",
+      "wikidataId": "Q14024970"
+    },
+    "lucar": {
+      "name": "José Antonio González Sáez",
+      "wikidataId": "Q14025331"
+    },
+    "cantoria": {
+      "name": "Gaspar Masegosa García",
+      "wikidataId": "Q14024798"
+    },
+    "q1358286": {
+      "name": "José Antonio Torres Sáez",
+      "wikidataId": "Q14024849"
+    },
+    "ayala": {
+      "name": "Josu Artetxe Arana",
+      "wikidataId": "Q14015489"
+    },
+    "oquendo": {
+      "name": "Sergio Tato Eguren",
+      "wikidataId": "Q14015931"
+    },
+    "elvillar": {
+      "name": "Gerardo Olano Medrano",
+      "wikidataId": "Q14015623"
+    },
+    "bernedo": {
+      "name": "Juana Velasco Arroniz",
+      "wikidataId": "Q14015560"
+    },
+    "elciego": {
+      "name": "Luis Aldazabal Ruiz de Viñaspre",
+      "wikidataId": "Q14015606"
+    },
+    "cuartango": {
+      "name": "Miren Meabe Carro",
+      "wikidataId": "Q120011303"
+    },
+    "alconera": {
+      "name": "Marco Antonio Morales Jaramillo",
+      "wikidataId": "Q14032184"
+    },
+    "berantevilla": {
+      "name": "Juan Antonio Santamaria Fajardo",
+      "wikidataId": "Q14015542"
+    },
+    "arrazuaubarrundia": {
+      "name": "Rufino Sáez de Ibarra Ruiz de Arbulo",
+      "wikidataId": "Q14015438"
+    },
+    "asparrena": {
+      "name": "Diego Gastañares Zabaleta",
+      "wikidataId": "Q14015473"
+    },
+    "azuaga": {
+      "name": "Maria Natividad Fuentes del Puerto",
+      "wikidataId": "Q14032365"
+    },
+    "coristanco": {
+      "name": "Juan Carlos García Pose",
+      "wikidataId": "Q139910496"
+    },
+    "arrayamaestu": {
+      "name": "Mª Gemma Ramos Fernández",
+      "wikidataId": "Q123986816"
+    },
+    "cripan": {
+      "name": "Joseba Fernández Calleja",
+      "wikidataId": "Q14015708"
+    },
+    "alcontar": {
+      "name": "Antonio Ramón Salas Rodríguez",
+      "wikidataId": "Q14024237"
+    },
+    "carmonita": {
+      "name": "David Gaspar Corchero",
+      "wikidataId": "Q14032746"
+    },
+    "cabezalavaca": {
+      "name": "Rosa Maria Fabian Romero",
+      "wikidataId": "Q14032628"
+    },
+    "cortedepeleas": {
+      "name": "Ramón Pulido Corbacho",
+      "wikidataId": "Q14032915"
+    },
+    "lossantosdemaimona": {
+      "name": "Manuel Lavado Barroso",
+      "wikidataId": "Q14034248"
+    },
+    "baterno": {
+      "name": "Luis Díaz Sánchez",
+      "wikidataId": "Q14032496"
+    },
+    "campillodellerena": {
+      "name": "Tomás Ramiro Sánchez",
+      "wikidataId": "Q14032712"
+    },
+    "q1372614": {
+      "name": "Domingo Fernández Zurano",
+      "wikidataId": "Q14025157"
+    },
+    "puebladeobando": {
+      "name": "Ramón González Doncel",
+      "wikidataId": "Q14034000"
+    },
+    "granjadetorrehermosa": {
+      "name": "Mercedes Moruno Martos",
+      "wikidataId": "Q14033216"
+    },
+    "fuendetodos": {
+      "name": "Joaquin Gimeno Salueña",
+      "wikidataId": "Q14111168"
+    },
+    "maguilla": {
+      "name": "Antonio Gallardo Sánchez",
+      "wikidataId": "Q14033507"
+    },
+    "montemolin": {
+      "name": "Alberto Oliva Cardo",
+      "wikidataId": "Q14033671"
+    },
+    "siruela": {
+      "name": "Regino Barranquero Delgado",
+      "wikidataId": "Q14034273"
+    },
+    "larocadelasierra": {
+      "name": "Alfonso González Almunia",
+      "wikidataId": "Q14034143"
+    },
+    "esparragosadelaserena": {
+      "name": "Tomás Fernández Murillo",
+      "wikidataId": "Q14033014"
+    },
+    "dostorres": {
+      "name": "Manuel Torres Fernández",
+      "wikidataId": "Q14085885"
+    },
+    "golosalvo": {
+      "name": "José Antonio Piqueras García",
+      "wikidataId": "Q14018196"
+    },
+    "campezo": {
+      "name": "Esteban García Campijo",
+      "wikidataId": "Q14015576"
+    },
+    "q1375851": {
+      "name": "Antonio Sánchez Villaverde",
+      "wikidataId": "Q14085948"
+    },
+    "illandevacas": {
+      "name": "Julián Renilla Bru",
+      "wikidataId": "Q14125753"
+    },
+    "elbarcodeavila": {
+      "name": "María del Pilar Araoz Hernández",
+      "wikidataId": "Q66725320"
+    },
+    "lagran": {
+      "name": "José María Martínez Fernández",
+      "wikidataId": "Q14015758"
+    },
+    "valledearana": {
+      "name": "Pedro San Vicente Corres",
+      "wikidataId": "Q14015657"
+    },
+    "banosdeebro": {
+      "name": "Roberto Blanco Pascual",
+      "wikidataId": "Q12266627"
+    },
+    "elburgo": {
+      "name": "María Natividad López de Munain Alzola",
+      "wikidataId": "Q14015588"
+    },
+    "leza": {
+      "name": "Inmaculada Laredo Fuertes",
+      "wikidataId": "Q14015878"
+    },
+    "irunadeoca": {
+      "name": "Javier Martínez García",
+      "wikidataId": "Q14015674"
+    },
+    "alcaladelrio": {
+      "name": "Antonio Campos Ruiz",
+      "wikidataId": "Q14117571"
+    },
+    "lahaba": {
+      "name": "Juan Pedro Rodríguez González",
+      "wikidataId": "Q14033249"
+    },
+    "quintanadelaserena": {
+      "name": "José Ángel Benítez Nogales",
+      "wikidataId": "Q14034066"
+    },
+    "pueblonuevodelguadiana": {
+      "name": "José Luis Agudo Zorzano",
+      "wikidataId": "Q14034051"
+    },
+    "puebladelacalzada": {
+      "name": "Juan Antonio González Gracia",
+      "wikidataId": "Q14033967"
+    },
+    "montijo": {
+      "name": "Alfonso Pantoja Gomez",
+      "wikidataId": "Q14033708"
+    },
+    "donalvaro": {
+      "name": "Salvador Calvo Mejias",
+      "wikidataId": "Q14032950"
+    },
+    "medranda": {
+      "name": "Ramiro Adrián Magro Sanz",
+      "wikidataId": "Q20878476"
+    },
+    "carmenes": {
+      "name": "Gonzalo González Martínez",
+      "wikidataId": "Q14086786"
+    },
+    "palaciosdelsil": {
+      "name": "Fernando Fernández Astorgano",
+      "wikidataId": "Q14087046"
+    },
+    "cabrillanes": {
+      "name": "Lina Freire Suarez",
+      "wikidataId": "Q14086765"
+    },
+    "briviesca": {
+      "name": "Jose Maria Ortiz Fernandez",
+      "wikidataId": "Q14045481"
+    },
+    "adanero": {
+      "name": "Manuel Maroto Torrecilla",
+      "wikidataId": "Q14027500"
+    },
+    "cordobilladelacara": {
+      "name": "Antonio Cruz Collado",
+      "wikidataId": "Q14032883"
+    },
+    "navaluenga": {
+      "name": "Armando García Cuenca",
+      "wikidataId": "Q14030056"
+    },
+    "moriles": {
+      "name": "Francisca Araceli Carmona Alcántara",
+      "wikidataId": "Q14085954"
+    },
+    "medinadelastorres": {
+      "name": "Francisco Delgado Alvarez",
+      "wikidataId": "Q14033590"
+    },
+    "madrigaldelasaltastorres": {
+      "name": "Rufino Rodríguez Domínguez",
+      "wikidataId": "Q14029251"
+    },
+    "turrillas": {
+      "name": "José López Nieto",
+      "wikidataId": "Q14025971"
+    },
+    "santaamalia": {
+      "name": "María del Carmen Barroso Mateos",
+      "wikidataId": "Q14034221"
+    },
+    "losgallardos": {
+      "name": "María González Martínez",
+      "wikidataId": "Q14025051"
+    },
+    "herreradelduque": {
+      "name": "Saturnino Alcázar Vaquerizo",
+      "wikidataId": "Q14033286"
+    },
+    "lamojonera": {
+      "name": "José Cara González",
+      "wikidataId": "Q14025411"
+    },
+    "esparragosadelares": {
+      "name": "Julián Vigara Sánchez",
+      "wikidataId": "Q14033031"
+    },
+    "fuentedelmaestre": {
+      "name": "Juan Antonio Barrios García",
+      "wikidataId": "Q14033130"
+    },
+    "castrodefilabres": {
+      "name": "Francisco Martínez Sola",
+      "wikidataId": "Q14024833"
+    },
+    "garrucha": {
+      "name": "Juan Francisco Fernández Martínez",
+      "wikidataId": "Q14025067"
+    },
+    "q1410782": {
+      "name": "Mariano José Lorente García",
+      "wikidataId": "Q14078761"
+    },
+    "antella": {
+      "name": "María Amparo Estarlich Martorell",
+      "wikidataId": "Q15426976"
+    },
+    "valverdedelfresno": {
+      "name": "Amalio Robledo Rojo",
+      "wikidataId": "Q23837700"
+    },
+    "gallegosdelpan": {
+      "name": "Álvaro Martín Temprano",
+      "wikidataId": "Q14141567"
+    },
+    "hernani": {
+      "name": "Xabier Lertxundi",
+      "wikidataId": "Q105197212"
+    },
+    "villanuevadesanjuan": {
+      "name": "Francisca Díaz Roldán",
+      "wikidataId": "Q14119081"
+    },
+    "villamartin": {
+      "name": "Juan Luis Morales Gallardo",
+      "wikidataId": "Q14085460"
+    },
+    "talayuela": {
+      "name": "Ismael Bravo Díaz",
+      "wikidataId": "Q14060889"
+    },
+    "sanvicentedealcantara": {
+      "name": "Andrés Hernaiz de Sixte",
+      "wikidataId": "Q14034193"
+    },
+    "santacomba": {
+      "name": "Alberto Romar Landeira",
+      "wikidataId": "Q120362479"
+    },
+    "riberadelfresno": {
+      "name": "Piedad Rodriguez Castrejon",
+      "wikidataId": "Q14034118"
+    },
+    "labaneza": {
+      "name": "José Miguel Palazuelo Martín",
+      "wikidataId": "Q14086709"
+    },
+    "candeleda": {
+      "name": "José María Monforte Carrasco",
+      "wikidataId": "Q14028193"
+    },
+    "carracedelo": {
+      "name": "Raúl Valcarce Diez",
+      "wikidataId": "Q14086789"
+    },
+    "carucedo": {
+      "name": "Alfonso Fernández Pacios",
+      "wikidataId": "Q115683843"
+    },
+    "corullon": {
+      "name": "Luis Alberto Arias Gonzalez",
+      "wikidataId": "Q14086851"
+    },
+    "fontiveros": {
+      "name": "María del Carmen Calleja Seco",
+      "wikidataId": "Q14028624"
+    },
+    "fabero": {
+      "name": "José Ramón Cerezales López",
+      "wikidataId": "Q14086934"
+    },
+    "navaridas": {
+      "name": "Miguel Ángel Fernández González",
+      "wikidataId": "Q14015913"
+    },
+    "moredadealava": {
+      "name": "Miguel Ángel Bujanda Fernández",
+      "wikidataId": "Q14015895"
+    },
+    "cegama": {
+      "name": "Iker Zubeldia",
+      "wikidataId": "Q12259509"
+    },
+    "villabuenadealava": {
+      "name": "Juan José García Berrueco",
+      "wikidataId": "Q14016236"
+    },
+    "cigoitia": {
+      "name": "Javier Gorbeña García",
+      "wikidataId": "Q114645917"
+    },
+    "yecora": {
+      "name": "Iñaki Ibañez Fernandez",
+      "wikidataId": "Q14016288"
+    },
+    "zalduendodealava": {
+      "name": "Lurdes Lekuona Laburu",
+      "wikidataId": "Q123156920"
+    },
+    "fuentepalmera": {
+      "name": "Juan Antonio Fernández Jiménez",
+      "wikidataId": "Q14085907"
+    },
+    "fuenteobejuna": {
+      "name": "Isabel Cabezas Regaño",
+      "wikidataId": "Q14085903"
+    },
+    "lagranjuela": {
+      "name": "Maximiano Izquierdo Jurado",
+      "wikidataId": "Q14085913"
+    },
+    "salvaleon": {
+      "name": "Juan Rebollo Milan",
+      "wikidataId": "Q14034156"
+    },
+    "sanctispiritus": {
+      "name": "Juan José Moralo Pablos",
+      "wikidataId": "Q14034205"
+    },
+    "sanpedrodemerida": {
+      "name": "Andrés Jesús Pérez Palma",
+      "wikidataId": "Q14034182"
+    },
+    "salvatierradelosbarros": {
+      "name": "María Rosario Nisa Caro",
+      "wikidataId": "Q14034169"
+    },
+    "hornachuelos": {
+      "name": "María del Carmen Murillo Carballido",
+      "wikidataId": "Q14085925"
+    },
+    "montalbandecordoba": {
+      "name": "Miguel Ruz Salces",
+      "wikidataId": "Q14085939"
+    },
+    "iruraizgauna": {
+      "name": "Fernando Pérez de Onraita Ortiz",
+      "wikidataId": "Q14015692"
+    },
+    "lanciego": {
+      "name": "Alfonso González Eguilaz",
+      "wikidataId": "Q14015789"
+    },
+    "alhabia": {
+      "name": "José Núñez Castilla",
+      "wikidataId": "Q14024336"
+    },
+    "viator": {
+      "name": "Maria del Mar Lopez Asensio",
+      "wikidataId": "Q14026092"
+    },
+    "tabernas": {
+      "name": "María de las Nieves Jaén Franco",
+      "wikidataId": "Q14025849"
+    },
+    "rioja": {
+      "name": "Maria Isabel Sanchez Siles",
+      "wikidataId": "Q14025674"
+    },
+    "alcolea": {
+      "name": "Cristóbal Baños Hita",
+      "wikidataId": "Q14024197"
+    },
+    "oria": {
+      "name": "Marcos Reche Galera",
+      "wikidataId": "Q14025520"
+    },
+    "alboloduy": {
+      "name": "Antonio Salvador Matarin Guil",
+      "wikidataId": "Q14024124"
+    },
+    "benizalon": {
+      "name": "Emilio Cid Alonso",
+      "wikidataId": "Q14024730"
+    },
+    "alsodux": {
+      "name": "Manuel Nicolás Cuadra González",
+      "wikidataId": "Q14024547"
+    },
+    "palenciana": {
+      "name": "Carmen Pinto Orellana",
+      "wikidataId": "Q14085963"
+    },
+    "encinasreales": {
+      "name": "Gabriel Prieto Navarro",
+      "wikidataId": "Q14085888"
+    },
+    "moraleja": {
+      "name": "Pedro Caselles Medina",
+      "wikidataId": "Q14058976"
+    },
+    "elgastor": {
+      "name": "María Isabel Moreno Fernández",
+      "wikidataId": "Q131448671"
+    },
+    "ohanes": {
+      "name": "Eufronio Hernández Carretero",
+      "wikidataId": "Q14025468"
+    },
+    "oluladecastro": {
+      "name": "Guillermo Mesas Mesas",
+      "wikidataId": "Q14025485"
+    },
+    "q1445232": {
+      "name": "Juan Miguel Tortosa Conchillo",
+      "wikidataId": "Q14025637"
+    },
+    "riberabaja": {
+      "name": "Pedro Montoya Ruiz",
+      "wikidataId": "Q14015994"
+    },
+    "cazalladelasierra": {
+      "name": "Carmelo Conde Chaves",
+      "wikidataId": "Q14118005"
+    },
+    "elpedroso": {
+      "name": "Manuel Meléndez Domínguez",
+      "wikidataId": "Q14118705"
+    },
+    "casariche": {
+      "name": "Basilio Domingo Carrión Gil",
+      "wikidataId": "Q14117907"
+    },
+    "encinasola": {
+      "name": "Angel Mendez Cortegano",
+      "wikidataId": "Q14084112"
+    },
+    "elcerrodeandevalo": {
+      "name": "María de los Ángeles Moreno Velardo",
+      "wikidataId": "Q131785746"
+    },
+    "donvidas": {
+      "name": "Pedro Victor Llorente Romo",
+      "wikidataId": "Q14028573"
+    },
+    "coriadelrio": {
+      "name": "Modesto González Márquez",
+      "wikidataId": "Q14118034"
+    },
+    "aveinte": {
+      "name": "Daniel José Martin Saez",
+      "wikidataId": "Q14027692"
+    },
+    "casavieja": {
+      "name": "Francisco Jiménez Ramos",
+      "wikidataId": "Q14028294"
+    },
+    "peraledadelzaucejo": {
+      "name": "Antonio González Torres",
+      "wikidataId": "Q14033934"
+    },
+    "helechosadelosmontes": {
+      "name": "Esperanza Álvarez Díez",
+      "wikidataId": "Q14033268"
+    },
+    "puebladelmaestre": {
+      "name": "Francisco Ramos Caballero",
+      "wikidataId": "Q14034026"
+    },
+    "garlitos": {
+      "name": "Domingo Serrano Tejada",
+      "wikidataId": "Q14033182"
+    },
+    "laparra": {
+      "name": "Santiago González Lagar",
+      "wikidataId": "Q14033898"
+    },
+    "esparragalejo": {
+      "name": "José Francisco Ramírez Vadillo",
+      "wikidataId": "Q14032996"
+    },
+    "orellanalavieja": {
+      "name": "Isidro Moya Muñoz",
+      "wikidataId": "Q14033864"
+    },
+    "puebladelareina": {
+      "name": "Pedro Chacon Nieto",
+      "wikidataId": "Q14033983"
+    },
+    "higueradelaserena": {
+      "name": "Manuel García Murillo",
+      "wikidataId": "Q14033303"
+    },
+    "manchita": {
+      "name": "Alonso Muñoz Pulido",
+      "wikidataId": "Q14033557"
+    },
+    "hornachos": {
+      "name": "Francisco Buenavista García",
+      "wikidataId": "Q14033386"
+    },
+    "sanlucarlamayor": {
+      "name": "Antonio Manuel Pérez Márquez",
+      "wikidataId": "Q14118943"
+    },
+    "pedroche": {
+      "name": "Santiago Ruiz García",
+      "wikidataId": "Q14085973"
+    },
+    "carriondeloscespedes": {
+      "name": "Ignacio Escañuela Romana",
+      "wikidataId": "Q14117892"
+    },
+    "lantaron": {
+      "name": "Francisco Javier Uriarte Jairo",
+      "wikidataId": "Q14015807"
+    },
+    "mairenadelaljarafe": {
+      "name": "Antonio Conde Sánchez",
+      "wikidataId": "Q135399983"
+    },
+    "canetedelastorres": {
+      "name": "Félix Manuel Romero Carrillo",
+      "wikidataId": "Q14085861"
+    },
+    "espiel": {
+      "name": "José Antonio Fernández Romero",
+      "wikidataId": "Q14085894"
+    },
+    "higueradellerena": {
+      "name": "Bibiano Serrano Calurano",
+      "wikidataId": "Q14033319"
+    },
+    "fuentelalancha": {
+      "name": "José Chaves Muñoz",
+      "wikidataId": "Q14085900"
+    },
+    "garbayuela": {
+      "name": "Raúl Romero Cano",
+      "wikidataId": "Q14033166"
+    },
+    "lacoronada": {
+      "name": "Jose Maria Sanchez Sanchez",
+      "wikidataId": "Q14032899"
+    },
+    "elcoronil": {
+      "name": "Jerónimo Guerrero Jiménez",
+      "wikidataId": "Q14118060"
+    },
+    "feria": {
+      "name": "María Remedios Burguillo Rodríguez",
+      "wikidataId": "Q14033049"
+    },
+    "uleiladelcampo": {
+      "name": "Juan José Fuentes Yepes",
+      "wikidataId": "Q14025985"
+    },
+    "pechina": {
+      "name": "Maria Angeles Morales Lopez",
+      "wikidataId": "Q14025594"
+    },
+    "padules": {
+      "name": "Antonio Gutierrez Romero",
+      "wikidataId": "Q14025538"
+    },
+    "lastresvillas": {
+      "name": "Virtudes Teresa Perez Castillo",
+      "wikidataId": "Q14025936"
+    },
+    "paternadelrio": {
+      "name": "José Asensio Águila",
+      "wikidataId": "Q14025575"
+    },
+    "anguix": {
+      "name": "Rosario Cavia Ortega",
+      "wikidataId": "Q14044814"
+    },
+    "arauzodemiel": {
+      "name": "Luis Carlos Anton Herrera",
+      "wikidataId": "Q14044885"
+    },
+    "arauzodesalce": {
+      "name": "Faustino Pascual Delgado",
+      "wikidataId": "Q14044903"
+    },
+    "brazacorta": {
+      "name": "Roberto Losada García",
+      "wikidataId": "Q14045463"
+    },
+    "aguilardebureba": {
+      "name": "José Luis Martínez Calzada",
+      "wikidataId": "Q14044567"
+    },
+    "bascunana": {
+      "name": "Leandro Castro Cerezo",
+      "wikidataId": "Q14045344"
+    },
+    "altable": {
+      "name": "Ana Isabel Sánchez Carrizo",
+      "wikidataId": "Q14044711"
+    },
+    "bahabondeesgueva": {
+      "name": "María Carmen Palomino Martínez",
+      "wikidataId": "Q14045136"
+    },
+    "alfozdequintanaduenas": {
+      "name": "Gerardo Bilbao León",
+      "wikidataId": "Q14044642"
+    },
+    "berberana": {
+      "name": "Susana Gutiérrez-Barquin Torre",
+      "wikidataId": "Q14045397"
+    },
+    "berlangasderoa": {
+      "name": "Silvio Pascual Cuevas",
+      "wikidataId": "Q14045414"
+    },
+    "aguascandidas": {
+      "name": "Agustina Martínez Martínez",
+      "wikidataId": "Q14044547"
+    },
+    "belbimbre": {
+      "name": "José Alberto Carrillo Lezcano",
+      "wikidataId": "Q14045363"
+    },
+    "elcarpio": {
+      "name": "Francisco Ángel Sánchez Gaitán",
+      "wikidataId": "Q14085873"
+    },
+    "espera": {
+      "name": "Pedro Romero Valverde",
+      "wikidataId": "Q14085388"
+    },
+    "pradodelrey": {
+      "name": "María Vanesa Beltrán Morales",
+      "wikidataId": "Q131620209"
+    },
+    "puertocastilla": {
+      "name": "Juan Manuel López Gutiérrez",
+      "wikidataId": "Q14030582"
+    },
+    "medinilla": {
+      "name": "Soledad Muñoz Arribas",
+      "wikidataId": "Q14029420"
+    },
+    "eloso": {
+      "name": "Felicísimo Gil Salcedo",
+      "wikidataId": "Q14030272"
+    },
+    "montorio": {
+      "name": "Juan Carlos Gutierrez Marcos",
+      "wikidataId": "Q14048285"
+    },
+    "badolatosa": {
+      "name": "Antonio Manuel González Graciano",
+      "wikidataId": "Q14117711"
+    },
+    "elguijo": {
+      "name": "Jesús Fernández Aperador",
+      "wikidataId": "Q28044896"
+    },
+    "obejo": {
+      "name": "Luís Sánchez Marín",
+      "wikidataId": "Q14085960"
+    },
+    "partaloa": {
+      "name": "José González Rodríguez",
+      "wikidataId": "Q14025560"
+    },
+    "bornos": {
+      "name": "Hugo Palomares Beltrán",
+      "wikidataId": "Q20155835"
+    },
+    "penacerrada": {
+      "name": "Edorta Alonso Pinedo",
+      "wikidataId": "Q14015967"
+    },
+    "valdegovia": {
+      "name": "Juan Carlos Ramírez-Escudero Isusi",
+      "wikidataId": "Q14016199"
+    },
+    "cortesdelafrontera": {
+      "name": "Antonio Granero González",
+      "wikidataId": "Q14089306"
+    },
+    "mengabril": {
+      "name": "Lorenzo Garrido Garrido",
+      "wikidataId": "Q14033608"
+    },
+    "penalsordo": {
+      "name": "José Corchero Sánchez",
+      "wikidataId": "Q14033917"
+    },
+    "albaidadelaljarafe": {
+      "name": "CARLOS EL CHAPA",
+      "wikidataId": "Q14117539"
+    },
+    "sotdechera": {
+      "name": "José Rafael Rodrigo Boronat",
+      "wikidataId": "Q14139161"
+    },
+    "sueca": {
+      "name": "Dimas Vázquez Espanya",
+      "wikidataId": "Q111983926"
+    },
+    "rubielosdemora": {
+      "name": "Ángel Gracia Lucía",
+      "wikidataId": "Q14124513"
+    },
+    "talayuelas": {
+      "name": "Emma Cano Díaz",
+      "wikidataId": "Q14073089"
+    },
+    "narboneta": {
+      "name": "Maria Luisa Santos Garcia",
+      "wikidataId": "Q14072255"
+    },
+    "polinadejucar": {
+      "name": "Òscar Navarro Torres",
+      "wikidataId": "Q14138303"
+    },
+    "sabinanigo": {
+      "name": "Berta Fernández Pueyo",
+      "wikidataId": "Q89010501"
+    },
+    "epila": {
+      "name": "Martín Llanas Gaspar",
+      "wikidataId": "Q14110969"
+    },
+    "campodemirra": {
+      "name": "Juan Sempere Esteve",
+      "wikidataId": "Q14020380"
+    },
+    "canada": {
+      "name": "Juan Molina Beneito",
+      "wikidataId": "Q14020397"
+    },
+    "sax": {
+      "name": "Laura Estevan",
+      "wikidataId": "Q14023717"
+    },
+    "alcorisa": {
+      "name": "Miguel Iranzo Hernández",
+      "wikidataId": "Q14122889"
+    },
+    "torrevelilla": {
+      "name": "Carlos Eugenio Martin Silvestre",
+      "wikidataId": "Q14124752"
+    },
+    "haria": {
+      "name": "José Mariano Torres Stinga",
+      "wikidataId": "Q14100094"
+    },
+    "oropesadelmar": {
+      "name": "Rafael Herminio Albert Roca",
+      "wikidataId": "Q14065145"
+    },
+    "abalcisqueta": {
+      "name": "Jon Zubizarreta Aldaya",
+      "wikidataId": "Q14083410"
+    },
+    "andoain": {
+      "name": "Ana Maria Carrere Zabala",
+      "wikidataId": "Q14083462"
+    },
+    "aznalcollar": {
+      "name": "Agapito Ramírez Domínguez",
+      "wikidataId": "Q14117695"
+    },
+    "villamanriquedelacondesa": {
+      "name": "Susana Garrido Gandullo",
+      "wikidataId": "Q115606396"
+    },
+    "larodadeandalucia": {
+      "name": "Fidel Romero Ruiz",
+      "wikidataId": "Q14118850"
+    },
+    "blasconunodematacabras": {
+      "name": "Federico González Navas",
+      "wikidataId": "Q14027965"
+    },
+    "navarredondadegredos": {
+      "name": "José Manuel Jiménez Gil",
+      "wikidataId": "Q14030094"
+    },
+    "berrocalejodearagona": {
+      "name": "Emilio Navas Arroyo",
+      "wikidataId": "Q14027907"
+    },
+    "ragol": {
+      "name": "Miguel Rodríguez Colomina",
+      "wikidataId": "Q14025656"
+    },
+    "burgohondo": {
+      "name": "Juan José Carvajal Martín",
+      "wikidataId": "Q14028089"
+    },
+    "aresdelmaestre": {
+      "name": "Abelardo Tena Monterde",
+      "wikidataId": "Q14062892"
+    },
+    "mundaca": {
+      "name": "Aitor Egurrola Mendiola",
+      "wikidataId": "Q14133181"
+    },
+    "villanuevadelasierra": {
+      "name": "Francisco Javier Simón Muñoz",
+      "wikidataId": "Q14062148"
+    },
+    "lahiguera": {
+      "name": "Florencio José Morales Lara",
+      "wikidataId": "Q14085163"
+    },
+    "rotglaycorbera": {
+      "name": "Amador Climent Rosello",
+      "wikidataId": "Q14138803"
+    },
+    "azcoitia": {
+      "name": "Pello Mirena Baztarrika Elorza",
+      "wikidataId": "Q14083553"
+    },
+    "azuquecadehenares": {
+      "name": "Miguel Óscar Aparicio",
+      "wikidataId": "Q124737557"
+    },
+    "adamuz": {
+      "name": "Rafael Ángel Moreno Reyes",
+      "wikidataId": "Q137859348"
+    },
+    "baquio": {
+      "name": "Aitor Apraiz Imatz",
+      "wikidataId": "Q14131885"
+    },
+    "baldellou": {
+      "name": "Jesús Enrique Lumbiarres Puso",
+      "wikidataId": "Q14084371"
+    },
+    "barrado": {
+      "name": "Juan Jose Paniagua Prieto",
+      "wikidataId": "Q14055425"
+    },
+    "baells": {
+      "name": "Antonio Solano Salas",
+      "wikidataId": "Q14084365"
+    },
+    "bellreguart": {
+      "name": "Partido Socialista del País Valenciano-PSOE",
+      "wikidataId": "Q3176618"
+    },
+    "belmontedecampos": {
+      "name": "Jesús Alfonso Agúndez Gómez",
+      "wikidataId": "Q14095775"
+    },
+    "belverdecinca": {
+      "name": "Jesús Alegre Estarán",
+      "wikidataId": "Q14084443"
+    },
+    "benabarre": {
+      "name": "Yolanda Castelló Carrasquet",
+      "wikidataId": "Q123563770"
+    },
+    "benahavis": {
+      "name": "José Antonio Mena Castilla",
+      "wikidataId": "Q14089225"
+    },
+    "benalauria": {
+      "name": "Eugenio Márquez Villanueva",
+      "wikidataId": "Q14089229"
+    },
+    "benaojan": {
+      "name": "Francisco Gómez González",
+      "wikidataId": "Q14089243"
+    },
+    "benarraba": {
+      "name": "Silvestre Barroso Jarillo",
+      "wikidataId": "Q14089246"
+    },
+    "ejeadeloscaballeros": {
+      "name": "Teresa Ladrero",
+      "wikidataId": "Q25619914"
+    },
+    "benicarlo": {
+      "name": "Juanma Cerdá Tena",
+      "wikidataId": "Q125167178"
+    },
+    "benitachell": {
+      "name": "Miguel Ángel García Buigues",
+      "wikidataId": "Q99943196"
+    },
+    "posadas": {
+      "name": "Antonio Jesus Ortega Borja",
+      "wikidataId": "Q14085979"
+    },
+    "algodonales": {
+      "name": "Ramón Ángel Acuña Racero",
+      "wikidataId": "Q135213032"
+    },
+    "veradebidasoa": {
+      "name": "Maria Sol Margarita Taberna Irazoqui",
+      "wikidataId": "Q14090097"
+    },
+    "cepedalamora": {
+      "name": "Francisco Javier García García",
+      "wikidataId": "Q14028365"
+    },
+    "algar": {
+      "name": "María José Villagrán Richarte",
+      "wikidataId": "Q14085348"
+    },
+    "tafalla": {
+      "name": "Jesus Maria Arrizubieta Astiz",
+      "wikidataId": "Q99843091"
+    },
+    "tomelloso": {
+      "name": "Javier Navarro Muelas",
+      "wikidataId": "Q932461"
+    },
+    "pozoblanco": {
+      "name": "Santiago Cabello Muñoz",
+      "wikidataId": "Q135208938"
+    },
+    "ciudadrodrigo": {
+      "name": "Francisco Javier Iglesias García",
+      "wikidataId": "Q14104000"
+    },
+    "beriain": {
+      "name": "Tomás Prieto Blanco",
+      "wikidataId": "Q14090103"
+    },
+    "sahagun": {
+      "name": "Paula Conde Huerta",
+      "wikidataId": "Q134587735"
+    },
+    "villatuelda": {
+      "name": "Gonzalo Tamayo González",
+      "wikidataId": "Q14054044"
+    },
+    "tuy": {
+      "name": "Enrique Cabaleiro González",
+      "wikidataId": "Q20535241"
+    },
+    "parla": {
+      "name": "Ramón Jurado Rodríguez",
+      "wikidataId": "Q64666632"
+    },
+    "vejerdelafrontera": {
+      "name": "Antonio González Mellado",
+      "wikidataId": "Q126068447"
+    },
+    "pedroabad": {
+      "name": "Magdalena Luque Canalejo",
+      "wikidataId": "Q14085970"
+    },
+    "almarza": {
+      "name": "Ascensión Pérez Gómez",
+      "wikidataId": "Q14119399"
+    },
+    "aldealices": {
+      "name": "Atanasio Castillo Fernández",
+      "wikidataId": "Q14119262"
+    },
+    "aldealafuente": {
+      "name": "Eduardo Martínez de Marco",
+      "wikidataId": "Q14119250"
+    }
+  }
+}
