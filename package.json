@@ -15,6 +15,7 @@
     "refresh:ch": "node scripts/refresh-ch.mjs",
     "refresh:mx": "node scripts/refresh-mx.mjs",
     "refresh:at": "node scripts/refresh-at.mjs",
+    "refresh:in": "node scripts/refresh-in.mjs",
     "refresh:parties": "node scripts/refresh-party-logos.mjs"
   },
   "dependencies": {

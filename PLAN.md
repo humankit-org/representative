@@ -486,7 +486,18 @@ why instead of shipping guessed officeholders.
   Chancellery for the cabinet. Federal Council members are delegated by the nine
   Landtage, not directly elected. State parliaments and municipal councils are
   not included. The EU tier is not included yet.
-- [ ] 14. India
+- [x] 14. India
+  Done: 19,238 PIN codes, 36 states and union territories, 539 sitting Lok
+  Sabha MPs, 232 elected Rajya Sabha members, 12 nominated members, the
+  President, Vice President and Prime Minister, 6 party logos, 4 panels:
+  Lok Sabha → Rajya Sabha → Nominated members → Union government.
+  Sources: Digital Sansad's `api_ls/member` (official) for the Lok Sabha;
+  Wikipedia's current Rajya Sabha list because the upper-house API returns 403
+  without a parliamentary-network session; GeoNames IN for PIN codes. A PIN
+  resolves to a state and district, not a parliamentary constituency, so the
+  whole state delegation is listed. Four Lok Sabha seats and one Rajya Sabha
+  seat were vacant at snapshot time. State assemblies and governments are not
+  included. The Council of Ministers is not listed.
 - [ ] 15. China
 - [ ] 16. Iran
 - [ ] 17. Egypt

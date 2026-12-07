@@ -201,6 +201,14 @@ const PARTIES = {
     "NEOS – The New Austria": "NEOS logo 2022.svg",
     "The Greens": "Die Grünen – Die Grüne Alternative.svg",
   },
+  in: {
+    "Bharatiya Janata Party": "898-8987765 bharatiya-janata-party-bjp-symbol-1.png",
+    "Indian National Congress": "Indian National Congress hand logo.svg",
+    "Dravida Munnetra Kazhagam": "Flag DMK.svg",
+    "All India Trinamool Congress": "All India Trinamool Congress logo.svg",
+    "Telugu Desam Party": "Telugu Desam Party Flag.png",
+    "Communist Party of India (Marxist)": "Cpm election symbol.svg",
+  },
 };
 
 // observed label -> canonical label

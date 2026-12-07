@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "President's Secretariat, Vice-President's Secretariat and Prime Minister's Office; verified 7 December 2026",
+  "note": "The Council of Ministers is not listed: it has more than 70 members and no stable single machine-readable roster. The President, Vice President and Prime Minister are shown.",
+  "officials": [
+    {
+      "name": "Droupadi Murmu",
+      "role": "President of India",
+      "party": "Independent",
+      "sourceUrl": "https://presidentofindia.nic.in/"
+    },
+    {
+      "name": "C. P. Radhakrishnan",
+      "role": "Vice President of India",
+      "party": "Independent",
+      "sourceUrl": "https://vicepresidentofindia.nic.in/"
+    },
+    {
+      "name": "Narendra Modi",
+      "role": "Prime Minister of India",
+      "party": "Bharatiya Janata Party",
+      "sourceUrl": "https://www.pmindia.gov.in/"
+    }
+  ]
+}

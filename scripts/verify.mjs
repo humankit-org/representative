@@ -778,6 +778,60 @@ for (const [code, [state, locality]] of Object.entries(atKnown)) {
   check(entry.locality === locality, `AT: postcode ${code} should be ${locality}`);
 }
 
+// --- India -------------------------------------------------------------------
+
+const IN = join(HERE, "..", "src", "countries", "in", "data");
+const inPostcodes = await read(IN, "postcodes.json");
+const inMembers = await read(IN, "members.json");
+const inExecutive = await read(IN, "executive.json");
+const inParties = await read(IN, "parties.json");
+
+check(
+  Object.keys(inPostcodes.postcodes).length > 19_000,
+  `IN: expected >19,000 PIN codes, got ${Object.keys(inPostcodes.postcodes).length}`,
+);
+const inStates = new Set(
+  Object.values(inPostcodes.postcodes).flatMap((entry) => entry.states),
+);
+check(inStates.size === 36, `IN: expected 36 states/UTs, got ${inStates.size}`);
+check(
+  inMembers.members.filter((member) => member.chamber === "lok-sabha").length === 539,
+  "IN: expected 539 sitting Lok Sabha members",
+);
+check(
+  inMembers.members.filter((member) => member.chamber === "rajya-sabha" && member.state).length ===
+    232,
+  "IN: expected 232 elected Rajya Sabha members",
+);
+check(
+  inMembers.members.filter((member) => member.chamber === "rajya-sabha" && !member.state).length ===
+    12,
+  "IN: expected 12 nominated Rajya Sabha members",
+);
+check(inExecutive.officials.length === 3, "IN: expected 3 Union government officials");
+check(
+  inExecutive.officials.some(
+    (official) => official.name === "Narendra Modi" && official.role === "Prime Minister of India",
+  ),
+  "IN: expected Narendra Modi as Prime Minister",
+);
+check(Object.keys(inParties.logos).length === 6, "IN: expected 6 party logos");
+
+const inKnown = {
+  110001: ["Delhi", "New Delhi"],
+  400001: ["Maharashtra", "Mumbai"],
+  600001: ["Tamil Nadu", "Chennai"],
+  194101: ["Ladakh", "Leh"],
+  682001: ["Kerala", "Ernakulam"],
+};
+for (const [code, [state, district]] of Object.entries(inKnown)) {
+  const entry = inPostcodes.postcodes[code];
+  check(Boolean(entry), `IN: PIN ${code} should resolve`);
+  if (!entry) continue;
+  check(entry.states.includes(state), `IN: PIN ${code} should be in ${state}`);
+  check(entry.districts.includes(district), `IN: PIN ${code} should include ${district}`);
+}
+
 // --- report -------------------------------------------------------------------
 
 if (failures.length) {
@@ -802,3 +856,4 @@ console.log(`  SE: ${Object.keys(sePostcodes.postcodes).length} postcodes, ${seM
 console.log(`  CH: ${Object.keys(chPostcodes.postcodes).length} postcodes, ${chCantons.size} cantons, ${chMembers.members.filter((member) => member.council === "national").length} National Council, ${chMembers.members.filter((member) => member.council === "states").length} Council of States, ${chExecutive.councillors.length} federal councillors, ${Object.keys(chParties.logos).length} party logos`);
 console.log(`  MX: ${Object.keys(mxPostcodes.postcodes).length} postcodes, ${mxStates.size} federal entities, ${mxMembers.members.filter((member) => member.chamber === "deputies").length} deputies, ${mxMembers.members.filter((member) => member.chamber === "senate").length} senators, ${mxMembers.members.filter((member) => !member.state).length} national-list, ${Object.keys(mxParties.logos).length} party logos`);
 console.log(`  AT: ${Object.keys(atPostcodes.postcodes).length} postcodes, ${atStates.size} states, ${atMembers.members.filter((member) => member.chamber === "national").length} National Council, ${atMembers.members.filter((member) => member.chamber === "federal").length} Federal Council, ${atExecutive.officials.length} government officials, ${Object.keys(atParties.logos).length} party logos`);
+console.log(`  IN: ${Object.keys(inPostcodes.postcodes).length} PIN codes, ${inStates.size} states/UTs, ${inMembers.members.filter((member) => member.chamber === "lok-sabha").length} Lok Sabha, ${inMembers.members.filter((member) => member.chamber === "rajya-sabha" && member.state).length} elected Rajya Sabha, ${inMembers.members.filter((member) => member.chamber === "rajya-sabha" && !member.state).length} nominated, ${Object.keys(inParties.logos).length} party logos`);
