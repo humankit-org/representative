@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Prime Minister's Office and the Istana Negara; verified 7 December 2026",
+  "note": "The Yang di-Pertuan Agong, Prime Minister and two Deputy Prime Ministers are listed. The rest of the cabinet is not included.",
+  "officials": [
+    {
+      "name": "Sultan Ibrahim",
+      "role": "Yang di-Pertuan Agong",
+      "party": "Non-partisan",
+      "sourceUrl": "https://www.istananegara.gov.my/"
+    },
+    {
+      "name": "Anwar Ibrahim",
+      "role": "Prime Minister",
+      "party": "Pakatan Harapan",
+      "sourceUrl": "https://www.pmo.gov.my/"
+    },
+    {
+      "name": "Ahmad Zahid Hamidi",
+      "role": "Deputy Prime Minister",
+      "party": "Barisan Nasional",
+      "sourceUrl": "https://www.pmo.gov.my/"
+    },
+    {
+      "name": "Fadillah Yusof",
+      "role": "Deputy Prime Minister",
+      "party": "Gabungan Parti Sarawak",
+      "sourceUrl": "https://www.pmo.gov.my/"
+    }
+  ]
+}

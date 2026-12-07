@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Presiden Republik Indonesia and the Vice President's office",
+  "note": "The President and Vice President are listed. The cabinet is not included.",
+  "officials": [
+    {
+      "name": "Prabowo Subianto",
+      "role": "President of Indonesia",
+      "party": "Gerindra",
+      "sourceUrl": "https://www.presidenri.go.id/"
+    },
+    {
+      "name": "Gibran Rakabuming Raka",
+      "role": "Vice President of Indonesia",
+      "party": "Independent",
+      "sourceUrl": "https://www.wapresri.go.id/"
+    }
+  ]
+}

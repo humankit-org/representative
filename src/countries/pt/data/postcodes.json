@@ -1,0 +1,6358 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "GeoNames PT postal-code export (CC BY 4.0), aggregated by four-digit prefix",
+  "note": "Portuguese postcodes are seven digits. The first four identify the municipality; the district-level mapping is stored by four-digit prefix.",
+  "postcodes": {
+    "1000": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1049": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1050": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1066": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1067": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1068": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1069": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1070": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1098": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1099": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1100": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1149": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1150": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1166": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1167": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1169": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1170": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1199": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1200": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1249": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1250": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1269": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1300": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1349": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1350": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1399": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1400": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1449": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1495": {
+      "district": "Lisboa",
+      "localities": [
+        "Algés",
+        "Miraflores",
+        "Cruz Quebrada",
+        "Dafundo"
+      ]
+    },
+    "1499": {
+      "district": "Lisboa",
+      "localities": [
+        "Cruz Quebrada",
+        "Miraflores",
+        "Algés",
+        "Dafundo"
+      ]
+    },
+    "1500": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1549": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1600": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1649": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1675": {
+      "district": "Lisboa",
+      "localities": [
+        "Pontinha"
+      ]
+    },
+    "1679": {
+      "district": "Lisboa",
+      "localities": [
+        "Pontinha"
+      ]
+    },
+    "1685": {
+      "district": "Lisboa",
+      "localities": [
+        "Caneças",
+        "Famões"
+      ]
+    },
+    "1689": {
+      "district": "Lisboa",
+      "localities": [
+        "Famões"
+      ]
+    },
+    "1700": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1748": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1749": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1750": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1769": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1800": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1849": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1885": {
+      "district": "Lisboa",
+      "localities": [
+        "Moscavide"
+      ]
+    },
+    "1886": {
+      "district": "Lisboa",
+      "localities": [
+        "Moscavide"
+      ]
+    },
+    "1900": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1949": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1950": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1959": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1990": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1998": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "1999": {
+      "district": "Lisboa",
+      "localities": [
+        "Lisboa"
+      ]
+    },
+    "2000": {
+      "district": "Santarém",
+      "localities": [
+        "Santarém",
+        "Ribeira de Santarém",
+        "Vale dos Zanigueiros",
+        "Vale do Grou",
+        "Juncal"
+      ]
+    },
+    "2004": {
+      "district": "Santarém",
+      "localities": [
+        "Santarém"
+      ]
+    },
+    "2005": {
+      "district": "Santarém",
+      "localities": [
+        "Zona Industrial",
+        "Vilgateira",
+        "Casais Nossa Senhora do Rosário",
+        "Quinta do Poço",
+        "Quinta de São Martinho"
+      ]
+    },
+    "2009": {
+      "district": "Santarém",
+      "localities": [
+        "Santarém",
+        "Quinta da Marrafa"
+      ]
+    },
+    "2025": {
+      "district": "Santarém",
+      "localities": [
+        "Amiais de Cima",
+        "Amiais de Baixo",
+        "Abrã",
+        "Canal",
+        "Cortiçal"
+      ]
+    },
+    "2040": {
+      "district": "Santarém",
+      "localities": [
+        "Rio Maior",
+        "Alcobertas",
+        "Alqueidão",
+        "Barbines",
+        "Barreira da Mata"
+      ]
+    },
+    "2050": {
+      "district": "Lisboa",
+      "localities": [
+        "Azambuja",
+        "Aveiras de Baixo",
+        "Vale da Pedra",
+        "Aveiras de Cima",
+        "Vale do Paraiso"
+      ]
+    },
+    "2054": {
+      "district": "Lisboa",
+      "localities": [
+        "Vila Nova da Rainha",
+        "Azambuja"
+      ]
+    },
+    "2065": {
+      "district": "Lisboa",
+      "localities": [
+        "Alcoentre",
+        "Manique do Intendente",
+        "Vila Nova de São Pedro",
+        "Maçussa"
+      ]
+    },
+    "2070": {
+      "district": "Santarém",
+      "localities": [
+        "Cartaxo",
+        "Alto do Padrão",
+        "Várzeas",
+        "Valverde",
+        "Casais Penedos"
+      ]
+    },
+    "2080": {
+      "district": "Santarém",
+      "localities": [
+        "Almeirim",
+        "Casal Monteiro",
+        "Casal Mota",
+        "Quinta da Gafaria",
+        "Tapada"
+      ]
+    },
+    "2090": {
+      "district": "Santarém",
+      "localities": [
+        "Alpiarça",
+        "São João",
+        "Atela",
+        "Cabeço da Moeda",
+        "Casalinho"
+      ]
+    },
+    "2100": {
+      "district": "Santarém",
+      "localities": [
+        "Coruche",
+        "Agolada",
+        "Alto Almoinha",
+        "Amoreira de Cima",
+        "Azervada de Baixo"
+      ]
+    },
+    "2120": {
+      "district": "Santarém",
+      "localities": [
+        "Salvaterra de Magos",
+        "Arneiro da Preta",
+        "Escaroupim",
+        "Estação de Orizicultura",
+        "Lagoa das Eiras"
+      ]
+    },
+    "2124": {
+      "district": "Santarém",
+      "localities": [
+        "Salvaterra de Magos"
+      ]
+    },
+    "2125": {
+      "district": "Santarém",
+      "localities": [
+        "Marinhais",
+        "Glória do Ribatejo",
+        "Herdade do Mirante",
+        "Quinta José Ventura",
+        "Quinta Ramalhães"
+      ]
+    },
+    "2130": {
+      "district": "Santarém",
+      "localities": [
+        "Benavente",
+        "Ribasor",
+        "Cerrado das Águas",
+        "Fazendas Novas",
+        "Fonte das Sombras"
+      ]
+    },
+    "2135": {
+      "district": "Santarém",
+      "localities": [
+        "Samora Correia",
+        "Bate Orelhas",
+        "Catapereiro",
+        "Fontaínhas",
+        "Porto Alto"
+      ]
+    },
+    "2139": {
+      "district": "Santarém",
+      "localities": [
+        "Samora Correia"
+      ]
+    },
+    "2140": {
+      "district": "Santarém",
+      "localities": [
+        "Chamusca",
+        "Casal da Lua",
+        "Casal de São Sebastião",
+        "Casal do Freixo",
+        "Ulme"
+      ]
+    },
+    "2150": {
+      "district": "Santarém",
+      "localities": [
+        "Azinhaga",
+        "Estação Caminho Ferro",
+        "Mato de Miranda",
+        "Quinta da Broa",
+        "Quinta da Cholda"
+      ]
+    },
+    "2154": {
+      "district": "Santarém",
+      "localities": [
+        "Golegã"
+      ]
+    },
+    "2200": {
+      "district": "Santarém",
+      "localities": [
+        "Abrantes",
+        "Casal da Preta",
+        "Tapada do Chafariz",
+        "Alvariana",
+        "Azenha Nova"
+      ]
+    },
+    "2205": {
+      "district": "Santarém",
+      "localities": [
+        "Abrantes",
+        "Cabrito",
+        "Fojo",
+        "Quinta de Santa Iria",
+        "Alvega"
+      ]
+    },
+    "2230": {
+      "district": "Santarém",
+      "localities": [
+        "Atalaia",
+        "Bioucas",
+        "Carregal",
+        "Maxieira",
+        "Quinta"
+      ]
+    },
+    "2240": {
+      "district": "Santarém",
+      "localities": [
+        "Barcai",
+        "Benfica",
+        "Besteiras",
+        "Camarinha",
+        "Carvalhal"
+      ]
+    },
+    "2250": {
+      "district": "Santarém",
+      "localities": [
+        "Constância",
+        "Quinta de Santa Bárbara",
+        "Cabeço",
+        "Lameirinho",
+        "Montalvo"
+      ]
+    },
+    "2260": {
+      "district": "Santarém",
+      "localities": [
+        "Atalaia",
+        "Casal da Lameira",
+        "Casal da Serra",
+        "Fonte Velha",
+        "Quinta de São João"
+      ]
+    },
+    "2300": {
+      "district": "Santarém",
+      "localities": [
+        "Tomar",
+        "Balancho",
+        "Cardelas",
+        "Carril",
+        "Casal de São José"
+      ]
+    },
+    "2305": {
+      "district": "Santarém",
+      "localities": [
+        "Carvalhal da Póvoa",
+        "Casais Novos",
+        "Casal das Várzeas",
+        "Casas Velhas",
+        "Enxofreira"
+      ]
+    },
+    "2330": {
+      "district": "Santarém",
+      "localities": [
+        "Entroncamento",
+        "Casal Pipocas",
+        "Casal do Conde",
+        "Barreira da Fita",
+        "Casais Formigos"
+      ]
+    },
+    "2334": {
+      "district": "Santarém",
+      "localities": [
+        "Entroncamento"
+      ]
+    },
+    "2350": {
+      "district": "Santarém",
+      "localities": [
+        "Torres Novas",
+        "Alcorochel",
+        "Casais Novos",
+        "Charneca de Alcorochel",
+        "Além da Ribeira"
+      ]
+    },
+    "2380": {
+      "district": "Santarém",
+      "localities": [
+        "Marujo",
+        "Alcanena",
+        "Casal Penhores",
+        "Chões",
+        "Gouxaria"
+      ]
+    },
+    "2384": {
+      "district": "Santarém",
+      "localities": [
+        "Alcanena",
+        "Marujo"
+      ]
+    },
+    "2395": {
+      "district": "Santarém",
+      "localities": [
+        "Covão do Coelho",
+        "Minde",
+        "Vale Alto"
+      ]
+    },
+    "2400": {
+      "district": "Leiria",
+      "localities": [
+        "Leiria",
+        "Quinta do Carrascal",
+        "Brogal",
+        "Carreira D'Água",
+        "Casal do Ralha"
+      ]
+    },
+    "2404": {
+      "district": "Leiria",
+      "localities": [
+        "Leiria",
+        "Alcogulhe",
+        "Barreiros",
+        "Amor"
+      ]
+    },
+    "2405": {
+      "district": "Leiria",
+      "localities": [
+        "A-do-Barbas",
+        "A-dos-Pretos",
+        "Vale da Gunha",
+        "Alcogulhe de Cima",
+        "Maceira"
+      ]
+    },
+    "2410": {
+      "district": "Leiria",
+      "localities": [
+        "Andreus",
+        "Leiria",
+        "Azabucho",
+        "Barreira",
+        "Campo Amarelo"
+      ]
+    },
+    "2414": {
+      "district": "Leiria",
+      "localities": [
+        "Leiria"
+      ]
+    },
+    "2415": {
+      "district": "Leiria",
+      "localities": [
+        "Bidoeira de Baixo",
+        "Bidoeira de Cima",
+        "Carriço",
+        "Casais Bidoeira",
+        "Mata da Bidoeira"
+      ]
+    },
+    "2419": {
+      "district": "Leiria",
+      "localities": [
+        "Leiria",
+        "Ponte da Pedra",
+        "Chãs",
+        "Bidoeira de Cima"
+      ]
+    },
+    "2420": {
+      "district": "Leiria",
+      "localities": [
+        "Arrabal",
+        "Cardosos",
+        "Casal Ferreiros",
+        "Freixial",
+        "Lagoa"
+      ]
+    },
+    "2424": {
+      "district": "Leiria",
+      "localities": [
+        "Soutocico",
+        "Agodim",
+        "Eira Velha",
+        "Barracão",
+        "Quintas do Sirol"
+      ]
+    },
+    "2425": {
+      "district": "Leiria",
+      "localities": [
+        "Monte Real",
+        "Brejo",
+        "Granja",
+        "Serra Porto D'Urso",
+        "Segodim"
+      ]
+    },
+    "2430": {
+      "district": "Leiria",
+      "localities": [
+        "Marinha Grande",
+        "Amieirinha",
+        "Amieira",
+        "Picassinos",
+        "Garcia"
+      ]
+    },
+    "2434": {
+      "district": "Leiria",
+      "localities": [
+        "Marinha Grande"
+      ]
+    },
+    "2435": {
+      "district": "Santarém",
+      "localities": [
+        "Cacinheira",
+        "Casal dos Bernardos",
+        "Cova do Lobo",
+        "Salgueira de Baixo",
+        "Salgueira de Cima"
+      ]
+    },
+    "2440": {
+      "district": "Leiria",
+      "localities": [
+        "Casal das Carvalhas",
+        "Arneiro",
+        "Cancelas",
+        "Canoeira",
+        "Casais dos Ledos"
+      ]
+    },
+    "2445": {
+      "district": "Leiria",
+      "localities": [
+        "Água de Madeiros",
+        "Alva de Pataias",
+        "Borda do Mar",
+        "Boubã",
+        "Burinhosa"
+      ]
+    },
+    "2450": {
+      "district": "Leiria",
+      "localities": [
+        "Casais Baixo",
+        "Casal Mota",
+        "Estrada Serra da Pescaria",
+        "Macarca",
+        "Mata da Torre"
+      ]
+    },
+    "2460": {
+      "district": "Leiria",
+      "localities": [
+        "Alcobaça",
+        "Cabeço de Deus",
+        "Ponte de Dom Elias",
+        "São Martinho do Porto",
+        "Casal da Costa"
+      ]
+    },
+    "2461": {
+      "district": "Leiria",
+      "localities": [
+        "Alcobaça"
+      ]
+    },
+    "2475": {
+      "district": "Leiria",
+      "localities": [
+        "Benedita",
+        "Algarão",
+        "Azambujeira",
+        "Bairro da Figueira",
+        "Cabecinha"
+      ]
+    },
+    "2480": {
+      "district": "Leiria",
+      "localities": [
+        "Amarela",
+        "Porto de Mós",
+        "Azoio",
+        "Casal da Fonte",
+        "Alcaria"
+      ]
+    },
+    "2484": {
+      "district": "Leiria",
+      "localities": [
+        "Porto de Mós"
+      ]
+    },
+    "2485": {
+      "district": "Leiria",
+      "localities": [
+        "Mira de Aire",
+        "Covão da Carvalha"
+      ]
+    },
+    "2490": {
+      "district": "Santarém",
+      "localities": [
+        "Ourém",
+        "Alburitel",
+        "Alvega",
+        "Alveijar",
+        "Atouguia"
+      ]
+    },
+    "2495": {
+      "district": "Leiria",
+      "localities": [
+        "Barreira de Água",
+        "Barreirinho Velho",
+        "Barreiro Grande",
+        "Casais de São Mamede",
+        "Casal do Gil"
+      ]
+    },
+    "2499": {
+      "district": "Leiria",
+      "localities": [
+        "Quinta da Sardinha"
+      ]
+    },
+    "2500": {
+      "district": "Leiria",
+      "localities": [
+        "Caldas da Rainha",
+        "A dos Francos",
+        "Casal da Pedra",
+        "Aramenha",
+        "Casais Gaiolas"
+      ]
+    },
+    "2504": {
+      "district": "Leiria",
+      "localities": [
+        "A dos Francos"
+      ]
+    },
+    "2510": {
+      "district": "Leiria",
+      "localities": [
+        "Óbidos",
+        "A-Da-Gorda",
+        "Casais da Capeleira",
+        "Casais da Navalha",
+        "Casais do Fraldeu"
+      ]
+    },
+    "2520": {
+      "district": "Leiria",
+      "localities": [
+        "Peniche",
+        "Baleal",
+        "Ferrel",
+        "Casais Baleal",
+        "Arquipélago das Berlengas"
+      ]
+    },
+    "2525": {
+      "district": "Leiria",
+      "localities": [
+        "Alto Foz",
+        "São Bernardino",
+        "Alto Veríssimo",
+        "Atouguia da Baleia",
+        "Carnide"
+      ]
+    },
+    "2530": {
+      "district": "Lisboa",
+      "localities": [
+        "Lourinhã",
+        "Atalaia",
+        "Casal do Labrusque",
+        "Montoito",
+        "Vale Bravo"
+      ]
+    },
+    "2540": {
+      "district": "Leiria",
+      "localities": [
+        "Bombarral",
+        "Barreiras",
+        "Vale Covo",
+        "Barrocalvo",
+        "Camarão"
+      ]
+    },
+    "2550": {
+      "district": "Lisboa",
+      "localities": [
+        "Cadaval",
+        "Adro",
+        "Alguber",
+        "Casais da Serra",
+        "Casais da Torre"
+      ]
+    },
+    "2560": {
+      "district": "Lisboa",
+      "localities": [
+        "Torres Vedras",
+        "A dos Cunhados",
+        "Casal de São José",
+        "Casal das Sesmarias",
+        "Casal da Martinha"
+      ]
+    },
+    "2565": {
+      "district": "Lisboa",
+      "localities": [
+        "Torres Vedras",
+        "Casal do Seixo",
+        "Casais da Lage",
+        "Cabeça Gorda",
+        "Casais do Rijo"
+      ]
+    },
+    "2580": {
+      "district": "Lisboa",
+      "localities": [
+        "Ferraguda",
+        "Abrigada",
+        "Cabreira",
+        "Casal da Choça",
+        "Casal da Jacinta"
+      ]
+    },
+    "2581": {
+      "district": "Lisboa",
+      "localities": [
+        "Alenquer"
+      ]
+    },
+    "2584": {
+      "district": "Lisboa",
+      "localities": [
+        "Alenquer"
+      ]
+    },
+    "2590": {
+      "district": "Lisboa",
+      "localities": [
+        "Sobral de Monte Agraço",
+        "Pinheiro",
+        "Santo Quintino",
+        "Seramena",
+        "Casal do Pinheiro"
+      ]
+    },
+    "2594": {
+      "district": "Lisboa",
+      "localities": [
+        "Sobral de Monte Agraço",
+        "Seramena",
+        "Perna de Pau",
+        "Sapataria"
+      ]
+    },
+    "2600": {
+      "district": "Lisboa",
+      "localities": [
+        "Vila Franca de Xira",
+        "Mouchão da Póvoa",
+        "Mouchão das Garças",
+        "Mouchão de Alhandra",
+        "Mouchão do Eça"
+      ]
+    },
+    "2601": {
+      "district": "Lisboa",
+      "localities": [
+        "Alhandra",
+        "Vila Franca de Xira",
+        "Castanheira do Ribatejo"
+      ]
+    },
+    "2605": {
+      "district": "Lisboa",
+      "localities": [
+        "Belas",
+        "Casal de Cambra",
+        "Casal da Barota",
+        "Idanha",
+        "Pego Longo"
+      ]
+    },
+    "2609": {
+      "district": "Lisboa",
+      "localities": [
+        "Belas",
+        "Idanha"
+      ]
+    },
+    "2610": {
+      "district": "Lisboa",
+      "localities": [
+        "Amadora"
+      ]
+    },
+    "2614": {
+      "district": "Lisboa",
+      "localities": [
+        "Amadora"
+      ]
+    },
+    "2615": {
+      "district": "Lisboa",
+      "localities": [
+        "Alverca do Ribatejo",
+        "Casal da Arroteia",
+        "Ginguelho",
+        "Casal Corvões",
+        "Casal Castelo Picão"
+      ]
+    },
+    "2616": {
+      "district": "Lisboa",
+      "localities": [
+        "Alverca do Ribatejo"
+      ]
+    },
+    "2619": {
+      "district": "Lisboa",
+      "localities": [
+        "Alverca do Ribatejo",
+        "Sobralinho"
+      ]
+    },
+    "2620": {
+      "district": "Lisboa",
+      "localities": [
+        "Olival Basto",
+        "Póvoa de Santo Adrião",
+        "Ramada"
+      ]
+    },
+    "2621": {
+      "district": "Lisboa",
+      "localities": [
+        "Póvoa de Santo Adrião"
+      ]
+    },
+    "2625": {
+      "district": "Lisboa",
+      "localities": [
+        "Póvoa de Santa Iria",
+        "Vialonga",
+        "Cabo de Vialonga",
+        "Forte da Casa",
+        "Fonte Santa"
+      ]
+    },
+    "2626": {
+      "district": "Lisboa",
+      "localities": [
+        "Vialonga",
+        "Póvoa de Santa Iria",
+        "Forte da Casa"
+      ]
+    },
+    "2628": {
+      "district": "Lisboa",
+      "localities": [
+        "Póvoa de Santa Iria"
+      ]
+    },
+    "2629": {
+      "district": "Lisboa",
+      "localities": [
+        "Póvoa de Santa Iria"
+      ]
+    },
+    "2630": {
+      "district": "Lisboa",
+      "localities": [
+        "Arruda dos Vinhos",
+        "Arranhó",
+        "Alcareia",
+        "A-do-Barriga",
+        "Quinta da Serra"
+      ]
+    },
+    "2634": {
+      "district": "Lisboa",
+      "localities": [
+        "Arruda dos Vinhos"
+      ]
+    },
+    "2635": {
+      "district": "Lisboa",
+      "localities": [
+        "Rio de Mouro",
+        "Vale Mourão",
+        "Albarraque",
+        "Rinchoa",
+        "Covas"
+      ]
+    },
+    "2639": {
+      "district": "Lisboa",
+      "localities": [
+        "Rio de Mouro",
+        "Albarraque",
+        "Talaíde"
+      ]
+    },
+    "2640": {
+      "district": "Lisboa",
+      "localities": [
+        "Mafra",
+        "Ribamar",
+        "Santo Isidoro",
+        "Ribeira de Ilhas",
+        "Safarujo"
+      ]
+    },
+    "2644": {
+      "district": "Lisboa",
+      "localities": [
+        "Mafra",
+        "Fontaínhas",
+        "Encarnação",
+        "Ribamar"
+      ]
+    },
+    "2645": {
+      "district": "Lisboa",
+      "localities": [
+        "Manique",
+        "Manique de Baixo",
+        "Linhó",
+        "Bicesse",
+        "Alcabideche"
+      ]
+    },
+    "2649": {
+      "district": "Lisboa",
+      "localities": [
+        "Manique",
+        "Alcabideche",
+        "Alcoitão",
+        "Amoreira",
+        "Carrascal de Manique"
+      ]
+    },
+    "2650": {
+      "district": "Lisboa",
+      "localities": [
+        "Amadora"
+      ]
+    },
+    "2654": {
+      "district": "Lisboa",
+      "localities": [
+        "Amadora"
+      ]
+    },
+    "2655": {
+      "district": "Lisboa",
+      "localities": [
+        "Ericeira",
+        "Fonte Boa da Brincosa",
+        "Barril",
+        "Pobral",
+        "Baleia"
+      ]
+    },
+    "2659": {
+      "district": "Lisboa",
+      "localities": [
+        "Ericeira"
+      ]
+    },
+    "2660": {
+      "district": "Lisboa",
+      "localities": [
+        "Frielas",
+        "Santo Antão do Tojal",
+        "Bairro Mato do Antão",
+        "Bairro Moinho Cantigolas",
+        "Casais do Mato Redondo"
+      ]
+    },
+    "2664": {
+      "district": "Lisboa",
+      "localities": [
+        "Marl",
+        "São Julião do Tojal",
+        "Santo Antão do Tojal"
+      ]
+    },
+    "2665": {
+      "district": "Lisboa",
+      "localities": [
+        "Malveira",
+        "Azueira",
+        "Quinta da Sardinheira do Roque",
+        "Caneira Velha",
+        "Casais de Santa Cristina"
+      ]
+    },
+    "2669": {
+      "district": "Lisboa",
+      "localities": [
+        "Vila Franca do Rosário"
+      ]
+    },
+    "2670": {
+      "district": "Lisboa",
+      "localities": [
+        "Santo Antão do Tojal",
+        "Loures",
+        "Montemor",
+        "À-dos-Cãos",
+        "Ponte de Lousa"
+      ]
+    },
+    "2674": {
+      "district": "Lisboa",
+      "localities": [
+        "Loures",
+        "Vila de Rei",
+        "Bucelas"
+      ]
+    },
+    "2675": {
+      "district": "Lisboa",
+      "localities": [
+        "Odivelas"
+      ]
+    },
+    "2680": {
+      "district": "Lisboa",
+      "localities": [
+        "Camarate",
+        "Catujal",
+        "Apelação",
+        "Unhos",
+        "Catujal Velho"
+      ]
+    },
+    "2681": {
+      "district": "Lisboa",
+      "localities": [
+        "Camarate"
+      ]
+    },
+    "2685": {
+      "district": "Lisboa",
+      "localities": [
+        "Prior Velho",
+        "Sacavém",
+        "Portela"
+      ]
+    },
+    "2689": {
+      "district": "Lisboa",
+      "localities": [
+        "Portela",
+        "Prior Velho",
+        "Sacavém"
+      ]
+    },
+    "2690": {
+      "district": "Lisboa",
+      "localities": [
+        "Santa Iria de Azóia"
+      ]
+    },
+    "2691": {
+      "district": "Lisboa",
+      "localities": [
+        "Santa Iria de Azóia"
+      ]
+    },
+    "2694": {
+      "district": "Lisboa",
+      "localities": [
+        "Santa Iria de Azóia"
+      ]
+    },
+    "2695": {
+      "district": "Lisboa",
+      "localities": [
+        "Bobadela",
+        "São João da Talha",
+        "Vale de Figueira"
+      ]
+    },
+    "2699": {
+      "district": "Lisboa",
+      "localities": [
+        "Bobadela",
+        "São João da Talha"
+      ]
+    },
+    "2700": {
+      "district": "Lisboa",
+      "localities": [
+        "Amadora"
+      ]
+    },
+    "2704": {
+      "district": "Lisboa",
+      "localities": [
+        "Amadora"
+      ]
+    },
+    "2705": {
+      "district": "Lisboa",
+      "localities": [
+        "Azoia",
+        "Almoçageme",
+        "Rodízio",
+        "Praia das Maçãs",
+        "Mucifal"
+      ]
+    },
+    "2706": {
+      "district": "Lisboa",
+      "localities": [
+        "Terrugem"
+      ]
+    },
+    "2709": {
+      "district": "Lisboa",
+      "localities": [
+        "Terrugem",
+        "São João das Lampas"
+      ]
+    },
+    "2710": {
+      "district": "Lisboa",
+      "localities": [
+        "Sintra",
+        "Linhó",
+        "Campo Raso",
+        "Morelinho",
+        "Carrascal"
+      ]
+    },
+    "2714": {
+      "district": "Lisboa",
+      "localities": [
+        "Sintra",
+        "São Pedro",
+        "Abrunheira",
+        "Linhó"
+      ]
+    },
+    "2715": {
+      "district": "Lisboa",
+      "localities": [
+        "Fação",
+        "Pero Pinheiro",
+        "Sabugo",
+        "Morelena",
+        "Palmeiros"
+      ]
+    },
+    "2719": {
+      "district": "Lisboa",
+      "localities": [
+        "Armés"
+      ]
+    },
+    "2720": {
+      "district": "Lisboa",
+      "localities": [
+        "Amadora"
+      ]
+    },
+    "2724": {
+      "district": "Lisboa",
+      "localities": [
+        "Amadora"
+      ]
+    },
+    "2725": {
+      "district": "Lisboa",
+      "localities": [
+        "Mem Martins",
+        "Algueirão",
+        "Mercês",
+        "Lourel"
+      ]
+    },
+    "2729": {
+      "district": "Lisboa",
+      "localities": [
+        "Mercês",
+        "Mem Martins",
+        "Algueirão"
+      ]
+    },
+    "2730": {
+      "district": "Lisboa",
+      "localities": [
+        "Tercena",
+        "Quinta da Moura",
+        "Queluz de Baixo",
+        "Valejas",
+        "Leceia"
+      ]
+    },
+    "2734": {
+      "district": "Lisboa",
+      "localities": [
+        "Queluz de Baixo",
+        "Barcarena"
+      ]
+    },
+    "2735": {
+      "district": "Lisboa",
+      "localities": [
+        "Agualva-Cacém",
+        "São Marcos",
+        "Vale Mourão"
+      ]
+    },
+    "2739": {
+      "district": "Lisboa",
+      "localities": [
+        "Agualva-Cacém",
+        "São Marcos"
+      ]
+    },
+    "2740": {
+      "district": "Lisboa",
+      "localities": [
+        "Vila Fria",
+        "Porto Salvo",
+        "Leião",
+        "Laje",
+        "Talaíde"
+      ]
+    },
+    "2744": {
+      "district": "Lisboa",
+      "localities": [
+        "Porto Salvo",
+        "Leião"
+      ]
+    },
+    "2745": {
+      "district": "Lisboa",
+      "localities": [
+        "Queluz",
+        "Pego Longo"
+      ]
+    },
+    "2749": {
+      "district": "Lisboa",
+      "localities": [
+        "Queluz"
+      ]
+    },
+    "2750": {
+      "district": "Lisboa",
+      "localities": [
+        "Cascais",
+        "Quinta da Marinha",
+        "Torre",
+        "Aldeia de Juzo",
+        "Areia"
+      ]
+    },
+    "2754": {
+      "district": "Lisboa",
+      "localities": [
+        "Cascais",
+        "Quinta da Marinha"
+      ]
+    },
+    "2755": {
+      "district": "Lisboa",
+      "localities": [
+        "Malveira da Serra",
+        "Murches",
+        "Alcabideche",
+        "Carrascal de Alvide",
+        "Amoreira"
+      ]
+    },
+    "2756": {
+      "district": "Lisboa",
+      "localities": [
+        "Alcabideche"
+      ]
+    },
+    "2760": {
+      "district": "Lisboa",
+      "localities": [
+        "Caxias",
+        "Laveiras",
+        "Murganhal"
+      ]
+    },
+    "2761": {
+      "district": "Lisboa",
+      "localities": [
+        "Caxias"
+      ]
+    },
+    "2765": {
+      "district": "Lisboa",
+      "localities": [
+        "Alcoitão",
+        "Alapraia",
+        "Atibá",
+        "Estoril",
+        "São Pedro do Estoril"
+      ]
+    },
+    "2769": {
+      "district": "Lisboa",
+      "localities": [
+        "São João do Estoril",
+        "Monte Estoril",
+        "Estoril"
+      ]
+    },
+    "2770": {
+      "district": "Lisboa",
+      "localities": [
+        "Paço de Arcos",
+        "Terrugem"
+      ]
+    },
+    "2774": {
+      "district": "Lisboa",
+      "localities": [
+        "Paço de Arcos"
+      ]
+    },
+    "2775": {
+      "district": "Lisboa",
+      "localities": [
+        "Rebelva",
+        "Madorna",
+        "Parede",
+        "Murtal",
+        "Penedo"
+      ]
+    },
+    "2779": {
+      "district": "Lisboa",
+      "localities": [
+        "Parede",
+        "Junqueiro",
+        "Carcavelos"
+      ]
+    },
+    "2780": {
+      "district": "Lisboa",
+      "localities": [
+        "Oeiras"
+      ]
+    },
+    "2784": {
+      "district": "Lisboa",
+      "localities": [
+        "Oeiras"
+      ]
+    },
+    "2785": {
+      "district": "Lisboa",
+      "localities": [
+        "Matos Cheirinhos",
+        "Madorna",
+        "Rebelva",
+        "Caparide",
+        "Trajouce"
+      ]
+    },
+    "2789": {
+      "district": "Lisboa",
+      "localities": [
+        "Abóboda",
+        "Matos Cheirinhos",
+        "Tires",
+        "Outeiro de Polima",
+        "Trajouce"
+      ]
+    },
+    "2790": {
+      "district": "Lisboa",
+      "localities": [
+        "Queijas",
+        "Carnaxide",
+        "Valejas",
+        "Linda-a-Pastora"
+      ]
+    },
+    "2794": {
+      "district": "Lisboa",
+      "localities": [
+        "Queijas",
+        "Carnaxide",
+        "Linda-a-Pastora"
+      ]
+    },
+    "2795": {
+      "district": "Lisboa",
+      "localities": [
+        "Carnaxide",
+        "Linda a Velha"
+      ]
+    },
+    "2799": {
+      "district": "Lisboa",
+      "localities": [
+        "Linda a Velha"
+      ]
+    },
+    "2800": {
+      "district": "Setúbal",
+      "localities": [
+        "Almada"
+      ]
+    },
+    "2804": {
+      "district": "Setúbal",
+      "localities": [
+        "Almada"
+      ]
+    },
+    "2805": {
+      "district": "Setúbal",
+      "localities": [
+        "Almada"
+      ]
+    },
+    "2809": {
+      "district": "Setúbal",
+      "localities": [
+        "Almada"
+      ]
+    },
+    "2810": {
+      "district": "Setúbal",
+      "localities": [
+        "Almada"
+      ]
+    },
+    "2814": {
+      "district": "Setúbal",
+      "localities": [
+        "Almada"
+      ]
+    },
+    "2815": {
+      "district": "Setúbal",
+      "localities": [
+        "Sobreda"
+      ]
+    },
+    "2819": {
+      "district": "Setúbal",
+      "localities": [
+        "Sobreda"
+      ]
+    },
+    "2820": {
+      "district": "Setúbal",
+      "localities": [
+        "Charneca de Caparica",
+        "Aroeira",
+        "Herdade da Aroeira"
+      ]
+    },
+    "2821": {
+      "district": "Setúbal",
+      "localities": [
+        "Charneca de Caparica"
+      ]
+    },
+    "2825": {
+      "district": "Setúbal",
+      "localities": [
+        "Charneca de Caparica",
+        "Monte de Caparica",
+        "Vila Nova de Caparica",
+        "Caparica",
+        "Lazarim"
+      ]
+    },
+    "2829": {
+      "district": "Setúbal",
+      "localities": [
+        "Costa de Caparica",
+        "Trafaria",
+        "Monte de Caparica",
+        "Lazarim"
+      ]
+    },
+    "2830": {
+      "district": "Setúbal",
+      "localities": [
+        "Barreiro",
+        "Quinta da Lomba",
+        "Santo André",
+        "Coina",
+        "Covas de Coina"
+      ]
+    },
+    "2834": {
+      "district": "Setúbal",
+      "localities": [
+        "Barreiro",
+        "Quinta da Lomba",
+        "Coina"
+      ]
+    },
+    "2835": {
+      "district": "Setúbal",
+      "localities": [
+        "Lavradio",
+        "Vila Chã",
+        "Santo António da Charneca",
+        "Cabeço Verde",
+        "Fonte do Feto"
+      ]
+    },
+    "2839": {
+      "district": "Setúbal",
+      "localities": [
+        "Lavradio"
+      ]
+    },
+    "2840": {
+      "district": "Setúbal",
+      "localities": [
+        "Torre da Marinha",
+        "Paio Pires",
+        "Casal do Marco",
+        "Farinheiras",
+        "Foros da Catrapona"
+      ]
+    },
+    "2844": {
+      "district": "Setúbal",
+      "localities": [
+        "Arrentela"
+      ]
+    },
+    "2845": {
+      "district": "Setúbal",
+      "localities": [
+        "Santa Marta de Corroios",
+        "Cruz de Pau",
+        "Foros de Amora",
+        "Paivas",
+        "Amora"
+      ]
+    },
+    "2855": {
+      "district": "Setúbal",
+      "localities": [
+        "Miratejo",
+        "Corroios",
+        "Santa Marta do Pinhal",
+        "Marisol",
+        "Vale Boeiro"
+      ]
+    },
+    "2860": {
+      "district": "Setúbal",
+      "localities": [
+        "Moita",
+        "Alhos Vedros",
+        "Barra Cheia",
+        "Cabeço Verde",
+        "Fonte do Feto"
+      ]
+    },
+    "2864": {
+      "district": "Setúbal",
+      "localities": [
+        "Moita",
+        "Chão Duro"
+      ]
+    },
+    "2865": {
+      "district": "Setúbal",
+      "localities": [
+        "Fernão Ferro",
+        "Foros da Catrapona",
+        "Quinta das Laranjeiras",
+        "Marco Grilo",
+        "Pinhal de Frades"
+      ]
+    },
+    "2870": {
+      "district": "Setúbal",
+      "localities": [
+        "Montijo",
+        "Bairro do Barrão",
+        "Samouco",
+        "Pau Queimado",
+        "Arce"
+      ]
+    },
+    "2890": {
+      "district": "Santarém",
+      "localities": [
+        "Bela Vista",
+        "Camarate",
+        "Porto Alto",
+        "Campo de Tiro",
+        "Vau"
+      ]
+    },
+    "2894": {
+      "district": "Setúbal",
+      "localities": [
+        "Alcochete"
+      ]
+    },
+    "2900": {
+      "district": "Setúbal",
+      "localities": [
+        "Setúbal"
+      ]
+    },
+    "2904": {
+      "district": "Setúbal",
+      "localities": [
+        "Setúbal"
+      ]
+    },
+    "2910": {
+      "district": "Setúbal",
+      "localities": [
+        "Setúbal",
+        "Mitrena"
+      ]
+    },
+    "2914": {
+      "district": "Setúbal",
+      "localities": [
+        "Setúbal"
+      ]
+    },
+    "2925": {
+      "district": "Setúbal",
+      "localities": [
+        "Parral",
+        "Azeitão",
+        "Brejos de Azeitão",
+        "Oleiros",
+        "Vila Nogueira de Azeitão"
+      ]
+    },
+    "2929": {
+      "district": "Setúbal",
+      "localities": [
+        "Vila Nogueira de Azeitão",
+        "Azeitão"
+      ]
+    },
+    "2950": {
+      "district": "Setúbal",
+      "localities": [
+        "Palmela",
+        "Palmela Gare",
+        "Brejos do Assa",
+        "Quinta do Anjo",
+        "Vale de Touros"
+      ]
+    },
+    "2951": {
+      "district": "Setúbal",
+      "localities": [
+        "Parque Industrial de Carrascas"
+      ]
+    },
+    "2954": {
+      "district": "Setúbal",
+      "localities": [
+        "Palmela",
+        "Vale de Cantadores",
+        "Vale do Alecrim",
+        "Palmela Gare",
+        "Poços"
+      ]
+    },
+    "2955": {
+      "district": "Setúbal",
+      "localities": [
+        "Pinhal Novo",
+        "Courela dos Pegos",
+        "Carregueira",
+        "Fonte da Vaca",
+        "Lagoa da Palha"
+      ]
+    },
+    "2959": {
+      "district": "Setúbal",
+      "localities": [
+        "Rio Frio"
+      ]
+    },
+    "2965": {
+      "district": "Évora",
+      "localities": [
+        "Landeira",
+        "Monte da Moinhola",
+        "Monte Novo",
+        "Quinta do Sousa",
+        "Nicolaus"
+      ]
+    },
+    "2970": {
+      "district": "Setúbal",
+      "localities": [
+        "Aldeia de Gatos",
+        "Almoinha",
+        "Santana",
+        "Alfarim",
+        "Caixas"
+      ]
+    },
+    "2975": {
+      "district": "Setúbal",
+      "localities": [
+        "Courelas da Brava",
+        "Casal do Sapo",
+        "Fontaínhas",
+        "Boa Água 3",
+        "Quinta do Conde"
+      ]
+    },
+    "2985": {
+      "district": "Setúbal",
+      "localities": [
+        "Canha",
+        "Foros da Boavista",
+        "Foros do Carrapatal",
+        "São Gabriel",
+        "Taipadas"
+      ]
+    },
+    "3000": {
+      "district": "Coimbra",
+      "localities": [
+        "Coimbra"
+      ]
+    },
+    "3004": {
+      "district": "Coimbra",
+      "localities": [
+        "Coimbra"
+      ]
+    },
+    "3020": {
+      "district": "Aveiro",
+      "localities": [
+        "Sargento Mor",
+        "Coimbra",
+        "Logo de Deus",
+        "Botão",
+        "Larçã"
+      ]
+    },
+    "3025": {
+      "district": "Coimbra",
+      "localities": [
+        "Coimbra",
+        "Andorinha",
+        "Casais de Vera Cruz",
+        "Ardazubre",
+        "Casal das Figueiras"
+      ]
+    },
+    "3030": {
+      "district": "Coimbra",
+      "localities": [
+        "Coimbra",
+        "Ceira",
+        "Sobral de Ceira",
+        "Vendas de Ceira",
+        "Cabouco"
+      ]
+    },
+    "3034": {
+      "district": "Coimbra",
+      "localities": [
+        "Coimbra"
+      ]
+    },
+    "3040": {
+      "district": "Coimbra",
+      "localities": [
+        "Coimbra",
+        "Cruz dos Morouços",
+        "Moinho de Vento",
+        "Casa Meada",
+        "Abelheira"
+      ]
+    },
+    "3044": {
+      "district": "Coimbra",
+      "localities": [
+        "Cernache"
+      ]
+    },
+    "3045": {
+      "district": "Coimbra",
+      "localities": [
+        "Coimbra",
+        "Ameal",
+        "Arzila",
+        "Vila Pouca do Campo",
+        "Lameira"
+      ]
+    },
+    "3049": {
+      "district": "Coimbra",
+      "localities": [
+        "Taveiro",
+        "Coimbra"
+      ]
+    },
+    "3050": {
+      "district": "Aveiro",
+      "localities": [
+        "Mealhada",
+        "Antes",
+        "Barcouço",
+        "Adões",
+        "Cavaleiros"
+      ]
+    },
+    "3054": {
+      "district": "Aveiro",
+      "localities": [
+        "Mealhada"
+      ]
+    },
+    "3060": {
+      "district": "Coimbra",
+      "localities": [
+        "Cantanhede",
+        "Ançã",
+        "Granja de Ançã",
+        "Manga da Granja",
+        "Gândara"
+      ]
+    },
+    "3064": {
+      "district": "Coimbra",
+      "localities": [
+        "Cantanhede"
+      ]
+    },
+    "3070": {
+      "district": "Coimbra",
+      "localities": [
+        "Arneiro",
+        "Carromeu",
+        "Casal de São Tomé",
+        "Cavadas",
+        "Cential"
+      ]
+    },
+    "3074": {
+      "district": "Coimbra",
+      "localities": [
+        "Mira"
+      ]
+    },
+    "3080": {
+      "district": "Coimbra",
+      "localities": [
+        "Figueira da Foz",
+        "Vais",
+        "Estremeira",
+        "Porto Sabroso",
+        "Tavarede"
+      ]
+    },
+    "3084": {
+      "district": "Coimbra",
+      "localities": [
+        "Figueira da Foz"
+      ]
+    },
+    "3090": {
+      "district": "Coimbra",
+      "localities": [
+        "Marinha das Ondas",
+        "Gala",
+        "Cova",
+        "Zona Industrial da Figueira da Foz",
+        "Caceira de Baixo"
+      ]
+    },
+    "3094": {
+      "district": "Coimbra",
+      "localities": [
+        "Cova",
+        "Marinha das Ondas"
+      ]
+    },
+    "3100": {
+      "district": "Leiria",
+      "localities": [
+        "Pombal",
+        "Casal da Rosa",
+        "Calvarias",
+        "Abelheira",
+        "Boiças"
+      ]
+    },
+    "3104": {
+      "district": "Leiria",
+      "localities": [
+        "Pombal"
+      ]
+    },
+    "3105": {
+      "district": "Leiria",
+      "localities": [
+        "Barros da Paz",
+        "Reis",
+        "Almagreira",
+        "Assanha da Paz",
+        "Barbas Novas"
+      ]
+    },
+    "3130": {
+      "district": "Coimbra",
+      "localities": [
+        "Alfarelos",
+        "Casal do Redinho",
+        "Colónia de Arnes",
+        "Granja do Ulmeiro",
+        "Brunhós"
+      ]
+    },
+    "3140": {
+      "district": "Coimbra",
+      "localities": [
+        "Carapinheira",
+        "Abrunheira",
+        "Carril",
+        "Presalves",
+        "Reveles"
+      ]
+    },
+    "3144": {
+      "district": "Coimbra",
+      "localities": [
+        "Montemor-o-Velho"
+      ]
+    },
+    "3150": {
+      "district": "Coimbra",
+      "localities": [
+        "Condeixa-A-Nova",
+        "Alvogadas",
+        "Anobra",
+        "Caneira",
+        "Casal Carrito"
+      ]
+    },
+    "3154": {
+      "district": "Coimbra",
+      "localities": [
+        "Condeixa-A-Nova"
+      ]
+    },
+    "3200": {
+      "district": "Coimbra",
+      "localities": [
+        "Lousã",
+        "Casal de Ermio",
+        "Alçaperna",
+        "Areias Novas",
+        "Barreiros"
+      ]
+    },
+    "3220": {
+      "district": "Coimbra",
+      "localities": [
+        "Miranda do Corvo",
+        "Quinta da Morada",
+        "Azenha",
+        "Casais de São Clemente",
+        "Casais de São Clememte"
+      ]
+    },
+    "3230": {
+      "district": "Coimbra",
+      "localities": [
+        "Bouça",
+        "Cabeça Redonda",
+        "Caneve",
+        "Casal Novo",
+        "Cavadas"
+      ]
+    },
+    "3234": {
+      "district": "Coimbra",
+      "localities": [
+        "Penela"
+      ]
+    },
+    "3240": {
+      "district": "Leiria",
+      "localities": [
+        "Ansião",
+        "Casal das Sousas",
+        "Brejo",
+        "Águas Férreas",
+        "Além da Ponte"
+      ]
+    },
+    "3250": {
+      "district": "Leiria",
+      "localities": [
+        "Almoster",
+        "Fonte Escusa",
+        "Castalejo",
+        "Aldeia Nova",
+        "Ariques"
+      ]
+    },
+    "3254": {
+      "district": "Leiria",
+      "localities": [
+        "Alvaiázere"
+      ]
+    },
+    "3260": {
+      "district": "Leiria",
+      "localities": [
+        "Venda do Henrique",
+        "Figueiró dos Vinhos",
+        "Abrunheira",
+        "Aguda",
+        "Além da Ribeira"
+      ]
+    },
+    "3270": {
+      "district": "Leiria",
+      "localities": [
+        "Adega",
+        "Altardo",
+        "Atalaia Cimeira",
+        "Atalaia Fundeira",
+        "Carvalheira Grande"
+      ]
+    },
+    "3280": {
+      "district": "Leiria",
+      "localities": [
+        "Valongo",
+        "Castanheira de Pêra",
+        "Sarzedas Vasco",
+        "Sarzedas de São Pedro",
+        "Gestosa Fundeira"
+      ]
+    },
+    "3300": {
+      "district": "Coimbra",
+      "localities": [
+        "Arganil",
+        "Alagoa",
+        "Aveleira",
+        "Barroca da Borralheira",
+        "Cadavais"
+      ]
+    },
+    "3305": {
+      "district": "Coimbra",
+      "localities": [
+        "Anceriz",
+        "Barril de Alva",
+        "Quinta do Pau",
+        "Benfeita",
+        "Deflores"
+      ]
+    },
+    "3320": {
+      "district": "Coimbra",
+      "localities": [
+        "Cabril",
+        "Foz Ribeiro",
+        "Malhou",
+        "Porto Égua",
+        "Praçais"
+      ]
+    },
+    "3330": {
+      "district": "Coimbra",
+      "localities": [
+        "Góis",
+        "Sandinha",
+        "Tarrastal",
+        "Cabreira",
+        "Cadafaz"
+      ]
+    },
+    "3334": {
+      "district": "Coimbra",
+      "localities": [
+        "Góis"
+      ]
+    },
+    "3350": {
+      "district": "Coimbra",
+      "localities": [
+        "Arrifana",
+        "Balteiro",
+        "Carvalho",
+        "Casais",
+        "Casal das Adegas"
+      ]
+    },
+    "3360": {
+      "district": "Coimbra",
+      "localities": [
+        "Espinheira",
+        "Ameal",
+        "Aveledo",
+        "Caldures",
+        "Capitorno"
+      ]
+    },
+    "3400": {
+      "district": "Coimbra",
+      "localities": [
+        "Oliveira do Hospital",
+        "Biqueiro",
+        "Catraia de São Paio",
+        "Gavinhos de Baixo",
+        "Vendas de Gavinhos"
+      ]
+    },
+    "3404": {
+      "district": "Coimbra",
+      "localities": [
+        "Oliveira do Hospital"
+      ]
+    },
+    "3405": {
+      "district": "Coimbra",
+      "localities": [
+        "Bobadela",
+        "Fiais da Beira",
+        "Ervedal da Beira",
+        "Póvoa de São Cosme",
+        "Quinta dos Amiais"
+      ]
+    },
+    "3420": {
+      "district": "Coimbra",
+      "localities": [
+        "Tábua",
+        "Azere",
+        "Espadanal",
+        "Lageosa",
+        "Vila Seca"
+      ]
+    },
+    "3430": {
+      "district": "Viseu",
+      "localities": [
+        "Carregal do Sal",
+        "Fiais da Telha",
+        "Vila Meã",
+        "Oliveira do Conde",
+        "Matilreira"
+      ]
+    },
+    "3440": {
+      "district": "Viseu",
+      "localities": [
+        "Santa Comba Dão",
+        "Nova Foz do Dão",
+        "Bairro dos Patricios",
+        "Cagido",
+        "Chamadouro"
+      ]
+    },
+    "3450": {
+      "district": "Viseu",
+      "localities": [
+        "Crafuncho",
+        "Almaça",
+        "Alcordal",
+        "Cercosa",
+        "Galhardo"
+      ]
+    },
+    "3460": {
+      "district": "Viseu",
+      "localities": [
+        "Tondela",
+        "Molelos",
+        "Canas",
+        "Canas de Santa Maria",
+        "Casainho"
+      ]
+    },
+    "3464": {
+      "district": "Viseu",
+      "localities": [
+        "Tondela",
+        "Molelos",
+        "Senhor dos Aflitos"
+      ]
+    },
+    "3465": {
+      "district": "Viseu",
+      "localities": [
+        "Amieira",
+        "Arnosa",
+        "Barreiro de Besteiros",
+        "Borralhal",
+        "Corveira"
+      ]
+    },
+    "3475": {
+      "district": "Viseu",
+      "localities": [
+        "Paranho de Arca",
+        "Arca",
+        "Areal de Arca",
+        "Covelo de Arca",
+        "Póvoa de Arca"
+      ]
+    },
+    "3500": {
+      "district": "Viseu",
+      "localities": [
+        "São João de Lourosa",
+        "Viseu",
+        "Bairro da Bela Vista",
+        "Casal Jusão",
+        "Casal Meão"
+      ]
+    },
+    "3504": {
+      "district": "Viseu",
+      "localities": [
+        "Viseu",
+        "São João de Lourosa"
+      ]
+    },
+    "3505": {
+      "district": "Viseu",
+      "localities": [
+        "Brufe",
+        "Coucinheiro",
+        "Casal",
+        "Mata",
+        "Travasso"
+      ]
+    },
+    "3510": {
+      "district": "Viseu",
+      "localities": [
+        "Viseu",
+        "Boa Aldeia",
+        "Couto de Baixo",
+        "Dade",
+        "Mosteirinho"
+      ]
+    },
+    "3514": {
+      "district": "Viseu",
+      "localities": [
+        "Viseu",
+        "Fonte Arcada"
+      ]
+    },
+    "3515": {
+      "district": "Viseu",
+      "localities": [
+        "Viseu",
+        "Travanca da Bodiosa",
+        "Oliveira de Baixo",
+        "Queirela",
+        "Aval"
+      ]
+    },
+    "3519": {
+      "district": "Viseu",
+      "localities": [
+        "Viseu"
+      ]
+    },
+    "3520": {
+      "district": "Viseu",
+      "localities": [
+        "Nelas",
+        "Algeraz",
+        "Folhadal",
+        "Caldas de Felgueiras",
+        "Póvoa da Roçada"
+      ]
+    },
+    "3525": {
+      "district": "Viseu",
+      "localities": [
+        "Canas de Senhorim",
+        "Caldas da Felgueira",
+        "Póvoa de Santo António",
+        "Urgeiriça",
+        "Vale de Madeiros"
+      ]
+    },
+    "3530": {
+      "district": "Viseu",
+      "localities": [
+        "Abrunhosa-a-velha",
+        "Gouveia Gare",
+        "Vila Mendo de Tavares",
+        "Aldeia de Carvalho",
+        "Casal Mendo"
+      ]
+    },
+    "3534": {
+      "district": "Viseu",
+      "localities": [
+        "Mangualde",
+        "Moimenta de Maceira Dão"
+      ]
+    },
+    "3550": {
+      "district": "Viseu",
+      "localities": [
+        "Penalva do Castelo",
+        "Antas",
+        "Miuzela",
+        "Rosela",
+        "Aldeia das Posses"
+      ]
+    },
+    "3560": {
+      "district": "Viseu",
+      "localities": [
+        "Sátão",
+        "Águas Boas",
+        "Avelal",
+        "Barra",
+        "Decermilo"
+      ]
+    },
+    "3570": {
+      "district": "Guarda",
+      "localities": [
+        "Açores",
+        "Aguiar da Beira",
+        "Coja",
+        "Fonte Arcadinha",
+        "Fumadinha"
+      ]
+    },
+    "3600": {
+      "district": "Viseu",
+      "localities": [
+        "Castro Daire",
+        "Almofala",
+        "Bustelo",
+        "Alva",
+        "Boa Vista"
+      ]
+    },
+    "3610": {
+      "district": "Viseu",
+      "localities": [
+        "Tarouca",
+        "Boavista",
+        "Costa",
+        "Dalvares",
+        "Outeiro"
+      ]
+    },
+    "3620": {
+      "district": "Viseu",
+      "localities": [
+        "Moimenta da Beira",
+        "Aldeia de Nacomba",
+        "Alvite",
+        "Espinheiro",
+        "Porto da Nave"
+      ]
+    },
+    "3624": {
+      "district": "Viseu",
+      "localities": [
+        "Moimenta da Beira"
+      ]
+    },
+    "3630": {
+      "district": "Viseu",
+      "localities": [
+        "Antas",
+        "Beselga",
+        "Castainço",
+        "Granja",
+        "Minas do Ouro"
+      ]
+    },
+    "3640": {
+      "district": "Guarda",
+      "localities": [
+        "Guilheiro",
+        "Sernancelhe",
+        "Arnas",
+        "Cimo de Aldeia",
+        "Lugar"
+      ]
+    },
+    "3650": {
+      "district": "Viseu",
+      "localities": [
+        "Quinta das Marras",
+        "Alhais",
+        "Alhais de Baixo",
+        "Fráguas",
+        "Escaleira"
+      ]
+    },
+    "3660": {
+      "district": "Viseu",
+      "localities": [
+        "Costeiras",
+        "Igreja",
+        "Lagea",
+        "Outeiro",
+        "Picoto"
+      ]
+    },
+    "3670": {
+      "district": "Viseu",
+      "localities": [
+        "Zona Industrial Monte Cavalo",
+        "Mouta de Baixo",
+        "Abelheira",
+        "Agros",
+        "Cabo Vila"
+      ]
+    },
+    "3680": {
+      "district": "Viseu",
+      "localities": [
+        "Arcozelo das Maias",
+        "Borralhais",
+        "Cadavais",
+        "Chão do Vintém",
+        "Feitalinho"
+      ]
+    },
+    "3684": {
+      "district": "Viseu",
+      "localities": [
+        "Vilarinho"
+      ]
+    },
+    "3700": {
+      "district": "Aveiro",
+      "localities": [
+        "Arrifana",
+        "Casais",
+        "Casal",
+        "Cavadas",
+        "Corujeira"
+      ]
+    },
+    "3701": {
+      "district": "Aveiro",
+      "localities": [
+        "São João da Madeira"
+      ]
+    },
+    "3720": {
+      "district": "Aveiro",
+      "localities": [
+        "Alto da Fábrica",
+        "Oliveira de Azeméis",
+        "Carreira",
+        "Paçô",
+        "São Martinho"
+      ]
+    },
+    "3730": {
+      "district": "Aveiro",
+      "localities": [
+        "Vale de Cambra",
+        "Arões",
+        "Cabrum",
+        "Campo de Arca",
+        "Carvalhal do Chão"
+      ]
+    },
+    "3740": {
+      "district": "Aveiro",
+      "localities": [
+        "Zona Industrial de Padrões",
+        "Bouça",
+        "Bouço",
+        "Carrazedo do Vouga",
+        "Quinta Nova"
+      ]
+    },
+    "3744": {
+      "district": "Aveiro",
+      "localities": [
+        "Sever do Vouga",
+        "Vale da Anta"
+      ]
+    },
+    "3750": {
+      "district": "Aveiro",
+      "localities": [
+        "Zona Industrial En 1 Norte",
+        "Alcafaz",
+        "Caselho",
+        "Corga da Serra",
+        "Bertufo"
+      ]
+    },
+    "3754": {
+      "district": "Aveiro",
+      "localities": [
+        "Águeda"
+      ]
+    },
+    "3770": {
+      "district": "Aveiro",
+      "localities": [
+        "Recamonde",
+        "Azurveira",
+        "Barreira",
+        "Cabeço",
+        "Picada de Bustos"
+      ]
+    },
+    "3774": {
+      "district": "Aveiro",
+      "localities": [
+        "Oliveira do Bairro"
+      ]
+    },
+    "3780": {
+      "district": "Aveiro",
+      "localities": [
+        "Anadia",
+        "Amoreira da Gândara",
+        "Grou",
+        "Madureira",
+        "Madureirinha"
+      ]
+    },
+    "3800": {
+      "district": "Aveiro",
+      "localities": [
+        "Aveiro",
+        "Monte do Paço",
+        "Cabeço",
+        "Cacia",
+        "Póvoa do Paço"
+      ]
+    },
+    "3804": {
+      "district": "Aveiro",
+      "localities": [
+        "Aveiro"
+      ]
+    },
+    "3810": {
+      "district": "Aveiro",
+      "localities": [
+        "Aveiro",
+        "Nariz",
+        "Verba",
+        "Vessada",
+        "Mamodeiro"
+      ]
+    },
+    "3814": {
+      "district": "Aveiro",
+      "localities": [
+        "Aveiro"
+      ]
+    },
+    "3830": {
+      "district": "Aveiro",
+      "localities": [
+        "Gafanha da Encarnação",
+        "Ervosas",
+        "Gafanha da Boavista",
+        "Gafanha de Aquém",
+        "Ílhavo"
+      ]
+    },
+    "3840": {
+      "district": "Aveiro",
+      "localities": [
+        "Vagos",
+        "Cabecinhas",
+        "Choca do Mar",
+        "Calvão",
+        "Canto"
+      ]
+    },
+    "3850": {
+      "district": "Aveiro",
+      "localities": [
+        "Albergaria-A-Velha",
+        "Sobreiro",
+        "Zona Industrial de Albergaria-A-Velha",
+        "Frias",
+        "Frias de Baixo"
+      ]
+    },
+    "3860": {
+      "district": "Aveiro",
+      "localities": [
+        "Estarreja",
+        "Avanca",
+        "Veiros",
+        "Pardilhó",
+        "Eco Parque Empresarial de Estarreja"
+      ]
+    },
+    "3864": {
+      "district": "Aveiro",
+      "localities": [
+        "Estarreja"
+      ]
+    },
+    "3865": {
+      "district": "Aveiro",
+      "localities": [
+        "Canelas",
+        "Fermelã",
+        "Salreu"
+      ]
+    },
+    "3870": {
+      "district": "Aveiro",
+      "localities": [
+        "Agro",
+        "Breja Baixo",
+        "Breja Cima",
+        "Touregas",
+        "Casal"
+      ]
+    },
+    "3880": {
+      "district": "Aveiro",
+      "localities": [
+        "Ovar",
+        "São João",
+        "Sobral",
+        "Válega",
+        "Salgueiral de Cima"
+      ]
+    },
+    "3884": {
+      "district": "Aveiro",
+      "localities": [
+        "Ovar",
+        "São João"
+      ]
+    },
+    "3885": {
+      "district": "Aveiro",
+      "localities": [
+        "Arada",
+        "Cortegaça",
+        "Esmoriz",
+        "Maceda"
+      ]
+    },
+    "4000": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4049": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4050": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4099": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4100": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4149": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4150": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4169": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4199": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4200": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4249": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4250": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4269": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4300": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4349": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4350": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4369": {
+      "district": "Porto",
+      "localities": [
+        "Porto"
+      ]
+    },
+    "4400": {
+      "district": "Porto",
+      "localities": [
+        "Vila Nova de Gaia"
+      ]
+    },
+    "4404": {
+      "district": "Porto",
+      "localities": [
+        "Vila Nova de Gaia"
+      ]
+    },
+    "4405": {
+      "district": "Porto",
+      "localities": [
+        "Vila Nova de Gaia"
+      ]
+    },
+    "4409": {
+      "district": "Porto",
+      "localities": [
+        "Vila Nova de Gaia"
+      ]
+    },
+    "4410": {
+      "district": "Porto",
+      "localities": [
+        "Arcozelo",
+        "Serzedo",
+        "São Félix da Marinha",
+        "Canelas"
+      ]
+    },
+    "4414": {
+      "district": "Porto",
+      "localities": [
+        "Canelas",
+        "Serzedo",
+        "São Félix da Marinha"
+      ]
+    },
+    "4415": {
+      "district": "Porto",
+      "localities": [
+        "Grijó",
+        "Perosinho",
+        "Seixezelo",
+        "Pedroso",
+        "Sermonde"
+      ]
+    },
+    "4420": {
+      "district": "Porto",
+      "localities": [
+        "São Pedro da Cova",
+        "Gondomar",
+        "Valbom"
+      ]
+    },
+    "4424": {
+      "district": "Porto",
+      "localities": [
+        "Gondomar"
+      ]
+    },
+    "4425": {
+      "district": "Porto",
+      "localities": [
+        "Maia"
+      ]
+    },
+    "4430": {
+      "district": "Porto",
+      "localities": [
+        "Vila Nova de Gaia",
+        "Avintes"
+      ]
+    },
+    "4434": {
+      "district": "Porto",
+      "localities": [
+        "Vila Nova de Gaia",
+        "Avintes"
+      ]
+    },
+    "4435": {
+      "district": "Porto",
+      "localities": [
+        "Rio Tinto",
+        "Baguim do Monte"
+      ]
+    },
+    "4440": {
+      "district": "Porto",
+      "localities": [
+        "Campo",
+        "Valongo",
+        "Sobrado",
+        "Couce"
+      ]
+    },
+    "4445": {
+      "district": "Porto",
+      "localities": [
+        "Ermesinde",
+        "Alfena"
+      ]
+    },
+    "4450": {
+      "district": "Porto",
+      "localities": [
+        "Matosinhos"
+      ]
+    },
+    "4454": {
+      "district": "Porto",
+      "localities": [
+        "Matosinhos"
+      ]
+    },
+    "4455": {
+      "district": "Porto",
+      "localities": [
+        "Lavra",
+        "Perafita",
+        "Santa Cruz do Bispo"
+      ]
+    },
+    "4459": {
+      "district": "Porto",
+      "localities": [
+        "Perafita"
+      ]
+    },
+    "4460": {
+      "district": "Porto",
+      "localities": [
+        "Guifões",
+        "Senhora da Hora",
+        "Custóias"
+      ]
+    },
+    "4464": {
+      "district": "Porto",
+      "localities": [
+        "Senhora da Hora"
+      ]
+    },
+    "4465": {
+      "district": "Porto",
+      "localities": [
+        "São Mamede de Infesta",
+        "Leça do Balio"
+      ]
+    },
+    "4470": {
+      "district": "Porto",
+      "localities": [
+        "Maia"
+      ]
+    },
+    "4471": {
+      "district": "Porto",
+      "localities": [
+        "Maia"
+      ]
+    },
+    "4474": {
+      "district": "Porto",
+      "localities": [
+        "Maia"
+      ]
+    },
+    "4475": {
+      "district": "Porto",
+      "localities": [
+        "Maia"
+      ]
+    },
+    "4477": {
+      "district": "Porto",
+      "localities": [
+        "Maia"
+      ]
+    },
+    "4479": {
+      "district": "Porto",
+      "localities": [
+        "Maia"
+      ]
+    },
+    "4480": {
+      "district": "Porto",
+      "localities": [
+        "Vila do Conde",
+        "Touguinhó",
+        "Arcos",
+        "Árvore",
+        "Azurara"
+      ]
+    },
+    "4484": {
+      "district": "Porto",
+      "localities": [
+        "Touguinha"
+      ]
+    },
+    "4485": {
+      "district": "Porto",
+      "localities": [
+        "Guilhabreu",
+        "Aveleda",
+        "Fornelo",
+        "Mindelo",
+        "Canidelo"
+      ]
+    },
+    "4486": {
+      "district": "Porto",
+      "localities": [
+        "Mindelo",
+        "Modivas",
+        "Macieira da Maia",
+        "Vilar do Pinheiro",
+        "Vilar"
+      ]
+    },
+    "4490": {
+      "district": "Porto",
+      "localities": [
+        "Póvoa de Varzim",
+        "Argivai",
+        "Bom Sucesso"
+      ]
+    },
+    "4495": {
+      "district": "Porto",
+      "localities": [
+        "Póvoa de Varzim",
+        "Navais",
+        "Amorim",
+        "Terroso"
+      ]
+    },
+    "4500": {
+      "district": "Aveiro",
+      "localities": [
+        "Espinho",
+        "Nogueira da Regedoura"
+      ]
+    },
+    "4504": {
+      "district": "Aveiro",
+      "localities": [
+        "Espinho"
+      ]
+    },
+    "4505": {
+      "district": "Aveiro",
+      "localities": [
+        "Argoncilhe",
+        "Fiães",
+        "Lobão",
+        "Barreiro",
+        "Cavadas"
+      ]
+    },
+    "4510": {
+      "district": "Porto",
+      "localities": [
+        "Jovim",
+        "Fânzeres",
+        "São Pedro da Cova"
+      ]
+    },
+    "4515": {
+      "district": "Porto",
+      "localities": [
+        "Covelo",
+        "Foz Sousa",
+        "Lomba",
+        "Medas",
+        "Melres"
+      ]
+    },
+    "4520": {
+      "district": "Aveiro",
+      "localities": [
+        "Roligo",
+        "Escapães",
+        "Além do Rio",
+        "Espargo de Baixo",
+        "Barracão"
+      ]
+    },
+    "4525": {
+      "district": "Aveiro",
+      "localities": [
+        "Vilares",
+        "Mosteiro",
+        "Canedo",
+        "Sobreda",
+        "Rebordelo"
+      ]
+    },
+    "4535": {
+      "district": "Aveiro",
+      "localities": [
+        "Lourosa",
+        "Mozelos",
+        "Paços de Brandão",
+        "Santa Maria de Lamas",
+        "Oleiros"
+      ]
+    },
+    "4540": {
+      "district": "Aveiro",
+      "localities": [
+        "Arouca",
+        "Albergaria da Serra",
+        "Castanheira",
+        "Mizarela",
+        "Ribeira"
+      ]
+    },
+    "4550": {
+      "district": "Aveiro",
+      "localities": [
+        "Castelo de Paiva",
+        "Bairros",
+        "Carreiros",
+        "Feirão",
+        "São Martinho de Sardoura"
+      ]
+    },
+    "4560": {
+      "district": "Porto",
+      "localities": [
+        "Penafiel",
+        "Galegos",
+        "Abragão",
+        "Bustelo",
+        "Irivo"
+      ]
+    },
+    "4564": {
+      "district": "Porto",
+      "localities": [
+        "Penafiel",
+        "Paço de Sousa"
+      ]
+    },
+    "4570": {
+      "district": "Porto",
+      "localities": [
+        "Balazar",
+        "Rates",
+        "Estela",
+        "Laundos"
+      ]
+    },
+    "4575": {
+      "district": "Porto",
+      "localities": [
+        "Alpendorada e Matos",
+        "Torrão",
+        "Várzea do Douro",
+        "Eja",
+        "Boelhe"
+      ]
+    },
+    "4580": {
+      "district": "Porto",
+      "localities": [
+        "Mouriz",
+        "Paredes",
+        "Duas Igrejas",
+        "Vilela",
+        "Beire"
+      ]
+    },
+    "4585": {
+      "district": "Porto",
+      "localities": [
+        "Aguiar de Sousa",
+        "Baltar",
+        "Vandoma",
+        "Gandra",
+        "Recarei"
+      ]
+    },
+    "4590": {
+      "district": "Porto",
+      "localities": [
+        "Paços de Ferreira",
+        "Carvalhosa",
+        "Lamoso",
+        "Codessos",
+        "Figueiró"
+      ]
+    },
+    "4594": {
+      "district": "Porto",
+      "localities": [
+        "Paços de Ferreira"
+      ]
+    },
+    "4595": {
+      "district": "Porto",
+      "localities": [
+        "Arreigada",
+        "Frazão",
+        "Seroa",
+        "Eiriz",
+        "Meixomil"
+      ]
+    },
+    "4599": {
+      "district": "Porto",
+      "localities": [
+        "Seroa"
+      ]
+    },
+    "4600": {
+      "district": "Porto",
+      "localities": [
+        "Amarante",
+        "Aboadela",
+        "Aboim",
+        "Ansiães",
+        "Bustelo"
+      ]
+    },
+    "4605": {
+      "district": "Porto",
+      "localities": [
+        "Vila Meã",
+        "Mancelos",
+        "Bacelo",
+        "Boucinhas",
+        "Calçada"
+      ]
+    },
+    "4610": {
+      "district": "Porto",
+      "localities": [
+        "Felgueiras",
+        "Caramos",
+        "Friande",
+        "Jugueiros",
+        "Lagares"
+      ]
+    },
+    "4614": {
+      "district": "Porto",
+      "localities": [
+        "Felgueiras"
+      ]
+    },
+    "4615": {
+      "district": "Braga",
+      "localities": [
+        "Agilde",
+        "Alto da Lixa",
+        "Guardinhas",
+        "Água Nova",
+        "Arrifana"
+      ]
+    },
+    "4620": {
+      "district": "Braga",
+      "localities": [
+        "Santa Eulália",
+        "Lousada",
+        "Casais",
+        "Alvarenga",
+        "Aveleda"
+      ]
+    },
+    "4624": {
+      "district": "Porto",
+      "localities": [
+        "Lousada"
+      ]
+    },
+    "4625": {
+      "district": "Porto",
+      "localities": [
+        "Ariz",
+        "Penha Longa",
+        "Favões",
+        "Paços de Gaiolo",
+        "Vila Boa do Bispo"
+      ]
+    },
+    "4630": {
+      "district": "Porto",
+      "localities": [
+        "Marco de Canaveses",
+        "Avessadas",
+        "Manhuncelos",
+        "Paredes de Viadores",
+        "Maureles"
+      ]
+    },
+    "4634": {
+      "district": "Porto",
+      "localities": [
+        "Marco de Canaveses"
+      ]
+    },
+    "4635": {
+      "district": "Porto",
+      "localities": [
+        "Banho e Carvalhosa",
+        "Constance",
+        "Tabuado",
+        "Folhada",
+        "Santo Isidoro"
+      ]
+    },
+    "4640": {
+      "district": "Porto",
+      "localities": [
+        "Baião",
+        "Ancede",
+        "São Tomé de Covelas",
+        "Lage",
+        "Vinha de Rechão"
+      ]
+    },
+    "4650": {
+      "district": "Porto",
+      "localities": [
+        "Aião",
+        "Airães",
+        "Barrosas",
+        "Lordelo",
+        "Pedreira"
+      ]
+    },
+    "4660": {
+      "district": "Viseu",
+      "localities": [
+        "Resende",
+        "Adega",
+        "Bairral",
+        "Areeiro",
+        "Caldas de Aregos"
+      ]
+    },
+    "4664": {
+      "district": "Viseu",
+      "localities": [
+        "Resende"
+      ]
+    },
+    "4690": {
+      "district": "Viseu",
+      "localities": [
+        "Cinfães",
+        "Alhões",
+        "Bustelo",
+        "Arrabalde de Bouças",
+        "Bouça"
+      ]
+    },
+    "4700": {
+      "district": "Braga",
+      "localities": [
+        "Braga",
+        "Palmeira",
+        "Padim da Graça",
+        "Parada de Tibães",
+        "São Paio Merelim"
+      ]
+    },
+    "4704": {
+      "district": "Braga",
+      "localities": [
+        "Braga",
+        "São Pedro Merelim"
+      ]
+    },
+    "4705": {
+      "district": "Braga",
+      "localities": [
+        "Arentim",
+        "Sequeira",
+        "Esporões",
+        "Braga",
+        "Aveleda"
+      ]
+    },
+    "4709": {
+      "district": "Braga",
+      "localities": [
+        "Celeirós",
+        "Braga",
+        "Aveleda",
+        "Sequeira",
+        "Ruílhe"
+      ]
+    },
+    "4710": {
+      "district": "Braga",
+      "localities": [
+        "Braga",
+        "Crespos",
+        "Santa Lucrécia de Algeriz",
+        "Adaúfe",
+        "Navarra"
+      ]
+    },
+    "4714": {
+      "district": "Braga",
+      "localities": [
+        "Braga"
+      ]
+    },
+    "4715": {
+      "district": "Braga",
+      "localities": [
+        "Braga",
+        "Outeiro",
+        "Pedralva",
+        "São Mamede de Este",
+        "Sobreposta"
+      ]
+    },
+    "4719": {
+      "district": "Braga",
+      "localities": [
+        "Braga"
+      ]
+    },
+    "4720": {
+      "district": "Braga",
+      "localities": [
+        "Vilela",
+        "Seramil",
+        "Torre",
+        "Rendufe",
+        "Prozelo"
+      ]
+    },
+    "4730": {
+      "district": "Braga",
+      "localities": [
+        "Vila Verde",
+        "Cervães",
+        "Fonte Mulhe",
+        "Poça da Carvalha",
+        "Real"
+      ]
+    },
+    "4740": {
+      "district": "Braga",
+      "localities": [
+        "Barqueiros",
+        "Esposende",
+        "Azevedo",
+        "Estrada",
+        "Guilheta"
+      ]
+    },
+    "4745": {
+      "district": "Porto",
+      "localities": [
+        "Alvarelhos",
+        "São Mamede Coronado",
+        "Guidões",
+        "Muro",
+        "São Romão do Coronado"
+      ]
+    },
+    "4750": {
+      "district": "Braga",
+      "localities": [
+        "Barcelos",
+        "Abade de Neiva",
+        "Tamel (São Pedro Fins)",
+        "Aborim",
+        "Oliveira"
+      ]
+    },
+    "4754": {
+      "district": "Braga",
+      "localities": [
+        "Barcelos"
+      ]
+    },
+    "4755": {
+      "district": "Braga",
+      "localities": [
+        "Adães",
+        "Lages",
+        "Covelo",
+        "Rio Covo",
+        "Areias de Vilar"
+      ]
+    },
+    "4760": {
+      "district": "Braga",
+      "localities": [
+        "Vila Nova de Famalicão",
+        "Balaida",
+        "Poço",
+        "Brufe",
+        "Gondifelos"
+      ]
+    },
+    "4763": {
+      "district": "Braga",
+      "localities": [
+        "Ribeirão"
+      ]
+    },
+    "4764": {
+      "district": "Braga",
+      "localities": [
+        "Vila Nova de Famalicão"
+      ]
+    },
+    "4765": {
+      "district": "Braga",
+      "localities": [
+        "Guardizela",
+        "Serzedelo",
+        "Bairro",
+        "Oliveira São Mateus",
+        "Carreira"
+      ]
+    },
+    "4770": {
+      "district": "Braga",
+      "localities": [
+        "Abade de Vermoim",
+        "Mouquim",
+        "São Paio de Seide",
+        "São Miguel Seide",
+        "Vale de São Martinho"
+      ]
+    },
+    "4775": {
+      "district": "Braga",
+      "localities": [
+        "Chavão",
+        "Cambeses",
+        "São Miguel da Carreira",
+        "Fonte Coberta",
+        "Grimancelos"
+      ]
+    },
+    "4780": {
+      "district": "Porto",
+      "localities": [
+        "Santo Tirso",
+        "Areias",
+        "Burgães",
+        "Santa Cristina Couto",
+        "São Miguel Couto"
+      ]
+    },
+    "4785": {
+      "district": "Porto",
+      "localities": [
+        "São Martinho Bougado",
+        "Covelas",
+        "Santiago do Bougado"
+      ]
+    },
+    "4795": {
+      "district": "Porto",
+      "localities": [
+        "Vila das Aves",
+        "Roriz",
+        "Rebordões",
+        "São Mamede de Negrelos",
+        "São Martinho do Campo"
+      ]
+    },
+    "4800": {
+      "district": "Braga",
+      "localities": [
+        "Guimarães",
+        "Atães",
+        "Gominhães",
+        "Gonça",
+        "Gondomar"
+      ]
+    },
+    "4804": {
+      "district": "Braga",
+      "localities": [
+        "Guimarães"
+      ]
+    },
+    "4805": {
+      "district": "Braga",
+      "localities": [
+        "Balazar",
+        "Barco",
+        "Brito",
+        "Caldas das Taipas",
+        "Ronfe"
+      ]
+    },
+    "4809": {
+      "district": "Braga",
+      "localities": [
+        "Sande São Lourenço",
+        "Barco",
+        "Brito",
+        "Ponte",
+        "Briteiros Santa Leocádia"
+      ]
+    },
+    "4810": {
+      "district": "Braga",
+      "localities": [
+        "Guimarães",
+        "Calvos",
+        "Pinheiro",
+        "Abação de São Tomé",
+        "Gémeos"
+      ]
+    },
+    "4814": {
+      "district": "Braga",
+      "localities": [
+        "Guimarães",
+        "Serzedo"
+      ]
+    },
+    "4815": {
+      "district": "Braga",
+      "localities": [
+        "São Faustino",
+        "Moreira de Cónegos",
+        "Lordelo",
+        "Conde",
+        "Vizela"
+      ]
+    },
+    "4820": {
+      "district": "Braga",
+      "localities": [
+        "Argontim",
+        "Bolada",
+        "Lobão",
+        "Lameira",
+        "Rego"
+      ]
+    },
+    "4824": {
+      "district": "Braga",
+      "localities": [
+        "Fafe"
+      ]
+    },
+    "4825": {
+      "district": "Porto",
+      "localities": [
+        "Agrela",
+        "Água Longa",
+        "Lamelas",
+        "Carreira",
+        "Guimarei"
+      ]
+    },
+    "4830": {
+      "district": "Braga",
+      "localities": [
+        "Póvoa de Lanhoso",
+        "Águas Santas",
+        "Ajude",
+        "Brunhais",
+        "Sobradelo da Goma"
+      ]
+    },
+    "4835": {
+      "district": "Braga",
+      "localities": [
+        "Guimarães",
+        "Gondar",
+        "Tabuadelo",
+        "Nespereira",
+        "Gandarela"
+      ]
+    },
+    "4839": {
+      "district": "Braga",
+      "localities": [
+        "Nespereira",
+        "Guimarães"
+      ]
+    },
+    "4840": {
+      "district": "Braga",
+      "localities": [
+        "São Pantaleão",
+        "Quintães",
+        "Piconço",
+        "Pena",
+        "Levandeira"
+      ]
+    },
+    "4845": {
+      "district": "Braga",
+      "localities": [
+        "Lijó",
+        "Coutinho",
+        "Outeiro",
+        "Pedreirinha",
+        "Torre"
+      ]
+    },
+    "4850": {
+      "district": "Braga",
+      "localities": [
+        "Vieira do Minho",
+        "Anissó",
+        "Cernados",
+        "Fundevila",
+        "Outeiro"
+      ]
+    },
+    "4860": {
+      "district": "Braga",
+      "localities": [
+        "Refojos de Basto",
+        "Abadim",
+        "Ponte da Ranha",
+        "Ponte Nova",
+        "Porto D'Olho"
+      ]
+    },
+    "4870": {
+      "district": "Vila Real",
+      "localities": [
+        "Alvadia",
+        "Favais",
+        "Lamas",
+        "Alijó",
+        "Canedo"
+      ]
+    },
+    "4880": {
+      "district": "Vila Real",
+      "localities": [
+        "Atei",
+        "Anta",
+        "Bilhó",
+        "Bobal",
+        "Cavernelhe"
+      ]
+    },
+    "4890": {
+      "district": "Braga",
+      "localities": [
+        "Celorico de Basto",
+        "Arnoia",
+        "Suarribas",
+        "Afães",
+        "Alvarães"
+      ]
+    },
+    "4900": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Viana do Castelo",
+        "Afife",
+        "Carreço"
+      ]
+    },
+    "4904": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Viana do Castelo"
+      ]
+    },
+    "4905": {
+      "district": "Braga",
+      "localities": [
+        "Aldreu",
+        "Balugães",
+        "Durrães",
+        "Fragoso",
+        "Palme"
+      ]
+    },
+    "4910": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Caminha",
+        "Âncora",
+        "Sobral",
+        "Arga de Baixo",
+        "Coutada"
+      ]
+    },
+    "4914": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Caminha"
+      ]
+    },
+    "4920": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Campos",
+        "Candemil",
+        "Cornes",
+        "Covas",
+        "Gondar"
+      ]
+    },
+    "4924": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Vila Nova de Cerveira"
+      ]
+    },
+    "4925": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Viana do Castelo",
+        "Meixedo",
+        "Outeiro",
+        "Amonde",
+        "Cardielos"
+      ]
+    },
+    "4930": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Gandra",
+        "Arão",
+        "Boivão",
+        "Cerdal",
+        "Cubos"
+      ]
+    },
+    "4935": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Viana do Castelo",
+        "Neiva",
+        "Vila Nova de Anha",
+        "Mazarefes",
+        "Castelo do Neiva"
+      ]
+    },
+    "4939": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Neiva"
+      ]
+    },
+    "4940": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Agualonga",
+        "Cabanas",
+        "Cambeiro",
+        "Carreira",
+        "Carvalhido"
+      ]
+    },
+    "4944": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Paredes de Coura"
+      ]
+    },
+    "4950": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Monção",
+        "Talho",
+        "Touroa",
+        "Chorente",
+        "Lage"
+      ]
+    },
+    "4960": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Vila",
+        "Souto",
+        "Charneca",
+        "Granja",
+        "Canda"
+      ]
+    },
+    "4964": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Vila"
+      ]
+    },
+    "4970": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Aboim",
+        "Barral",
+        "Bouças",
+        "Choças (Aboim)",
+        "Costa do Monte"
+      ]
+    },
+    "4974": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Arcos de Valdevez",
+        "Casas Novas - Giela",
+        "Ribeirinho",
+        "Monte Aval",
+        "Ataúde"
+      ]
+    },
+    "4980": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Coto",
+        "Caçapedro",
+        "Cachagoe",
+        "Cambão",
+        "Cartõe"
+      ]
+    },
+    "4990": {
+      "district": "Viana do Castelo",
+      "localities": [
+        "Ponte de Lima",
+        "Antepaço - Arcozelo",
+        "Arco da Geia - Arcozelo",
+        "Armada - Arcozelo",
+        "Barrosas - Arcozelo"
+      ]
+    },
+    "5000": {
+      "district": "Vila Real",
+      "localities": [
+        "Vila Real",
+        "Vilarinho de Tanha",
+        "Magalhã",
+        "Estalagem",
+        "Senhor do Bom Caminho"
+      ]
+    },
+    "5004": {
+      "district": "Vila Real",
+      "localities": [
+        "Vila Nova de Cima",
+        "Vila Real"
+      ]
+    },
+    "5030": {
+      "district": "Vila Real",
+      "localities": [
+        "Alvações do Corgo",
+        "Avidagos",
+        "Azinheira",
+        "Bairrel",
+        "Balcão"
+      ]
+    },
+    "5040": {
+      "district": "Porto",
+      "localities": [
+        "Teixeira",
+        "Teixeiró",
+        "Caldinhas",
+        "Casas Novas",
+        "Toqueira"
+      ]
+    },
+    "5050": {
+      "district": "Vila Real",
+      "localities": [
+        "Peso da Régua",
+        "Muro",
+        "Amendoeira",
+        "Covelinhas",
+        "Fontelas"
+      ]
+    },
+    "5054": {
+      "district": "Vila Real",
+      "localities": [
+        "Peso da Régua"
+      ]
+    },
+    "5060": {
+      "district": "Vila Real",
+      "localities": [
+        "Calvário",
+        "Celeirós",
+        "Abrecovo",
+        "Gouvinhas",
+        "Ordonho"
+      ]
+    },
+    "5070": {
+      "district": "Vila Real",
+      "localities": [
+        "Alijó",
+        "Granja",
+        "Presandães",
+        "Quinta da Carcuda",
+        "Quinta da Carregal"
+      ]
+    },
+    "5085": {
+      "district": "Vila Real",
+      "localities": [
+        "Cruz",
+        "Casal de Loivos",
+        "Pinhão",
+        "Quinta do Corval",
+        "Quinta do Bonfim"
+      ]
+    },
+    "5090": {
+      "district": "Vila Real",
+      "localities": [
+        "Candedo",
+        "Martim",
+        "Monfebres",
+        "Porrais",
+        "Sobreira"
+      ]
+    },
+    "5100": {
+      "district": "Viseu",
+      "localities": [
+        "Lamego",
+        "Agra",
+        "Balsemão",
+        "Baúves",
+        "Candedo"
+      ]
+    },
+    "5110": {
+      "district": "Viseu",
+      "localities": [
+        "Barroca",
+        "Aldeia de Baixo",
+        "Aldeia de Cima",
+        "Barracão",
+        "Calvário"
+      ]
+    },
+    "5114": {
+      "district": "Viseu",
+      "localities": [
+        "Barroca",
+        "Armamar"
+      ]
+    },
+    "5120": {
+      "district": "Viseu",
+      "localities": [
+        "Tabuaço",
+        "Adorigo",
+        "Serra",
+        "Quinta do Valongo",
+        "Buraco de Água"
+      ]
+    },
+    "5130": {
+      "district": "Viseu",
+      "localities": [
+        "Castanheiro do Sul",
+        "Quinta das Aranhas",
+        "Ervedosa do Douro",
+        "Bateiras",
+        "Casais do Douro"
+      ]
+    },
+    "5140": {
+      "district": "Bragança",
+      "localities": [
+        "Carrazeda de Ansiães",
+        "Amedo",
+        "Areias",
+        "Beira Grande",
+        "Quinta dos Canais"
+      ]
+    },
+    "5150": {
+      "district": "Guarda",
+      "localities": [
+        "Almendra",
+        "Caldeira",
+        "Castelo Melhor",
+        "Orgal",
+        "Chãs"
+      ]
+    },
+    "5155": {
+      "district": "Guarda",
+      "localities": [
+        "Cedovim",
+        "São Mamede",
+        "Custóias",
+        "Freixo de Numão",
+        "Horta"
+      ]
+    },
+    "5160": {
+      "district": "Bragança",
+      "localities": [
+        "Torre de Moncorvo",
+        "Quinta da Silveira",
+        "Sequeiros",
+        "Quinta do Constancio",
+        "Açoreira"
+      ]
+    },
+    "5164": {
+      "district": "Bragança",
+      "localities": [
+        "Torre de Moncorvo"
+      ]
+    },
+    "5180": {
+      "district": "Bragança",
+      "localities": [
+        "Fornos",
+        "Freixo de Espada à Cinta",
+        "Lagoaça",
+        "Quinta Simões",
+        "Minas da Fonte Santa"
+      ]
+    },
+    "5200": {
+      "district": "Bragança",
+      "localities": [
+        "Mogadouro",
+        "Azinhoso",
+        "Sampaio",
+        "Viduedo",
+        "Bemposta"
+      ]
+    },
+    "5210": {
+      "district": "Bragança",
+      "localities": [
+        "Miranda do Douro",
+        "Cicouro",
+        "Constantim",
+        "Cércio",
+        "Duas Igrejas"
+      ]
+    },
+    "5225": {
+      "district": "Bragança",
+      "localities": [
+        "Atenor",
+        "Teixeira",
+        "Águas Vivas",
+        "Palaçoulo",
+        "Prado Gatão"
+      ]
+    },
+    "5230": {
+      "district": "Bragança",
+      "localities": [
+        "Vimioso",
+        "Vale de Algoso",
+        "Algoso",
+        "Angueira",
+        "Argozelo"
+      ]
+    },
+    "5300": {
+      "district": "Bragança",
+      "localities": [
+        "Bragança",
+        "Quinta da Seara",
+        "Samil",
+        "Moinho dos Padres",
+        "Quinta do Paiote"
+      ]
+    },
+    "5301": {
+      "district": "Bragança",
+      "localities": [
+        "Bragança"
+      ]
+    },
+    "5320": {
+      "district": "Bragança",
+      "localities": [
+        "Vinhais",
+        "Alvaredos",
+        "Celas",
+        "Mós",
+        "Negreda"
+      ]
+    },
+    "5335": {
+      "district": "Bragança",
+      "localities": [
+        "Agrochão",
+        "Aboá",
+        "Candedo",
+        "Espinhoso",
+        "Curopos"
+      ]
+    },
+    "5340": {
+      "district": "Bragança",
+      "localities": [
+        "Macedo de Cavaleiros",
+        "Ala",
+        "Brinco",
+        "Carrapatinha",
+        "Meles"
+      ]
+    },
+    "5350": {
+      "district": "Bragança",
+      "localities": [
+        "Valtelheiro",
+        "Alfândega da Fé",
+        "Portela",
+        "Castelo",
+        "Agrobom"
+      ]
+    },
+    "5360": {
+      "district": "Bragança",
+      "localities": [
+        "Assares",
+        "Benlhevai",
+        "Candoso",
+        "Carvalho de Egas",
+        "Folgares"
+      ]
+    },
+    "5370": {
+      "district": "Bragança",
+      "localities": [
+        "Mirandela",
+        "Abambres",
+        "Vale de Juncal",
+        "Vale de Martinho",
+        "Abreiro"
+      ]
+    },
+    "5374": {
+      "district": "Bragança",
+      "localities": [
+        "Mirandela"
+      ]
+    },
+    "5385": {
+      "district": "Bragança",
+      "localities": [
+        "Aguieiras",
+        "Casario",
+        "Chairos",
+        "Cimo de Vila",
+        "Corriça"
+      ]
+    },
+    "5400": {
+      "district": "Vila Real",
+      "localities": [
+        "Chaves",
+        "Abobeleira",
+        "Cando",
+        "Fonte do Leite",
+        "Santa Cruz"
+      ]
+    },
+    "5425": {
+      "district": "Vila Real",
+      "localities": [
+        "Anelhe",
+        "Rebordondo",
+        "Souto Velho",
+        "Arcossó",
+        "Loivos"
+      ]
+    },
+    "5430": {
+      "district": "Vila Real",
+      "localities": [
+        "Valpaços",
+        "Fonte Mercê",
+        "Água Revês",
+        "Brunhais",
+        "Carreiro Martinho"
+      ]
+    },
+    "5445": {
+      "district": "Vila Real",
+      "localities": [
+        "Argeriz",
+        "Midões",
+        "Pereiro",
+        "Ribas",
+        "Vale de Espinho"
+      ]
+    },
+    "5450": {
+      "district": "Vila Real",
+      "localities": [
+        "Vila Pouca de Aguiar",
+        "Castanheiro",
+        "Brangada",
+        "Silveira",
+        "Lagedo"
+      ]
+    },
+    "5460": {
+      "district": "Vila Real",
+      "localities": [
+        "Alturas do Barroso",
+        "Boticas",
+        "Atilho",
+        "Vilarinho Seco",
+        "Ardãos"
+      ]
+    },
+    "5470": {
+      "district": "Vila Real",
+      "localities": [
+        "Montalegre",
+        "Azevedo",
+        "Bosto Chão",
+        "Vila",
+        "Cavalos"
+      ]
+    },
+    "6000": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Castelo Branco",
+        "Almaceda",
+        "Lameirinha",
+        "Martim Branco",
+        "Padrão"
+      ]
+    },
+    "6004": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Castelo Branco"
+      ]
+    },
+    "6005": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Alcains",
+        "Escalos de Baixo",
+        "Escalos de Cima",
+        "Bairro das Flores",
+        "Caminho do Tanque"
+      ]
+    },
+    "6030": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Vila Velha de Ródão",
+        "Monte da Coutada",
+        "Sarnadas-Gare",
+        "Carepa",
+        "Fratel"
+      ]
+    },
+    "6040": {
+      "district": "Portalegre",
+      "localities": [
+        "Atalaia",
+        "Alvisquer",
+        "Areia",
+        "Arriacha Cimeira",
+        "Arriacha Fundeira"
+      ]
+    },
+    "6050": {
+      "district": "Portalegre",
+      "localities": [
+        "Alpalhão",
+        "Carvalhal",
+        "Barragem do Fratel",
+        "Albarrol",
+        "Alto da Taipa"
+      ]
+    },
+    "6060": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Idanha-A-Nova",
+        "Alcafozes",
+        "Aldeia de Santa Margarida",
+        "Idanha-a-Velha",
+        "Medelim"
+      ]
+    },
+    "6090": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Penamacor",
+        "Águas",
+        "Aldeia do Bispo",
+        "Aldeia de João Pires",
+        "Aranhas"
+      ]
+    },
+    "6100": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Sertã",
+        "Ameixoeira",
+        "Arrifana",
+        "Bailão",
+        "Barcoila"
+      ]
+    },
+    "6110": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Abrunheiro Grande",
+        "Abrunheiro Pequeno",
+        "Cabeça do Poço",
+        "Fonte das Eiras",
+        "Fouto"
+      ]
+    },
+    "6120": {
+      "district": "Santarém",
+      "localities": [
+        "Mação",
+        "Alpalhão",
+        "Avessada",
+        "Barca da Amieira",
+        "Barragem da Pracana"
+      ]
+    },
+    "6150": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Proença-a-Nova",
+        "Alvito da Beira",
+        "Cerejeira",
+        "Daspera",
+        "Herdade"
+      ]
+    },
+    "6160": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Oleiros",
+        "Vale dos Vascos",
+        "Álvaro",
+        "Bichinheira",
+        "Corujeira"
+      ]
+    },
+    "6185": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Bogas de Baixo",
+        "Urgueiro",
+        "Maxial da Ladeira",
+        "Renjeiro",
+        "Janeiro de Cima"
+      ]
+    },
+    "6200": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Covilhã",
+        "Tortosendo",
+        "Aldeia do Souto",
+        "Dominguizo",
+        "Ferro"
+      ]
+    },
+    "6201": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Covilhã"
+      ]
+    },
+    "6215": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Barco",
+        "Bouça",
+        "Cortes de Baixo",
+        "Cortes do Meio",
+        "Ourondinho"
+      ]
+    },
+    "6225": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Aldeia São Francisco de Assis",
+        "Barroca Grande",
+        "Casegas",
+        "Cambões",
+        "Casal de Santa Terezinha"
+      ]
+    },
+    "6230": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Ourondo",
+        "Relvas",
+        "Fundão",
+        "Alcaide",
+        "Estação de Alcaide"
+      ]
+    },
+    "6250": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Belmonte",
+        "Alto São João",
+        "Belmonte Gare",
+        "Fonte Soldado",
+        "Gaia"
+      ]
+    },
+    "6260": {
+      "district": "Guarda",
+      "localities": [
+        "Avesseira",
+        "Caldas de Manteigas",
+        "Fonte Santa",
+        "Manteigas",
+        "Outeiro"
+      ]
+    },
+    "6264": {
+      "district": "Guarda",
+      "localities": [
+        "Manteigas"
+      ]
+    },
+    "6270": {
+      "district": "Guarda",
+      "localities": [
+        "Seia",
+        "Aguincho",
+        "Alvoco da Serra",
+        "Outeiro da Vinha",
+        "Vasco Esteves de Cima"
+      ]
+    },
+    "6274": {
+      "district": "Guarda",
+      "localities": [
+        "Seia"
+      ]
+    },
+    "6285": {
+      "district": "Guarda",
+      "localities": [
+        "Teixeira",
+        "Teixeira de Baixo",
+        "Abitureira",
+        "Assentada do Chão Novo",
+        "Baiol"
+      ]
+    },
+    "6290": {
+      "district": "Guarda",
+      "localities": [
+        "Gouveia",
+        "Aldeias",
+        "Alrote",
+        "São Cosmado",
+        "Eiras"
+      ]
+    },
+    "6294": {
+      "district": "Guarda",
+      "localities": [
+        "Gouveia"
+      ]
+    },
+    "6300": {
+      "district": "Guarda",
+      "localities": [
+        "Guarda",
+        "Quinta dos Pombais",
+        "Catraia",
+        "Adão",
+        "Albardo"
+      ]
+    },
+    "6301": {
+      "district": "Guarda",
+      "localities": [
+        "Guarda",
+        "Vila Cortês do Mondego"
+      ]
+    },
+    "6320": {
+      "district": "Castelo Branco",
+      "localities": [
+        "Alizo",
+        "Meimão",
+        "Sabugal",
+        "Águas Belas",
+        "Espinhal"
+      ]
+    },
+    "6324": {
+      "district": "Guarda",
+      "localities": [
+        "Cerdeira",
+        "Sabugal",
+        "Quinta da Costa",
+        "Rapoula do Côa"
+      ]
+    },
+    "6350": {
+      "district": "Guarda",
+      "localities": [
+        "Aldeia Nova",
+        "Azinhal",
+        "Junça",
+        "Leomil",
+        "Ansul"
+      ]
+    },
+    "6355": {
+      "district": "Guarda",
+      "localities": [
+        "Vilar Formoso",
+        "Ade",
+        "Monte da Velha",
+        "Amoreira",
+        "Cabreira"
+      ]
+    },
+    "6360": {
+      "district": "Guarda",
+      "localities": [
+        "Açores",
+        "Aldeia Rica",
+        "Quinta do Pomar",
+        "Estrada de Açores",
+        "Baraçal"
+      ]
+    },
+    "6370": {
+      "district": "Guarda",
+      "localities": [
+        "Algodres",
+        "Furtado",
+        "Rancozinho",
+        "Quinta do Ródão",
+        "Casal Vasco"
+      ]
+    },
+    "6400": {
+      "district": "Guarda",
+      "localities": [
+        "Pinhel",
+        "Abadia",
+        "Cheiras",
+        "Miragaia",
+        "Trocheiros"
+      ]
+    },
+    "6420": {
+      "district": "Guarda",
+      "localities": [
+        "Trancoso",
+        "São Martinho",
+        "Alcudra",
+        "Aldeia Nova",
+        "Aldeia Velha"
+      ]
+    },
+    "6424": {
+      "district": "Guarda",
+      "localities": [
+        "Trancoso"
+      ]
+    },
+    "6430": {
+      "district": "Guarda",
+      "localities": [
+        "Marialva",
+        "Aveloso",
+        "Barreira",
+        "Gateira",
+        "Carvalhal"
+      ]
+    },
+    "6440": {
+      "district": "Guarda",
+      "localities": [
+        "Figueira Castelo Rodrigo",
+        "Algodres",
+        "Almofala",
+        "Castelo Rodrigo",
+        "Convento de Santa Maria de Aguiar"
+      ]
+    },
+    "7000": {
+      "district": "Évora",
+      "localities": [
+        "Évora",
+        "Nossa Senhora Graça do Divor",
+        "Foros da Carvalhas",
+        "Freguises",
+        "Nossa Senhora da Boa Fé"
+      ]
+    },
+    "7004": {
+      "district": "Évora",
+      "localities": [
+        "Évora"
+      ]
+    },
+    "7005": {
+      "district": "Évora",
+      "localities": [
+        "Évora",
+        "São Manços",
+        "Monte Paços Saraiva",
+        "Monte das Romeiras",
+        "Monte do Seixinho"
+      ]
+    },
+    "7009": {
+      "district": "Évora",
+      "localities": [
+        "Évora"
+      ]
+    },
+    "7040": {
+      "district": "Évora",
+      "localities": [
+        "Arraiolos",
+        "Monte da Amendoeira",
+        "São Gregório",
+        "Horta do Chaveiro",
+        "Horta dos Mosqueiros"
+      ]
+    },
+    "7050": {
+      "district": "Évora",
+      "localities": [
+        "Montemor-O-Novo",
+        "Almografes",
+        "Amoreira da Torre",
+        "Basilio e Escudeiro",
+        "Foros da Adua"
+      ]
+    },
+    "7080": {
+      "district": "Évora",
+      "localities": [
+        "Vendas Novas",
+        "Afeiteira",
+        "Bairro Lino de Carvalho",
+        "Bombel",
+        "Courela do Outeiro"
+      ]
+    },
+    "7090": {
+      "district": "Évora",
+      "localities": [
+        "Alcáçovas",
+        "Estrada da Cruzinha",
+        "Horta Rossio do Pinheiro",
+        "Monte Chão da Casinha",
+        "Monte da Várzea"
+      ]
+    },
+    "7100": {
+      "district": "Évora",
+      "localities": [
+        "Estremoz",
+        "Arcos",
+        "Monte da Vinha Grande",
+        "Monte dos Alens",
+        "Monte da Herdadinha"
+      ]
+    },
+    "7150": {
+      "district": "Évora",
+      "localities": [
+        "Borba",
+        "Nora",
+        "Cova do Vento",
+        "Azenha da Quinta",
+        "Azenha dos Mós"
+      ]
+    },
+    "7160": {
+      "district": "Évora",
+      "localities": [
+        "Vila Viçosa",
+        "Bencatel",
+        "Aldeia da Freira",
+        "Azenha da Catucha",
+        "Cavaleira"
+      ]
+    },
+    "7170": {
+      "district": "Évora",
+      "localities": [
+        "Redondo",
+        "Foros da Fonte Seca",
+        "Vinhas",
+        "Santa Susana",
+        "Monte Branco"
+      ]
+    },
+    "7200": {
+      "district": "Évora",
+      "localities": [
+        "Aldeia da Venda",
+        "Aldeia das Pias",
+        "Monte da Gaga",
+        "Monte da Defesa da Pedra Alçada",
+        "Monte Vale Pereiro"
+      ]
+    },
+    "7220": {
+      "district": "Évora",
+      "localities": [
+        "Portel",
+        "Alqueva",
+        "Amieira",
+        "Monte Figueira",
+        "Monte do Trigo"
+      ]
+    },
+    "7230": {
+      "district": "Beja",
+      "localities": [
+        "Barrancos",
+        "Monte da Viadeira",
+        "Arrancadas",
+        "Ponte das Russianas",
+        "Parque Empresarial de Barrancos"
+      ]
+    },
+    "7240": {
+      "district": "Évora",
+      "localities": [
+        "Baldio da Granja",
+        "Granja",
+        "Monte de Câncer",
+        "Monte de Galeana",
+        "Luz"
+      ]
+    },
+    "7244": {
+      "district": "Évora",
+      "localities": [
+        "Mourão"
+      ]
+    },
+    "7250": {
+      "district": "Évora",
+      "localities": [
+        "Montes das Ferrarias",
+        "Monte da Bentinha",
+        "Monte da Chameira",
+        "Monte da Palmeira",
+        "Monte da Boa Vista"
+      ]
+    },
+    "7300": {
+      "district": "Portalegre",
+      "localities": [
+        "Portalegre",
+        "Monte Frei Álvaro",
+        "Ribeira de Nisa",
+        "Boi de Água",
+        "Alagoa"
+      ]
+    },
+    "7301": {
+      "district": "Portalegre",
+      "localities": [
+        "Portalegre"
+      ]
+    },
+    "7320": {
+      "district": "Portalegre",
+      "localities": [
+        "Póvoa e Meadas",
+        "Fragosa",
+        "Quinta da Bela Vista",
+        "Quinta do Bispo",
+        "Castelo de Vide"
+      ]
+    },
+    "7330": {
+      "district": "Portalegre",
+      "localities": [
+        "Barretos",
+        "Beirã",
+        "Bica",
+        "Cabril",
+        "Chorilhas"
+      ]
+    },
+    "7340": {
+      "district": "Portalegre",
+      "localities": [
+        "Arronches",
+        "Casas Novas",
+        "Granja do Peral",
+        "Monte da Falagueira",
+        "Monte das Furadas"
+      ]
+    },
+    "7350": {
+      "district": "Portalegre",
+      "localities": [
+        "Elvas",
+        "Casas Novas",
+        "Pedras Negras",
+        "Horta da Taça de Prata",
+        "Horta das Alcaçarias"
+      ]
+    },
+    "7354": {
+      "district": "Portalegre",
+      "localities": [
+        "Elvas"
+      ]
+    },
+    "7370": {
+      "district": "Portalegre",
+      "localities": [
+        "Campo Maior",
+        "Godinha",
+        "Monte do Pelica",
+        "Monte do Tiago",
+        "Monte do Poejo"
+      ]
+    },
+    "7374": {
+      "district": "Portalegre",
+      "localities": [
+        "Campo Maior"
+      ]
+    },
+    "7400": {
+      "district": "Portalegre",
+      "localities": [
+        "Ponte de Sor",
+        "Galveias",
+        "Ribeira das Vinhas",
+        "Arneiro",
+        "Pinheiro"
+      ]
+    },
+    "7425": {
+      "district": "Portalegre",
+      "localities": [
+        "Abertas de Baixo",
+        "Abertas de Cima",
+        "Peta",
+        "Carvalhoso",
+        "Gavião"
+      ]
+    },
+    "7430": {
+      "district": "Portalegre",
+      "localities": [
+        "Aldeia da Mata",
+        "Crato",
+        "Pisão",
+        "Monte da Velha",
+        "Flor da Rosa"
+      ]
+    },
+    "7440": {
+      "district": "Portalegre",
+      "localities": [
+        "Alter do Chão",
+        "Alter Pedroso",
+        "Coudelaria",
+        "Herdade da Lameira",
+        "Herdade da Murtosa"
+      ]
+    },
+    "7450": {
+      "district": "Portalegre",
+      "localities": [
+        "Monforte",
+        "Assumar",
+        "Monte Grande",
+        "Monte das Naves",
+        "Monte dos Mosqueteiros"
+      ]
+    },
+    "7460": {
+      "district": "Portalegre",
+      "localities": [
+        "Fronteira",
+        "Cabeço de Vide",
+        "Sulfurea",
+        "Vale da Seda",
+        "Vale Maceiras"
+      ]
+    },
+    "7470": {
+      "district": "Portalegre",
+      "localities": [
+        "Sousel",
+        "Cano",
+        "Herdade da Macabra",
+        "Horta da Comenda",
+        "Horta do Negrinho"
+      ]
+    },
+    "7480": {
+      "district": "Portalegre",
+      "localities": [
+        "Caliço",
+        "Courela das Almas",
+        "Covões",
+        "Gracia Vaz",
+        "Marcolos"
+      ]
+    },
+    "7490": {
+      "district": "Évora",
+      "localities": [
+        "Mora",
+        "Brotas",
+        "Cabeção",
+        "Vale de Pegas",
+        "Quinta de São Julião"
+      ]
+    },
+    "7500": {
+      "district": "Setúbal",
+      "localities": [
+        "Vila Nova de Santo André",
+        "Aldeia de Santo André",
+        "Azinhal",
+        "Bairro Novo",
+        "Brescos"
+      ]
+    },
+    "7520": {
+      "district": "Setúbal",
+      "localities": [
+        "Zona Industrial Ligeira 2",
+        "Sines",
+        "Afeiteira",
+        "Alagoínha",
+        "Anorgirinho"
+      ]
+    },
+    "7540": {
+      "district": "Setúbal",
+      "localities": [
+        "Santiago do Cacém",
+        "Abela",
+        "Estalagem Velha",
+        "Monte Vale da Cruz",
+        "Monte Sobrado"
+      ]
+    },
+    "7555": {
+      "district": "Setúbal",
+      "localities": [
+        "Abertas",
+        "Aldeia do Cano",
+        "Ameixeiras",
+        "Courela do Poço",
+        "Areal"
+      ]
+    },
+    "7565": {
+      "district": "Setúbal",
+      "localities": [
+        "Alvalade",
+        "Fábrica Orisul",
+        "Monte da Ameira",
+        "Monte Vale de Santiago",
+        "Várzea de São Romão"
+      ]
+    },
+    "7570": {
+      "district": "Setúbal",
+      "localities": [
+        "Grândola",
+        "Azinheira dos Barros",
+        "Herdade do Azinhal",
+        "Lousal",
+        "Monte da Tapada"
+      ]
+    },
+    "7580": {
+      "district": "Setúbal",
+      "localities": [
+        "Alcácer do Sal",
+        "Arez",
+        "Foros de Albergaria",
+        "Santa Catarina dos Sítimos",
+        "Vale de Guiso"
+      ]
+    },
+    "7595": {
+      "district": "Setúbal",
+      "localities": [
+        "Batão",
+        "Cortes da Venda",
+        "Herdade Garcia Freire",
+        "Monte da Casa Branca",
+        "Monte da Herdade dos Frades"
+      ]
+    },
+    "7600": {
+      "district": "Beja",
+      "localities": [
+        "Aljustrel",
+        "Carregueiro",
+        "Corte Vicente Anes",
+        "Estação Caminhos de Ferro",
+        "Focinho de Cão"
+      ]
+    },
+    "7630": {
+      "district": "Beja",
+      "localities": [
+        "Odemira",
+        "A de Mateus",
+        "Alcaria do Alto",
+        "Algoceira",
+        "Almograve"
+      ]
+    },
+    "7645": {
+      "district": "Beja",
+      "localities": [
+        "Águas Ferrenhas",
+        "Alagoachos",
+        "Aldeamento Moinho da Asneira",
+        "Ameiralinho",
+        "Bogaga"
+      ]
+    },
+    "7665": {
+      "district": "Beja",
+      "localities": [
+        "Corte Sevilha",
+        "Está Bem",
+        "Estômbar",
+        "João Martins",
+        "Vale Piteiras"
+      ]
+    },
+    "7670": {
+      "district": "Beja",
+      "localities": [
+        "Alcarias",
+        "Conceição",
+        "Carvalheiras",
+        "Funcheira",
+        "Garvão"
+      ]
+    },
+    "7700": {
+      "district": "Beja",
+      "localities": [
+        "Almodôvar",
+        "Cerca da Portela",
+        "Cerca da Pedreira",
+        "Cerca da Oliveira",
+        "Cerca do Marcelino"
+      ]
+    },
+    "7750": {
+      "district": "Beja",
+      "localities": [
+        "Mértola",
+        "Água Salgada",
+        "Aipo",
+        "Alcaria Ruiva",
+        "Algodor"
+      ]
+    },
+    "7754": {
+      "district": "Beja",
+      "localities": [
+        "Mértola"
+      ]
+    },
+    "7780": {
+      "district": "Beja",
+      "localities": [
+        "Castro Verde",
+        "Aivados",
+        "Casével",
+        "Estação de Ourique",
+        "Monte Novo do Visconde"
+      ]
+    },
+    "7800": {
+      "district": "Beja",
+      "localities": [
+        "Beja",
+        "Monte do Bailabem",
+        "Quinta da Saudade",
+        "Horta da Corna",
+        "Monte do Guizo"
+      ]
+    },
+    "7801": {
+      "district": "Beja",
+      "localities": [
+        "Beja"
+      ]
+    },
+    "7830": {
+      "district": "Beja",
+      "localities": [
+        "Serpa",
+        "Aldeia do Pinto",
+        "Californias Novas",
+        "Crespo",
+        "Monte da Charneca"
+      ]
+    },
+    "7860": {
+      "district": "Beja",
+      "localities": [
+        "Moura",
+        "Ladeira Branca",
+        "Barragem de Alqueva",
+        "Pomarinho das Cinco Oliveiras",
+        "Horta da Bica do Leão"
+      ]
+    },
+    "7864": {
+      "district": "Beja",
+      "localities": [
+        "Moura"
+      ]
+    },
+    "7875": {
+      "district": "Beja",
+      "localities": [
+        "Monte da Fonte dos Arcos",
+        "Monte Vale Vinagrinho",
+        "Safara",
+        "Herdade da Negrita",
+        "Herdade da Pereira"
+      ]
+    },
+    "7885": {
+      "district": "Beja",
+      "localities": [
+        "Amareleja",
+        "Póvoa de São Miguel",
+        "Azeiteira",
+        "Bombas",
+        "Bracieira"
+      ]
+    },
+    "7900": {
+      "district": "Beja",
+      "localities": [
+        "Ferreira do Alentejo",
+        "Alfundão",
+        "Peroguarda",
+        "Monte da Amendoeira",
+        "Monte da Barrada"
+      ]
+    },
+    "7920": {
+      "district": "Beja",
+      "localities": [
+        "Alvito",
+        "Quinta do Poço Novo",
+        "Quinta da Venância",
+        "Fábrica valameiros",
+        "Monte do Gamito"
+      ]
+    },
+    "7924": {
+      "district": "Beja",
+      "localities": [
+        "Alvito"
+      ]
+    },
+    "7940": {
+      "district": "Beja",
+      "localities": [
+        "Cuba",
+        "Rossio Novo da Bica",
+        "Horta da Romeira",
+        "Quinta da Marquesa",
+        "Horta das Manteigas"
+      ]
+    },
+    "7960": {
+      "district": "Beja",
+      "localities": [
+        "Vidigueira",
+        "Marmelar",
+        "Monte do Peso de Baixo",
+        "Monte Peso de Cima",
+        "Pedrógão do Alentejo"
+      ]
+    },
+    "8000": {
+      "district": "Faro",
+      "localities": [
+        "Faro",
+        "Zona Industrial do Bom João",
+        "Moinho José Grelha"
+      ]
+    },
+    "8004": {
+      "district": "Faro",
+      "localities": [
+        "Faro"
+      ]
+    },
+    "8005": {
+      "district": "Faro",
+      "localities": [
+        "Conceição",
+        "Montenegro",
+        "Faro",
+        "Horta das Figuras",
+        "Gambelas"
+      ]
+    },
+    "8009": {
+      "district": "Faro",
+      "localities": [
+        "Campinas",
+        "Lejana de Cima",
+        "Faro",
+        "Perna de Pau",
+        "Areal Gordo"
+      ]
+    },
+    "8100": {
+      "district": "Faro",
+      "localities": [
+        "Loulé",
+        "Águas Frias",
+        "Alcaria do João",
+        "Alte",
+        "Arneiro"
+      ]
+    },
+    "8104": {
+      "district": "Faro",
+      "localities": [
+        "Loulé"
+      ]
+    },
+    "8125": {
+      "district": "Faro",
+      "localities": [
+        "Quarteira",
+        "Quatro Estradas",
+        "Arrochelas",
+        "Baceladas",
+        "Barrocal"
+      ]
+    },
+    "8135": {
+      "district": "Faro",
+      "localities": [
+        "Além",
+        "Caliços",
+        "Escanxinas",
+        "Esteval",
+        "Ferrarias"
+      ]
+    },
+    "8136": {
+      "district": "Faro",
+      "localities": [
+        "Vale de Lobo"
+      ]
+    },
+    "8150": {
+      "district": "Faro",
+      "localities": [
+        "São Brás de Alportel",
+        "Alcaria",
+        "Alfarrobeira Tumba",
+        "Almargens",
+        "Bicas da Serra"
+      ]
+    },
+    "8200": {
+      "district": "Faro",
+      "localities": [
+        "Tavagueira",
+        "Albufeira",
+        "Sesmarias",
+        "Olhos D'Água",
+        "Quinta da Balaia"
+      ]
+    },
+    "8201": {
+      "district": "Faro",
+      "localities": [
+        "Paderne",
+        "Vale Verde",
+        "Albufeira",
+        "Guia",
+        "Alpouvar"
+      ]
+    },
+    "8300": {
+      "district": "Faro",
+      "localities": [
+        "Almarjão",
+        "Arrochela",
+        "Caixa de Água",
+        "Bairro da Corticeira Amorim",
+        "Barradas"
+      ]
+    },
+    "8365": {
+      "district": "Faro",
+      "localities": [
+        "Alcantarilha",
+        "Quinta dos Reis",
+        "Aldeia de Tunes",
+        "Aldeia dos Alvaledes",
+        "Algoz"
+      ]
+    },
+    "8375": {
+      "district": "Faro",
+      "localities": [
+        "Aldeia Ruiva",
+        "Amorosa",
+        "Arrodeiro",
+        "Azinhalinho",
+        "Bica Baixa"
+      ]
+    },
+    "8400": {
+      "district": "Faro",
+      "localities": [
+        "Lagoa",
+        "Presa dos Mouros",
+        "Estombar",
+        "Calvário",
+        "Corredoras"
+      ]
+    },
+    "8401": {
+      "district": "Faro",
+      "localities": [
+        "Lagoa"
+      ]
+    },
+    "8500": {
+      "district": "Faro",
+      "localities": [
+        "Portimão",
+        "Alagoas",
+        "Alvor",
+        "Rossio Grande",
+        "Marachique"
+      ]
+    },
+    "8501": {
+      "district": "Faro",
+      "localities": [
+        "Portimão"
+      ]
+    },
+    "8550": {
+      "district": "Faro",
+      "localities": [
+        "Alferce",
+        "Alto de Baixo",
+        "Alto de Cima",
+        "Azenha",
+        "Barreiras Ruivas"
+      ]
+    },
+    "8600": {
+      "district": "Faro",
+      "localities": [
+        "Lagos",
+        "Vale de Coitos",
+        "Aguilhadas",
+        "Azoia",
+        "Barão de São João"
+      ]
+    },
+    "8601": {
+      "district": "Faro",
+      "localities": [
+        "Lagos"
+      ]
+    },
+    "8604": {
+      "district": "Faro",
+      "localities": [
+        "Lagos"
+      ]
+    },
+    "8650": {
+      "district": "Faro",
+      "localities": [
+        "Barão de São Miguel",
+        "Pego do Menino",
+        "Areias",
+        "Monte Rui Vaz",
+        "Quinta das Furnas"
+      ]
+    },
+    "8670": {
+      "district": "Faro",
+      "localities": [
+        "Aljezur",
+        "Igreja Nova",
+        "Abris",
+        "Alcaria",
+        "Cerca dos Pomares"
+      ]
+    },
+    "8700": {
+      "district": "Faro",
+      "localities": [
+        "Olhão",
+        "Fuseta",
+        "Moncarapacho",
+        "Alfandanga",
+        "Areias"
+      ]
+    },
+    "8800": {
+      "district": "Faro",
+      "localities": [
+        "Tavira",
+        "Alcarias Baixas",
+        "Almarginho",
+        "Amoreira",
+        "Seixo"
+      ]
+    },
+    "8801": {
+      "district": "Faro",
+      "localities": [
+        "Tavira"
+      ]
+    },
+    "8804": {
+      "district": "Faro",
+      "localities": [
+        "Tavira"
+      ]
+    },
+    "8900": {
+      "district": "Faro",
+      "localities": [
+        "Vila Real de Santo António",
+        "Sítio das Areias",
+        "Arrancada",
+        "Rodeio",
+        "Bairro Social"
+      ]
+    },
+    "8950": {
+      "district": "Faro",
+      "localities": [
+        "Horta Nova",
+        "Almada de Ouro",
+        "Amendoeira",
+        "Azinhal",
+        "Alcarias Grandes"
+      ]
+    },
+    "8954": {
+      "district": "Faro",
+      "localities": [
+        "Castro Marim"
+      ]
+    },
+    "8970": {
+      "district": "Faro",
+      "localities": [
+        "Afonso Vicente",
+        "Álamo",
+        "Balurcos de Baixo",
+        "Balurcos de Cima",
+        "Casa Branca"
+      ]
+    },
+    "9000": {
+      "district": "Madeira",
+      "localities": [
+        "Funchal",
+        "Selvagem Grande",
+        "Selvagem Pequena"
+      ]
+    },
+    "9004": {
+      "district": "Madeira",
+      "localities": [
+        "Funchal"
+      ]
+    },
+    "9020": {
+      "district": "Madeira",
+      "localities": [
+        "Funchal"
+      ]
+    },
+    "9024": {
+      "district": "Madeira",
+      "localities": [
+        "Funchal"
+      ]
+    },
+    "9030": {
+      "district": "Madeira",
+      "localities": [
+        "Curral das Freiras"
+      ]
+    },
+    "9050": {
+      "district": "Madeira",
+      "localities": [
+        "Funchal"
+      ]
+    },
+    "9054": {
+      "district": "Madeira",
+      "localities": [
+        "Funchal"
+      ]
+    },
+    "9060": {
+      "district": "Madeira",
+      "localities": [
+        "Funchal"
+      ]
+    },
+    "9064": {
+      "district": "Madeira",
+      "localities": [
+        "Funchal"
+      ]
+    },
+    "9100": {
+      "district": "Madeira",
+      "localities": [
+        "Gaula",
+        "Santa Cruz",
+        "Salão",
+        "Palmeira",
+        "Achada do Curral"
+      ]
+    },
+    "9125": {
+      "district": "Madeira",
+      "localities": [
+        "Caniço"
+      ]
+    },
+    "9135": {
+      "district": "Madeira",
+      "localities": [
+        "Camacha",
+        "Poiso",
+        "Casais de Além",
+        "Igreja",
+        "Rochão"
+      ]
+    },
+    "9200": {
+      "district": "Madeira",
+      "localities": [
+        "Machico",
+        "Bemposta",
+        "Banda da Silva",
+        "Banda de Além",
+        "Barro"
+      ]
+    },
+    "9225": {
+      "district": "Madeira",
+      "localities": [
+        "Achada",
+        "Achadinha",
+        "Casas Próximas",
+        "Vila Porto da Cruz",
+        "Cova do Til"
+      ]
+    },
+    "9230": {
+      "district": "Madeira",
+      "localities": [
+        "Arco de São Jorge",
+        "Arco Pequeno",
+        "Cabanas",
+        "Casais",
+        "Igreja"
+      ]
+    },
+    "9240": {
+      "district": "Madeira",
+      "localities": [
+        "Achada da Madeira",
+        "Achada do Castanheiro",
+        "Achada do Pereiro",
+        "Achada Grande",
+        "Achadinha"
+      ]
+    },
+    "9270": {
+      "district": "Madeira",
+      "localities": [
+        "Achada da Arruda",
+        "Achada do Crasto",
+        "Lombo da Igreja",
+        "Pinheiro",
+        "Achadas da Cruz"
+      ]
+    },
+    "9300": {
+      "district": "Madeira",
+      "localities": [
+        "Câmara de Lobos",
+        "Quinta Grande"
+      ]
+    },
+    "9304": {
+      "district": "Madeira",
+      "localities": [
+        "Câmara de Lobos"
+      ]
+    },
+    "9325": {
+      "district": "Madeira",
+      "localities": [
+        "Estreito Câmara de Lobos",
+        "Jardim da Serra"
+      ]
+    },
+    "9350": {
+      "district": "Madeira",
+      "localities": [
+        "Campanário",
+        "Calçada",
+        "Chapim",
+        "Tranqual",
+        "Igreja"
+      ]
+    },
+    "9360": {
+      "district": "Madeira",
+      "localities": [
+        "Ponta do Sol",
+        "Canhas",
+        "Madalena do Mar"
+      ]
+    },
+    "9370": {
+      "district": "Madeira",
+      "localities": [
+        "Arco da Calheta",
+        "Calheta",
+        "Estreito Calheta",
+        "Fajã da Ovelha",
+        "Jardim do Mar"
+      ]
+    },
+    "9374": {
+      "district": "Madeira",
+      "localities": [
+        "Calheta"
+      ]
+    },
+    "9385": {
+      "district": "Madeira",
+      "localities": [
+        "Corujeira",
+        "Lombadinha",
+        "Lombo",
+        "Lombo Queimado",
+        "Pedregal"
+      ]
+    },
+    "9400": {
+      "district": "Madeira",
+      "localities": [
+        "Porto Santo",
+        "Barroca",
+        "Casinhas"
+      ]
+    },
+    "9500": {
+      "district": "Azores",
+      "localities": [
+        "Ponta Delgada",
+        "Fajã de Cima",
+        "Arrifes",
+        "Covoada",
+        "Fajã de Baixo"
+      ]
+    },
+    "9504": {
+      "district": "Azores",
+      "localities": [
+        "Ponta Delgada",
+        "Arrifes",
+        "Fajã de Baixo"
+      ]
+    },
+    "9545": {
+      "district": "Azores",
+      "localities": [
+        "Ajuda",
+        "João Bom",
+        "Pilar",
+        "Capelas",
+        "Aflitos"
+      ]
+    },
+    "9555": {
+      "district": "Azores",
+      "localities": [
+        "Canadas",
+        "Candelária",
+        "Canto Redondo",
+        "Lomba D'Água",
+        "Lomba da Cruz"
+      ]
+    },
+    "9560": {
+      "district": "Azores",
+      "localities": [
+        "Lagoa",
+        "Atalhada",
+        "Água de Pau",
+        "Cabouco",
+        "Remédios"
+      ]
+    },
+    "9580": {
+      "district": "Azores",
+      "localities": [
+        "Vila do Porto",
+        "Almagreira",
+        "Bom Despacho",
+        "Brasil",
+        "Brejo de Baixo"
+      ]
+    },
+    "9600": {
+      "district": "Azores",
+      "localities": [
+        "Ribeira Grande",
+        "Calhetas",
+        "Pico da Pedra",
+        "Rabo de Peixe",
+        "Santa Bárbara"
+      ]
+    },
+    "9625": {
+      "district": "Azores",
+      "localities": [
+        "Casa do Monte",
+        "Fenais da Ajuda",
+        "Ribeira Funda",
+        "Burguete",
+        "Lomba da Maia"
+      ]
+    },
+    "9630": {
+      "district": "Azores",
+      "localities": [
+        "Achada",
+        "Achadinha",
+        "São Pedro",
+        "Lomba da Cruz",
+        "Lomba da Fazenda"
+      ]
+    },
+    "9650": {
+      "district": "Azores",
+      "localities": [
+        "Povoação",
+        "Água Retorta",
+        "Fajã do Calhau",
+        "Faial da Terra",
+        "Sanguinho"
+      ]
+    },
+    "9675": {
+      "district": "Azores",
+      "localities": [
+        "Furnas",
+        "Lagoa das Furnas",
+        "Beira Mar",
+        "Fogo",
+        "Ribeira Quente"
+      ]
+    },
+    "9680": {
+      "district": "Azores",
+      "localities": [
+        "Ribeira Seca",
+        "Vila Franca do Campo",
+        "Água de Alto",
+        "Praia",
+        "Ponta Garça"
+      ]
+    },
+    "9684": {
+      "district": "Azores",
+      "localities": [
+        "Vila Franca do Campo"
+      ]
+    },
+    "9700": {
+      "district": "Azores",
+      "localities": [
+        "Angra do Heroísmo",
+        "São Mateus",
+        "Feteira",
+        "São Sebastião",
+        "Altares"
+      ]
+    },
+    "9701": {
+      "district": "Azores",
+      "localities": [
+        "Terra Chã",
+        "Angra do Heroísmo"
+      ]
+    },
+    "9760": {
+      "district": "Azores",
+      "localities": [
+        "Praia da Vitória",
+        "Agualva",
+        "São Brás",
+        "Biscoitos",
+        "Porto Martins"
+      ]
+    },
+    "9800": {
+      "district": "Azores",
+      "localities": [
+        "Velas",
+        "Cabo das Manadas",
+        "Fajã das Almas",
+        "Manadas",
+        "Porto"
+      ]
+    },
+    "9804": {
+      "district": "Azores",
+      "localities": [
+        "Velas"
+      ]
+    },
+    "9850": {
+      "district": "Azores",
+      "localities": [
+        "Alcaçarias",
+        "Biscoitos",
+        "Fajã Grande",
+        "Calheta",
+        "Calrinhas"
+      ]
+    },
+    "9875": {
+      "district": "Azores",
+      "localities": [
+        "Boeiro",
+        "Cabeção",
+        "Cabeço de São Tomé",
+        "Cancelinha",
+        "Cruzal"
+      ]
+    },
+    "9880": {
+      "district": "Azores",
+      "localities": [
+        "Santa Cruz da Graciosa",
+        "Guadalupe",
+        "Barro Branco",
+        "Vitória",
+        "Brasileira"
+      ]
+    },
+    "9900": {
+      "district": "Azores",
+      "localities": [
+        "Horta",
+        "Canadinhas",
+        "Areeiro",
+        "Capelo",
+        "Alto dos Cavacos"
+      ]
+    },
+    "9901": {
+      "district": "Azores",
+      "localities": [
+        "Horta"
+      ]
+    },
+    "9904": {
+      "district": "Azores",
+      "localities": [
+        "Horta"
+      ]
+    },
+    "9930": {
+      "district": "Azores",
+      "localities": [
+        "Boca das Canadas",
+        "Calheta de Nesquim",
+        "Canadas",
+        "Cruz da Calheta",
+        "Fetais da Calheta"
+      ]
+    },
+    "9934": {
+      "district": "Azores",
+      "localities": [
+        "Lajes do Pico"
+      ]
+    },
+    "9940": {
+      "district": "Azores",
+      "localities": [
+        "Baía de Canas",
+        "Prainha de Cima",
+        "Canto da Areia",
+        "Prainha de Baixo",
+        "Santa Luzia"
+      ]
+    },
+    "9944": {
+      "district": "Azores",
+      "localities": [
+        "São Roque do Pico"
+      ]
+    },
+    "9950": {
+      "district": "Azores",
+      "localities": [
+        "Madalena",
+        "Bandeiras",
+        "Cachorro",
+        "Candelária",
+        "Biscoitos"
+      ]
+    },
+    "9960": {
+      "district": "Azores",
+      "localities": [
+        "Assumada",
+        "Courelas",
+        "Fajã Grande",
+        "Fontinha",
+        "Ponta da Faja Grande"
+      ]
+    },
+    "9970": {
+      "district": "Azores",
+      "localities": [
+        "Santa Cruz das Flores",
+        "Caveira",
+        "Cedros",
+        "Miradouro",
+        "Ponta Ruiva"
+      ]
+    },
+    "9980": {
+      "district": "Azores",
+      "localities": [
+        "Corvo",
+        "Cancela",
+        "Maranhão",
+        "Outeiro",
+        "Travessinha"
+      ]
+    }
+  }
+}

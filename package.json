@@ -22,6 +22,10 @@
     "refresh:th": "node scripts/refresh-th.mjs",
     "refresh:sg": "node scripts/refresh-sg.mjs",
     "refresh:au": "node scripts/refresh-au.mjs",
+    "refresh:my": "node scripts/refresh-my.mjs",
+    "refresh:id": "node scripts/refresh-id.mjs",
+    "refresh:pt": "node scripts/refresh-pt.mjs",
+    "refresh:pk": "node scripts/refresh-pk.mjs",
     "refresh:parties": "node scripts/refresh-party-logos.mjs"
   },
   "dependencies": {

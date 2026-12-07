@@ -1,0 +1,2005 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "election.my Dewan Rakyat roster, current to 28 November 2026 (from SPR results and Parliament records)",
+  "note": "The 15th Parliament has 222 seats. Vacant seats are omitted. The Dewan Negara is not included because its official roster was unavailable.",
+  "members": [
+    {
+      "id": "my:dr:yuneswaran-ramaraj",
+      "name": "Yuneswaran Ramaraj",
+      "seatCode": "P140",
+      "constituency": "Segamat",
+      "state": "Johor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/yuneswaran-ramaraj"
+    },
+    {
+      "id": "my:dr:zaliha-mustafa",
+      "name": "Zaliha Mustafa",
+      "seatCode": "P141",
+      "constituency": "Sekijang",
+      "state": "Johor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/zaliha-mustafa"
+    },
+    {
+      "id": "my:dr:pang-hon-liong",
+      "name": "Pang Hon Liong",
+      "seatCode": "P142",
+      "constituency": "Labis",
+      "state": "Johor",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/pang-hon-liong"
+    },
+    {
+      "id": "my:dr:muhyiddin-mohd-yassin",
+      "name": "Muhyiddin Mohd Yassin",
+      "seatCode": "P143",
+      "constituency": "Pagoh",
+      "state": "Johor",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/muhyiddin-mohd-yassin"
+    },
+    {
+      "id": "my:dr:syed-ibrahim-syed-noh",
+      "name": "Syed Ibrahim Syed Noh",
+      "seatCode": "P144",
+      "constituency": "Ledang",
+      "state": "Johor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/syed-ibrahim-syed-noh"
+    },
+    {
+      "id": "my:dr:tan-hong-pin",
+      "name": "Tan Hong Pin",
+      "seatCode": "P145",
+      "constituency": "Bakri",
+      "state": "Johor",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/tan-hong-pin"
+    },
+    {
+      "id": "my:dr:syed-saddiq-syed-abdul-rahman",
+      "name": "Syed Saddiq Syed Abdul Rahman",
+      "seatCode": "P146",
+      "constituency": "Muar",
+      "state": "Johor",
+      "party": "MUDA (PH)",
+      "sourceUrl": "https://election.my/person/syed-saddiq-syed-abdul-rahman"
+    },
+    {
+      "id": "my:dr:noraini-ahmad",
+      "name": "Noraini Ahmad",
+      "seatCode": "P147",
+      "constituency": "Parit Sulong",
+      "state": "Johor",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/noraini-ahmad"
+    },
+    {
+      "id": "my:dr:wee-ka-siong",
+      "name": "Wee Ka Siong",
+      "seatCode": "P148",
+      "constituency": "Ayer Hitam",
+      "state": "Johor",
+      "party": "MCA (BN)",
+      "sourceUrl": "https://election.my/person/wee-ka-siong"
+    },
+    {
+      "id": "my:dr:aminolhuda-hassan",
+      "name": "Aminolhuda Hassan",
+      "seatCode": "P149",
+      "constituency": "Sri Gading",
+      "state": "Johor",
+      "party": "AMANAH (PH)",
+      "sourceUrl": "https://election.my/person/aminolhuda-hassan"
+    },
+    {
+      "id": "my:dr:onn-abu-bakar",
+      "name": "Onn Abu Bakar",
+      "seatCode": "P150",
+      "constituency": "Batu Pahat",
+      "state": "Johor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/onn-abu-bakar"
+    },
+    {
+      "id": "my:dr:hasni-mohammad",
+      "name": "Hasni Mohammad",
+      "seatCode": "P151",
+      "constituency": "Simpang Renggam",
+      "state": "Johor",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/hasni-mohammad"
+    },
+    {
+      "id": "my:dr:wong-shu-qi",
+      "name": "Wong Shu Qi",
+      "seatCode": "P152",
+      "constituency": "Kluang",
+      "state": "Johor",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/wong-shu-qi"
+    },
+    {
+      "id": "my:dr:hishammuddin-datuk-hussien",
+      "name": "Hishammuddin Datuk Hussien",
+      "seatCode": "P153",
+      "constituency": "Sembrong",
+      "state": "Johor",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/hishammuddin-datuk-hussien"
+    },
+    {
+      "id": "my:dr:muhammad-islahuddin-abas",
+      "name": "Muhammad Islahuddin Abas",
+      "seatCode": "P154",
+      "constituency": "Mersing",
+      "state": "Johor",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/muhammad-islahuddin-abas"
+    },
+    {
+      "id": "my:dr:manndzri-nasib",
+      "name": "Manndzri Nasib",
+      "seatCode": "P155",
+      "constituency": "Tenggara",
+      "state": "Johor",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/manndzri-nasib"
+    },
+    {
+      "id": "my:dr:mohamed-khaled-nordin",
+      "name": "Mohamed Khaled Nordin",
+      "seatCode": "P156",
+      "constituency": "Kota Tinggi",
+      "state": "Johor",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/mohamed-khaled-nordin"
+    },
+    {
+      "id": "my:dr:azalina-othman",
+      "name": "Azalina Othman",
+      "seatCode": "P157",
+      "constituency": "Pengerang",
+      "state": "Johor",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/azalina-othman"
+    },
+    {
+      "id": "my:dr:jimmy-puah-wee-tse",
+      "name": "Jimmy Puah Wee Tse",
+      "seatCode": "P158",
+      "constituency": "Tebrau",
+      "state": "Johor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/jimmy-puah-wee-tse"
+    },
+    {
+      "id": "my:dr:hassan-abdul-karim",
+      "name": "Hassan Abdul Karim",
+      "seatCode": "P159",
+      "constituency": "Pasir Gudang",
+      "state": "Johor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/hassan-abdul-karim"
+    },
+    {
+      "id": "my:dr:akmal-nasrullah-mohd-nasir",
+      "name": "Akmal Nasrullah Mohd Nasir",
+      "seatCode": "P160",
+      "constituency": "Johor Bahru",
+      "state": "Johor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/akmal-nasrullah-mohd-nasir"
+    },
+    {
+      "id": "my:dr:suhaizan-kaiat",
+      "name": "Suhaizan Kaiat",
+      "seatCode": "P161",
+      "constituency": "Pulai",
+      "state": "Johor",
+      "party": "AMANAH (PH)",
+      "sourceUrl": "https://election.my/person/suhaizan-kaiat"
+    },
+    {
+      "id": "my:dr:liew-chin-tong",
+      "name": "Liew Chin Tong",
+      "seatCode": "P162",
+      "constituency": "Iskandar Puteri",
+      "state": "Johor",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/liew-chin-tong"
+    },
+    {
+      "id": "my:dr:teo-nie-ching",
+      "name": "Teo Nie Ching",
+      "seatCode": "P163",
+      "constituency": "Kulai",
+      "state": "Johor",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/teo-nie-ching"
+    },
+    {
+      "id": "my:dr:ahmad-maslan",
+      "name": "Ahmad Maslan",
+      "seatCode": "P164",
+      "constituency": "Pontian",
+      "state": "Johor",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/ahmad-maslan"
+    },
+    {
+      "id": "my:dr:wee-jeck-seng",
+      "name": "Wee Jeck Seng",
+      "seatCode": "P165",
+      "constituency": "Tanjung Piai",
+      "state": "Johor",
+      "party": "MCA (BN)",
+      "sourceUrl": "https://election.my/person/wee-jeck-seng"
+    },
+    {
+      "id": "my:dr:mohd-suhaimi-abdullah",
+      "name": "Mohd Suhaimi Abdullah",
+      "seatCode": "P004",
+      "constituency": "Langkawi",
+      "state": "Kedah",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/mohd-suhaimi-abdullah"
+    },
+    {
+      "id": "my:dr:abd-ghani-ahmad",
+      "name": "Abd Ghani Ahmad",
+      "seatCode": "P005",
+      "constituency": "Jerlun",
+      "state": "Kedah",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/abd-ghani-ahmad"
+    },
+    {
+      "id": "my:dr:ku-abd-rahman-ku-ismail-6698",
+      "name": "Ku Abd Rahman Ku Ismail",
+      "seatCode": "P006",
+      "constituency": "Kubang Pasu",
+      "state": "Kedah",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/ku-abd-rahman-ku-ismail-6698"
+    },
+    {
+      "id": "my:dr:nurul-amin-hamid",
+      "name": "Nurul Amin Hamid",
+      "seatCode": "P007",
+      "constituency": "Padang Terap",
+      "state": "Kedah",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/nurul-amin-hamid"
+    },
+    {
+      "id": "my:dr:ahmad-saad-yahaya",
+      "name": "Ahmad Saad @ Yahaya",
+      "seatCode": "P008",
+      "constituency": "Pokok Sena",
+      "state": "Kedah",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/ahmad-saad-yahaya"
+    },
+    {
+      "id": "my:dr:afnan-hamimi-taib-azamudden",
+      "name": "Afnan Hamimi Taib Azamudden",
+      "seatCode": "P009",
+      "constituency": "Alor Setar",
+      "state": "Kedah",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/afnan-hamimi-taib-azamudden"
+    },
+    {
+      "id": "my:dr:ahmad-fakhruddin-fakhrurazi",
+      "name": "Ahmad Fakhruddin Fakhrurazi",
+      "seatCode": "P010",
+      "constituency": "Kuala Kedah",
+      "state": "Kedah",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/ahmad-fakhruddin-fakhrurazi"
+    },
+    {
+      "id": "my:dr:awang-hashim",
+      "name": "Awang Hashim",
+      "seatCode": "P011",
+      "constituency": "Pendang",
+      "state": "Kedah",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/awang-hashim"
+    },
+    {
+      "id": "my:dr:sabri-azit",
+      "name": "Sabri Azit",
+      "seatCode": "P012",
+      "constituency": "Jerai",
+      "state": "Kedah",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/sabri-azit"
+    },
+    {
+      "id": "my:dr:ahmad-tarmizi-sulaiman",
+      "name": "Ahmad Tarmizi Sulaiman",
+      "seatCode": "P013",
+      "constituency": "Sik",
+      "state": "Kedah",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/ahmad-tarmizi-sulaiman"
+    },
+    {
+      "id": "my:dr:mohd-nazri-abu-hassan",
+      "name": "Mohd Nazri Abu Hassan",
+      "seatCode": "P014",
+      "constituency": "Merbok",
+      "state": "Kedah",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/mohd-nazri-abu-hassan"
+    },
+    {
+      "id": "my:dr:mohammed-taufiq-johari",
+      "name": "Mohammed Taufiq Johari",
+      "seatCode": "P015",
+      "constituency": "Sungai Petani",
+      "state": "Kedah",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/mohammed-taufiq-johari"
+    },
+    {
+      "id": "my:dr:hassan-saad",
+      "name": "Hassan Saad",
+      "seatCode": "P016",
+      "constituency": "Baling",
+      "state": "Kedah",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/hassan-saad"
+    },
+    {
+      "id": "my:dr:azman-nasrudin",
+      "name": "Azman Nasrudin",
+      "seatCode": "P017",
+      "constituency": "Padang Serai",
+      "state": "Kedah",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/azman-nasrudin"
+    },
+    {
+      "id": "my:dr:roslan-hashim",
+      "name": "Roslan Hashim",
+      "seatCode": "P018",
+      "constituency": "Kulim-Bandar Baharu",
+      "state": "Kedah",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/roslan-hashim"
+    },
+    {
+      "id": "my:dr:mumtaz-md-nawi",
+      "name": "Mumtaz Md Nawi",
+      "seatCode": "P019",
+      "constituency": "Tumpat",
+      "state": "Kelantan",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/mumtaz-md-nawi"
+    },
+    {
+      "id": "my:dr:ahmad-marzuk-shaary",
+      "name": "Ahmad Marzuk Shaary",
+      "seatCode": "P020",
+      "constituency": "Pengkalan Chepa",
+      "state": "Kelantan",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/ahmad-marzuk-shaary"
+    },
+    {
+      "id": "my:dr:takiyuddin-hassan",
+      "name": "Takiyuddin Hassan",
+      "seatCode": "P021",
+      "constituency": "Kota Bharu",
+      "state": "Kelantan",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/takiyuddin-hassan"
+    },
+    {
+      "id": "my:dr:ahmad-fadhli-shaari",
+      "name": "Ahmad Fadhli Shaari",
+      "seatCode": "P022",
+      "constituency": "Pasir Mas",
+      "state": "Kelantan",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/ahmad-fadhli-shaari"
+    },
+    {
+      "id": "my:dr:siti-zailah-mohd-yusoff",
+      "name": "Siti Zailah Mohd Yusoff",
+      "seatCode": "P023",
+      "constituency": "Rantau Panjang",
+      "state": "Kelantan",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/siti-zailah-mohd-yusoff"
+    },
+    {
+      "id": "my:dr:tuan-ibharim-tuan-man",
+      "name": "Tuan Ibharim Tuan Man",
+      "seatCode": "P024",
+      "constituency": "Kubang Kerian",
+      "state": "Kelantan",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/tuan-ibharim-tuan-man"
+    },
+    {
+      "id": "my:dr:mohd-syahir-che-sulaiman",
+      "name": "Mohd Syahir Che Sulaiman",
+      "seatCode": "P025",
+      "constituency": "Bachok",
+      "state": "Kelantan",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/mohd-syahir-che-sulaiman"
+    },
+    {
+      "id": "my:dr:khlir-mohd-nor",
+      "name": "Khlir Mohd Nor",
+      "seatCode": "P026",
+      "constituency": "Ketereh",
+      "state": "Kelantan",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/khlir-mohd-nor"
+    },
+    {
+      "id": "my:dr:ikmal-hisham-abdul-aziz",
+      "name": "Ikmal Hisham Abdul Aziz",
+      "seatCode": "P027",
+      "constituency": "Tanah Merah",
+      "state": "Kelantan",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/ikmal-hisham-abdul-aziz"
+    },
+    {
+      "id": "my:dr:nik-muhammad-zawawi-salleh",
+      "name": "Nik Muhammad Zawawi Salleh",
+      "seatCode": "P028",
+      "constituency": "Pasir Puteh",
+      "state": "Kelantan",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/nik-muhammad-zawawi-salleh"
+    },
+    {
+      "id": "my:dr:wan-ahmad-fayhsal-wan-ahmad-kamal",
+      "name": "Wan Ahmad Fayhsal Wan Ahmad Kamal",
+      "seatCode": "P029",
+      "constituency": "Machang",
+      "state": "Kelantan",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/wan-ahmad-fayhsal-wan-ahmad-kamal"
+    },
+    {
+      "id": "my:dr:zahari-kechik",
+      "name": "Zahari Kechik",
+      "seatCode": "P030",
+      "constituency": "Jeli",
+      "state": "Kelantan",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/zahari-kechik"
+    },
+    {
+      "id": "my:dr:abdul-latiff-abdul-rahman",
+      "name": "Abdul Latiff Abdul Rahman",
+      "seatCode": "P031",
+      "constituency": "Kuala Krai",
+      "state": "Kelantan",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/abdul-latiff-abdul-rahman"
+    },
+    {
+      "id": "my:dr:mohd-azizi-abu-naim",
+      "name": "Mohd Azizi Abu Naim",
+      "seatCode": "P032",
+      "constituency": "Gua Musang",
+      "state": "Kelantan",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/mohd-azizi-abu-naim"
+    },
+    {
+      "id": "my:dr:mas-ermieyati-samsudin",
+      "name": "Mas Ermieyati Samsudin",
+      "seatCode": "P134",
+      "constituency": "Masjid Tanah",
+      "state": "Melaka",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/mas-ermieyati-samsudin"
+    },
+    {
+      "id": "my:dr:adly-zahari",
+      "name": "Adly Zahari",
+      "seatCode": "P135",
+      "constituency": "Alor Gajah",
+      "state": "Melaka",
+      "party": "AMANAH (PH)",
+      "sourceUrl": "https://election.my/person/adly-zahari"
+    },
+    {
+      "id": "my:dr:bakri-jamaluddin",
+      "name": "Bakri Jamaluddin",
+      "seatCode": "P136",
+      "constituency": "Tangga Batu",
+      "state": "Melaka",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/bakri-jamaluddin"
+    },
+    {
+      "id": "my:dr:adam-adli-abd-halim",
+      "name": "Adam Adli Abd Halim",
+      "seatCode": "P137",
+      "constituency": "Hang Tuah Jaya",
+      "state": "Melaka",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/adam-adli-abd-halim"
+    },
+    {
+      "id": "my:dr:khoo-poay-tiong",
+      "name": "Khoo Poay Tiong",
+      "seatCode": "P138",
+      "constituency": "Kota Melaka",
+      "state": "Melaka",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/khoo-poay-tiong"
+    },
+    {
+      "id": "my:dr:zulkifli-ismail",
+      "name": "Zulkifli Ismail",
+      "seatCode": "P139",
+      "constituency": "Jasin",
+      "state": "Melaka",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/zulkifli-ismail"
+    },
+    {
+      "id": "my:dr:jalaluddin-alias",
+      "name": "Jalaluddin Alias",
+      "seatCode": "P126",
+      "constituency": "Jelebu",
+      "state": "Negeri Sembilan",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/jalaluddin-alias"
+    },
+    {
+      "id": "my:dr:shamshulkahar-mohd-deli",
+      "name": "Shamshulkahar Mohd Deli",
+      "seatCode": "P127",
+      "constituency": "Jempol",
+      "state": "Negeri Sembilan",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/shamshulkahar-mohd-deli"
+    },
+    {
+      "id": "my:dr:loke-siew-fook",
+      "name": "Loke Siew Fook",
+      "seatCode": "P128",
+      "constituency": "Seremban",
+      "state": "Negeri Sembilan",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/loke-siew-fook"
+    },
+    {
+      "id": "my:dr:adnan-abu-hassan",
+      "name": "Adnan Abu Hassan",
+      "seatCode": "P129",
+      "constituency": "Kuala Pilah",
+      "state": "Negeri Sembilan",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/adnan-abu-hassan"
+    },
+    {
+      "id": "my:dr:cha-kee-chiin",
+      "name": "Cha Kee Chiin",
+      "seatCode": "P130",
+      "constituency": "Rasah",
+      "state": "Negeri Sembilan",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/cha-kee-chiin"
+    },
+    {
+      "id": "my:dr:mohamad-haji-hasan",
+      "name": "Mohamad Haji Hasan",
+      "seatCode": "P131",
+      "constituency": "Rembau",
+      "state": "Negeri Sembilan",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/mohamad-haji-hasan"
+    },
+    {
+      "id": "my:dr:aminuddin-harun",
+      "name": "Aminuddin Harun",
+      "seatCode": "P132",
+      "constituency": "Port Dickson",
+      "state": "Negeri Sembilan",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/aminuddin-harun"
+    },
+    {
+      "id": "my:dr:mohd-isam-mohd-isa",
+      "name": "Mohd Isam Mohd Isa",
+      "seatCode": "P133",
+      "constituency": "Tampin",
+      "state": "Negeri Sembilan",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/mohd-isam-mohd-isa"
+    },
+    {
+      "id": "my:dr:ramli-mohd-nor",
+      "name": "Ramli Mohd Nor",
+      "seatCode": "P078",
+      "constituency": "Cameron Highlands",
+      "state": "Pahang",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/ramli-mohd-nor"
+    },
+    {
+      "id": "my:dr:abdul-rahman-mohamad",
+      "name": "Abdul Rahman Mohamad",
+      "seatCode": "P079",
+      "constituency": "Lipis",
+      "state": "Pahang",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/abdul-rahman-mohamad"
+    },
+    {
+      "id": "my:dr:chow-yu-hui",
+      "name": "Chow Yu Hui",
+      "seatCode": "P080",
+      "constituency": "Raub",
+      "state": "Pahang",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/chow-yu-hui"
+    },
+    {
+      "id": "my:dr:khairil-nizam-khirudin",
+      "name": "Khairil Nizam Khirudin",
+      "seatCode": "P081",
+      "constituency": "Jerantut",
+      "state": "Pahang",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/khairil-nizam-khirudin"
+    },
+    {
+      "id": "my:dr:saifuddin-abdullah",
+      "name": "Saifuddin Abdullah",
+      "seatCode": "P082",
+      "constituency": "Indera Mahkota",
+      "state": "Pahang",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/saifuddin-abdullah"
+    },
+    {
+      "id": "my:dr:wan-razali-wan-nor",
+      "name": "Wan Razali Wan Nor",
+      "seatCode": "P083",
+      "constituency": "Kuantan",
+      "state": "Pahang",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/wan-razali-wan-nor"
+    },
+    {
+      "id": "my:dr:mohd-shahar-abdullah",
+      "name": "Mohd Shahar Abdullah",
+      "seatCode": "P084",
+      "constituency": "Paya Besar",
+      "state": "Pahang",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/mohd-shahar-abdullah"
+    },
+    {
+      "id": "my:dr:sh-mohamed-puzi-sh-ali",
+      "name": "Sh Mohamed Puzi Sh Ali",
+      "seatCode": "P085",
+      "constituency": "Pekan",
+      "state": "Pahang",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/sh-mohamed-puzi-sh-ali"
+    },
+    {
+      "id": "my:dr:ismail-abd-muttalib",
+      "name": "Ismail Abd Muttalib",
+      "seatCode": "P086",
+      "constituency": "Maran",
+      "state": "Pahang",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/ismail-abd-muttalib"
+    },
+    {
+      "id": "my:dr:kamal-ashaari",
+      "name": "Kamal Ashaari",
+      "seatCode": "P087",
+      "constituency": "Kuala Krau",
+      "state": "Pahang",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/kamal-ashaari"
+    },
+    {
+      "id": "my:dr:salamiah-mohd-nor",
+      "name": "Salamiah Mohd Nor",
+      "seatCode": "P088",
+      "constituency": "Temerloh",
+      "state": "Pahang",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/salamiah-mohd-nor"
+    },
+    {
+      "id": "my:dr:young-syefura-othman",
+      "name": "Young Syefura Othman",
+      "seatCode": "P089",
+      "constituency": "Bentong",
+      "state": "Pahang",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/young-syefura-othman"
+    },
+    {
+      "id": "my:dr:ismail-sabri-yaakob",
+      "name": "Ismail Sabri Yaakob",
+      "seatCode": "P090",
+      "constituency": "Bera",
+      "state": "Pahang",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/ismail-sabri-yaakob"
+    },
+    {
+      "id": "my:dr:abdul-khalib-abdullah",
+      "name": "Abdul Khalib Abdullah",
+      "seatCode": "P091",
+      "constituency": "Rompin",
+      "state": "Pahang",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/abdul-khalib-abdullah"
+    },
+    {
+      "id": "my:dr:fathul-huzir-ayob",
+      "name": "Fathul Huzir Ayob",
+      "seatCode": "P054",
+      "constituency": "Gerik",
+      "state": "Perak",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/fathul-huzir-ayob"
+    },
+    {
+      "id": "my:dr:shamsul-anuar-nasarah",
+      "name": "Shamsul Anuar Nasarah",
+      "seatCode": "P055",
+      "constituency": "Lenggong",
+      "state": "Perak",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/shamsul-anuar-nasarah"
+    },
+    {
+      "id": "my:dr:hamzah-zainudin",
+      "name": "Hamzah Zainudin",
+      "seatCode": "P056",
+      "constituency": "Larut",
+      "state": "Perak",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/hamzah-zainudin"
+    },
+    {
+      "id": "my:dr:mohd-misbahul-munir-masduki",
+      "name": "Mohd Misbahul Munir Masduki",
+      "seatCode": "P057",
+      "constituency": "Parit Buntar",
+      "state": "Perak",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/mohd-misbahul-munir-masduki"
+    },
+    {
+      "id": "my:dr:idris-ahmad",
+      "name": "Idris Ahmad",
+      "seatCode": "P058",
+      "constituency": "Bagan Serai",
+      "state": "Perak",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/idris-ahmad"
+    },
+    {
+      "id": "my:dr:syed-abu-hussin-hafiz-syed-abdul-fasal",
+      "name": "Syed Abu Hussin Hafiz Syed Abdul Fasal",
+      "seatCode": "P059",
+      "constituency": "Bukit Gantang",
+      "state": "Perak",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/syed-abu-hussin-hafiz-syed-abdul-fasal"
+    },
+    {
+      "id": "my:dr:wong-kah-woh",
+      "name": "Wong Kah Woh",
+      "seatCode": "P060",
+      "constituency": "Taiping",
+      "state": "Perak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/wong-kah-woh"
+    },
+    {
+      "id": "my:dr:azahari-hasan",
+      "name": "Azahari Hasan",
+      "seatCode": "P061",
+      "constituency": "Padang Rengas",
+      "state": "Perak",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/azahari-hasan"
+    },
+    {
+      "id": "my:dr:kesavan-subramaniam",
+      "name": "Kesavan Subramaniam",
+      "seatCode": "P062",
+      "constituency": "Sungai Siput",
+      "state": "Perak",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/kesavan-subramaniam"
+    },
+    {
+      "id": "my:dr:anwar-ibrahim",
+      "name": "Anwar Ibrahim",
+      "seatCode": "P063",
+      "constituency": "Tambun",
+      "state": "Perak",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/anwar-ibrahim"
+    },
+    {
+      "id": "my:dr:lee-chuan-how",
+      "name": "Lee Chuan How",
+      "seatCode": "P064",
+      "constituency": "Ipoh Timor",
+      "state": "Perak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/lee-chuan-how"
+    },
+    {
+      "id": "my:dr:m-kulasegaran-v-murugeson",
+      "name": "M Kulasegaran V Murugeson",
+      "seatCode": "P065",
+      "constituency": "Ipoh Barat",
+      "state": "Perak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/m-kulasegaran-v-murugeson"
+    },
+    {
+      "id": "my:dr:sivakumar-varatharaju-naidu",
+      "name": "Sivakumar Varatharaju Naidu",
+      "seatCode": "P066",
+      "constituency": "Batu Gajah",
+      "state": "Perak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/sivakumar-varatharaju-naidu"
+    },
+    {
+      "id": "my:dr:iskandar-dzulkarnain-abdul-khalid",
+      "name": "Iskandar Dzulkarnain Abdul Khalid",
+      "seatCode": "P067",
+      "constituency": "Kuala Kangsar",
+      "state": "Perak",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/iskandar-dzulkarnain-abdul-khalid"
+    },
+    {
+      "id": "my:dr:ngeh-koo-ham",
+      "name": "Ngeh Koo Ham",
+      "seatCode": "P068",
+      "constituency": "Beruas",
+      "state": "Perak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/ngeh-koo-ham"
+    },
+    {
+      "id": "my:dr:muhammad-ismi-mat-taib",
+      "name": "Muhammad Ismi Mat Taib",
+      "seatCode": "P069",
+      "constituency": "Parit",
+      "state": "Perak",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/muhammad-ismi-mat-taib"
+    },
+    {
+      "id": "my:dr:chong-zhemin",
+      "name": "Chong Zhemin",
+      "seatCode": "P070",
+      "constituency": "Kampar",
+      "state": "Perak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/chong-zhemin"
+    },
+    {
+      "id": "my:dr:tan-kar-hing",
+      "name": "Tan Kar Hing",
+      "seatCode": "P071",
+      "constituency": "Gopeng",
+      "state": "Perak",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/tan-kar-hing"
+    },
+    {
+      "id": "my:dr:saravanan-murugan",
+      "name": "Saravanan Murugan",
+      "seatCode": "P072",
+      "constituency": "Tapah",
+      "state": "Perak",
+      "party": "MIC (BN)",
+      "sourceUrl": "https://election.my/person/saravanan-murugan"
+    },
+    {
+      "id": "my:dr:jamaludin-yahya",
+      "name": "Jamaludin Yahya",
+      "seatCode": "P073",
+      "constituency": "Pasir Salak",
+      "state": "Perak",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/jamaludin-yahya"
+    },
+    {
+      "id": "my:dr:nordin-ahmad-ismail",
+      "name": "Nordin Ahmad Ismail",
+      "seatCode": "P074",
+      "constituency": "Lumut",
+      "state": "Perak",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/nordin-ahmad-ismail"
+    },
+    {
+      "id": "my:dr:ahmad-zahid-b-hamid",
+      "name": "Ahmad Zahid Hamidi",
+      "seatCode": "P075",
+      "constituency": "Bagan Datuk",
+      "state": "Perak",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/ahmad-zahid-b-hamid"
+    },
+    {
+      "id": "my:dr:nga-kor-ming",
+      "name": "Nga Kor Ming",
+      "seatCode": "P076",
+      "constituency": "Teluk Intan",
+      "state": "Perak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/nga-kor-ming"
+    },
+    {
+      "id": "my:dr:chang-lih-kang",
+      "name": "Chang Lih Kang",
+      "seatCode": "P077",
+      "constituency": "Tanjong Malim",
+      "state": "Perak",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/chang-lih-kang"
+    },
+    {
+      "id": "my:dr:rushdan-rusmi",
+      "name": "Rushdan Rusmi",
+      "seatCode": "P001",
+      "constituency": "Padang Besar",
+      "state": "Perlis",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/rushdan-rusmi"
+    },
+    {
+      "id": "my:dr:zakri-hassan",
+      "name": "Zakri Hassan",
+      "seatCode": "P002",
+      "constituency": "Kangar",
+      "state": "Perlis",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/zakri-hassan"
+    },
+    {
+      "id": "my:dr:shahidan-kassim",
+      "name": "Shahidan Kassim",
+      "seatCode": "P003",
+      "constituency": "Arau",
+      "state": "Perlis",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/shahidan-kassim"
+    },
+    {
+      "id": "my:dr:siti-mastura-muhammad",
+      "name": "Siti Mastura Muhammad",
+      "seatCode": "P041",
+      "constituency": "Kepala Batas",
+      "state": "Pulau Pinang",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/siti-mastura-muhammad"
+    },
+    {
+      "id": "my:dr:wan-saifulruddin-wan-jan",
+      "name": "Wan Saifulruddin Wan Jan",
+      "seatCode": "P042",
+      "constituency": "Tasek Gelugor",
+      "state": "Pulau Pinang",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/wan-saifulruddin-wan-jan"
+    },
+    {
+      "id": "my:dr:lim-guan-eng",
+      "name": "Lim Guan Eng",
+      "seatCode": "P043",
+      "constituency": "Bagan",
+      "state": "Pulau Pinang",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/lim-guan-eng"
+    },
+    {
+      "id": "my:dr:muhammad-fawwaz-mohamad-jan",
+      "name": "Muhammad Fawwaz Mohamad Jan",
+      "seatCode": "P044",
+      "constituency": "Permatang Pauh",
+      "state": "Pulau Pinang",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/muhammad-fawwaz-mohamad-jan"
+    },
+    {
+      "id": "my:dr:sim-chee-keong",
+      "name": "Sim Chee Keong",
+      "seatCode": "P045",
+      "constituency": "Bukit Mertajam",
+      "state": "Pulau Pinang",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/sim-chee-keong"
+    },
+    {
+      "id": "my:dr:chow-kon-yeow",
+      "name": "Chow Kon Yeow",
+      "seatCode": "P046",
+      "constituency": "Batu Kawan",
+      "state": "Pulau Pinang",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/chow-kon-yeow"
+    },
+    {
+      "id": "my:dr:fadhlina-sidek",
+      "name": "Fadhlina Sidek",
+      "seatCode": "P047",
+      "constituency": "Nibong Tebal",
+      "state": "Pulau Pinang",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/fadhlina-sidek"
+    },
+    {
+      "id": "my:dr:syerleena-abdul-rashid",
+      "name": "Syerleena Abdul Rashid",
+      "seatCode": "P048",
+      "constituency": "Bukit Bendera",
+      "state": "Pulau Pinang",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/syerleena-abdul-rashid"
+    },
+    {
+      "id": "my:dr:lim-hui-ying",
+      "name": "Lim Hui Ying",
+      "seatCode": "P049",
+      "constituency": "Tanjong",
+      "state": "Pulau Pinang",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/lim-hui-ying"
+    },
+    {
+      "id": "my:dr:sanisvara-nethaji-rayer-rajaji",
+      "name": "Sanisvara Nethaji Rayer Rajaji",
+      "seatCode": "P050",
+      "constituency": "Jelutong",
+      "state": "Pulau Pinang",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/sanisvara-nethaji-rayer-rajaji"
+    },
+    {
+      "id": "my:dr:ramkarpal-singh-karpal-singh",
+      "name": "Ramkarpal Singh Karpal Singh",
+      "seatCode": "P051",
+      "constituency": "Bukit Gelugor",
+      "state": "Pulau Pinang",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/ramkarpal-singh-karpal-singh"
+    },
+    {
+      "id": "my:dr:sim-tze-tzin",
+      "name": "Sim Tze Tzin",
+      "seatCode": "P052",
+      "constituency": "Bayan Baru",
+      "state": "Pulau Pinang",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/sim-tze-tzin"
+    },
+    {
+      "id": "my:dr:muhammad-bakhtiar-wan-chik",
+      "name": "Muhammad Bakhtiar Wan Chik",
+      "seatCode": "P053",
+      "constituency": "Balik Pulau",
+      "state": "Pulau Pinang",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/muhammad-bakhtiar-wan-chik"
+    },
+    {
+      "id": "my:dr:verdon-bahanda",
+      "name": "Verdon Bahanda",
+      "seatCode": "P167",
+      "constituency": "Kudat",
+      "state": "Sabah",
+      "party": "Independent",
+      "sourceUrl": "https://election.my/person/verdon-bahanda"
+    },
+    {
+      "id": "my:dr:wetrom-bahanda",
+      "name": "Wetrom Bahanda",
+      "seatCode": "P168",
+      "constituency": "Kota Marudu",
+      "state": "Sabah",
+      "party": "KDM",
+      "sourceUrl": "https://election.my/person/wetrom-bahanda"
+    },
+    {
+      "id": "my:dr:isnaraissah-munirah-majilis-fakharudy",
+      "name": "Isnaraissah Munirah Majilis @ Fakharudy",
+      "seatCode": "P169",
+      "constituency": "Kota Belud",
+      "state": "Sabah",
+      "party": "WARISAN",
+      "sourceUrl": "https://election.my/person/isnaraissah-munirah-majilis-fakharudy"
+    },
+    {
+      "id": "my:dr:wilfred-madius-tangau",
+      "name": "Wilfred Madius Tangau",
+      "seatCode": "P170",
+      "constituency": "Tuaran",
+      "state": "Sabah",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/wilfred-madius-tangau"
+    },
+    {
+      "id": "my:dr:mustapha-mohd-yunus-sakmud",
+      "name": "Mustapha @ Mohd Yunus Sakmud",
+      "seatCode": "P171",
+      "constituency": "Sepanggar",
+      "state": "Sabah",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/mustapha-mohd-yunus-sakmud"
+    },
+    {
+      "id": "my:dr:chan-foong-hin",
+      "name": "Chan Foong Hin",
+      "seatCode": "P172",
+      "constituency": "Kota Kinabalu",
+      "state": "Sabah",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/chan-foong-hin"
+    },
+    {
+      "id": "my:dr:shahelmey-yahya",
+      "name": "Shahelmey Yahya",
+      "seatCode": "P173",
+      "constituency": "Putatan",
+      "state": "Sabah",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/shahelmey-yahya"
+    },
+    {
+      "id": "my:dr:ewon-benedick",
+      "name": "Ewon Benedick",
+      "seatCode": "P174",
+      "constituency": "Penampang",
+      "state": "Sabah",
+      "party": "UPKO (PH)",
+      "sourceUrl": "https://election.my/person/ewon-benedick"
+    },
+    {
+      "id": "my:dr:armizan-mohd-ali",
+      "name": "Armizan Mohd Ali",
+      "seatCode": "P175",
+      "constituency": "Papar",
+      "state": "Sabah",
+      "party": "BERSATU (GRS)",
+      "sourceUrl": "https://election.my/person/armizan-mohd-ali"
+    },
+    {
+      "id": "my:dr:mohamad-alamin",
+      "name": "Mohamad Alamin",
+      "seatCode": "P176",
+      "constituency": "Kimanis",
+      "state": "Sabah",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/mohamad-alamin"
+    },
+    {
+      "id": "my:dr:siti-aminah-aching",
+      "name": "Siti Aminah Aching",
+      "seatCode": "P177",
+      "constituency": "Beaufort",
+      "state": "Sabah",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/siti-aminah-aching"
+    },
+    {
+      "id": "my:dr:matbali-musah",
+      "name": "Matbali Musah",
+      "seatCode": "P178",
+      "constituency": "Sipitang",
+      "state": "Sabah",
+      "party": "BERSATU (GRS)",
+      "sourceUrl": "https://election.my/person/matbali-musah"
+    },
+    {
+      "id": "my:dr:jonathan-yasin",
+      "name": "Jonathan Yasin",
+      "seatCode": "P179",
+      "constituency": "Ranau",
+      "state": "Sabah",
+      "party": "BERSATU (GRS)",
+      "sourceUrl": "https://election.my/person/jonathan-yasin"
+    },
+    {
+      "id": "my:dr:gapari-geoffrey-katingan-kitingan",
+      "name": "Gapari @ Geoffrey Katingan @ Kitingan",
+      "seatCode": "P180",
+      "constituency": "Keningau",
+      "state": "Sabah",
+      "party": "STAR (GRS)",
+      "sourceUrl": "https://election.my/person/gapari-geoffrey-katingan-kitingan"
+    },
+    {
+      "id": "my:dr:riduan-rubin",
+      "name": "Riduan Rubin",
+      "seatCode": "P181",
+      "constituency": "Tenom",
+      "state": "Sabah",
+      "party": "Independent",
+      "sourceUrl": "https://election.my/person/riduan-rubin"
+    },
+    {
+      "id": "my:dr:arthur-joseph-kurup",
+      "name": "Arthur Joseph Kurup",
+      "seatCode": "P182",
+      "constituency": "Pensiangan",
+      "state": "Sabah",
+      "party": "PBRS (BN)",
+      "sourceUrl": "https://election.my/person/arthur-joseph-kurup"
+    },
+    {
+      "id": "my:dr:ronald-kiandee",
+      "name": "Ronald Kiandee",
+      "seatCode": "P183",
+      "constituency": "Beluran",
+      "state": "Sabah",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/ronald-kiandee"
+    },
+    {
+      "id": "my:dr:suhaimi-nasir",
+      "name": "Suhaimi Nasir",
+      "seatCode": "P184",
+      "constituency": "Libaran",
+      "state": "Sabah",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/suhaimi-nasir"
+    },
+    {
+      "id": "my:dr:khairul-firdaus-akbar-khan",
+      "name": "Khairul Firdaus Akbar Khan",
+      "seatCode": "P185",
+      "constituency": "Batu Sapi",
+      "state": "Sabah",
+      "party": "BERSATU (GRS)",
+      "sourceUrl": "https://election.my/person/khairul-firdaus-akbar-khan"
+    },
+    {
+      "id": "my:dr:vivian-wong-shir-yee",
+      "name": "Vivian Wong Shir Yee",
+      "seatCode": "P186",
+      "constituency": "Sandakan",
+      "state": "Sabah",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/vivian-wong-shir-yee"
+    },
+    {
+      "id": "my:dr:mohd-kurniawan-naim-moktar",
+      "name": "Mohd Kurniawan Naim Moktar",
+      "seatCode": "P187",
+      "constituency": "Kinabatangan",
+      "state": "Sabah",
+      "party": "By-election",
+      "sourceUrl": "https://election.my/person/mohd-kurniawan-naim-moktar"
+    },
+    {
+      "id": "my:dr:mohammad-yusof-apdal",
+      "name": "Mohammad Yusof Apdal",
+      "seatCode": "P188",
+      "constituency": "Lahad Datu",
+      "state": "Sabah",
+      "party": "WARISAN",
+      "sourceUrl": "https://election.my/person/mohammad-yusof-apdal"
+    },
+    {
+      "id": "my:dr:mohd-shafie-apdal",
+      "name": "Mohd Shafie Apdal",
+      "seatCode": "P189",
+      "constituency": "Semporna",
+      "state": "Sabah",
+      "party": "WARISAN",
+      "sourceUrl": "https://election.my/person/mohd-shafie-apdal"
+    },
+    {
+      "id": "my:dr:lo-su-fui",
+      "name": "Lo Su Fui",
+      "seatCode": "P190",
+      "constituency": "Tawau",
+      "state": "Sabah",
+      "party": "PBS (GRS)",
+      "sourceUrl": "https://election.my/person/lo-su-fui"
+    },
+    {
+      "id": "my:dr:andi-muhammad-suryady-bandy",
+      "name": "Andi Muhammad Suryady Bandy",
+      "seatCode": "P191",
+      "constituency": "Kalabakan",
+      "state": "Sabah",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/andi-muhammad-suryady-bandy"
+    },
+    {
+      "id": "my:dr:mordi-anak-bimol",
+      "name": "Mordi Anak Bimol",
+      "seatCode": "P192",
+      "constituency": "Mas Gading",
+      "state": "Sarawak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/mordi-anak-bimol"
+    },
+    {
+      "id": "my:dr:nancy-shukri",
+      "name": "Nancy Shukri",
+      "seatCode": "P193",
+      "constituency": "Santubong",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/nancy-shukri"
+    },
+    {
+      "id": "my:dr:fadillah-yusof",
+      "name": "Fadillah Yusof",
+      "seatCode": "P194",
+      "constituency": "Petra Jaya",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/fadillah-yusof"
+    },
+    {
+      "id": "my:dr:kelvin-yii-lee-wuen",
+      "name": "Kelvin Yii Lee Wuen",
+      "seatCode": "P195",
+      "constituency": "Bandar Kuching",
+      "state": "Sarawak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/kelvin-yii-lee-wuen"
+    },
+    {
+      "id": "my:dr:chong-chieng-jen",
+      "name": "Chong Chieng Jen",
+      "seatCode": "P196",
+      "constituency": "Stampin",
+      "state": "Sarawak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/chong-chieng-jen"
+    },
+    {
+      "id": "my:dr:rubiah-wang",
+      "name": "Rubiah Wang",
+      "seatCode": "P197",
+      "constituency": "Kota Samarahan",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/rubiah-wang"
+    },
+    {
+      "id": "my:dr:willie-anak-mongin",
+      "name": "Willie Anak Mongin",
+      "seatCode": "P198",
+      "constituency": "Puncak Borneo",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/willie-anak-mongin"
+    },
+    {
+      "id": "my:dr:richard-riot-anak-jaem",
+      "name": "Richard Riot Anak Jaem",
+      "seatCode": "P199",
+      "constituency": "Serian",
+      "state": "Sarawak",
+      "party": "SUPP (GPS)",
+      "sourceUrl": "https://election.my/person/richard-riot-anak-jaem"
+    },
+    {
+      "id": "my:dr:rodiyah-sapiee",
+      "name": "Rodiyah Sapiee",
+      "seatCode": "P200",
+      "constituency": "Batang Sadong",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/rodiyah-sapiee"
+    },
+    {
+      "id": "my:dr:mohamad-shafizan-haji-kepli",
+      "name": "Mohamad Shafizan Haji Kepli",
+      "seatCode": "P201",
+      "constituency": "Batang Lupar",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/mohamad-shafizan-haji-kepli"
+    },
+    {
+      "id": "my:dr:doris-sophia-anak-brodi",
+      "name": "Doris Sophia Anak Brodi",
+      "seatCode": "P202",
+      "constituency": "Sri Aman",
+      "state": "Sarawak",
+      "party": "PRS (GPS)",
+      "sourceUrl": "https://election.my/person/doris-sophia-anak-brodi"
+    },
+    {
+      "id": "my:dr:roy-angau-anak-gingkoi",
+      "name": "Roy Angau Anak Gingkoi",
+      "seatCode": "P203",
+      "constituency": "Lubok Antu",
+      "state": "Sarawak",
+      "party": "PRS (GPS)",
+      "sourceUrl": "https://election.my/person/roy-angau-anak-gingkoi"
+    },
+    {
+      "id": "my:dr:richard-rapu-aman-anak-begri",
+      "name": "Richard Rapu @ Aman Anak Begri",
+      "seatCode": "P204",
+      "constituency": "Betong",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/richard-rapu-aman-anak-begri"
+    },
+    {
+      "id": "my:dr:ali-anak-biju",
+      "name": "Ali Anak Biju",
+      "seatCode": "P205",
+      "constituency": "Saratok",
+      "state": "Sarawak",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/ali-anak-biju"
+    },
+    {
+      "id": "my:dr:yusuf-abd-wahab",
+      "name": "Yusuf Abd Wahab",
+      "seatCode": "P206",
+      "constituency": "Tanjong Manis",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/yusuf-abd-wahab"
+    },
+    {
+      "id": "my:dr:ahmad-johnie-zawawi",
+      "name": "Ahmad Johnie Zawawi",
+      "seatCode": "P207",
+      "constituency": "Igan",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/ahmad-johnie-zawawi"
+    },
+    {
+      "id": "my:dr:hung-tiong-sii",
+      "name": "Hung Tiong Sii",
+      "seatCode": "P208",
+      "constituency": "Sarikei",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/hung-tiong-sii"
+    },
+    {
+      "id": "my:dr:larry-soon-larry-sng-wei-shien",
+      "name": "Larry Soon @ Larry Sng Wei Shien",
+      "seatCode": "P209",
+      "constituency": "Julau",
+      "state": "Sarawak",
+      "party": "PBM",
+      "sourceUrl": "https://election.my/person/larry-soon-larry-sng-wei-shien"
+    },
+    {
+      "id": "my:dr:aaron-ago-anak-dagang",
+      "name": "Aaron Ago Anak Dagang",
+      "seatCode": "P210",
+      "constituency": "Kanowit",
+      "state": "Sarawak",
+      "party": "PRS (GPS)",
+      "sourceUrl": "https://election.my/person/aaron-ago-anak-dagang"
+    },
+    {
+      "id": "my:dr:alice-lau-kiong-yieng",
+      "name": "Alice Lau Kiong Yieng",
+      "seatCode": "P211",
+      "constituency": "Lanang",
+      "state": "Sarawak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/alice-lau-kiong-yieng"
+    },
+    {
+      "id": "my:dr:oscar-ling-chai-yew",
+      "name": "Oscar Ling Chai Yew",
+      "seatCode": "P212",
+      "constituency": "Sibu",
+      "state": "Sarawak",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/oscar-ling-chai-yew"
+    },
+    {
+      "id": "my:dr:hanifah-hajar-taib",
+      "name": "Hanifah Hajar Taib",
+      "seatCode": "P213",
+      "constituency": "Mukah",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/hanifah-hajar-taib"
+    },
+    {
+      "id": "my:dr:edwin-anak-banta",
+      "name": "Edwin Anak Banta",
+      "seatCode": "P214",
+      "constituency": "Selangau",
+      "state": "Sarawak",
+      "party": "PRS (GPS)",
+      "sourceUrl": "https://election.my/person/edwin-anak-banta"
+    },
+    {
+      "id": "my:dr:alexander-nanta-linggi",
+      "name": "Alexander Nanta Linggi",
+      "seatCode": "P215",
+      "constituency": "Kapit",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/alexander-nanta-linggi"
+    },
+    {
+      "id": "my:dr:ugak-anak-kumbong",
+      "name": "Ugak Anak Kumbong",
+      "seatCode": "P216",
+      "constituency": "Hulu Rajang",
+      "state": "Sarawak",
+      "party": "PRS (GPS)",
+      "sourceUrl": "https://election.my/person/ugak-anak-kumbong"
+    },
+    {
+      "id": "my:dr:tiong-king-sing-5446",
+      "name": "Tiong King Sing",
+      "seatCode": "P217",
+      "constituency": "Bintulu",
+      "state": "Sarawak",
+      "party": "PDP (GPS)",
+      "sourceUrl": "https://election.my/person/tiong-king-sing-5446"
+    },
+    {
+      "id": "my:dr:lukanisman-awang-sauni",
+      "name": "Lukanisman Awang Sauni",
+      "seatCode": "P218",
+      "constituency": "Sibuti",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/lukanisman-awang-sauni"
+    },
+    {
+      "id": "my:dr:chiew-choon-man",
+      "name": "Chiew Choon Man",
+      "seatCode": "P219",
+      "constituency": "Miri",
+      "state": "Sarawak",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/chiew-choon-man"
+    },
+    {
+      "id": "my:dr:anyi-ngau",
+      "name": "Anyi Ngau",
+      "seatCode": "P220",
+      "constituency": "Baram",
+      "state": "Sarawak",
+      "party": "PDP (GPS)",
+      "sourceUrl": "https://election.my/person/anyi-ngau"
+    },
+    {
+      "id": "my:dr:hasbi-habibollah",
+      "name": "Hasbi Habibollah",
+      "seatCode": "P221",
+      "constituency": "Limbang",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/hasbi-habibollah"
+    },
+    {
+      "id": "my:dr:henry-sum-agong",
+      "name": "Henry Sum Agong",
+      "seatCode": "P222",
+      "constituency": "Lawas",
+      "state": "Sarawak",
+      "party": "PBB (GPS)",
+      "sourceUrl": "https://election.my/person/henry-sum-agong"
+    },
+    {
+      "id": "my:dr:kalam-salan",
+      "name": "Kalam Salan",
+      "seatCode": "P092",
+      "constituency": "Sabak Bernam",
+      "state": "Selangor",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/kalam-salan"
+    },
+    {
+      "id": "my:dr:muslimin-yahaya",
+      "name": "Muslimin Yahaya",
+      "seatCode": "P093",
+      "constituency": "Sungai Besar",
+      "state": "Selangor",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/muslimin-yahaya"
+    },
+    {
+      "id": "my:dr:mohd-hasnizan-harun",
+      "name": "Mohd Hasnizan Harun",
+      "seatCode": "P094",
+      "constituency": "Hulu Selangor",
+      "state": "Selangor",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/mohd-hasnizan-harun"
+    },
+    {
+      "id": "my:dr:zulkafperi-hanapi",
+      "name": "Zulkafperi Hanapi",
+      "seatCode": "P095",
+      "constituency": "Tanjong Karang",
+      "state": "Selangor",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/zulkafperi-hanapi"
+    },
+    {
+      "id": "my:dr:dzulkefly-ahmad-1476",
+      "name": "Dzulkefly Ahmad",
+      "seatCode": "P096",
+      "constituency": "Kuala Selangor",
+      "state": "Selangor",
+      "party": "AMANAH (PH)",
+      "sourceUrl": "https://election.my/person/dzulkefly-ahmad-1476"
+    },
+    {
+      "id": "my:dr:william-leong-jee-keen",
+      "name": "William Leong Jee Keen",
+      "seatCode": "P097",
+      "constituency": "Selayang",
+      "state": "Selangor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/william-leong-jee-keen"
+    },
+    {
+      "id": "my:dr:amirudin-shari",
+      "name": "Amirudin Shari",
+      "seatCode": "P098",
+      "constituency": "Gombak",
+      "state": "Selangor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/amirudin-shari"
+    },
+    {
+      "id": "my:dr:rodziah-ismail",
+      "name": "Rodziah Ismail",
+      "seatCode": "P099",
+      "constituency": "Ampang",
+      "state": "Selangor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/rodziah-ismail"
+    },
+    {
+      "id": "my:dr:p100",
+      "name": "Vacant from 18 May 2026",
+      "seatCode": "P100",
+      "constituency": "Pandan",
+      "state": "Selangor",
+      "party": "",
+      "sourceUrl": "https://election.my/mp#selangor"
+    },
+    {
+      "id": "my:dr:mohd-sany-hamzan",
+      "name": "Mohd Sany Hamzan",
+      "seatCode": "P101",
+      "constituency": "Hulu Langat",
+      "state": "Selangor",
+      "party": "AMANAH (PH)",
+      "sourceUrl": "https://election.my/person/mohd-sany-hamzan"
+    },
+    {
+      "id": "my:dr:syahredzan-johan",
+      "name": "Syahredzan Johan",
+      "seatCode": "P102",
+      "constituency": "Bangi",
+      "state": "Selangor",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/syahredzan-johan"
+    },
+    {
+      "id": "my:dr:yeo-bee-yin",
+      "name": "Yeo Bee Yin",
+      "seatCode": "P103",
+      "constituency": "Puchong",
+      "state": "Selangor",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/yeo-bee-yin"
+    },
+    {
+      "id": "my:dr:p104",
+      "name": "Vacant from 10 Aug 2026",
+      "seatCode": "P104",
+      "constituency": "Subang",
+      "state": "Selangor",
+      "party": "",
+      "sourceUrl": "https://election.my/mp#selangor"
+    },
+    {
+      "id": "my:dr:p105",
+      "name": "Vacant from 02 Oct 2026",
+      "seatCode": "P105",
+      "constituency": "Petaling Jaya",
+      "state": "Selangor",
+      "party": "",
+      "sourceUrl": "https://election.my/mp#selangor"
+    },
+    {
+      "id": "my:dr:gobind-singh-deo",
+      "name": "Gobind Singh Deo",
+      "seatCode": "P106",
+      "constituency": "Damansara",
+      "state": "Selangor",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/gobind-singh-deo"
+    },
+    {
+      "id": "my:dr:ramanan-ramakrishnan",
+      "name": "Ramanan Ramakrishnan",
+      "seatCode": "P107",
+      "constituency": "Sungai Buloh",
+      "state": "Selangor",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/ramanan-ramakrishnan"
+    },
+    {
+      "id": "my:dr:azli-yusof",
+      "name": "Azli Yusof",
+      "seatCode": "P108",
+      "constituency": "Shah Alam",
+      "state": "Selangor",
+      "party": "AMANAH (PH)",
+      "sourceUrl": "https://election.my/person/azli-yusof"
+    },
+    {
+      "id": "my:dr:halimah-ali",
+      "name": "Halimah Ali",
+      "seatCode": "P109",
+      "constituency": "Kapar",
+      "state": "Selangor",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/halimah-ali"
+    },
+    {
+      "id": "my:dr:ganabatirau-veraman",
+      "name": "Ganabatirau Veraman",
+      "seatCode": "P110",
+      "constituency": "Klang",
+      "state": "Selangor",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/ganabatirau-veraman"
+    },
+    {
+      "id": "my:dr:mohamad-sabu",
+      "name": "Mohamad Sabu",
+      "seatCode": "P111",
+      "constituency": "Kota Raja",
+      "state": "Selangor",
+      "party": "AMANAH (PH)",
+      "sourceUrl": "https://election.my/person/mohamad-sabu"
+    },
+    {
+      "id": "my:dr:ahmad-yunus-hairi",
+      "name": "Ahmad Yunus Hairi",
+      "seatCode": "P112",
+      "constituency": "Kuala Langat",
+      "state": "Selangor",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/ahmad-yunus-hairi"
+    },
+    {
+      "id": "my:dr:raj-munni-sabu",
+      "name": "Raj Munni Sabu",
+      "seatCode": "P113",
+      "constituency": "Sepang",
+      "state": "Selangor",
+      "party": "AMANAH (PH)",
+      "sourceUrl": "https://election.my/person/raj-munni-sabu"
+    },
+    {
+      "id": "my:dr:che-mohamad-zulkifly-jusoh",
+      "name": "Che Mohamad Zulkifly Jusoh",
+      "seatCode": "P033",
+      "constituency": "Besut",
+      "state": "Terengganu",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/che-mohamad-zulkifly-jusoh"
+    },
+    {
+      "id": "my:dr:shaharizukirnain-abd-kadir",
+      "name": "Shaharizukirnain Abd Kadir",
+      "seatCode": "P034",
+      "constituency": "Setiu",
+      "state": "Terengganu",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/shaharizukirnain-abd-kadir"
+    },
+    {
+      "id": "my:dr:alias-razak",
+      "name": "Alias Razak",
+      "seatCode": "P035",
+      "constituency": "Kuala Nerus",
+      "state": "Terengganu",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/alias-razak"
+    },
+    {
+      "id": "my:dr:ahmad-amzad-mohamed-hashim",
+      "name": "Ahmad Amzad Mohamed @ Hashim",
+      "seatCode": "P036",
+      "constituency": "Kuala Terengganu",
+      "state": "Terengganu",
+      "party": "By-election",
+      "sourceUrl": "https://election.my/person/ahmad-amzad-mohamed-hashim"
+    },
+    {
+      "id": "my:dr:abdul-hadi-hj-awang",
+      "name": "Abdul Hadi Hj Awang",
+      "seatCode": "P037",
+      "constituency": "Marang",
+      "state": "Terengganu",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/abdul-hadi-hj-awang"
+    },
+    {
+      "id": "my:dr:rosol-wahid",
+      "name": "Rosol Wahid",
+      "seatCode": "P038",
+      "constituency": "Hulu Terengganu",
+      "state": "Terengganu",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/rosol-wahid"
+    },
+    {
+      "id": "my:dr:wan-hassan-mohd-ramli",
+      "name": "Wan Hassan Mohd Ramli",
+      "seatCode": "P039",
+      "constituency": "Dungun",
+      "state": "Terengganu",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/wan-hassan-mohd-ramli"
+    },
+    {
+      "id": "my:dr:ahmad-samsuri-mokhtar",
+      "name": "Ahmad Samsuri Mokhtar",
+      "seatCode": "P040",
+      "constituency": "Kemaman",
+      "state": "Terengganu",
+      "party": "PAS (PN)",
+      "sourceUrl": "https://election.my/person/ahmad-samsuri-mokhtar"
+    },
+    {
+      "id": "my:dr:lim-lip-eng",
+      "name": "Lim Lip Eng",
+      "seatCode": "P114",
+      "constituency": "Kepong",
+      "state": "W.P. Kuala Lumpur",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/lim-lip-eng"
+    },
+    {
+      "id": "my:dr:prabakaran-m-parameswaran",
+      "name": "Prabakaran M Parameswaran",
+      "seatCode": "P115",
+      "constituency": "Batu",
+      "state": "W.P. Kuala Lumpur",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/prabakaran-m-parameswaran"
+    },
+    {
+      "id": "my:dr:zahir-hassan",
+      "name": "Zahir Hassan",
+      "seatCode": "P116",
+      "constituency": "Wangsa Maju",
+      "state": "W.P. Kuala Lumpur",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/zahir-hassan"
+    },
+    {
+      "id": "my:dr:yeoh-tseow-suan",
+      "name": "Yeoh Tseow Suan",
+      "seatCode": "P117",
+      "constituency": "Segambut",
+      "state": "W.P. Kuala Lumpur",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/yeoh-tseow-suan"
+    },
+    {
+      "id": "my:dr:p118",
+      "name": "Vacant from 18 May 2026",
+      "seatCode": "P118",
+      "constituency": "Setiawangsa",
+      "state": "W.P. Kuala Lumpur",
+      "party": "",
+      "sourceUrl": "https://election.my/mp#w.p.-kuala-lumpur"
+    },
+    {
+      "id": "my:dr:johari-abdul-ghani",
+      "name": "Johari Abdul Ghani",
+      "seatCode": "P119",
+      "constituency": "Titiwangsa",
+      "state": "W.P. Kuala Lumpur",
+      "party": "UMNO (BN)",
+      "sourceUrl": "https://election.my/person/johari-abdul-ghani"
+    },
+    {
+      "id": "my:dr:fong-kui-lun",
+      "name": "Fong Kui Lun",
+      "seatCode": "P120",
+      "constituency": "Bukit Bintang",
+      "state": "W.P. Kuala Lumpur",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/fong-kui-lun"
+    },
+    {
+      "id": "my:dr:ahmad-fahmi-mohamed-fadzil",
+      "name": "Ahmad Fahmi Mohamed Fadzil",
+      "seatCode": "P121",
+      "constituency": "Lembah Pantai",
+      "state": "W.P. Kuala Lumpur",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/ahmad-fahmi-mohamed-fadzil"
+    },
+    {
+      "id": "my:dr:teresa-kok-suh-sim",
+      "name": "Teresa Kok Suh Sim",
+      "seatCode": "P122",
+      "constituency": "Seputeh",
+      "state": "W.P. Kuala Lumpur",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/teresa-kok-suh-sim"
+    },
+    {
+      "id": "my:dr:tan-kok-wai",
+      "name": "Tan Kok Wai",
+      "seatCode": "P123",
+      "constituency": "Cheras",
+      "state": "W.P. Kuala Lumpur",
+      "party": "DAP (PH)",
+      "sourceUrl": "https://election.my/person/tan-kok-wai"
+    },
+    {
+      "id": "my:dr:wan-azizah-wan-ismail",
+      "name": "Wan Azizah Wan Ismail",
+      "seatCode": "P124",
+      "constituency": "Bandar Tun Razak",
+      "state": "W.P. Kuala Lumpur",
+      "party": "PKR (PH)",
+      "sourceUrl": "https://election.my/person/wan-azizah-wan-ismail"
+    },
+    {
+      "id": "my:dr:suhaili-abdul-rahman",
+      "name": "Suhaili Abdul Rahman",
+      "seatCode": "P166",
+      "constituency": "Labuan",
+      "state": "W.P. Labuan",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/suhaili-abdul-rahman"
+    },
+    {
+      "id": "my:dr:mohd-radzi-md-jidin",
+      "name": "Mohd Radzi Md Jidin",
+      "seatCode": "P125",
+      "constituency": "Putrajaya",
+      "state": "W.P. Putrajaya",
+      "party": "BERSATU (PN)",
+      "sourceUrl": "https://election.my/person/mohd-radzi-md-jidin"
+    }
+  ]
+}

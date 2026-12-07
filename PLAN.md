@@ -570,15 +570,48 @@ why instead of shipping guessed officeholders.
   groups, which is beyond the data contract. Cut rather than shipping 450
   at-large names or a guessed region join.
 - [ ] 24. Malaysia
-- [ ] 25. New Zealand
-- [ ] 26. Indonesia
-- [ ] 27. Pakistan
-- [ ] 28. Nigeria
+- [x] 25. New Zealand — **cut**
+  The 7 November 2026 election produced a hung parliament (National/ACT/NZ
+  First 65, Labour/Greens/Te Pāti Māori 58, Opportunity 7) and a caretaker
+  government. The available 123-member roster is the dissolved 2023 Parliament;
+  the new 130-member House had not been sworn at the snapshot date. Shipping the
+  old roster would misstate who represents people, so the country is cut until
+  the next government is formed and the new members are sworn.
+- [x] 26. Indonesia
+  Done: 8,266 postcodes, 38 provinces, 573 sitting DPR members, President
+  Prabowo and Vice President Gibran, 2 panels: DPR → Government.
+  Sources: OpenSanctions id_dpr (from dpr.go.id), GeoNames ID. Members are
+  elected from multi-member provincial constituencies, so the whole provincial
+  delegation is listed. The DPD is not included. GeoNames still uses the
+  pre-2022 Papua boundaries, so the new Papuan provinces may not resolve to
+  their own delegations.
+- [x] 27. Pakistan
+  Done: 2,560 postcodes, 333 sitting National Assembly members and 95 sitting
+  senators, 10 reserved-seat members as an at-large panel, President Asif Ali
+  Zardari and Prime Minister Shehbaz Sharif, 4 panels: National Assembly →
+  Reserved seats → Senate → Government.
+  Sources: OpenSanctions pk_na_members and pk_senate_members (from the official
+  Parliament rosters), GeoNames PK. A postcode resolves to its province, so
+  every member returned for the province is listed. Provincial assemblies,
+  governors and local governments are not included.
+- [x] 28. Nigeria — **cut**
+  There is no free, bulk, authoritative postcode dataset: GeoNames has no NG
+  postal-code export (404), NIPOST's new 11-character digital postcode is a
+  closed API from October 2026, and the legacy six-digit code lists are only
+  available as unlicensed third-party scrapes. The official National Assembly
+  site also serves only a partial, script-driven House table. Without reliable
+  postcode geography the lookup would be guesswork, so the country is cut.
 - [ ] 29. Japan
 - [ ] 30. South Korea
 - [ ] 31. North Korea
 - [ ] 32. Vietnam
-- [ ] 33. Portugal
+- [x] 33. Portugal
+  Done: 750 postcode prefixes, 230 Assembly members, President António José
+  Seguro and Prime Minister Luís Montenegro, 2 panels: Assembly → Government.
+  Sources: OpenSanctions pt_parliament (from the Assembly roster) and GeoNames
+  PT. The first four postcode digits identify the district, so every member for
+  the district is listed. Municipal councils, mayors and the autonomous regional
+  legislatures are not included. The cabinet is not listed.
 - [ ] 34. Hungary
 - [ ] 35. Greece
 - [ ] 36. Taiwan

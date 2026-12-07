@@ -1,0 +1,1847 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "OpenSanctions pt_parliament, aggregated from the Assembly of the Republic roster",
+  "note": "230 sitting members. Members are elected by district and by the two autonomous regions; the 13 duplicate occupancy records were collapsed to one per member.",
+  "members": [
+    {
+      "id": "pt:par:Q137647452",
+      "name": "Jorge Miguel Esteves Teixeira",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110759819",
+      "name": "António Filipe Dias Melo Peixoto",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125055017",
+      "name": "Dulcineia Catarina Moura de Sousa Coito",
+      "constituency": "Guarda",
+      "constituencyKey": "guarda",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q43833584",
+      "name": "José Carlos Ribeiro Barbosa",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-kKobThjbD6p49K5W47KN3c",
+      "name": "Francisco Sérgio Covelinhas Lopes",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q124738570",
+      "name": "Francisco Manuel de Freitas Gomes",
+      "constituency": "Madeira",
+      "constituencyKey": "madeira",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125176165",
+      "name": "Daniel Madeira Caetano Batista Teixeira",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q132917302",
+      "name": "Luís Paulo Pereira Fernandes",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125110512",
+      "name": "Ricardo Dias Pinto Blaufuks",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q139964994",
+      "name": "André Filipe dos Santos Matos Rijo",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q42297127",
+      "name": "João Veloso da Silva Torres",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107156294",
+      "name": "Pedro Nuno Raposo Prazeres do Carmo",
+      "constituency": "Beja",
+      "constituencyKey": "beja",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q115763579",
+      "name": "Eduardo Nuno Rodrigues e Pinheiro",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-9c54f3b355639f9ab2f2813f4135b65c97ae79ee",
+      "name": "Ana Maria da Silva Silveira",
+      "constituency": "Vila Real",
+      "constituencyKey": "vila real",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107361911",
+      "name": "Isabel Rendeiro Marques Mendes Lopes",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-Afpmz4iHdP2fWtpZmNVQWz",
+      "name": "Marco Henriques Claudino",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107183173",
+      "name": "Sandra Cristina de Sequeiros Pereira",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106990158",
+      "name": "Cristóvão Duarte Nunes Guerreiro Norte",
+      "constituency": "Faro",
+      "constituencyKey": "faro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q112521016",
+      "name": "José António Ribeiro de Carvalho",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107012611",
+      "name": "Emídio Guerreiro",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q1555060",
+      "name": "José Pedro Correia de Aguiar Branco",
+      "constituency": "Viana do Castelo",
+      "constituencyKey": "viana do castelo",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125553317",
+      "name": "Eva Luna Brás Pinho",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q65499241",
+      "name": "Carlos Alberto Silva Gonçalves",
+      "constituency": "Europa",
+      "constituencyKey": "europa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125026472",
+      "name": "José Dias Fernandes",
+      "constituency": "Europa",
+      "constituencyKey": "europa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-cZGLnhDp7YRFPQDrqRbLC2",
+      "name": "Rosa Isabel da Cruz",
+      "constituency": "Coimbra",
+      "constituencyKey": "coimbra",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107208208",
+      "name": "Susana Alexandra Lopes Correia",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134532808",
+      "name": "Júlia Maria de Almeida Lima e Sequeira Rodrigues",
+      "constituency": "Bragança",
+      "constituencyKey": "bragança",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125398848",
+      "name": "Irene Manuela Ferreira da Costa",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-Ds2nH9wXkZniQtQiqETG7i",
+      "name": "Davide Miguel Santos Amado",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q69935603",
+      "name": "André Claro Amaral Ventura",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-97b7621164e946a32bb49a6a497ca7bcc0e73600",
+      "name": "Francisco Maria Gonçalves Lopes Figueira",
+      "constituency": "Évora",
+      "constituencyKey": "évora",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125149961",
+      "name": "Ana Gabriela Oliveira Cabilhas",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134468532",
+      "name": "Pedro Alexandre Arrabaça da Silva Oliveira Correia",
+      "constituency": "Santarém",
+      "constituencyKey": "santarém",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107026568",
+      "name": "Hugo Miguel Carvalheiro dos Santos Costa",
+      "constituency": "Santarém",
+      "constituencyKey": "santarém",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-4Jahb3FWZFirg6gqg3tcyT",
+      "name": "Paulo Edson Carvalho Borges da Cunha",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-13369e42d444b09d79f23588a50a9673a6782756",
+      "name": "José Frederico Abecassis Dotti",
+      "constituency": "Santarém",
+      "constituencyKey": "santarém",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q3047625",
+      "name": "Edite de Fátima Santos Marreiros Estrela",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107145323",
+      "name": "Pedro Filipe dos Santos Alves",
+      "constituency": "Viseu",
+      "constituencyKey": "viseu",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-bf3ed24e53c2ba2222b840cc66832aa2882100fd",
+      "name": "Sónia Margarida da Silva Fernandes",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-kgHx99PHSRhgKysBEkiuti",
+      "name": "Carolina Maria Silva Marques",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q85569209",
+      "name": "Joana Fernanda Ferreira de Lima",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-e9e622cb799f5189a536caef64baee91b14c84e2",
+      "name": "Maria Nuna Monteiro Vila Lobos Menezes",
+      "constituency": "Açores",
+      "constituencyKey": "açores",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-iqm5wgVPKaU9p6z6ALY9og",
+      "name": "Nuno Jorge Rodrigues Gonçalves",
+      "constituency": "Bragança",
+      "constituencyKey": "bragança",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-S4oNXrrXAtzJ6KzEQ5Fj3t",
+      "name": "Isabel Cristina Bento Fernandes",
+      "constituency": "Viseu",
+      "constituencyKey": "viseu",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106943424",
+      "name": "Alexandre Damasceno da Silva Poço",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134696036",
+      "name": "Angélique Inês Da Teresa",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q124977518",
+      "name": "João José Rodrigues Tilly",
+      "constituency": "Viseu",
+      "constituencyKey": "viseu",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-21023555914bf40dd5af60ed2e509b85e69efa73",
+      "name": "Liliana Fidalgo Dias",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-5351d08c341ebf14fd0b0ec69a7647ba8d7b4e92",
+      "name": "Frederico André Branco dos Reis Francisco",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110757572",
+      "name": "Pedro Saraiva Gonçalves dos Santos Frazão",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-AoXBTESKQ8zuYu5tJrKJCr",
+      "name": "João Paulo da Silva Graça",
+      "constituency": "Faro",
+      "constituencyKey": "faro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134523144",
+      "name": "Paulo Jorge Rodrigues Nogueira Sêco",
+      "constituency": "Coimbra",
+      "constituencyKey": "coimbra",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-54d2baa06c524033fb4a2372c1259f803dd81fec",
+      "name": "Paulo José Martins Raposo Lopes Marcelo",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q84171272",
+      "name": "Paula Inês Alves de Sousa Real",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q133822409",
+      "name": "Pedro Manuel Amaro Martins Vaz",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-a0ec0251a4c35926bfe834831937408ab9ddfab6",
+      "name": "Pedro Miguel Tavares dos Santos",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q131784132",
+      "name": "Filipa Maria Gonçalves Pinto",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q111621292",
+      "name": "Rodrigo Miguel Dias Saraiva",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q115840836",
+      "name": "Carlos Manuel de Brito Cação",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q10272128",
+      "name": "Elza Maria Henriques Deus Pais",
+      "constituency": "Viseu",
+      "constituencyKey": "viseu",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-gMBJvjffdA2WE7Wj2hTpiq",
+      "name": "Rui Jorge Cordeiro Gonçalves dos Santos",
+      "constituency": "Vila Real",
+      "constituencyKey": "vila real",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107013135",
+      "name": "Fabian Filipe Figueiredo",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q42851646",
+      "name": "Hugo Alexandre Lopes Soares",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134609343",
+      "name": "Bruno Miguel Pedrosa Ventura",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-Jrs6EMR8372DT5HNBoW2Gs",
+      "name": "Ricardo Jorge Monteiro Lima",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107126993",
+      "name": "Nuno Jorge Cardona Fazenda de Almeida",
+      "constituency": "Castelo Branco",
+      "constituencyKey": "castelo branco",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q10347660",
+      "name": "Pedro Nuno de Oliveira Santos",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-8471f6adea38191f439c56d3ae07bb299aeaaa0d",
+      "name": "Hernâni Vítor Ferreira Loureiro",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-c018234862136a7dac1d39041747f72feb7595fa",
+      "name": "Bárbara Maria do Amaral Correia",
+      "constituency": "Faro",
+      "constituencyKey": "faro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125052744",
+      "name": "Manuel Magno Alves",
+      "constituency": "Fora da Europa",
+      "constituencyKey": "fora da europa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-e0dc15773aa1b4c18a6a7b1e8001407c380de59f",
+      "name": "Ana Isabel Pereira Ferreira",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q47539817",
+      "name": "Carlos João Pereira",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-MCadrytob5yFku5fvuJW8Z",
+      "name": "Gonçalo Oliveira Lage",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-d40f422e44f7c67b317ae2889d0f061189c0da1e",
+      "name": "Firmino Marques Ferreira",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q25440961",
+      "name": "Paulo de Faria Lince Núncio",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107005612",
+      "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira",
+      "constituency": "Viana do Castelo",
+      "constituencyKey": "viana do castelo",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110759678",
+      "name": "Pedro Miguel Soares Pinto",
+      "constituency": "Faro",
+      "constituencyKey": "faro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q108119897",
+      "name": "Marina Sola Gonçalves",
+      "constituency": "Viana do Castelo",
+      "constituencyKey": "viana do castelo",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q23836573",
+      "name": "Maria Teresa da Silva Morais",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q23836571",
+      "name": "Marcos da Cunha e Lorena Perestrello de Vasconcellos",
+      "constituency": "Santarém",
+      "constituencyKey": "santarém",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q111047822",
+      "name": "Isabel Sofia Alves Andrade",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107029943",
+      "name": "Isaura Maria Elias Crisóstomo Bernardino Morais",
+      "constituency": "Santarém",
+      "constituencyKey": "santarém",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q139806569",
+      "name": "Leandro Ferreira Luís",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106953722",
+      "name": "Tiago Barbosa Ribeiro",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q105877343",
+      "name": "Paulo Miguel da Silva Santos",
+      "constituency": "Faro",
+      "constituencyKey": "faro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134697461",
+      "name": "Sofia Alexandra Correia Pereira",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107155097",
+      "name": "Pedro Artur Barreirinhas Sales Guedes Coimbra",
+      "constituency": "Coimbra",
+      "constituencyKey": "coimbra",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110769606",
+      "name": "Rui Pedro da Silva Afonso",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-374982209b26909bbe791fc6a78bb47bc28eb76f",
+      "name": "Sandra Maria Sousa Lopes",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-nvBounWYSk9UCYDr3qLeLH",
+      "name": "João Paulo Antunes dos Santos",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q115525434",
+      "name": "António Manuel Veiga dos Santos Mendonça Mendes",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q102300635",
+      "name": "Paula Alexandra Sobral Guerreiro Santos Barbosa",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-bdcca521904d180cacf83db07973a338b6a398dd",
+      "name": "Célia Cristina Martins dos Santos Freire",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107028873",
+      "name": "Hugo Patrício Martinho de Oliveira",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-hTmocdavBfHevXg84WxXWD",
+      "name": "Ana Elisabete Laborda Oliveira",
+      "constituency": "Coimbra",
+      "constituencyKey": "coimbra",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q16337640",
+      "name": "João Rodrigo Pinho de Almeida",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q138887899",
+      "name": "João Filipe Dias Ribeiro",
+      "constituency": "Castelo Branco",
+      "constituencyKey": "castelo branco",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-416d1f60ffc1416bae086e9373eaddb5ee352173",
+      "name": "Dália Miranda Lopes Eira",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134717522",
+      "name": "Rui Miguel Candeias Cardoso",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q131736876",
+      "name": "Francisco José de Sousa Vieira",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-f65f27d8a1c1de3f2b9428d857ffe659f905d6e2",
+      "name": "Armando Silva Mourisco",
+      "constituency": "Viseu",
+      "constituencyKey": "viseu",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-m3THCVdVP9d3mMfNm2uBg7",
+      "name": "Paulo César Lima Cavaleiro",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-793a081f8c8b4c9c014182a7fdf9ebeae37fafaa",
+      "name": "Rui Alexandre Nunes Fernandes",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q126262893",
+      "name": "Maria Paula da Graça Cardoso",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-0857a272de714ee85304f758b609dc250aa4b295",
+      "name": "Idalina Maria Moreira Durães",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q131295380",
+      "name": "Carlos Silva Santiago",
+      "constituency": "Viseu",
+      "constituencyKey": "viseu",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125461946",
+      "name": "Ana Paula Mata Bernardo",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-JGu9mD4fe6xukyStUsXUHW",
+      "name": "Marta Sofia Martins da Silva",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q111551306",
+      "name": "Aida Maria Oliveira Carvalho",
+      "constituency": "Guarda",
+      "constituencyKey": "guarda",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-mLTDhdJsCeZaRGa6pyQKMq",
+      "name": "Manuel Joaquim da Silva Pinto Barbosa",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107021623",
+      "name": "Helga Alexandra Freire Correia",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q105918879",
+      "name": "Maria Cristina Pacheco Rodrigues",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125885656",
+      "name": "Felicidade Maria da Silva Santos Vital de Alcântara",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-jZZmAarxxR5MGmxUHPTGDu",
+      "name": "Carlos Nuno Gomes e Simões de Melo",
+      "constituency": "Guarda",
+      "constituencyKey": "guarda",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-74e99ac3aaa8b1b0ba007543058e3e49ee2b3da5",
+      "name": "Lina Raquel Maia Pinheiro",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125918514",
+      "name": "Sandra Margarida de Melo Pereira Ribeiro",
+      "constituency": "Faro",
+      "constituencyKey": "faro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-kW5GYy5QA4qJynTikiAErZ",
+      "name": "Eliseu da Costa Neves",
+      "constituency": "Coimbra",
+      "constituencyKey": "coimbra",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110761159",
+      "name": "Pedro Manuel de Andrade Pessanha Fernandes",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107157754",
+      "name": "António Pedro Roque da Visitação Oliveira",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134487563",
+      "name": "Gonçalo Nuno Raio Valente e Henrique",
+      "constituency": "Beja",
+      "constituencyKey": "beja",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-d74041b88ada40f2ac8b9eafbc7ad7d6736c0f16",
+      "name": "José Carlos do Lago Gonçalves",
+      "constituency": "Viana do Castelo",
+      "constituencyKey": "viana do castelo",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134845840",
+      "name": "Martim Arnaut Syder",
+      "constituency": "Coimbra",
+      "constituencyKey": "coimbra",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-f41809a1d340bcf70f4072748ce6935b6f65c6ed",
+      "name": "Ricardo Barroso da Silva",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q136515619",
+      "name": "Paulo Rui Lopes Pereira da Silva",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-6d12af549a7ec27f6e321e60249aaf3087350e11",
+      "name": "Humberto Fernando Leão Pacheco de Brito",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q97276622",
+      "name": "Filipe Martiniano Martins de Sousa",
+      "constituency": "Madeira",
+      "constituencyKey": "madeira",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q61906426",
+      "name": "Carlos Manuel Guimarães Oliveira Pinto",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q124377641",
+      "name": "Maria Manuela Pereira Tender",
+      "constituency": "Vila Real",
+      "constituencyKey": "vila real",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q136085557",
+      "name": "Bruno Alexandre Pereira Ferreira Faria",
+      "constituency": "Viseu",
+      "constituencyKey": "viseu",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q90221639",
+      "name": "Mario Filipe Amorim Faria de Oliveira Lopes",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106543787",
+      "name": "Diogo Velez Mouta Pacheco de Amorim",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125554204",
+      "name": "Sónia dos Reis",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-a29fe8f897e99164280fcc11170519da19f72419",
+      "name": "Ricardo Jorge Martins Aires",
+      "constituency": "Castelo Branco",
+      "constituencyKey": "castelo branco",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q140528070",
+      "name": "Ana Catarina de Moura Louro",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134694212",
+      "name": "José Manuel Pombinho Barreira Soares",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-7e51f91266403de0bda58acca3f29a3cc40583cd",
+      "name": "Francisco José Fernandes Martins",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q127271506",
+      "name": "Rodrigo Santos Alves Taxa",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q66741724",
+      "name": "Vânia Andrea de Castro Jesus",
+      "constituency": "Madeira",
+      "constituencyKey": "madeira",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106944651",
+      "name": "Alberto Amaro Guedes Machado",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110782692",
+      "name": "Rita Maria Cid Matias Filipe",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-0b0aa0594e892e65dd0309ca9945ac31f78d34d1",
+      "name": "Ana Maria Lourenço Martins",
+      "constituency": "Açores",
+      "constituencyKey": "açores",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125805911",
+      "name": "Olga Cristina Rodrigues da Veiga Freire",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125103212",
+      "name": "Bernardo Cappelle Homem Caldeira Pessanha",
+      "constituency": "Viseu",
+      "constituencyKey": "viseu",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-45d4DUVnTSQG7eWFqh5FZk",
+      "name": "Ricardo Alexandre Frade de Oliveira",
+      "constituency": "Santarém",
+      "constituencyKey": "santarém",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-69c44616e7ba826b84c5426457cde58297cff627",
+      "name": "Liliana Batista de Sousa",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q124814845",
+      "name": "Joana Rita Madaleno Cordeiro",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-BvbAgaA28QnMHWZFBWj4zL",
+      "name": "Armando Carlos da Silva Grave",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106946789",
+      "name": "Alberto Jorge Torres da Silva Fonseca",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107109248",
+      "name": "Luís Miguel da Graça Nunes",
+      "constituency": "Faro",
+      "constituencyKey": "faro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q85871588",
+      "name": "João Emanuel Silva Câmara",
+      "constituency": "Madeira",
+      "constituencyKey": "madeira",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125103492",
+      "name": "Eduardo Jorge Costa Pinto",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110769095",
+      "name": "Bruno Miguel de Oliveira Nunes",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q115099118",
+      "name": "Paulo Alexandre Cantigas Raimundo",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q117356312",
+      "name": "José Miguel Ribeiro de Castro Guimarães",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134563340",
+      "name": "João Pedro Vila Viçosa Louro",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107024473",
+      "name": "Hugo Miguel de Sousa Carneiro",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q113834568",
+      "name": "Manuel Alfredo da Rocha Maia",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107169823",
+      "name": "Porfírio Simões de Carvalho e Silva",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107109969",
+      "name": "Luís David Trindade de Moreira Testa",
+      "constituency": "Portalegre",
+      "constituencyKey": "portalegre",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125110136",
+      "name": "Marcus Vinícius Teixeira Soares dos Santos",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110759261",
+      "name": "Jorge Manuel de Valsassina Galveias Rodrigues",
+      "constituency": "Évora",
+      "constituencyKey": "évora",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107123329",
+      "name": "Maria Germana de Sousa Rocha",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-7fe8fa3168481c38bde5827dc1c15ab2b43edc9a",
+      "name": "Catarina Rita Ferreira Girão Salgueiro da Costa",
+      "constituency": "Santarém",
+      "constituencyKey": "santarém",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110984247",
+      "name": "Patrícia Monte Pinto Ribeiro Faro",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q101617629",
+      "name": "Paulo Alexandre Luís Botelho Moniz",
+      "constituency": "Açores",
+      "constituencyKey": "açores",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-5d231f4fbd9f18a0f4d3a69ac90f91e29f1eca65",
+      "name": "Margarida Alexandre do Nascimento Afonso",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q112790931",
+      "name": "Rui Nuno de Oliveira Garcia da Rocha",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-hjyADUx4rGEtTwNYwVNxa4",
+      "name": "Amílcar Rodrigues Alves Castro de Almeida",
+      "constituency": "Vila Real",
+      "constituencyKey": "vila real",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q108119751",
+      "name": "Miguel Filipe Pardal Cabrita",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107020056",
+      "name": "Carlos Filipe de Andrade Neto Brandão",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q104137316",
+      "name": "Miguel de Oliveira Pires da Costa de Matos",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134698959",
+      "name": "Miguel Machado da Silva Rangel da Fonseca",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125132344",
+      "name": "Andreia Carina Machado da Silva Neto",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-009fe27bab5a890845f3c6cab26cc1ea1ecc80a0",
+      "name": "Gonçalo Dinis Quaresma Sousa Capitão",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q11728561",
+      "name": "José de Almeida Cesário",
+      "constituency": "Fora da Europa",
+      "constituencyKey": "fora da europa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106963914",
+      "name": "Carla Maria Gomes Barros",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-mKAwxEj9YRc8uefU7FW6P2",
+      "name": "Carlos Alberto Barbosa Vieira Pinto",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-bb0711e22465911dfc249638375c97ee0e093297",
+      "name": "Adriana Helena da Silva Rodrigues",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q18707970",
+      "name": "Hernâni Dinis Venâncio Dias",
+      "constituency": "Bragança",
+      "constituencyKey": "bragança",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q126165115",
+      "name": "Vanessa Cláudia Nogueira da Rosa Pereira Barata",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110796352",
+      "name": "Rui Paulo Duque Sousa",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-e8ad498161e964909780dfbaadc144ed9ced0934",
+      "name": "Joana Inês de Jesus Seabra Malta",
+      "constituency": "Coimbra",
+      "constituencyKey": "coimbra",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-afb218180f20ab8304dab2754404f3b5cf15f4b7",
+      "name": "Rui Manuel Alves da Rocha Pereira",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134517728",
+      "name": "João Ferreira Lopes Aleixo",
+      "constituency": "Portalegre",
+      "constituencyKey": "portalegre",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q117356233",
+      "name": "Bruno Jorge Viegas Vitorino",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134701139",
+      "name": "Nuno Miguel da Costa Gabriel",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q74256324",
+      "name": "José Luís Pereira Carneiro",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-e5887b4b6ab344dc77cb9c7acf8f757ebbd70a22",
+      "name": "Leonor Cristina Adriano Lopes Cipriano",
+      "constituency": "Castelo Branco",
+      "constituencyKey": "castelo branco",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q19409554",
+      "name": "Isabel de Lima Mayer Alves Moreira",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q1337232",
+      "name": "Rui Miguel Marcelino Tavares Pereira",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-4r7GtjrPwcBNYtXsFMc87q",
+      "name": "António Costa Rodrigues",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106532452",
+      "name": "Pedro Filipe Mota Delgado Simões Alves",
+      "constituency": "Coimbra",
+      "constituencyKey": "coimbra",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106620556",
+      "name": "Pedro Ricardo Soares Pimenta",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-e228d71512b5ad6cb85cfc7ff7879a9cfb498135",
+      "name": "Cristina Maria Vieira Henriques",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q136361559",
+      "name": "Patrícia Isabel Morgado de Almeida",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q607679",
+      "name": "Regina Maria Pinto da Fonseca Ramos Bastos",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q131544962",
+      "name": "Ricardo António Beato de Carvalho",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q85872071",
+      "name": "Francisco Miguel Vital Gomes do Vale César",
+      "constituency": "Açores",
+      "constituencyKey": "açores",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q124552228",
+      "name": "Paulo Jorge Velez Muacho",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125102481",
+      "name": "Patrícia Alexandra Martins de Carvalho",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107012713",
+      "name": "Eurídice Maria de Sousa Pereira",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q126131999",
+      "name": "Maria José Gomes de Aguiar",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-fe3e7055a2c081248a774f4a7c306fb49fc942ff",
+      "name": "António Joaquim Abambres Carneiro",
+      "constituency": "Beja",
+      "constituencyKey": "beja",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-eTFnCiTbQotMgY6wMZPuLN",
+      "name": "Pedro Emanuel Abreu Coelho",
+      "constituency": "Madeira",
+      "constituencyKey": "madeira",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q110806434",
+      "name": "Eurico Jorge Nogueira Leite Brilhante Dias",
+      "constituency": "Leiria",
+      "constituencyKey": "leiria",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-5a5c203e59712b327056d04ccb784d3dc01d83f0",
+      "name": "Patrícia Isabel Ferreirinha do Nascimento",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125448766",
+      "name": "Mariana de Lemos Quintão Correia Leitão",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-DbLXyUH6XiE4DwcaSFFmN4",
+      "name": "Francisco José Duarte Pimentel",
+      "constituency": "Açores",
+      "constituencyKey": "açores",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q124813683",
+      "name": "Madalena Simões Cordeiro",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-59d43da877ebd0d2756bc7586d1af761cbce7ec9",
+      "name": "Sofia Manuela Cadeias Machado Fernandes",
+      "constituency": "Braga",
+      "constituencyKey": "braga",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q126686628",
+      "name": "Raul Gabriel Palha de Bessa Melo",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q28973799",
+      "name": "Mariana Guimarães Vieira da Silva",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q58254300",
+      "name": "Patrícia Carla Serrano Gonçalves",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134601149",
+      "name": "Luís Carlos Piteira Dias",
+      "constituency": "Évora",
+      "constituencyKey": "évora",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-1d514bdf01419e9e63cb7bc095420354d8132104",
+      "name": "Ricardo Jorge Martins Carlos",
+      "constituency": "Santarém",
+      "constituencyKey": "santarém",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-875e460a2d9c824a083f9dd2422f2cad497f5386",
+      "name": "António Ricardo Correia Moreira",
+      "constituency": "Faro",
+      "constituencyKey": "faro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q106956308",
+      "name": "André Alexandre Pinotes Batista",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-0a530f71ea92130169c61c36325d9fdeb3dd5f1c",
+      "name": "Eva Marise Alexandre Cruzeiro Pacheco",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-mxC39mdZkZwSvoLM9FgsuV",
+      "name": "Almiro Miguel dos Santos Rodrigues Moreira",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:NK-TpDJoBNA5mUenN5WQSEuF6",
+      "name": "Maria Inês Leiria Barroso",
+      "constituency": "Santarém",
+      "constituencyKey": "santarém",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q107028760",
+      "name": "Hugo Daniel Matos de Oliveira",
+      "constituency": "Aveiro",
+      "constituencyKey": "aveiro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q129105492",
+      "name": "Maurício Teixeira Marques",
+      "constituency": "Coimbra",
+      "constituencyKey": "coimbra",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q95830823",
+      "name": "Vítor Manuel Martins Guerreiro",
+      "constituency": "Faro",
+      "constituencyKey": "faro",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-06efd9c6b4a79d663f9295e31b6cc7bd02d6b756",
+      "name": "Cláudia Sofia Sebastião Estevão",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-cb3fbed6930e583de997ecfe31279e779b3a6871",
+      "name": "Maria Manuela do Vale Dias de Carvalho Lopes",
+      "constituency": "Viana do Castelo",
+      "constituencyKey": "viana do castelo",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:pt-parl-aaed4949a56cd78ec5a327b7e3cd406dcf574033",
+      "name": "Fernando Eirão Queiroga",
+      "constituency": "Vila Real",
+      "constituencyKey": "vila real",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q66713687",
+      "name": "Paulo Alexandre Sousa Neves",
+      "constituency": "Madeira",
+      "constituencyKey": "madeira",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q134707503",
+      "name": "Ricardo Lopes Reis",
+      "constituency": "Setúbal",
+      "constituencyKey": "setúbal",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q125731181",
+      "name": "Margarida Maria de Moura Alves da Silva de Almeida Saavedra",
+      "constituency": "Lisboa",
+      "constituencyKey": "lisboa",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    },
+    {
+      "id": "pt:par:Q126369369",
+      "name": "Sónia Cristina de Sousa Monteiro",
+      "constituency": "Porto",
+      "constituencyKey": "porto",
+      "party": "Independent",
+      "sourceUrl": "https://www.parlamento.pt/"
+    }
+  ]
+}

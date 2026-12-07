@@ -1,0 +1,4591 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "OpenSanctions id_dpr, aggregated from the official dpr.go.id member directory",
+  "note": "573 sitting DPR members of the 580-seat chamber. Members are elected from multi-member provincial constituencies. The DPD is not included.",
+  "members": [
+    {
+      "id": "id:dpr:Q134624944",
+      "name": "EDOARDUS KAIZE",
+      "province": "PAPUA SELATAN",
+      "provinceKey": "papua selatan",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/EDOARDUS-KAIZE-S-S--2347"
+    },
+    {
+      "id": "id:dpr:Q123709728",
+      "name": "ANNISA M.A. MAHESA",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANNISA-M-A-MAHESA-S-E-B-Com-2220"
+    },
+    {
+      "id": "id:dpr:Q123713914",
+      "name": "ROMY SOEKARNO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ROMY-SOEKARNO-S-H--2409"
+    },
+    {
+      "id": "id:dpr:Q12486894",
+      "name": "IYETH BUSTAMI",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/IYETH-BUSTAMI-2356"
+    },
+    {
+      "id": "id:dpr:Q120203438",
+      "name": "ATALIA PRARATYA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-ATALIA-PRARATYA-S-I-P-M-I-Kom--2179"
+    },
+    {
+      "id": "id:dpr:Q124160461",
+      "name": "PUTRI ZULKIFLI HASAN",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/PUTRI-ZULKIFLI-HASAN-S-Mn-M-Bus--2167"
+    },
+    {
+      "id": "id:dpr:Q123711358",
+      "name": "MARLYN MAISARAH",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MARLYN-MAISARAH-2192"
+    },
+    {
+      "id": "id:dpr:Q31172982",
+      "name": "RAHMAT SALEH",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-RAHMAT-SALEH-S-Farm-M-IP-2130"
+    },
+    {
+      "id": "id:dpr:Q123712124",
+      "name": "KARMILA SARI",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-KARMILA-SARI-S-Kom-M-M--2137"
+    },
+    {
+      "id": "id:dpr:Q123712118",
+      "name": "DEWI JULIANI",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-DEWI-JULIANI-S-H-M-H--2135"
+    },
+    {
+      "id": "id:dpr:Q123245816",
+      "name": "SARI YULIATI",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-Hj-SARI-YULIATI-M-T--1941"
+    },
+    {
+      "id": "id:dpr:Q123710375",
+      "name": "FRANCISCUS MARIA AGUSTINUS SIBARANI",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/FRANCISCUS-MARIA-AGUSTINUS-SIBARANI-2428"
+    },
+    {
+      "id": "id:dpr:Q123712367",
+      "name": "ROKHMAT ARDIYAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ROKHMAT-ARDIYAN-S-Sos-M-M--2207"
+    },
+    {
+      "id": "id:dpr:Q96987999",
+      "name": "EDY WURYANTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-EDY-WURYANTO-S-Kp-M-Kep--1968"
+    },
+    {
+      "id": "id:dpr:Q123290402",
+      "name": "SINGGIH JANURATMOKO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SINGGIH-JANURATMOKO-S-K-H-M-M--1930"
+    },
+    {
+      "id": "id:dpr:Q109426088",
+      "name": "ANANDA TOHPATI N.R.",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANANDA-TOHPATI-N-R--2189"
+    },
+    {
+      "id": "id:dpr:Q96988293",
+      "name": "MATINDAS JANUSANTI RUMAMBI",
+      "province": "SULAWESI TENGAH",
+      "provinceKey": "sulawesi tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MATINDAS-JANUSANTI-RUMAMBI-S-Sos--2006"
+    },
+    {
+      "id": "id:dpr:Q123713833",
+      "name": "GAMAL",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/dr-GAMAL-2268"
+    },
+    {
+      "id": "id:dpr:Q49255433",
+      "name": "AHMAD DOLI KURNIA TANDJUNG",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-AHMAD-DOLI-KURNIA-TANDJUNG-S-Si-M-T--1912"
+    },
+    {
+      "id": "id:dpr:Q49252263",
+      "name": "SELLY ANDRIANY GANTINA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SELLY-ANDRIANY-GANTINA-A-Md--1963"
+    },
+    {
+      "id": "id:dpr:Q96989516",
+      "name": "MESAKH MIRIN",
+      "province": "PAPUA PEGUNUNGAN",
+      "provinceKey": "papua pegunungan",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MESAKH-MIRIN-S-IP-M-I-Kom--2023"
+    },
+    {
+      "id": "id:dpr:Q123714674",
+      "name": "MUHAMMAD LOKOT NASUTION",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MUHAMMAD-LOKOT-NASUTION-S-T--2120"
+    },
+    {
+      "id": "id:dpr:Q17410595",
+      "name": "IDA FAUZIYAH",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-IDA-FAUZIYAH-M-Si-76"
+    },
+    {
+      "id": "id:dpr:Q109563709",
+      "name": "ZULFIKAR ARSE SADIKIN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ZULFIKAR-ARSE-SADIKIN-S-I-P-M-Si--1935"
+    },
+    {
+      "id": "id:dpr:Q123714355",
+      "name": "NILA YANI HARDIYANTI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/NILA-YANI-HARDIYANTI-S-I-Kom-M-IP--2281"
+    },
+    {
+      "id": "id:dpr:Q96989554",
+      "name": "E. HERMAN KHAERON",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-H-E-HERMAN-KHAERON-M-Si--400"
+    },
+    {
+      "id": "id:dpr:Q96989523",
+      "name": "ACHMAD",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-ACHMAD-M-Si--1813"
+    },
+    {
+      "id": "id:dpr:Q123712371",
+      "name": "FAUQI HAPIDEKSO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/FAUQI-HAPIDEKSO-S-H-2433"
+    },
+    {
+      "id": "id:dpr:Q12485056",
+      "name": "HAENY RELAWATI RINI WIDYASTUTI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dra-Hj-HAENY-RELAWATI-RINI-WIDYASTUTI-M-Si--1937"
+    },
+    {
+      "id": "id:dpr:id-dpr-2156",
+      "name": "M. GIRI RAMANDA N. KIEMAS",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-M-GIRI-RAMANDA-N-KIEMAS-S-E-M-M--2156"
+    },
+    {
+      "id": "id:dpr:Q96989119",
+      "name": "KURNIASIH MUFIDAYATI",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-KURNIASIH-MUFIDAYATI-M-Si--2027"
+    },
+    {
+      "id": "id:dpr:Q28723821",
+      "name": "FAUZAN KHALID",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/FAUZAN-KHALID-S-Ag-M-Si--2295"
+    },
+    {
+      "id": "id:dpr:Q131190810",
+      "name": "THORIQ MAJIDDANOR",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/THORIQ-MAJIDDANOR-S-E-S-H-M-HP--2411"
+    },
+    {
+      "id": "id:dpr:Q123709745",
+      "name": "FURTASAN ALI YUSUF",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Prof-Dr-H-FURTASAN-ALI-YUSUF-S-E-S-Kom-M-M--2223"
+    },
+    {
+      "id": "id:dpr:Q96987591",
+      "name": "SUMAIL ABDULLAH",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-SUMAIL-ABDULLAH-1492"
+    },
+    {
+      "id": "id:dpr:Q5249748",
+      "name": "YUSUF MACAN EFFENDI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-DEDE-YUSUF-MACAN-EFFENDI-S-T-M-I-Pol--1402"
+    },
+    {
+      "id": "id:dpr:Q96989094",
+      "name": "ROBERTH ROUW",
+      "province": "PAPUA PEGUNUNGAN",
+      "provinceKey": "papua pegunungan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ROBERTH-ROUW-1616"
+    },
+    {
+      "id": "id:dpr:Q96989529",
+      "name": "WAHYU SANJAYA",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/WAHYU-SANJAYA-S-E-M-M--1372"
+    },
+    {
+      "id": "id:dpr:Q108886865",
+      "name": "TUTIK KUSUMA WARDHANI",
+      "province": "BALI",
+      "provinceKey": "bali",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/TUTIK-KUSUMA-WARDHANI-S-E-M-M-M-Kes--2289"
+    },
+    {
+      "id": "id:dpr:Q123712576",
+      "name": "EVA MONALISA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/EVA-MONALISA-S-I-Kom--2232"
+    },
+    {
+      "id": "id:dpr:Q123710949",
+      "name": "HABIB SYARIEF MUHAMMAD",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/HABIB-SYARIEF-MUHAMMAD-2181"
+    },
+    {
+      "id": "id:dpr:Q15646541",
+      "name": "PUAN MAHARANI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-C-PUAN-MAHARANI-287"
+    },
+    {
+      "id": "id:dpr:Q96989465",
+      "name": "DEWI CORYATI",
+      "province": "BENGKULU",
+      "provinceKey": "bengkulu",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-drh-Hj-DEWI-CORYATI-M-Si--10"
+    },
+    {
+      "id": "id:dpr:Q120203772",
+      "name": "ANWAR SADAD",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-ANWAR-SADAD-M-Ag--2260"
+    },
+    {
+      "id": "id:dpr:Q109428026",
+      "name": "HARRIS TURINO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-HARRIS-TURINO-S-T-S-H-M-Si-M-M--2052"
+    },
+    {
+      "id": "id:dpr:Q5482594",
+      "name": "JAMAL MIRDAD",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/JAMAL-MIRDAD-179"
+    },
+    {
+      "id": "id:dpr:Q123710768",
+      "name": "SARIFAH SURAIDAH",
+      "province": "KALIMANTAN TIMUR",
+      "provinceKey": "kalimantan timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-SARIFAH-SURAIDAH-S-H--2390"
+    },
+    {
+      "id": "id:dpr:Q16167910",
+      "name": "ARIA BIMA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ARIA-BIMA--289"
+    },
+    {
+      "id": "id:dpr:Q123699308",
+      "name": "JAMALUDDIN IDHAM",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/JAMALUDDIN-IDHAM-S-H-M-H--2115"
+    },
+    {
+      "id": "id:dpr:Q85993219",
+      "name": "NEVI ZUAIRINA",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-NEVI-ZUAIRINA-1796"
+    },
+    {
+      "id": "id:dpr:Q123716866",
+      "name": "F. ALIMUDIN KOLATLENA",
+      "province": "MALUKU",
+      "provinceKey": "maluku",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/F-ALIMUDIN-KOLATLENA-2405"
+    },
+    {
+      "id": "id:dpr:Q12499371",
+      "name": "M. Nasir Djamil",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/M-Nasir-Djamil-S-Ag-1294"
+    },
+    {
+      "id": "id:dpr:Q123711894",
+      "name": "SHOHIBUL IMAM",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-SHOHIBUL-IMAM-CA-CPA--2210"
+    },
+    {
+      "id": "id:dpr:Q105802973",
+      "name": "BIMANTORO WIYONO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BIMANTORO-WIYONO-S-H--2422"
+    },
+    {
+      "id": "id:dpr:Q96987344",
+      "name": "T.A. KHALID",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-T-A-KHALID-M-M--1880"
+    },
+    {
+      "id": "id:dpr:Q96989115",
+      "name": "ANIS BYARWATI",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-ANIS-BYARWATI-S-Ag-M-Si-1798"
+    },
+    {
+      "id": "id:dpr:Q16188648",
+      "name": "MARDANI ALI SERA",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-MARDANI-M-Eng--601"
+    },
+    {
+      "id": "id:dpr:Q109564135",
+      "name": "CUCUN AHMAD SYAMSURIJAL",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-CUCUN-AHMAD-SYAMSURIJAL-M-A-P--1399"
+    },
+    {
+      "id": "id:dpr:Q96987301",
+      "name": "M. NASIM KHAN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-M-NASIM-KHAN-1491"
+    },
+    {
+      "id": "id:dpr:Q105803100",
+      "name": "M. HASANUDDIN WAHID",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-M-HASANUDDIN-WAHID-M-Hum--2038"
+    },
+    {
+      "id": "id:dpr:Q109564004",
+      "name": "RIDWAN ANDI WITTIRI",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RIDWAN-ANDI-WITTIRI-S-H--1584"
+    },
+    {
+      "id": "id:dpr:Q96989505",
+      "name": "ANDI YULIANI PARIS",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-Hj-ANDI-YULIANI-PARIS-M-Sc--881"
+    },
+    {
+      "id": "id:dpr:Q96987315",
+      "name": "AN'IM FALACHUDDIN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-AN-IM-FALACHUDDIN-1508"
+    },
+    {
+      "id": "id:dpr:Q97590805",
+      "name": "MUSLIM AYUB",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MUSLIM-AYUB-SH-MM-1323"
+    },
+    {
+      "id": "id:dpr:Q96989605",
+      "name": "HASAN SALEH",
+      "province": "KALIMANTAN UTARA",
+      "provinceKey": "kalimantan utara",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/HASAN-SALEH-1833"
+    },
+    {
+      "id": "id:dpr:Q96988759",
+      "name": "SATORI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SATORI-S-PdI-M-M--1848"
+    },
+    {
+      "id": "id:dpr:Q123715843",
+      "name": "MAHDALENA",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-MAHDALENA-S-S-M-M--2291"
+    },
+    {
+      "id": "id:dpr:id-dpr-2429",
+      "name": "ANDHIKA SATYA WASISTHO S.M.",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANDHIKA-SATYA-WASISTHO-S-M--2429"
+    },
+    {
+      "id": "id:dpr:Q123710725",
+      "name": "ENDANG AGUSTINA",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ENDANG-AGUSTINA-S-Sos-M-H--2309"
+    },
+    {
+      "id": "id:dpr:Q123715152",
+      "name": "ELPISINA",
+      "province": "JAMBI",
+      "provinceKey": "jambi",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ELPISINA-S-Sos-M-Si--2146"
+    },
+    {
+      "id": "id:dpr:Q31173622",
+      "name": "NOVITA WIJAYANTI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-NOVITA-WIJAYANTI-S-E-M-M--1466"
+    },
+    {
+      "id": "id:dpr:Q17410775",
+      "name": "MUH. HARIS",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-MUH-HARIS-S-S-M-Si--2229"
+    },
+    {
+      "id": "id:dpr:Q25457680",
+      "name": "SAAN MUSTOPA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SAAN-MUSTOPA-M-Si-397"
+    },
+    {
+      "id": "id:dpr:Q65209610",
+      "name": "G. BUDISATRIO DJIWANDONO",
+      "province": "KALIMANTAN TIMUR",
+      "provinceKey": "kalimantan timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/G-BUDISATRIO-DJIWANDONO-1677"
+    },
+    {
+      "id": "id:dpr:Q11185376",
+      "name": "EKO HENDRO PURNOMO",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/EKO-HENDRO-PURNOMO-S-Sos--25"
+    },
+    {
+      "id": "id:dpr:Q123712383",
+      "name": "SAMUEL JD WATTIMENA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SAMUEL-JD-WATTIMENA-2227"
+    },
+    {
+      "id": "id:dpr:Q123715269",
+      "name": "YUDHA NOVANZA UTAMA",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/YUDHA-NOVANZA-UTAMA-S-M--2152"
+    },
+    {
+      "id": "id:dpr:Q131364542",
+      "name": "ARJUNA SAKIR",
+      "province": "PAPUA TENGAH",
+      "provinceKey": "papua tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ARJUNA-SAKIR-S-E-M-M--2394"
+    },
+    {
+      "id": "id:dpr:Q12491586",
+      "name": "PANGERAN KHAIRUL SALEH",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-PANGERAN-KHAIRUL-SALEH-M-M--1790"
+    },
+    {
+      "id": "id:dpr:Q123334246",
+      "name": "SRI MELIYANA",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-SRI-MELIYANA-1371"
+    },
+    {
+      "id": "id:dpr:Q123712804",
+      "name": "DIDIK HARYADI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-DIDIK-HARYADI-S-T-S-H--2236"
+    },
+    {
+      "id": "id:dpr:Q16176436",
+      "name": "EVITA NURSANTY",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-EVITA-NURSANTY-M-Sc--282"
+    },
+    {
+      "id": "id:dpr:Q123716997",
+      "name": "CHEROLINE CHRISYE MAKALEW",
+      "province": "PAPUA BARAT",
+      "provinceKey": "papua barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/CHEROLINE-CHRISYE-MAKALEW-2345"
+    },
+    {
+      "id": "id:dpr:Q72061441",
+      "name": "A. HALIM ISKANDAR",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Prof-Dr-H-C-Drs-H-A-HALIM-ISKANDAR-M-Pd--2275"
+    },
+    {
+      "id": "id:dpr:Q56399550",
+      "name": "MELCHIAS MARKUS MEKENG",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MELCHIAS-MARKUS-MEKENG-M-H--162"
+    },
+    {
+      "id": "id:dpr:Q123715657",
+      "name": "I KETUT SUWENDRA",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/drh-I-KETUT-SUWENDRA-M-M--2362"
+    },
+    {
+      "id": "id:dpr:Q123219178",
+      "name": "MAMAN IMANUL HAQ",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-K-H-MAMAN-IMANUL-HAQ-M-M--1752"
+    },
+    {
+      "id": "id:dpr:Q97226126",
+      "name": "KAWENDRA LUKISTIAN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/KAWENDRA-LUKISTIAN-S-E-M-Sn--2265"
+    },
+    {
+      "id": "id:dpr:Q96987982",
+      "name": "SUKUR H NABABAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SUKUR-H-NABABAN-S-T--270"
+    },
+    {
+      "id": "id:dpr:Q123712903",
+      "name": "WIBOWO PRASETYO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/WIBOWO-PRASETYO-2431"
+    },
+    {
+      "id": "id:dpr:Q16170745",
+      "name": "BENNY UTAMA",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-BENNY-UTAMA-S-H-M-M--2132"
+    },
+    {
+      "id": "id:dpr:Q109451309",
+      "name": "JAELANI",
+      "province": "SULAWESI TENGGARA",
+      "provinceKey": "sulawesi tenggara",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/JAELANI-S-IP-M-Si--2323"
+    },
+    {
+      "id": "id:dpr:Q28724067",
+      "name": "AGUS AMBO DJIWA",
+      "province": "SULAWESI BARAT",
+      "provinceKey": "sulawesi barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-H-AGUS-AMBO-DJIWA-M-P--2338"
+    },
+    {
+      "id": "id:dpr:Q109564299",
+      "name": "ASHABUL KAHFI",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-ASHABUL-KAHFI-M-Ag--1792"
+    },
+    {
+      "id": "id:dpr:Q25466200",
+      "name": "CEK ENDRA",
+      "province": "JAMBI",
+      "provinceKey": "jambi",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-CEK-ENDRA-2149"
+    },
+    {
+      "id": "id:dpr:Q123711927",
+      "name": "HERRY DERMAWAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-HERRY-DERMAWAN-2209"
+    },
+    {
+      "id": "id:dpr:Q123717188",
+      "name": "FAUJIA HELGA Br. TAMPUBOLON",
+      "province": "PAPUA BARAT DAYA",
+      "provinceKey": "papua barat daya",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/FAUJIA-HELGA-Br-TAMPUBOLON-2351"
+    },
+    {
+      "id": "id:dpr:Q123713413",
+      "name": "ADELA KANASYA ADIES",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/dr-ADELA-KANASYA-ADIES-MSc--2437"
+    },
+    {
+      "id": "id:dpr:Q16174247",
+      "name": "DENNY CAGUR",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DENNY-CAGUR-S-Pd--2183"
+    },
+    {
+      "id": "id:dpr:Q25466456",
+      "name": "ANDAR AMIN HARAHAP",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANDAR-AMIN-HARAHAP-S-STP-M-Si--2122"
+    },
+    {
+      "id": "id:dpr:Q108893983",
+      "name": "ZAINUL MUNASICHIN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ZAINUL-MUNASICHIN-M-A--2191"
+    },
+    {
+      "id": "id:dpr:Q18421320",
+      "name": "RUSDI KIRANA",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RUSDI-KIRANA-S-E--2274"
+    },
+    {
+      "id": "id:dpr:Q96988767",
+      "name": "SRI WULAN",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-SRI-WULAN-S-E-M-M--1852"
+    },
+    {
+      "id": "id:dpr:Q18421249",
+      "name": "RUDI HARTONO BANGUN",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-RUDI-HARTONO-BANGUN-SE-MAP-1342"
+    },
+    {
+      "id": "id:dpr:Q93388029",
+      "name": "RIZKI AULIA RAHMAN NATAKUSUMAH",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RIZKI-AULIA-RAHMAN-NATAKUSUMAH-M-Sc-2024"
+    },
+    {
+      "id": "id:dpr:Q7262402",
+      "name": "PUTRA NABABAN",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/PUTRA-NABABAN-1962"
+    },
+    {
+      "id": "id:dpr:Q18421325",
+      "name": "VIKTOR BUNGTILU LAISKODAT",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-VIKTOR-BUNGTILU-LAISKODAT-S-H-M-Si--752"
+    },
+    {
+      "id": "id:dpr:Q109564085",
+      "name": "I KETUT KARIYASA ADNYANA",
+      "province": "BALI",
+      "provinceKey": "bali",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/I-KETUT-KARIYASA-ADNYANA-S-P--1989"
+    },
+    {
+      "id": "id:dpr:Q3745",
+      "name": "AHMAD HERYAWAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-AHMAD-HERYAWAN-Lc-M-Si--2186"
+    },
+    {
+      "id": "id:dpr:id-dpr-2329",
+      "name": "A.M. NURDIN HALID",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Prof-Dr-Drs-H-A-M-NURDIN-HALID-2329"
+    },
+    {
+      "id": "id:dpr:Q130476608",
+      "name": "MUHAMMAD ZULFIKAR SUHARDI",
+      "province": "SULAWESI BARAT",
+      "provinceKey": "sulawesi barat",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MUHAMMAD-ZULFIKAR-SUHARDI-S-IP--2404"
+    },
+    {
+      "id": "id:dpr:Q108902978",
+      "name": "IRHAM JAFAR LAN PUTRA",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-IRHAM-JAFAR-LAN-PUTRA-M-H--2170"
+    },
+    {
+      "id": "id:dpr:Q109563807",
+      "name": "ILHAM PANGESTU",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ILHAM-PANGESTU-1910"
+    },
+    {
+      "id": "id:dpr:Q96988033",
+      "name": "ANDREAS EDDY SUSETYO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-ANDREAS-EDDY-SUSETYO-M-M--1504"
+    },
+    {
+      "id": "id:dpr:Q109449274",
+      "name": "BOB HASAN",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DR-BOB-HASAN-S-H-M-H--2168"
+    },
+    {
+      "id": "id:dpr:id-dpr-2332",
+      "name": "ISMAIL",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ISMAIL-2332"
+    },
+    {
+      "id": "id:dpr:Q17410444",
+      "name": "VERRELL BRAMASTA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/VERRELL-BRAMASTA-S-M--2198"
+    },
+    {
+      "id": "id:dpr:Q96989592",
+      "name": "NANANG SAMODRA K.A.",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-H-NANANG-SAMODRA-K-A-M-Sc--1688"
+    },
+    {
+      "id": "id:dpr:Q12524548",
+      "name": "WILLY ADITYA",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/WILLY-ADITYA-1861"
+    },
+    {
+      "id": "id:dpr:Q19728112",
+      "name": "IWAN KURNIAWAN",
+      "province": "KALIMANTAN TENGAH",
+      "provinceKey": "kalimantan tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-IWAN-KURNIAWAN-S-H-M-Si--1565"
+    },
+    {
+      "id": "id:dpr:Q96987326",
+      "name": "N.M. DIPO NUSANTARA PUA UPA",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/N-M-DIPO-NUSANTARA-PUA-UPA-S-H-M-Kn--1766"
+    },
+    {
+      "id": "id:dpr:Q123716686",
+      "name": "AHMAD SAFEI",
+      "province": "SULAWESI TENGGARA",
+      "provinceKey": "sulawesi tenggara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-AHMAD-SAFEI-S-H-M-H--2322"
+    },
+    {
+      "id": "id:dpr:id-dpr-2330",
+      "name": "M. TAUFAN PAWE",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-M-TAUFAN-PAWE-S-H-M-H--2330"
+    },
+    {
+      "id": "id:dpr:Q123711012",
+      "name": "FATHI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-FATHI-2180"
+    },
+    {
+      "id": "id:dpr:Q12471485",
+      "name": "ALI MAZI",
+      "province": "SULAWESI TENGGARA",
+      "provinceKey": "sulawesi tenggara",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ALI-MAZI-S-H--2363"
+    },
+    {
+      "id": "id:dpr:Q14917433",
+      "name": "RACHEL MARYAM SAYIDINA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RACHEL-MARYAM-SAYIDINA-135"
+    },
+    {
+      "id": "id:dpr:Q123715120",
+      "name": "ARISAL AZIZ",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ARISAL-AZIZ-2133"
+    },
+    {
+      "id": "id:dpr:Q123713803",
+      "name": "MA'RUF MUBAROK",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MA-RUF-MUBAROK-S-H--2266"
+    },
+    {
+      "id": "id:dpr:Q56391422",
+      "name": "SURAHMAN HIDAYAT",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-K-H-SURAHMAN-HIDAYAT-Lc-M-A--521"
+    },
+    {
+      "id": "id:dpr:id-dpr-2160",
+      "name": "MELATI",
+      "province": "KEPULAUAN BANGKA BELITUNG",
+      "provinceKey": "kepulauan bangka belitung",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MELATI-S-H--2160"
+    },
+    {
+      "id": "id:dpr:Q4695305",
+      "name": "DHANI AHMAD PRASETYO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DHANI-AHMAD-PRASETYO-2255"
+    },
+    {
+      "id": "id:dpr:Q96987623",
+      "name": "ALI ZAMRONI",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ALI-ZAMRONI-S-Sos-M-A-P--1902"
+    },
+    {
+      "id": "id:dpr:Q123219206",
+      "name": "ENDRO HERMONO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-ENDRO-HERMONO-1512"
+    },
+    {
+      "id": "id:dpr:Q109861725",
+      "name": "ISKANDAR",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ISKANDAR-S-E--2158"
+    },
+    {
+      "id": "id:dpr:Q96987321",
+      "name": "SYAFIUDDIN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SYAFIUDDIN-S-Sos-M-H--1764"
+    },
+    {
+      "id": "id:dpr:Q96989614",
+      "name": "RUSDA MAHMUD",
+      "province": "SULAWESI TENGGARA",
+      "provinceKey": "sulawesi tenggara",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RUSDA-MAHMUD-1831"
+    },
+    {
+      "id": "id:dpr:Q123716996",
+      "name": "ALFONS MANIBUI",
+      "province": "PAPUA BARAT",
+      "provinceKey": "papua barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/drg-ALFONS-MANIBUI-2344"
+    },
+    {
+      "id": "id:dpr:Q16182937",
+      "name": "INDAH KURNIAWATI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/INDAH-KURNIAWATI-S-E-M-M--300"
+    },
+    {
+      "id": "id:dpr:Q108893585",
+      "name": "YANUAR ARIF WIBOWO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-YANUAR-ARIF-WIBOWO-S-H-M-I-Pol-2244"
+    },
+    {
+      "id": "id:dpr:Q12512226",
+      "name": "SARIFUDDIN SUDDING",
+      "province": "SULAWESI TENGAH",
+      "provinceKey": "sulawesi tengah",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-SARIFUDDIN-SUDDING-S-H-M-H--1791"
+    },
+    {
+      "id": "id:dpr:Q17410609",
+      "name": "ISHAK MEKKI",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-ISHAK-MEKKI-M-M--1814"
+    },
+    {
+      "id": "id:dpr:Q123714969",
+      "name": "RICO ALVIANO",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RICO-ALVIANO-S-T--2131"
+    },
+    {
+      "id": "id:dpr:Q25465572",
+      "name": "T. ZULKARNAINI AMPON BANG",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-T-ZULKARNAINI-AMPON-BANG-2116"
+    },
+    {
+      "id": "id:dpr:Q96987615",
+      "name": "KHILMI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/KHILMI-1527"
+    },
+    {
+      "id": "id:dpr:Q20426886",
+      "name": "YASTI SOEPREDJO MOKOAGOW",
+      "province": "SULAWESI UTARA",
+      "provinceKey": "sulawesi utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dra-Hj-YASTI-SOEPREDJO-MOKOAGOW-42"
+    },
+    {
+      "id": "id:dpr:id-dpr-2165",
+      "name": "RYCKO MENOZA SZP",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-RYCKO-MENOZA-SZP-M-B-A--2165"
+    },
+    {
+      "id": "id:dpr:Q123711055",
+      "name": "DADANG M. NASER",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-DADANG-M-NASER-S-H-M-I-Pol--2184"
+    },
+    {
+      "id": "id:dpr:Q96986931",
+      "name": "TAUFIQ R. ABDULLAH",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-TAUFIQ-R-ABDULLAH-M-A-P--1463"
+    },
+    {
+      "id": "id:dpr:id-dpr-2375",
+      "name": "MARTIN DANIEL TUMBELAKA",
+      "province": "SULAWESI UTARA",
+      "provinceKey": "sulawesi utara",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MARTIN-DANIEL-TUMBELAKA-2375"
+    },
+    {
+      "id": "id:dpr:Q96989138",
+      "name": "HAMID NOOR YASIN",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-HAMID-NOOR-YASIN-M-M--1805"
+    },
+    {
+      "id": "id:dpr:Q123219171",
+      "name": "NENG EEM MARHAMAH ZULFA HIZ",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/NENG-EEM-MARHAMAH-ZULFA-HIZ-S-Th-I-M-M--1405"
+    },
+    {
+      "id": "id:dpr:Q10860321",
+      "name": "RUSLI HABIBIE",
+      "province": "GORONTALO",
+      "provinceKey": "gorontalo",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-RUSLI-HABIBIE-M-A-P--2373"
+    },
+    {
+      "id": "id:dpr:Q17410783",
+      "name": "M. RIFQINIZAMY KARSAYUDA",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-M-RIFQINIZAMY-KARSAYUDA-S-H-M-H--1999"
+    },
+    {
+      "id": "id:dpr:Q56391001",
+      "name": "MOHD. IQBAL ROMZI",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-MOHD-IQBAL-ROMZI-1368"
+    },
+    {
+      "id": "id:dpr:Q123710608",
+      "name": "MUHAMMAD ROFIQI",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MUHAMMAD-ROFIQI-S-H--2306"
+    },
+    {
+      "id": "id:dpr:Q123714167",
+      "name": "MEITRI CITRA WARDANI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-MEITRI-CITRA-WARDANI-S-H--2279"
+    },
+    {
+      "id": "id:dpr:Q123712711",
+      "name": "SRIYANTO SAPUTRO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-SRIYANTO-SAPUTRO-M-M--2235"
+    },
+    {
+      "id": "id:dpr:Q96989570",
+      "name": "WASTAM",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-WASTAM-S-E-S-H-M-H--1822"
+    },
+    {
+      "id": "id:dpr:Q123583249",
+      "name": "ELLEN ESTHER PELEALU",
+      "province": "SULAWESI TENGAH",
+      "provinceKey": "sulawesi tengah",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ELLEN-ESTHER-PELEALU-S-E--2401"
+    },
+    {
+      "id": "id:dpr:Q123712258",
+      "name": "SAHIDIN",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-SAHIDIN-2142"
+    },
+    {
+      "id": "id:dpr:Q123713694",
+      "name": "RIVQY ABDUL HALIM",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-RIVQY-ABDUL-HALIM-2263"
+    },
+    {
+      "id": "id:dpr:Q123264831",
+      "name": "KARTIKA SANDRA DESI",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-KARTIKA-SANDRA-DESI-S-H-M-M--2151"
+    },
+    {
+      "id": "id:dpr:Q122809329",
+      "name": "I DEWA GDE AGUNG WIDIARSANA",
+      "province": "BALI",
+      "provinceKey": "bali",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/I-DEWA-GDE-AGUNG-WIDIARSANA-S-Ds--2288"
+    },
+    {
+      "id": "id:dpr:Q49256793",
+      "name": "PRANANDA SURYA PALOH",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/PRANANDA-SURYA-PALOH-1329"
+    },
+    {
+      "id": "id:dpr:Q85992620",
+      "name": "MARULI SIAHAAN",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-MARULI-SIAHAAN-S-H-M-H--2427"
+    },
+    {
+      "id": "id:dpr:Q16172501",
+      "name": "CHRISTIANY EUGENIA PARUNTU",
+      "province": "SULAWESI UTARA",
+      "provinceKey": "sulawesi utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DR-HC-CHRISTIANY-EUGENIA-PARUNTU-S-E-S-Th-M-A--2317"
+    },
+    {
+      "id": "id:dpr:Q96989140",
+      "name": "SUKAMTA",
+      "province": "DAERAH ISTIMEWA YOGYAKARTA",
+      "provinceKey": "daerah istimewa yogyakarta",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-SUKAMTA-1475"
+    },
+    {
+      "id": "id:dpr:Q85988288",
+      "name": "A. JUNAIDI AULY",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-H-A-JUNAIDI-AULY-M-M--1644"
+    },
+    {
+      "id": "id:dpr:Q96989445",
+      "name": "NAZARUDDIN DEK GAM",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-NAZARUDDIN-DEK-GAM-S-I-P--1779"
+    },
+    {
+      "id": "id:dpr:Q25469769",
+      "name": "PAOLUS HADI",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/PAOLUS-HADI-S-IP-M-Si--2302"
+    },
+    {
+      "id": "id:dpr:Q56399548",
+      "name": "KAHAR MUZAKIR",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-KAHAR-MUZAKIR-192"
+    },
+    {
+      "id": "id:dpr:Q96988727",
+      "name": "ALIEN MUS",
+      "province": "MALUKU UTARA",
+      "provinceKey": "maluku utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ALIEN-MUS-S-Sos--1950"
+    },
+    {
+      "id": "id:dpr:Q115049138",
+      "name": "RAVINDRA AIRLANGGA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RAVINDRA-AIRLANGGA-B-A-M-S--2069"
+    },
+    {
+      "id": "id:dpr:Q19723696",
+      "name": "ADE REZKI PRATAMA",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ADE-REZKI-PRATAMA-S-E-M-M--1352"
+    },
+    {
+      "id": "id:dpr:Q123712299",
+      "name": "RANDI ZULMARIADI",
+      "province": "KEPULAUAN RIAU",
+      "provinceKey": "kepulauan riau",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RANDI-ZULMARIADI-S-M--2144"
+    },
+    {
+      "id": "id:dpr:Q123710533",
+      "name": "SIGIT KARYAWAN YUNIANTO",
+      "province": "KALIMANTAN TENGAH",
+      "provinceKey": "kalimantan tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SIGIT-KARYAWAN-YUNIANTO-S-H-M-A-P--2384"
+    },
+    {
+      "id": "id:dpr:id-dpr-1697",
+      "name": "MAFIRION SYAMSUDDIN ROGO",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MAFIRION-SYAMSUDDIN-ROGO-1697"
+    },
+    {
+      "id": "id:dpr:Q123709829",
+      "name": "MUJAKKIR ZUHRI",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-MUJAKKIR-ZUHRI-2387"
+    },
+    {
+      "id": "id:dpr:Q123711371",
+      "name": "ASEP WAHYUWIJAYA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ASEP-WAHYUWIJAYA-2194"
+    },
+    {
+      "id": "id:dpr:Q123303410",
+      "name": "SUGENG SUPARWOTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SUGENG-SUPARWOTO-M-T--1854"
+    },
+    {
+      "id": "id:dpr:Q96989096",
+      "name": "SULAEMAN L. HAMZAH",
+      "province": "PAPUA SELATAN",
+      "provinceKey": "papua selatan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SULAEMAN-L-HAMZAH-1612"
+    },
+    {
+      "id": "id:dpr:Q123219164",
+      "name": "SITI MUKAROMAH",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SITI-MUKAROMAH-S-Ag-M-A-P--1465"
+    },
+    {
+      "id": "id:dpr:Q123346501",
+      "name": "AGUN GUNANDJAR S",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Tr-AGUN-GUNANDJAR-S-Bc-I-P-M-Si--116"
+    },
+    {
+      "id": "id:dpr:Q20426768",
+      "name": "RUSLAN M. DAUD",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-RUSLAN-M-DAUD-S-E-M-A-P--1745"
+    },
+    {
+      "id": "id:dpr:Q96989068",
+      "name": "HILLARY BRIGITTA LASUT",
+      "province": "SULAWESI UTARA",
+      "provinceKey": "sulawesi utara",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-HILLARY-BRIGITTA-LASUT-S-H-LL-M--1870"
+    },
+    {
+      "id": "id:dpr:Q123715384",
+      "name": "DEWI YUSTISIANA",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DEWI-YUSTISIANA-S-H-M-Kn--2157"
+    },
+    {
+      "id": "id:dpr:Q118881094",
+      "name": "GALIH DIMUNTUR KARTASASMITA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/GALIH-DIMUNTUR-KARTASASMITA-2202"
+    },
+    {
+      "id": "id:dpr:Q109449714",
+      "name": "SHANTY ALDA NATHALIA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SHANTY-ALDA-NATHALIA-S-H--2246"
+    },
+    {
+      "id": "id:dpr:Q97307461",
+      "name": "MUHAMMAD KADAFI",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-MUHAMMAD-KADAFI-S-H-M-H--1748"
+    },
+    {
+      "id": "id:dpr:Q96989164",
+      "name": "SAADIAH ULUPUTTY",
+      "province": "MALUKU",
+      "provinceKey": "maluku",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SAADIAH-ULUPUTTY-S-T--2021"
+    },
+    {
+      "id": "id:dpr:Q112034884",
+      "name": "ADE GINANJAR",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ADE-GINANJAR-S-Sos--2213"
+    },
+    {
+      "id": "id:dpr:Q96988309",
+      "name": "MERCY CHRIESTY BARENDS",
+      "province": "MALUKU",
+      "provinceKey": "maluku",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MERCY-CHRIESTY-BARENDS-S-T--1607"
+    },
+    {
+      "id": "id:dpr:Q96987324",
+      "name": "MOH. RANO ALFATH",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MOH-RANO-ALFATH-S-H-M-H--1765"
+    },
+    {
+      "id": "id:dpr:Q17998234",
+      "name": "ZULKIFLI ANWAR",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ZULKIFLI-ANWAR-455"
+    },
+    {
+      "id": "id:dpr:Q109733507",
+      "name": "ACHMAD DAENG SERE",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ACHMAD-DAENG-SERE-S-Sos-M-A-P--2403"
+    },
+    {
+      "id": "id:dpr:Q56416581",
+      "name": "SIHAR P.H. SITORUS",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-SIHAR-P-H-SITORUS-B-S-B-A-M-B-A--1953"
+    },
+    {
+      "id": "id:dpr:id-dpr-2185",
+      "name": "RAJIV",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RAJIV-2185"
+    },
+    {
+      "id": "id:dpr:Q96988777",
+      "name": "SUBARDI",
+      "province": "DAERAH ISTIMEWA YOGYAKARTA",
+      "provinceKey": "daerah istimewa yogyakarta",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SUBARDI-S-H-M-H--1855"
+    },
+    {
+      "id": "id:dpr:Q16170072",
+      "name": "BAMBANG WURYANTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-BAMBANG-WURYANTO-M-B-A--283"
+    },
+    {
+      "id": "id:dpr:Q19745876",
+      "name": "MUHAMMAD HATTA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MUHAMMAD-HATTA-592"
+    },
+    {
+      "id": "id:dpr:Q123713669",
+      "name": "DINA LORENZA AUDRIA",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DINA-LORENZA-AUDRIA-S-I-P--2262"
+    },
+    {
+      "id": "id:dpr:Q74796806",
+      "name": "RATNA JUWITA SARI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-RATNA-JUWITA-SARI-S-E-M-M--1762"
+    },
+    {
+      "id": "id:dpr:Q25466083",
+      "name": "HANAN A. ROZAK",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-HANAN-A-ROZAK-M-S--1919"
+    },
+    {
+      "id": "id:dpr:Q96987528",
+      "name": "KAMRUSSAMAD",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-KAMRUSSAMAD-Ph-D--1888"
+    },
+    {
+      "id": "id:dpr:Q49252680",
+      "name": "S.N. PRANA PUTRA SOHE",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-S-N-PRANA-PUTRA-SOHE-2153"
+    },
+    {
+      "id": "id:dpr:Q7806029",
+      "name": "EDHIE BASKORO YUDHOYONO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-EDHIE-BASKORO-YUDHOYONO-B-Com-M-Sc--437"
+    },
+    {
+      "id": "id:dpr:Q123219224",
+      "name": "K.R.T. H. DARORI WONODIPURO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-K-R-T-H-DARORI-WONODIPURO-M-M-IPU--1464"
+    },
+    {
+      "id": "id:dpr:Q96989150",
+      "name": "ALIFUDIN",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ALIFUDIN-S-E-M-M--1812"
+    },
+    {
+      "id": "id:dpr:Q123714065",
+      "name": "RIYONO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RIYONO-S-Kel-M-Si--2273"
+    },
+    {
+      "id": "id:dpr:Q17410581",
+      "name": "NETTY PRASETIYANI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-NETTY-PRASETIYANI-M-Si--1802"
+    },
+    {
+      "id": "id:dpr:Q96989156",
+      "name": "AUS HIDAYAT NUR",
+      "province": "KALIMANTAN TIMUR",
+      "provinceKey": "kalimantan timur",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/K-H-AUS-HIDAYAT-NUR-540"
+    },
+    {
+      "id": "id:dpr:Q17411728",
+      "name": "YOYOK RIYO SUDIBYO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/YOYOK-RIYO-SUDIBYO-2251"
+    },
+    {
+      "id": "id:dpr:Q96988012",
+      "name": "VITA ERVINA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/VITA-ERVINA-S-E-M-B-A--1973"
+    },
+    {
+      "id": "id:dpr:Q123713521",
+      "name": "MUHAMMAD HILMAN MUFIDI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MUHAMMAD-HILMAN-MUFIDI-S-E-S-H--2419"
+    },
+    {
+      "id": "id:dpr:Q123714592",
+      "name": "ADE JONA PRASETYO",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ADE-JONA-PRASETYO-S-H-M-H-M-M--2118"
+    },
+    {
+      "id": "id:dpr:Q123711816",
+      "name": "ATENG SUTISNA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-ATENG-SUTISNA-2204"
+    },
+    {
+      "id": "id:dpr:Q12507435",
+      "name": "PUTI GUNTUR SOEKARNO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/PUTI-GUNTUR-SOEKARNO-S-Ip-275"
+    },
+    {
+      "id": "id:dpr:Q96988684",
+      "name": "ANDI ACHMAD DARA",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ANDI-ACHMAD-DARA-S-E-M-A-P--1544"
+    },
+    {
+      "id": "id:dpr:Q123709852",
+      "name": "HABIB IDRUS SALIM ALJUFRI",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/HABIB-IDRUS-SALIM-ALJUFRI-Lc-M-B-A--2225"
+    },
+    {
+      "id": "id:dpr:Q123714269",
+      "name": "EKO WAHYUDI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/EKO-WAHYUDI-2280"
+    },
+    {
+      "id": "id:dpr:Q109564173",
+      "name": "ANDI MUAWIYAH RAMLY",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-ANDI-MUAWIYAH-RAMLY-922"
+    },
+    {
+      "id": "id:dpr:Q96989147",
+      "name": "JOHAN ROSIHAN",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-JOHAN-ROSIHAN-S-T--1810"
+    },
+    {
+      "id": "id:dpr:Q2098951",
+      "name": "CORNELIS",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-C-CORNELIS-M-H--1994"
+    },
+    {
+      "id": "id:dpr:Q123716089",
+      "name": "STEVANO RIZKI ADRANACUS",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/STEVANO-RIZKI-ADRANACUS-2383"
+    },
+    {
+      "id": "id:dpr:Q123711034",
+      "name": "ASEP ROMY ROMAYA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ASEP-ROMY-ROMAYA-2182"
+    },
+    {
+      "id": "id:dpr:Q392335",
+      "name": "NAFA URBACH",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/NAFA-URBACH-2240"
+    },
+    {
+      "id": "id:dpr:Q96989599",
+      "name": "BAMBANG PURWANTO",
+      "province": "KALIMANTAN TENGAH",
+      "provinceKey": "kalimantan tengah",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BAMBANG-PURWANTO-S-ST-M-H--1828"
+    },
+    {
+      "id": "id:dpr:Q85991076",
+      "name": "FARAH PUTERI NAHLIA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/FARAH-PUTERI-NAHLIA-B-A-M-Sc--1784"
+    },
+    {
+      "id": "id:dpr:Q123712793",
+      "name": "ADIK SASONGKO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ADIK-SASONGKO-2237"
+    },
+    {
+      "id": "id:dpr:Q12525045",
+      "name": "YASONNA H. LAOLY",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-YASSONNA-HAMONANGAN-LAOLY-SH-M-Sc-345"
+    },
+    {
+      "id": "id:dpr:Q123359101",
+      "name": "NILAM SARI LAWIRA",
+      "province": "SULAWESI TENGAH",
+      "provinceKey": "sulawesi tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-NILAM-SARI-LAWIRA-S-P-M-P--2321"
+    },
+    {
+      "id": "id:dpr:Q3234938",
+      "name": "MULAN JAMEELA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MULAN-JAMEELA-S-S--2028"
+    },
+    {
+      "id": "id:dpr:Q96988045",
+      "name": "MARINUS GEA",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-MARINUS-GEA-S-E-M-Ak--1543"
+    },
+    {
+      "id": "id:dpr:Q28724425",
+      "name": "MACHFUD ARIFIN",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MACHFUD-ARIFIN-2361"
+    },
+    {
+      "id": "id:dpr:Q17411603",
+      "name": "TOTOK DARYANTO",
+      "province": "DAERAH ISTIMEWA YOGYAKARTA",
+      "provinceKey": "daerah istimewa yogyakarta",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-TOTOK-DARYANTO-S-E--5"
+    },
+    {
+      "id": "id:dpr:Q20278380",
+      "name": "DARMADI DURIANTO",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Prof-Dr-DARMADI-DURIANTO-S-E-M-B-A-1393"
+    },
+    {
+      "id": "id:dpr:Q123716547",
+      "name": "ANDI MUZAKKIR AQIL",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANDI-MUZAKKIR-AQIL-S-H-M-H--2333"
+    },
+    {
+      "id": "id:dpr:Q25462083",
+      "name": "EDI PURWANTO",
+      "province": "JAMBI",
+      "provinceKey": "jambi",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-EDI-PURWANTO-S-H-I-M-Si--2148"
+    },
+    {
+      "id": "id:dpr:Q12511628",
+      "name": "SALEH PARTAONAN DAULAY",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-SALEH-PARTAONAN-DAULAY-M-Ag-M-Hum-M-A--1337"
+    },
+    {
+      "id": "id:dpr:Q17410756",
+      "name": "MOHAMMAD TOHA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MOHAMMAD-TOHA-M-Si--83"
+    },
+    {
+      "id": "id:dpr:Q25467301",
+      "name": "BONNIE TRIYANA",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BONNIE-TRIYANA-S-S--2414"
+    },
+    {
+      "id": "id:dpr:id-dpr-2297",
+      "name": "M. MUAZZIM AKBAR",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-M-MUAZZIM-AKBAR-S-I-P--2297"
+    },
+    {
+      "id": "id:dpr:Q109443308",
+      "name": "SUGIAT SANTOSO",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SUGIAT-SANTOSO-S-E-M-S-P--2125"
+    },
+    {
+      "id": "id:dpr:Q109564170",
+      "name": "ANDI IWAN DARMAWAN ARAS",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ANDI-IWAN-DARMAWAN-ARAS-S-E-M-Si--1592"
+    },
+    {
+      "id": "id:dpr:Q85988557",
+      "name": "AJBAR",
+      "province": "SULAWESI BARAT",
+      "provinceKey": "sulawesi barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AJBAR-S-P--2337"
+    },
+    {
+      "id": "id:dpr:Q109563751",
+      "name": "AZIKIN SOLTHAN",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-AZIKIN-SOLTHAN-M-Si--1586"
+    },
+    {
+      "id": "id:dpr:Q123644377",
+      "name": "YULISMAN",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-YULISMAN-S-Si-M-M-M-H-2141"
+    },
+    {
+      "id": "id:dpr:Q96987319",
+      "name": "JAZILUL FAWAID",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-JAZILUL-FAWAID-S-Q-M-A--921"
+    },
+    {
+      "id": "id:dpr:Q109428410",
+      "name": "ABRAHAM SRIDJAJA",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ABRAHAM-SRIDJAJA-S-H-M-H-C-L-A--2173"
+    },
+    {
+      "id": "id:dpr:Q123713297",
+      "name": "ASHRAFF ABU",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ASHRAFF-ABU-S-H--2249"
+    },
+    {
+      "id": "id:dpr:Q96987989",
+      "name": "DONY MARYADI OEKON",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DONY-MARYADI-OEKON-S-T--1436"
+    },
+    {
+      "id": "id:dpr:Q123713533",
+      "name": "DINI RAHMANIA",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-DINI-RAHMANIA-S-IAN-M-M--2360"
+    },
+    {
+      "id": "id:dpr:Q10860050",
+      "name": "HASAN BASRI AGUS",
+      "province": "JAMBI",
+      "provinceKey": "jambi",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-HASAN-BASRI-AGUS-M-M--1915"
+    },
+    {
+      "id": "id:dpr:Q96988373",
+      "name": "DANIEL MUTAQIEN SYAFIUDDIN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-DANIEL-MUTAQIEN-SYAFIUDDIN-S-T--2201"
+    },
+    {
+      "id": "id:dpr:Q123716376",
+      "name": "RUDIANTO LALLO",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RUDIANTO-LALLO-S-H-M-H--2326"
+    },
+    {
+      "id": "id:dpr:Q96987996",
+      "name": "GILANG DHIELAFARAREZ",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/GILANG-DHIELAFARAREZ-S-H-LL-M--1967"
+    },
+    {
+      "id": "id:dpr:Q12470770",
+      "name": "ADRIANUS ASIA SIDOT",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Drs-ADRIANUS-ASIA-SIDOT-M-Si--1943"
+    },
+    {
+      "id": "id:dpr:Q85988433",
+      "name": "ADDE ROSI KHOERUNNISA",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-ADDE-ROSI-KHOERUNNISA-S-Sos-M-Si--1939"
+    },
+    {
+      "id": "id:dpr:Q123303537",
+      "name": "PANGGAH SUSANTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-PANGGAH-SUSANTO-M-M--1931"
+    },
+    {
+      "id": "id:dpr:Q123715887",
+      "name": "LALU HADRIAN IRFANI",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-LALU-HADRIAN-IRFANI-S-T--2293"
+    },
+    {
+      "id": "id:dpr:Q12472229",
+      "name": "ANSORY SIREGAR",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ANSORY-SIREGAR-Lc-560"
+    },
+    {
+      "id": "id:dpr:Q109495677",
+      "name": "ILHAM PERMANA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ILHAM-PERMANA-S-E-M-M--2188"
+    },
+    {
+      "id": "id:dpr:Q20426652",
+      "name": "MUKHLIS BASRI",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-MUKHLIS-BASRI-1957"
+    },
+    {
+      "id": "id:dpr:Q123710327",
+      "name": "NURWAYAH",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/NURWAYAH-S-Pd--2176"
+    },
+    {
+      "id": "id:dpr:Q123710110",
+      "name": "HASBIALLAH ILYAS",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-HASBIALLAH-ILYAS-S-Ag--2171"
+    },
+    {
+      "id": "id:dpr:Q123711884",
+      "name": "IDA NURLAELA WIRADINATA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-IDA-NURLAELA-WIRADINATA-2208"
+    },
+    {
+      "id": "id:dpr:Q25460903",
+      "name": "EDDY SOEPARNO",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-EDDY-SOEPARNO-S-H-M-H--1783"
+    },
+    {
+      "id": "id:dpr:Q123711996",
+      "name": "LOLA NELRIA OKTAVIA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/LOLA-NELRIA-OKTAVIA-S-E--2216"
+    },
+    {
+      "id": "id:dpr:Q56413448",
+      "name": "MARTIN MANURUNG",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MARTIN-MANURUNG-S-E-M-A--1836"
+    },
+    {
+      "id": "id:dpr:Q123716479",
+      "name": "TEGUH ISWARA SUARDI",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/TEGUH-ISWARA-SUARDI-S-T-MSC-2331"
+    },
+    {
+      "id": "id:dpr:Q123711179",
+      "name": "MUHAMAD ABDUL AZIS SEFUDIN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MUHAMAD-ABDUL-AZIS-SEFUDIN-2187"
+    },
+    {
+      "id": "id:dpr:Q123710364",
+      "name": "YULIANSYAH",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/YULIANSYAH-S-E--2301"
+    },
+    {
+      "id": "id:dpr:Q109428296",
+      "name": "MUHAMMAD HABIBUR ROCHMAN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MUHAMMAD-HABIBUR-ROCHMAN-S-E-M-M--2278"
+    },
+    {
+      "id": "id:dpr:Q123716096",
+      "name": "UMBU KABUNANG RUDI YANTO HUNGA",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-UMBU-KABUNANG-RUDI-YANTO-HUNGA-S-H-M-H--2388"
+    },
+    {
+      "id": "id:dpr:Q123714732",
+      "name": "TRINOVI KHAIRANI",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/TRINOVI-KHAIRANI-B-A--2123"
+    },
+    {
+      "id": "id:dpr:Q96989580",
+      "name": "HASANI BIN ZUBER",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-HASANI-BIN-ZUBER-S-IP-M-KP--1824"
+    },
+    {
+      "id": "id:dpr:Q123713415",
+      "name": "LITA MACHFUD ARIFIN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/LITA-MACHFUD-ARIFIN-S-H--2258"
+    },
+    {
+      "id": "id:dpr:id-dpr-2308",
+      "name": "MARIANA",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-MARIANA-S-AB-M-M--2308"
+    },
+    {
+      "id": "id:dpr:Q19731920",
+      "name": "RAHAYU SARASWATI D. DJOJOHADIKUSUMO",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RAHAYU-SARASWATI-D-DJOJOHADIKUSUMO-1453"
+    },
+    {
+      "id": "id:dpr:Q17411193",
+      "name": "M. H. SAID ABDULLAH",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/M-H-SAID-ABDULLAH-318"
+    },
+    {
+      "id": "id:dpr:Q96988738",
+      "name": "LISDA HENDRAJONI",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-LISDA-HENDRAJONI-S-E-M-M-Tr--1838"
+    },
+    {
+      "id": "id:dpr:Q96987544",
+      "name": "NUROJI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-NUROJI-157"
+    },
+    {
+      "id": "id:dpr:Q96987526",
+      "name": "HIMMATUL ALIYAH",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-HIMMATUL-ALIYAH-S-Sos-M-Si--1886"
+    },
+    {
+      "id": "id:dpr:Q109443220",
+      "name": "SABAM SINAGA",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-SABAM-SINAGA-M-M--2372"
+    },
+    {
+      "id": "id:dpr:Q96989547",
+      "name": "ANTON SUKARTONO SURATTO",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ANTON-SUKARTONO-SURATTO-M-Si--392"
+    },
+    {
+      "id": "id:dpr:Q108892041",
+      "name": "AZIS SUBEKTI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AZIS-SUBEKTI-M-T--2421"
+    },
+    {
+      "id": "id:dpr:Q123346111",
+      "name": "BAMBANG HARYADI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-BAMBANG-HARYADI-S-E--1499"
+    },
+    {
+      "id": "id:dpr:Q16184425",
+      "name": "JAZULI JUWAINI",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-JAZULI-JUWAINI-M-A--390"
+    },
+    {
+      "id": "id:dpr:Q109429039",
+      "name": "MUHAMMAD KHOZIN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-MUHAMMAD-KHOZIN-M-A-P-2418"
+    },
+    {
+      "id": "id:dpr:Q109563759",
+      "name": "SYAIFUL HUDA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SYAIFUL-HUDA-S-I-Kom-M-K-P--1751"
+    },
+    {
+      "id": "id:dpr:Q16178925",
+      "name": "GUNTUR SASONO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-GUNTUR-SASONO-M-Si--441"
+    },
+    {
+      "id": "id:dpr:Q25468524",
+      "name": "CHUSNUNIA CHALIM",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-CHUSNUNIA-CHALIM-Ph-D--81"
+    },
+    {
+      "id": "id:dpr:Q17411611",
+      "name": "TUBAGUS HAERUL JAMAN",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-TUBAGUS-HAERUL-JAMAN-S-E--1940"
+    },
+    {
+      "id": "id:dpr:Q16188447",
+      "name": "M. SHADIQ PASADIGOE",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-M-SHADIQ-PASADIGOE-S-H-M-M--2129"
+    },
+    {
+      "id": "id:dpr:Q123219186",
+      "name": "DEDI WAHIDI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-DEDI-WAHIDI-56"
+    },
+    {
+      "id": "id:dpr:Q6065704",
+      "name": "SIGIT PURNOMO",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SIGIT-PURNOMO-S-A-P--2175"
+    },
+    {
+      "id": "id:dpr:Q16182920",
+      "name": "INA AMMANIA",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/INA-AMMANIA-292"
+    },
+    {
+      "id": "id:dpr:Q124618604",
+      "name": "SUDJATMIKO",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SUDJATMIKO-S-T--2197"
+    },
+    {
+      "id": "id:dpr:Q109564126",
+      "name": "DWITA RIA GUNADI",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-DWITA-RIA-GUNADI-1380"
+    },
+    {
+      "id": "id:dpr:Q96988006",
+      "name": "DOLFIE O.F.P.",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DOLFIE-O-F-P-S-T--1970"
+    },
+    {
+      "id": "id:dpr:Q96989087",
+      "name": "RATIH MEGASARI SINGKARRU",
+      "province": "SULAWESI BARAT",
+      "provinceKey": "sulawesi barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RATIH-MEGASARI-SINGKARRU-M-Sc--1877"
+    },
+    {
+      "id": "id:dpr:Q18421415",
+      "name": "PUTIH SARI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/drg-PUTIH-SARI-168"
+    },
+    {
+      "id": "id:dpr:Q123711781",
+      "name": "ELITA BUDIATI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ELITA-BUDIATI-S-K-M-M-Si--2203"
+    },
+    {
+      "id": "id:dpr:Q123332654",
+      "name": "MUHAMAD NUR PURNAMASIDI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MUHAMAD-NUR-PURNAMASIDI-S-Sos-M-Si--1498"
+    },
+    {
+      "id": "id:dpr:Q96988042",
+      "name": "NASYIRUL FALAH AMRU",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-NASYIRUL-FALAH-AMRU-S-E-M-A-P-1525"
+    },
+    {
+      "id": "id:dpr:Q12501035",
+      "name": "NURUL ARIFIN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/NURUL-ARIFIN-M-Si--1923"
+    },
+    {
+      "id": "id:dpr:Q108873204",
+      "name": "MULYADI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-MULYADI-MMA--1891"
+    },
+    {
+      "id": "id:dpr:Q65204733",
+      "name": "ERWIN AKSA",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ERWIN-AKSA-2177"
+    },
+    {
+      "id": "id:dpr:Q123716404",
+      "name": "MEITY RAHMATIA",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-MEITY-RAHMATIA-S-Pd-S-E-M-M--2327"
+    },
+    {
+      "id": "id:dpr:Q123716092",
+      "name": "GAVRIEL P. NOVANTO",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/GAVRIEL-P-NOVANTO-B-A-M-Sc--2300"
+    },
+    {
+      "id": "id:dpr:Q112897431",
+      "name": "RUTH NAOMI RUMKABU",
+      "province": "PAPUA",
+      "provinceKey": "papua",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RUTH-NAOMI-RUMKABU-S-Pd--2380"
+    },
+    {
+      "id": "id:dpr:Q123346330",
+      "name": "NOVITA HARDINI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/NOVITA-HARDINI-S-E-M-E--2271"
+    },
+    {
+      "id": "id:dpr:Q85993932",
+      "name": "ROFIK HANANTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ROFIK-HANANTO-S-E--1806"
+    },
+    {
+      "id": "id:dpr:Q16161966",
+      "name": "AHMAD RIZKI SADIG",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-H-AHMAD-RIZKI-SADIG-M-Si--22"
+    },
+    {
+      "id": "id:dpr:id-dpr-2219",
+      "name": "ARIF RAHMAN",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ARIF-RAHMAN-2219"
+    },
+    {
+      "id": "id:dpr:Q96987994",
+      "name": "MOCHAMAD HERVIANO WIDYATAMA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MOCHAMAD-HERVIANO-WIDYATAMA-S-Sos-M-M--1966"
+    },
+    {
+      "id": "id:dpr:Q123710003",
+      "name": "KAISAR ABU HANIFAH",
+      "province": "DAERAH ISTIMEWA YOGYAKARTA",
+      "provinceKey": "daerah istimewa yogyakarta",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/KAISAR-ABU-HANIFAH-2252"
+    },
+    {
+      "id": "id:dpr:Q96989595",
+      "name": "ANITA JACOBA GAH",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANITA-JACOBA-GAH-S-E--473"
+    },
+    {
+      "id": "id:dpr:Q28724259",
+      "name": "ELNINO M. HUSEIN MOHI",
+      "province": "GORONTALO",
+      "provinceKey": "gorontalo",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ELNINO-M-HUSEIN-MOHI-S-T-M-Si--1603"
+    },
+    {
+      "id": "id:dpr:Q109450011",
+      "name": "LALE SYIFAUN NUFUS",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Apt-Hj-LALE-SYIFAUN-NUFUS-M-Farm-2294"
+    },
+    {
+      "id": "id:dpr:id-dpr-2145",
+      "name": "M. ENDIPAT WIJAYA",
+      "province": "KEPULAUAN RIAU",
+      "provinceKey": "kepulauan riau",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/IR-H-M-ENDIPAT-WIJAYA-M-M--2145"
+    },
+    {
+      "id": "id:dpr:Q96988377",
+      "name": "DAVE AKBARSHAH FIKARNO",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-DAVE-AKBARSHAH-FIKARNO-M-E--1426"
+    },
+    {
+      "id": "id:dpr:Q109564304",
+      "name": "SYAHRUL AIDI MAAZAT",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-SYAHRUL-AIDI-MAAZAT-L-c-M-A--1797"
+    },
+    {
+      "id": "id:dpr:Q25470369",
+      "name": "AMELIA ANGGRAINI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AMELIA-ANGGRAINI-1462"
+    },
+    {
+      "id": "id:dpr:Q56417066",
+      "name": "RIDWAN BAE",
+      "province": "SULAWESI TENGGARA",
+      "provinceKey": "sulawesi tenggara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-RIDWAN-BAE-1598"
+    },
+    {
+      "id": "id:dpr:Q4250974",
+      "name": "TIFATUL SEMBIRING",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-TIFATUL-SEMBIRING-781"
+    },
+    {
+      "id": "id:dpr:Q96987582",
+      "name": "RAMSON SIAGIAN",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-RAMSON-SIAGIAN-1114"
+    },
+    {
+      "id": "id:dpr:Q17411599",
+      "name": "TONNY TESAR",
+      "province": "PAPUA",
+      "provinceKey": "papua",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/TONNY-TESAR-S-Sos--2342"
+    },
+    {
+      "id": "id:dpr:Q122229052",
+      "name": "MUSLIMIN BANDO",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-MUSLIMIN-BANDO-M-Pd--2335"
+    },
+    {
+      "id": "id:dpr:id-dpr-2299",
+      "name": "ESTHON LEYLOH FOENAY",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-ESTHON-LEYLOH-FOENAY-M-Si--2299"
+    },
+    {
+      "id": "id:dpr:Q96987684",
+      "name": "YAN PERMENAS MANDENAS",
+      "province": "PAPUA",
+      "provinceKey": "papua",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/YAN-PERMENAS-MANDENAS-S-Sos-M-Si--2030"
+    },
+    {
+      "id": "id:dpr:Q96988387",
+      "name": "FERDIANSYAH",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/FERDIANSYAH-S-E-M-M--117"
+    },
+    {
+      "id": "id:dpr:Q123269180",
+      "name": "BERTU MERLAS",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BERTU-MERLAS-S-T--1367"
+    },
+    {
+      "id": "id:dpr:Q123715666",
+      "name": "APROZI ALAM",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-APROZI-ALAM-S-E--2169"
+    },
+    {
+      "id": "id:dpr:Q123337918",
+      "name": "DEWI ASMARA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-DEWI-ASMARA-S-H-M-H--105"
+    },
+    {
+      "id": "id:dpr:Q123716597",
+      "name": "AGUSTINA MANGANDE",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AGUSTINA-MANGANDE-S-H--2392"
+    },
+    {
+      "id": "id:dpr:Q123716279",
+      "name": "BENIYANTO",
+      "province": "SULAWESI TENGAH",
+      "provinceKey": "sulawesi tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-BENIYANTO-S-T--2320"
+    },
+    {
+      "id": "id:dpr:Q96988714",
+      "name": "HAMKA B. KADY",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DRS-HAMKA-B-KADY-M-S--1585"
+    },
+    {
+      "id": "id:dpr:Q123711181",
+      "name": "ISFHAN TAUFIK MUNGGARAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ISFHAN-TAUFIK-MUNGGARAN-2374"
+    },
+    {
+      "id": "id:dpr:Q131005510",
+      "name": "AHMAD LABIB",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AHMAD-LABIB-S-H-I-M-H--2282"
+    },
+    {
+      "id": "id:dpr:Q96989490",
+      "name": "SLAMET ARIYADI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SLAMET-ARIYADI-S-Psi-M-Sos--1788"
+    },
+    {
+      "id": "id:dpr:Q96987702",
+      "name": "YULIAN GUNHAR",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-YULIAN-GUNHAR-S-H-M-H--1370"
+    },
+    {
+      "id": "id:dpr:Q123714858",
+      "name": "MANGIHUT SINAGA",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MANGIHUT-SINAGA-S-H-M-H--2127"
+    },
+    {
+      "id": "id:dpr:Q65207954",
+      "name": "ACHMAD RU'YAT",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/drh-H-ACHMAD-RU-YAT-M-Si--2193"
+    },
+    {
+      "id": "id:dpr:Q58341409",
+      "name": "SYARIEF ABDULLAH ALKADRIE",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SYARIEF-ABDULLAH-ALKADRIE-S-H--1557"
+    },
+    {
+      "id": "id:dpr:Q85994129",
+      "name": "SAMSUL BAHRI TIYONG",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SAMSUL-BAHRI-TIYONG-2117"
+    },
+    {
+      "id": "id:dpr:Q56413418",
+      "name": "NIHAYATUL WAFIROH",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-NIHAYATUL-WAFIROH-MA--1490"
+    },
+    {
+      "id": "id:dpr:Q16188512",
+      "name": "MAHFUDZ ABDURRAHMAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MAHFUDZ-ABDURRAHMAN-S-Sos--518"
+    },
+    {
+      "id": "id:dpr:Q31173638",
+      "name": "OBON TABRONI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-OBON-TABRONI-1892"
+    },
+    {
+      "id": "id:dpr:Q123716590",
+      "name": "UNRU BASO",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/UNRU-BASO-M-Mar--2334"
+    },
+    {
+      "id": "id:dpr:Q61119233",
+      "name": "SLAMET",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/drh-SLAMET-1703"
+    },
+    {
+      "id": "id:dpr:Q109564087",
+      "name": "I NYOMAN PARTA",
+      "province": "BALI",
+      "provinceKey": "bali",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/I-NYOMAN-PARTA-S-H--1990"
+    },
+    {
+      "id": "id:dpr:Q96988029",
+      "name": "MUFTI AIMAH NURUL ANAM",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/dr-H-MUFTI-AIMAH-NURUL-ANAM-1980"
+    },
+    {
+      "id": "id:dpr:Q109427295",
+      "name": "HINDUN ANISAH",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-HINDUN-ANISAH-MA--2407"
+    },
+    {
+      "id": "id:dpr:Q10860294",
+      "name": "LONGKI DJANGGOLA",
+      "province": "SULAWESI TENGAH",
+      "provinceKey": "sulawesi tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-LONGKI-DJANGGOLA-M-Si--2319"
+    },
+    {
+      "id": "id:dpr:Q96987553",
+      "name": "JEFRY ROMDONNY",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-JEFRY-ROMDONNY-S-E-S-Sos-M-Si-M-M--1893"
+    },
+    {
+      "id": "id:dpr:Q17410470",
+      "name": "ROKHMIN DAHURI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Prof-Dr-Ir-H-ROKHMIN-DAHURI-M-S--2200"
+    },
+    {
+      "id": "id:dpr:Q16168068",
+      "name": "ARIF WIBOWO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ARIF-WIBOWO-305"
+    },
+    {
+      "id": "id:dpr:Q109563941",
+      "name": "BAMBANG PATIJAYA",
+      "province": "KEPULAUAN BANGKA BELITUNG",
+      "provinceKey": "kepulauan bangka belitung",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-BAMBANG-PATIJAYA-S-E-M-M--1921"
+    },
+    {
+      "id": "id:dpr:Q12470687",
+      "name": "ADANG DARADJATUN",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-ADANG-DARADJATUN-457"
+    },
+    {
+      "id": "id:dpr:Q123711790",
+      "name": "UJANG BEY",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/UJANG-BEY-S-I-P-M-I-P--2205"
+    },
+    {
+      "id": "id:dpr:Q123709735",
+      "name": "SARIFAH AINUN JARIYAH",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SARIFAH-AINUN-JARIYAH-S-I-P--2221"
+    },
+    {
+      "id": "id:dpr:Q93315880",
+      "name": "DEDDY YEVRI HANTERU SITORUS",
+      "province": "KALIMANTAN UTARA",
+      "provinceKey": "kalimantan utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-DEDDY-YEVRI-HANTERU-SITORUS-M-A--2010"
+    },
+    {
+      "id": "id:dpr:Q109430618",
+      "name": "ERIC HERMAWAN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Associate-Prof-Dr-ERIC-HERMAWAN-M-T-M-M-M-H--2286"
+    },
+    {
+      "id": "id:dpr:Q123715087",
+      "name": "CINDY MONICA SALSABILA SETIAWAN",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/CINDY-MONICA-SALSABILA-SETIAWAN-S-M--2134"
+    },
+    {
+      "id": "id:dpr:Q96988072",
+      "name": "LASARUS",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/LASARUS-S-SOS-M-Si--320"
+    },
+    {
+      "id": "id:dpr:Q96972764",
+      "name": "IRINE YUSIANA ROBA PUTRI",
+      "province": "MALUKU UTARA",
+      "provinceKey": "maluku utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/IRINE-YUSIANA-ROBA-PUTRI-S-Sos-M-Comn-MediaSt--1609"
+    },
+    {
+      "id": "id:dpr:Q123710478",
+      "name": "GULAM MOHAMAD SHARON",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/GULAM-MOHAMAD-SHARON-2303"
+    },
+    {
+      "id": "id:dpr:Q4251050",
+      "name": "ONCE MEKEL",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ONCE-MEKEL-S-H--2172"
+    },
+    {
+      "id": "id:dpr:Q21527411",
+      "name": "HINCA I.P. PANDJAITAN XIII",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-HINCA-I-P-PANDJAITAN-XIII-S-H-M-H-ACCS--1687"
+    },
+    {
+      "id": "id:dpr:Q123714017",
+      "name": "A. IMAN SUKRI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-A-IMAN-SUKRI-M-Hum--2355"
+    },
+    {
+      "id": "id:dpr:Q123715511",
+      "name": "RUBY CHAIRANI SYIFFADIA",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RUBY-CHAIRANI-SYIFFADIA-B-A-Hons-M-Sc--2164"
+    },
+    {
+      "id": "id:dpr:Q123714718",
+      "name": "SABAM RAJAGUKGUK",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SABAM-RAJAGUKGUK-2377"
+    },
+    {
+      "id": "id:dpr:Q100573485",
+      "name": "DIAH PIKATAN ORISSA PUTRI HAPRANI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DIAH-PIKATAN-ORISSA-PUTRI-HAPRANI-2233"
+    },
+    {
+      "id": "id:dpr:Q69711711",
+      "name": "SUFMI DASCO AHMAD",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Prof-Dr-Ir-H-SUFMI-DASCO-AHMAD-S-H-M-H--1545"
+    },
+    {
+      "id": "id:dpr:Q6668945",
+      "name": "SOFYAN TAN",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-SOFYAN-TAN-1330"
+    },
+    {
+      "id": "id:dpr:Q123219131",
+      "name": "MARIA LESTARI",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MARIA-LESTARI-S-Pd-M-H--2015"
+    },
+    {
+      "id": "id:dpr:Q123716079",
+      "name": "USMAN HUSIN",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/USMAN-HUSIN-2298"
+    },
+    {
+      "id": "id:dpr:Q96989586",
+      "name": "ZULFIKAR HAMONANGAN",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ZULFIKAR-HAMONANGAN-S-H--1826"
+    },
+    {
+      "id": "id:dpr:Q31173093",
+      "name": "MARWAN DASOPANG",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MARWAN-DASOPANG-M-Si--1333"
+    },
+    {
+      "id": "id:dpr:Q12511438",
+      "name": "SADARESTUWATI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-SADARESTUWATI-S-P-M-M-A--315"
+    },
+    {
+      "id": "id:dpr:Q25464236",
+      "name": "HERU TJAHJONO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-HERU-TJAHJONO-M-M--2378"
+    },
+    {
+      "id": "id:dpr:Q4264877",
+      "name": "DESY RATNASARI",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-DESY-RATNASARI-M-Si-M-Psi-Psikolog--1412"
+    },
+    {
+      "id": "id:dpr:Q96989532",
+      "name": "MARWAN CIK ASAN",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MARWAN-CIK-ASAN-1381"
+    },
+    {
+      "id": "id:dpr:Q96988352",
+      "name": "ANANG SUSANTO SUHENDAR",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-ANANG-SUSANTO-SUHENDAR-M-Si--1924"
+    },
+    {
+      "id": "id:dpr:Q123716463",
+      "name": "ANDI AMAR MA'RUF SULAIMAN",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANDI-AMAR-MA-RUF-SULAIMAN-S-E-B-Bus-Man-M-H--2328"
+    },
+    {
+      "id": "id:dpr:Q123219135",
+      "name": "ANISAH SYAKUR",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dra-Hj-ANISAH-SYAKUR-M-Ag--1758"
+    },
+    {
+      "id": "id:dpr:Q61118207",
+      "name": "RAPIDIN SIMBOLON",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-RAPIDIN-SIMBOLON-M-M--2121"
+    },
+    {
+      "id": "id:dpr:Q130509128",
+      "name": "I NENGAH SENANTARA",
+      "province": "BALI",
+      "provinceKey": "bali",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-I-NENGAH-SENANTARA-2290"
+    },
+    {
+      "id": "id:dpr:Q16171590",
+      "name": "BUDI SULISTYONO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-BUDI-SULISTYONO-ALIAS-KANANG-2272"
+    },
+    {
+      "id": "id:dpr:Q108895561",
+      "name": "SUDIAN NOOR",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SUDIAN-NOOR-S-A-P--2310"
+    },
+    {
+      "id": "id:dpr:Q96988370",
+      "name": "PUTERI ANETTA KOMARUDIN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/PUTERI-ANETTA-KOMARUDIN-1927"
+    },
+    {
+      "id": "id:dpr:Q96988052",
+      "name": "I G N KESUMA KELAKAN",
+      "province": "BALI",
+      "provinceKey": "bali",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/I-G-N-KESUMA-KELAKAN-S-T-M-Si--1992"
+    },
+    {
+      "id": "id:dpr:Q109451613",
+      "name": "SOEDESON TANDRA",
+      "province": "PAPUA TENGAH",
+      "provinceKey": "papua tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-SOEDESON-TANDRA-S-H-M-Hum--2348"
+    },
+    {
+      "id": "id:dpr:Q123716890",
+      "name": "WIDYA PRATIWI",
+      "province": "MALUKU",
+      "provinceKey": "maluku",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/WIDYA-PRATIWI-S-H--2339"
+    },
+    {
+      "id": "id:dpr:Q96988063",
+      "name": "RACHMAT HIDAYAT",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-RACHMAT-HIDAYAT-S-H--332"
+    },
+    {
+      "id": "id:dpr:Q18421425",
+      "name": "DELIA PRATIWI BR. SITEPU",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DELIA-PRATIWI-BR-SITEPU-S-H--1341"
+    },
+    {
+      "id": "id:dpr:Q17411062",
+      "name": "RINTO SUBEKTI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RINTO-SUBEKTI-S-E-M-M--413"
+    },
+    {
+      "id": "id:dpr:Q123715526",
+      "name": "RAHMAWATI HERDIAN",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RAHMAWATI-HERDIAN-S-H-M-Kn--2166"
+    },
+    {
+      "id": "id:dpr:Q123714433",
+      "name": "ANSARI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANSARI-S-Pd-I-2284"
+    },
+    {
+      "id": "id:dpr:Q12478452",
+      "name": "CELLICA NURRACHADIANA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/dr-Hj-CELLICA-NURRACHADIANA-M-H-Kes--2199"
+    },
+    {
+      "id": "id:dpr:Q4115277",
+      "name": "M. Hidayat Nur wahid",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-M-Hidayat-Nur-wahid-MA-1306"
+    },
+    {
+      "id": "id:dpr:Q123713097",
+      "name": "KAISAR KIASA KASIH SAID PUTRA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/KAISAR-KIASA-KASIH-SAID-PUTRA-2243"
+    },
+    {
+      "id": "id:dpr:Q12500725",
+      "name": "JUNICO B.P. SIAHAAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/JUNICO-B-P-SIAHAAN-S-E--1396"
+    },
+    {
+      "id": "id:dpr:Q96987689",
+      "name": "BOB ANDIKA MAMANA SITEPU",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BOB-ANDIKA-MAMANA-SITEPU-S-H-M-H-1955"
+    },
+    {
+      "id": "id:dpr:Q16180238",
+      "name": "HARYANTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-HARYANTO-S-H-M-M-M-Si--2231"
+    },
+    {
+      "id": "id:dpr:Q112896437",
+      "name": "NESSY KALVIYA",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/NESSY-KALVIYA-S-T-M-M--2440"
+    },
+    {
+      "id": "id:dpr:Q109429129",
+      "name": "MUHAMMAD KHOLID",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MUHAMMAD-KHOLID-S-E-M-Si--2196"
+    },
+    {
+      "id": "id:dpr:Q120221129",
+      "name": "NURHADI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/NURHADI-S-Pd-M-H--1859"
+    },
+    {
+      "id": "id:dpr:Q96988787",
+      "name": "CHARLES MEIKYANSAH",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-CHARLES-MEIKYANSAH-S-Sos-M-I-Kom--1858"
+    },
+    {
+      "id": "id:dpr:Q123709882",
+      "name": "OKTA KUMALA DEWI",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/OKTA-KUMALA-DEWI-S-E-M-Ak--2226"
+    },
+    {
+      "id": "id:dpr:Q123710616",
+      "name": "SANDI FITRIAN NOOR",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SANDI-FITRIAN-NOOR-S-T-M-M--2307"
+    },
+    {
+      "id": "id:dpr:Q112034950",
+      "name": "OLEH SOLEH",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-OLEH-SOLEH-S-H--2212"
+    },
+    {
+      "id": "id:dpr:id-dpr-2195",
+      "name": "RANNY FAHD A RAFIQ",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RANNY-FAHD-A-RAFIQ-2195"
+    },
+    {
+      "id": "id:dpr:Q123713252",
+      "name": "WAHYUDIN NOOR ALY",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/WAHYUDIN-NOOR-ALY--2248"
+    },
+    {
+      "id": "id:dpr:Q17410814",
+      "name": "MUSTHOFA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-MUSTHOFA-S-E-M-M--1969"
+    },
+    {
+      "id": "id:dpr:Q56415851",
+      "name": "ANGGIA ERMA RINI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-ANGGIA-ERMA-RINI-M-K-M--1760"
+    },
+    {
+      "id": "id:dpr:Q96989450",
+      "name": "ATHARI GHAUTHI ARDI",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ATHARI-GHAUTHI-ARDI-S-H--1780"
+    },
+    {
+      "id": "id:dpr:Q120202873",
+      "name": "ROCKY CANDRA",
+      "province": "JAMBI",
+      "provinceKey": "jambi",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ROCKY-CANDRA-S-E--2147"
+    },
+    {
+      "id": "id:dpr:Q123714851",
+      "name": "BANE RAJA MANALU",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BANE-RAJA-MANALU-2126"
+    },
+    {
+      "id": "id:dpr:Q123710820",
+      "name": "EDI OLOAN PASARIBU",
+      "province": "KALIMANTAN TIMUR",
+      "provinceKey": "kalimantan timur",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/EDI-OLOAN-PASARIBU-S-T-M-M--2314"
+    },
+    {
+      "id": "id:dpr:Q31172763",
+      "name": "HENDRY MUNIEF",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-HENDRY-MUNIEF-M-B-A--2138"
+    },
+    {
+      "id": "id:dpr:Q132320130",
+      "name": "TEUKU IBRAHIM",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-TEUKU-IBRAHIM-S-T-M-M--2420"
+    },
+    {
+      "id": "id:dpr:Q123712387",
+      "name": "FIRNANDO H GANINDUTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/FIRNANDO-H-GANINDUTO-B-B-A--2228"
+    },
+    {
+      "id": "id:dpr:Q97590560",
+      "name": "ANNA MU'AWANAH",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DR-Hj-ANNA-MU-AWANAH-S-E-M-H--72"
+    },
+    {
+      "id": "id:dpr:Q112896301",
+      "name": "SITI AISYAH",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dra-Hj-SITI-AISYAH-S-H-Sp-N--2140"
+    },
+    {
+      "id": "id:dpr:Q12472588",
+      "name": "ARZETI BILBINA SETYAWAN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-ARZETI-BILBINA-SETYAWAN-S-E-M-A-P--1628"
+    },
+    {
+      "id": "id:dpr:Q16162502",
+      "name": "ABDUL WACHID",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ABDUL-WACHID-190"
+    },
+    {
+      "id": "id:dpr:Q12470928",
+      "name": "AGUNG WIDYANTORO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-AGUNG-WIDYANTORO-S-H-M-Si--1471"
+    },
+    {
+      "id": "id:dpr:Q18421250",
+      "name": "AHMAD BASARAH",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-AHMAD-BASARAH-303"
+    },
+    {
+      "id": "id:dpr:Q12499475",
+      "name": "MULYADI",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-MULYADI-495"
+    },
+    {
+      "id": "id:dpr:Q96988706",
+      "name": "HETIFAH SJAIFUDIAN",
+      "province": "KALIMANTAN TIMUR",
+      "provinceKey": "kalimantan timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-HETIFAH-SJAIFUDIAN-M-P-P--149"
+    },
+    {
+      "id": "id:dpr:Q96988800",
+      "name": "JULIE SUTRISNO LAISKODAT",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/JULIE-SUTRISNO-LAISKODAT-2034"
+    },
+    {
+      "id": "id:dpr:Q96987620",
+      "name": "R.H. IMRON AMIN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/R-H-IMRON-AMIN-S-H-M-H--1901"
+    },
+    {
+      "id": "id:dpr:Q25469377",
+      "name": "AHMAD WAZIR NOVIADI",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AHMAD-WAZIR-NOVIADI-S-Psi-M-Si--2155"
+    },
+    {
+      "id": "id:dpr:Q12499407",
+      "name": "MUHIDIN MOHAMAD SAID",
+      "province": "SULAWESI TENGAH",
+      "provinceKey": "sulawesi tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MUHIDIN-MOHAMAD-SAID-S-E-M-B-A--182"
+    },
+    {
+      "id": "id:dpr:Q31173931",
+      "name": "LEDIA HANIFA A.",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-LEDIA-HANIFA-A-S-Si-M-Psi-T--490"
+    },
+    {
+      "id": "id:dpr:Q96988312",
+      "name": "KAMARUDIN WATUBUN",
+      "province": "PAPUA TENGAH",
+      "provinceKey": "papua tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/KAMARUDIN-WATUBUN-S-H-M-H--1614"
+    },
+    {
+      "id": "id:dpr:Q96989102",
+      "name": "RICO SIA",
+      "province": "PAPUA BARAT DAYA",
+      "provinceKey": "papua barat daya",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-RICO-SIA-M-Si--1878"
+    },
+    {
+      "id": "id:dpr:Q109451296",
+      "name": "BAHTRA",
+      "province": "SULAWESI TENGGARA",
+      "provinceKey": "sulawesi tenggara",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BAHTRA-S-PWK-2067"
+    },
+    {
+      "id": "id:dpr:Q96987603",
+      "name": "SUPRIYANTO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-SUPRIYANTO-1516"
+    },
+    {
+      "id": "id:dpr:Q109428935",
+      "name": "BANYU BIRU DJAROT",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BANYU-BIRU-DJAROT-2277"
+    },
+    {
+      "id": "id:dpr:Q121492950",
+      "name": "IRMAWAN",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-IRMAWAN-S-Sos-M-M--1320"
+    },
+    {
+      "id": "id:dpr:Q1662135",
+      "name": "RIEKE DIAH PITALOKA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-RIEKE-DIAH-PITALOKA-M-Hum-262"
+    },
+    {
+      "id": "id:dpr:Q123713053",
+      "name": "AQIB ARDIANSYAH",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AQIB-ARDIANSYAH-M-Si--2241"
+    },
+    {
+      "id": "id:dpr:Q16182795",
+      "name": "MOHAMAD SOHIBUL IMAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MOHAMAD-SOHIBUL-IMAN-Ph-D--446"
+    },
+    {
+      "id": "id:dpr:id-dpr-2315",
+      "name": "SYAFRUDDIN",
+      "province": "KALIMANTAN TIMUR",
+      "provinceKey": "kalimantan timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SYAFRUDDIN-2315"
+    },
+    {
+      "id": "id:dpr:Q16180049",
+      "name": "BENNY KABUR HARMAN",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-BENNY-KABUR-HARMAN-S-H--1827"
+    },
+    {
+      "id": "id:dpr:Q96987329",
+      "name": "DANIEL JOHAN",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-DANIEL-JOHAN-S-E-M-M--1558"
+    },
+    {
+      "id": "id:dpr:Q17410907",
+      "name": "STURMAN PANJAITAN",
+      "province": "KEPULAUAN RIAU",
+      "provinceKey": "kepulauan riau",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Mayjen-TNI-Purn-STURMAN-PANJAITAN-S-H--1960"
+    },
+    {
+      "id": "id:dpr:Q108873210",
+      "name": "SARTONO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-SARTONO-S-E-M-M--1517"
+    },
+    {
+      "id": "id:dpr:Q109564145",
+      "name": "MOHAMAD HEKAL",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MOHAMAD-HEKAL-B-Sc-M-B-A--1472"
+    },
+    {
+      "id": "id:dpr:Q109702826",
+      "name": "RAHMAWATI",
+      "province": "KALIMANTAN UTARA",
+      "provinceKey": "kalimantan utara",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-RAHMAWATI-S-H--2312"
+    },
+    {
+      "id": "id:dpr:Q123712451",
+      "name": "RAJA FAISAL MANGANJU SITORUS",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/dr-RAJA-FAISAL-MANGANJU-SITORUS-2398"
+    },
+    {
+      "id": "id:dpr:Q123712297",
+      "name": "RIZKI FAISAL",
+      "province": "KEPULAUAN RIAU",
+      "provinceKey": "kepulauan riau",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RIZKI-FAISAL-S-H--2143"
+    },
+    {
+      "id": "id:dpr:Q121462632",
+      "name": "HARMUSA OKTAVIANI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/HARMUSA-OKTAVIANI-S-E-M-H--1819"
+    },
+    {
+      "id": "id:dpr:Q109442757",
+      "name": "OBET RUMBRUREN",
+      "province": "PAPUA BARAT",
+      "provinceKey": "papua barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/OBET-RUMBRUREN-2343"
+    },
+    {
+      "id": "id:dpr:Q123712902",
+      "name": "SOFWAN DEDY ARDYANTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SOFWAN-DEDY-ARDYANTO-S-PWK-S-M--2239"
+    },
+    {
+      "id": "id:dpr:Q123713192",
+      "name": "EKA WIDODO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/EKA-WIDODO-S-T--2245"
+    },
+    {
+      "id": "id:dpr:Q123709779",
+      "name": "EDISON SITORUS",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-EDISON-SITORUS-S-T--2222"
+    },
+    {
+      "id": "id:dpr:Q109429421",
+      "name": "ALI MUFTHI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-ALI-MUFTHI-S-Ag-M-Si--2047"
+    },
+    {
+      "id": "id:dpr:Q16164725",
+      "name": "AHMAD SAHRONI",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-AHMAD-SAHRONI-S-E-M-I-Kom--1392"
+    },
+    {
+      "id": "id:dpr:Q96988731",
+      "name": "ROBERT JOPPY KARDINAL",
+      "province": "PAPUA BARAT DAYA",
+      "provinceKey": "papua barat daya",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ROBERT-JOPPY-KARDINAL-S-A-B--166"
+    },
+    {
+      "id": "id:dpr:id-dpr-1807",
+      "name": "AMIN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AMIN-Ak-M-M--1807"
+    },
+    {
+      "id": "id:dpr:Q123715853",
+      "name": "MORI HANAFI",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-MORI-HANAFI-S-E-MCom-2292"
+    },
+    {
+      "id": "id:dpr:Q7450674",
+      "name": "TOMMY KURNIAWAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/TOMMY-KURNIAWAN-S-Kom--1750"
+    },
+    {
+      "id": "id:dpr:Q96987612",
+      "name": "WIHADI WIJANTO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-WIHADI-WIJANTO-S-H-M-H--1522"
+    },
+    {
+      "id": "id:dpr:Q123711574",
+      "name": "JALAL ABDUL NASIR",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-JALAL-ABDUL-NASIR-Ak--2397"
+    },
+    {
+      "id": "id:dpr:Q16773566",
+      "name": "MUKHAMAD MISBAKHUN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-MUKHAMAD-MISBAKHUN-S-E-M-H--531"
+    },
+    {
+      "id": "id:dpr:id-dpr-2296",
+      "name": "ABDUL HADI",
+      "province": "NUSA TENGGARA BARAT",
+      "provinceKey": "nusa tenggara barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ABDUL-HADI-S-E-M-M--2296"
+    },
+    {
+      "id": "id:dpr:Q17411660",
+      "name": "KARDAYA WARNIKA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Ir-H-KARDAYA-WARNIKA-D-E-A--1428"
+    },
+    {
+      "id": "id:dpr:Q123716921",
+      "name": "IZZUDDIN ALQASSAM KASUBA",
+      "province": "MALUKU UTARA",
+      "provinceKey": "maluku utara",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/IZZUDDIN-ALQASSAM-KASUBA-2340"
+    },
+    {
+      "id": "id:dpr:Q123709956",
+      "name": "EKO KURNIA NINGSIH",
+      "province": "BENGKULU",
+      "provinceKey": "bengkulu",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/EKO-KURNIA-NINGSIH-2161"
+    },
+    {
+      "id": "id:dpr:id-dpr-2316",
+      "name": "RIO A. J. DONDOKAMBEY",
+      "province": "SULAWESI UTARA",
+      "provinceKey": "sulawesi utara",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RIO-A-J-DONDOKAMBEY-B-Sc--2316"
+    },
+    {
+      "id": "id:dpr:Q17997939",
+      "name": "Almuzzammil Yusuf",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-Almuzzammil-Yusuf-1305"
+    },
+    {
+      "id": "id:dpr:Q96988762",
+      "name": "FADHOLI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-FADHOLI-M-I-Kom--1850"
+    },
+    {
+      "id": "id:dpr:Q96987708",
+      "name": "SUDIN",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SUDIN-S-E--327"
+    },
+    {
+      "id": "id:dpr:Q122790732",
+      "name": "I N. ADI WIRYATAMA",
+      "province": "BALI",
+      "provinceKey": "bali",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/I-N-ADI-WIRYATAMA-S-Sos-M-SI-2287"
+    },
+    {
+      "id": "id:dpr:Q108892305",
+      "name": "IMAS AAN UBUDIAH",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/IMAS-AAN-UBUDIAH-S-Pd-I--2211"
+    },
+    {
+      "id": "id:dpr:Q109429219",
+      "name": "AHMAD IRAWAN",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AHMAD-IRAWAN-S-H-M-H--2267"
+    },
+    {
+      "id": "id:dpr:Q96989564",
+      "name": "BRAMANTYO SUWONDO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BRAMANTYO-SUWONDO-M-IR-1820"
+    },
+    {
+      "id": "id:dpr:Q96989473",
+      "name": "AHMAD NAJIB QODRATULLAH",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-AHMAD-NAJIB-QODRATULLAH-S-E-M-H--1403"
+    },
+    {
+      "id": "id:dpr:Q96987348",
+      "name": "M. HUSNI",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-M-HUSNI-S-E-M-M--2012"
+    },
+    {
+      "id": "id:dpr:Q123710539",
+      "name": "ANDINA THRESIA NARANG",
+      "province": "KALIMANTAN TENGAH",
+      "provinceKey": "kalimantan tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANDINA-THRESIA-NARANG-B-Comm--2368"
+    },
+    {
+      "id": "id:dpr:Q56416574",
+      "name": "BOYMAN HARUN",
+      "province": "KALIMANTAN BARAT",
+      "provinceKey": "kalimantan barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-BOYMAN-HARUN-S-H--1789"
+    },
+    {
+      "id": "id:dpr:Q96987536",
+      "name": "ENDANG SETYAWATI THOHARI DESS",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DR-Ir-Hj-ENDANG-SETYAWATI-THOHARI-DESS-M-Sc--1890"
+    },
+    {
+      "id": "id:dpr:Q12524985",
+      "name": "MM. YAHYA ZAINI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MM-YAHYA-ZAINI-SH--798"
+    },
+    {
+      "id": "id:dpr:Q109564111",
+      "name": "RUDIANTO TJEN",
+      "province": "KEPULAUAN BANGKA BELITUNG",
+      "provinceKey": "kepulauan bangka belitung",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-RUDIANTO-TJEN-250"
+    },
+    {
+      "id": "id:dpr:Q109448537",
+      "name": "GHUFRAN",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-GHUFRAN-M-A--2369"
+    },
+    {
+      "id": "id:dpr:Q96989478",
+      "name": "MUHAMMAD HOERUDIN AMIN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MUHAMMAD-HOERUDIN-AMIN-S-Ag-M-H--1439"
+    },
+    {
+      "id": "id:dpr:Q96988018",
+      "name": "DEDE INDRA PERMANA SOEDIRO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DEDE-INDRA-PERMANA-SOEDIRO-S-H-M-H--1977"
+    },
+    {
+      "id": "id:dpr:Q109448577",
+      "name": "IRSAN SOSIAWAN",
+      "province": "ACEH",
+      "provinceKey": "aceh",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/IRSAN-SOSIAWAN-M-B-A--2364"
+    },
+    {
+      "id": "id:dpr:Q123709958",
+      "name": "DERTA ROHIDIN",
+      "province": "BENGKULU",
+      "provinceKey": "bengkulu",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Hj-DERTA-ROHIDIN-2162"
+    },
+    {
+      "id": "id:dpr:Q109442662",
+      "name": "INDRAJAYA",
+      "province": "PAPUA SELATAN",
+      "provinceKey": "papua selatan",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/INDRAJAYA-S-E--2402"
+    },
+    {
+      "id": "id:dpr:Q109427263",
+      "name": "YULIUS SETIARTO",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/YULIUS-SETIARTO-S-H-M-H--2382"
+    },
+    {
+      "id": "id:dpr:Q96987310",
+      "name": "ALI AHMAD",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ALI-AHMAD-S-H--1759"
+    },
+    {
+      "id": "id:dpr:Q96988020",
+      "name": "MY ESTI WIJAYATI",
+      "province": "DAERAH ISTIMEWA YOGYAKARTA",
+      "provinceKey": "daerah istimewa yogyakarta",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MY-ESTI-WIJAYATI-S-H--1477"
+    },
+    {
+      "id": "id:dpr:Q12472050",
+      "name": "ANDRE ROSIADE",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ANDRE-ROSIADE-1882"
+    },
+    {
+      "id": "id:dpr:Q16187420",
+      "name": "JULIYATMONO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-JULIYATMONO-M-M-M-H--2234"
+    },
+    {
+      "id": "id:dpr:Q108893409",
+      "name": "PULUNG AGUSTANTO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/PULUNG-AGUSTANTO-S-I-P-M-Si--2269"
+    },
+    {
+      "id": "id:dpr:id-dpr-2174",
+      "name": "SURYA UTAMA",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SURYA-UTAMA-S-I-P--2174"
+    },
+    {
+      "id": "id:dpr:Q123717126",
+      "name": "ARIF RIYANTO UOPDANA",
+      "province": "PAPUA PEGUNUNGAN",
+      "provinceKey": "papua pegunungan",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ARIF-RIYANTO-UOPDANA-S-T--2381"
+    },
+    {
+      "id": "id:dpr:Q18421463",
+      "name": "TB. HASANUDDIN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-TB-HASANUDDIN-SE-MM-267"
+    },
+    {
+      "id": "id:dpr:Q123715409",
+      "name": "ASKWENI",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ASKWENI-S-Pd--2159"
+    },
+    {
+      "id": "id:dpr:Q123713569",
+      "name": "SYAIFUL NURI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-SYAIFUL-NURI-2261"
+    },
+    {
+      "id": "id:dpr:Q97590758",
+      "name": "BAMBANG HARYO SOEKARTONO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-BAMBANG-HARYO-SOEKARTONO-1484"
+    },
+    {
+      "id": "id:dpr:Q19723853",
+      "name": "ALEX INDRA LUKMAN",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ALEX-INDRA-LUKMAN-S-Sos-M-A-P--1346"
+    },
+    {
+      "id": "id:dpr:Q96988056",
+      "name": "I WAYAN SUDIRTA",
+      "province": "BALI",
+      "provinceKey": "bali",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-I-WAYAN-SUDIRTA-S-H-M-H--1991"
+    },
+    {
+      "id": "id:dpr:Q96988744",
+      "name": "FAUZIH H. AMRO",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-FAUZI-AMRO-M-Si--1840"
+    },
+    {
+      "id": "id:dpr:Q12500163",
+      "name": "NASRIL BAHAR",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-NASRIL-BAHAR-S-E--50"
+    },
+    {
+      "id": "id:dpr:Q1350057",
+      "name": "UTUT ADIANTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-UTUT-ADIANTO-294"
+    },
+    {
+      "id": "id:dpr:Q85991292",
+      "name": "HABIBUROKHMAN",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-HABIBUROKHMAN-S-H-M-H--1885"
+    },
+    {
+      "id": "id:dpr:Q123710014",
+      "name": "GM TOTOK HEDI SANTOSA",
+      "province": "DAERAH ISTIMEWA YOGYAKARTA",
+      "provinceKey": "daerah istimewa yogyakarta",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/GM-TOTOK-HEDI-SANTOSA-2253"
+    },
+    {
+      "id": "id:dpr:Q56398866",
+      "name": "GDE SUMARJAYA LINGGIH",
+      "province": "BALI",
+      "provinceKey": "bali",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/GDE-SUMARJAYA-LINGGIH-S-E-M-AP--85"
+    },
+    {
+      "id": "id:dpr:Q97590831",
+      "name": "WARDATUL ASRIAH",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dra-Hj-WARDATUL-ASRIAH-MBA-215"
+    },
+    {
+      "id": "id:dpr:Q96989125",
+      "name": "ECKY AWAL MUCHARAM",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ECKY-AWAL-MUCHARAM-512"
+    },
+    {
+      "id": "id:dpr:Q109564171",
+      "name": "LA TINRO LA TUNRUNG",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-H-LA-TINRO-LA-TUNRUNG-1908"
+    },
+    {
+      "id": "id:dpr:Q16177298",
+      "name": "FIRMAN SOEBAGYO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/FIRMAN-SOEBAGYO-S-H--121"
+    },
+    {
+      "id": "id:dpr:Q96988040",
+      "name": "ABIDIN FIKRI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-ABIDIN-FIKRI-S-H-M-H--928"
+    },
+    {
+      "id": "id:dpr:Q123713201",
+      "name": "SHINTYA SANDRA KUSUMA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SHINTYA-SANDRA-KUSUMA-S-Hub-Int-M-A-B--2247"
+    },
+    {
+      "id": "id:dpr:Q123710774",
+      "name": "NABIL HUSIEN SAID AMIN ALRASYDI",
+      "province": "KALIMANTAN TIMUR",
+      "provinceKey": "kalimantan timur",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/NABIL-HUSIEN-SAID-AMIN-ALRASYDI-2313"
+    },
+    {
+      "id": "id:dpr:Q123713473",
+      "name": "ARIZAL TOM LIWAFA",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-ARIZAL-TOM-LIWAFA-S-T-M-M-M-H--2257"
+    },
+    {
+      "id": "id:dpr:Q12506459",
+      "name": "PRIMUS YUSTISIO",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/PRIMUS-YUSTISIO-S-E-M-A-P--8"
+    },
+    {
+      "id": "id:dpr:Q96989066",
+      "name": "FELLY ESTELITA RUNTUWENE",
+      "province": "SULAWESI UTARA",
+      "provinceKey": "sulawesi utara",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/FELLY-ESTELITA-RUNTUWENE-S-E--1869"
+    },
+    {
+      "id": "id:dpr:Q123709640",
+      "name": "AHMAD FAUZI",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AHMAD-FAUZI-2218"
+    },
+    {
+      "id": "id:dpr:Q19751269",
+      "name": "ANDREAS HUGO PAREIRA",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-ANDREAS-HUGO-PAREIRA-1035"
+    },
+    {
+      "id": "id:dpr:Q1279930",
+      "name": "MORENO SOEPRAPTO",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MORENO-SOEPRAPTO-S-Sos--1506"
+    },
+    {
+      "id": "id:dpr:Q123712496",
+      "name": "JAMALUDIN MALIK",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/JAMALUDIN-MALIK-S-H-M-H--2230"
+    },
+    {
+      "id": "id:dpr:Q123221685",
+      "name": "TETI ROHATININGSIH",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/TETI-ROHATININGSIH-S-Sos--1933"
+    },
+    {
+      "id": "id:dpr:Q56394441",
+      "name": "MUSA RAJEKSHAH",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-MUSA-RAJEKSHAH-M-Hum--2119"
+    },
+    {
+      "id": "id:dpr:Q17410774",
+      "name": "M. HANIF DHAKIRI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-M-HANIF-DHAKIRI-M-Si--65"
+    },
+    {
+      "id": "id:dpr:Q123713441",
+      "name": "RENI ASTUTI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-RENI-ASTUTI-S-Si-M-PSDM--2256"
+    },
+    {
+      "id": "id:dpr:Q109426230",
+      "name": "IMAN ADINUGRAHA",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-IMAN-ADINUGRAHA-S-E-Akt--2190"
+    },
+    {
+      "id": "id:dpr:Q25463980",
+      "name": "SAFARUDDIN",
+      "province": "KALIMANTAN TIMUR",
+      "provinceKey": "kalimantan timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Irjen-Pol-Purn-Drs-H-SAFARUDDIN-M-I-Kom--2003"
+    },
+    {
+      "id": "id:dpr:Q49253500",
+      "name": "ASHARI TAMBUNAN",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-ASHARI-TAMBUNAN-2353"
+    },
+    {
+      "id": "id:dpr:Q120203171",
+      "name": "FREDERIK KALALEMBANG",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Irjen-Pol-Purn-Drs-FREDERIK-KALALEMBANG-2336"
+    },
+    {
+      "id": "id:dpr:Q18098280",
+      "name": "CHARLES HONORIS",
+      "province": "DKI JAKARTA",
+      "provinceKey": "dki jakarta",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/CHARLES-HONORIS-1394"
+    },
+    {
+      "id": "id:dpr:Q96988406",
+      "name": "DONI AKBAR",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/DONI-AKBAR-S-E-M-M--1934"
+    },
+    {
+      "id": "id:dpr:Q25466202",
+      "name": "SYARIF FASHA",
+      "province": "JAMBI",
+      "provinceKey": "jambi",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-SYARIF-FASHA-S-E-M-E--2150"
+    },
+    {
+      "id": "id:dpr:Q12515517",
+      "name": "SITI HEDIATI SOEHARTO",
+      "province": "DAERAH ISTIMEWA YOGYAKARTA",
+      "provinceKey": "daerah istimewa yogyakarta",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SITI-HEDIATI-SOEHARTO-S-E--1478"
+    },
+    {
+      "id": "id:dpr:Q56400173",
+      "name": "LESTARI MOERDIJAT",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/LESTARI-MOERDIJAT-1851"
+    },
+    {
+      "id": "id:dpr:Q17411050",
+      "name": "RIKWANTO",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Irjen-Pol-P-Dr-Drs-RIKWANTO-S-H-M-Hum--2389"
+    },
+    {
+      "id": "id:dpr:Q16162741",
+      "name": "HABIB ABOE BAKAR ALHABSYI",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/HABIB-ABOE-BAKAR-ALHABSYI-S-E--1567"
+    },
+    {
+      "id": "id:dpr:Q120203099",
+      "name": "RIZAL BAWAZIER",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/RIZAL-BAWAZIER-2250"
+    },
+    {
+      "id": "id:dpr:Q123709960",
+      "name": "ERNA SARI DEWI",
+      "province": "BENGKULU",
+      "provinceKey": "bengkulu",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ERNA-SARI-DEWI-S-E-M-H-2163"
+    },
+    {
+      "id": "id:dpr:Q96989485",
+      "name": "ABDUL HAKIM BAFAGIH",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ABDUL-HAKIM-BAFAGIH-1786"
+    },
+    {
+      "id": "id:dpr:Q123712207",
+      "name": "MUHAMMAD ROHID",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MUHAMMAD-ROHID-B-A--2139"
+    },
+    {
+      "id": "id:dpr:Q123221617",
+      "name": "HERI GUNAWAN",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/HERI-GUNAWAN-S-E-M-M-M-A-P--1411"
+    },
+    {
+      "id": "id:dpr:Q109444018",
+      "name": "BIAS LAYAR",
+      "province": "KALIMANTAN TENGAH",
+      "provinceKey": "kalimantan tengah",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/BIAS-LAYAR-S-H--2435"
+    },
+    {
+      "id": "id:dpr:Q96989498",
+      "name": "AHMAD YOHAN",
+      "province": "NUSA TENGGARA TIMUR",
+      "provinceKey": "nusa tenggara timur",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/AHMAD-YOHAN-M-Si--1690"
+    },
+    {
+      "id": "id:dpr:Q112897295",
+      "name": "SYAMSU RIZAL MI",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-SYAMSU-RIZAL-MI-S-Sos-M-Si--2324"
+    },
+    {
+      "id": "id:dpr:Q16188348",
+      "name": "LUCY KURNIASARI",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrat",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dra-LUCY-KURNIASARI-424"
+    },
+    {
+      "id": "id:dpr:Q109443986",
+      "name": "MUHAMMAD SYAUQIE",
+      "province": "KALIMANTAN TENGAH",
+      "provinceKey": "kalimantan tengah",
+      "party": "Partai Amanat Nasional",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MUHAMMAD-SYAUQIE-S-Hut--2305"
+    },
+    {
+      "id": "id:dpr:Q18421363",
+      "name": "AHMAD MUZANI",
+      "province": "LAMPUNG",
+      "provinceKey": "lampung",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-AHMAD-MUZANI-290"
+    },
+    {
+      "id": "id:dpr:Q123714984",
+      "name": "ZIGO ROLANDA",
+      "province": "SUMATERA BARAT",
+      "provinceKey": "sumatera barat",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ZIGO-ROLANDA-S-E-M-M--2128"
+    },
+    {
+      "id": "id:dpr:Q17411648",
+      "name": "WAHIDIN HALIM",
+      "province": "BANTEN",
+      "provinceKey": "banten",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-WAHIDIN-HALIM-M-Si-1546"
+    },
+    {
+      "id": "id:dpr:Q96987351",
+      "name": "MUHAMMAD RAHUL",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MUHAMMAD-RAHUL-S-H--1883"
+    },
+    {
+      "id": "id:dpr:Q17410695",
+      "name": "MARWAN JAFAR",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MARWAN-JAFAR-Ph-D--1753"
+    },
+    {
+      "id": "id:dpr:Q20426350",
+      "name": "ADIAN Y.Y. NAPITUPULU",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ADIAN-Y-Y-NAPITUPULU-S-H--1413"
+    },
+    {
+      "id": "id:dpr:Q109563931",
+      "name": "LAMHOT SINAGA",
+      "province": "SUMATERA UTARA",
+      "provinceKey": "sumatera utara",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Ir-LAMHOT-SINAGA-1911"
+    },
+    {
+      "id": "id:dpr:Q123221613",
+      "name": "MUHAMMAD HUSEIN FADLULLOH",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MUHAMMAD-HUSEIN-FADLULLOH-B-Bus-M-M-M-B-A--1895"
+    },
+    {
+      "id": "id:dpr:Q12486773",
+      "name": "IRMA SURYANI",
+      "province": "SUMATERA SELATAN",
+      "provinceKey": "sumatera selatan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/IRMA-SURYANI-S-E-M-M--1366"
+    },
+    {
+      "id": "id:dpr:Q31173539",
+      "name": "ABDUL FIKRI FAQIH",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-ABDUL-FIKRI-FAQIH-M-M--1469"
+    },
+    {
+      "id": "id:dpr:id-dpr-2238",
+      "name": "ABDULLAH",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ABDULLAH-2238"
+    },
+    {
+      "id": "id:dpr:Q96989082",
+      "name": "EVA STEVANY RATABA",
+      "province": "SULAWESI SELATAN",
+      "provinceKey": "sulawesi selatan",
+      "party": "Partai NasDem",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/EVA-STEVANY-RATABA-S-H--1874"
+    },
+    {
+      "id": "id:dpr:Q31173938",
+      "name": "ABDUL KHARIS ALMASYHARI",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Keadilan Sejahtera",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-H-ABDUL-KHARIS-ALMASYHARI-S-E-M-Si--1455"
+    },
+    {
+      "id": "id:dpr:id-dpr-2385",
+      "name": "MAHARANI",
+      "province": "RIAU",
+      "provinceKey": "riau",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/dr-MAHARANI-2385"
+    },
+    {
+      "id": "id:dpr:Q85994491",
+      "name": "SONNY T. DANAPARAMITA",
+      "province": "JAWA TIMUR",
+      "provinceKey": "jawa timur",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/SONNY-T-DANAPARAMITA-S-H-M-H--1981"
+    },
+    {
+      "id": "id:dpr:Q123712362",
+      "name": "RINA SA'ADAH",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Kebangkitan Bangsa",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Dr-Hj-RINA-SA-ADAH-Lc-M-Si-2206"
+    },
+    {
+      "id": "id:dpr:Q4794037",
+      "name": "MELLY GOESLAW",
+      "province": "JAWA BARAT",
+      "provinceKey": "jawa barat",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/MELLY-GOESLAW-2178"
+    },
+    {
+      "id": "id:dpr:Q17410351",
+      "name": "ADISATRYA SURYO SULISTO",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Demokrasi Indonesia Perjuangan",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/ADISATRYA-SURYO-SULISTO-296"
+    },
+    {
+      "id": "id:dpr:Q96988701",
+      "name": "BAMBANG HERI PURNAMA",
+      "province": "KALIMANTAN SELATAN",
+      "provinceKey": "kalimantan selatan",
+      "party": "Partai Golongan Karya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/Drs-H-BAMBANG-HERI-PURNAMA-S-T-S-H-M-H--80"
+    },
+    {
+      "id": "id:dpr:Q97940085",
+      "name": "DANANG WICAKSANA SULISTYA",
+      "province": "JAWA TENGAH",
+      "provinceKey": "jawa tengah",
+      "party": "Partai Gerakan Indonesia Raya",
+      "sourceUrl": "https://www.dpr.go.id/en/tentang-dpr/informasi-anggota-dewan/detail-anggota/H-DANANG-WICAKSANA-SULISTYA-S-T--2399"
+    }
+  ]
+}

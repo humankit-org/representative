@@ -143,4 +143,28 @@ export const COUNTRY_META = {
     postcodePlaceholder: "Postcode, e.g. 2000",
     postcodeHint: "Australian postcodes are four digits, for example 2000 or 0800.",
   },
+  my: {
+    code: "my",
+    label: "Malaysia",
+    postcodePlaceholder: "Poskod, e.g. 50000",
+    postcodeHint: "Malaysian postcodes are five digits, for example 50000 or 40000.",
+  },
+  id: {
+    code: "id",
+    label: "Indonesia",
+    postcodePlaceholder: "Kode pos, e.g. 10110",
+    postcodeHint: "Indonesian postcodes are five digits, for example 10110 or 40111.",
+  },
+  pt: {
+    code: "pt",
+    label: "Portugal",
+    postcodePlaceholder: "Código postal, e.g. 1000-001",
+    postcodeHint: "Portuguese postcodes look like 1000-001; the four digits alone also work.",
+  },
+  pk: {
+    code: "pk",
+    label: "Pakistan",
+    postcodePlaceholder: "Postcode, e.g. 44000",
+    postcodeHint: "Pakistani postcodes are five digits, for example 44000 or 54000.",
+  },
 } as const satisfies Record<string, CountryMeta>;
