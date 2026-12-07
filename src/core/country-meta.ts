@@ -119,4 +119,16 @@ export const COUNTRY_META = {
     postcodePlaceholder: "Postal code, e.g. 2001",
     postcodeHint: "South African postcodes are four digits, for example 2001 or 8001.",
   },
+  br: {
+    code: "br",
+    label: "Brazil",
+    postcodePlaceholder: "CEP, e.g. 01310-100",
+    postcodeHint: "Brazilian CEPs are eight digits in the form 01310-100.",
+  },
+  th: {
+    code: "th",
+    label: "Thailand",
+    postcodePlaceholder: "Postcode, e.g. 10100",
+    postcodeHint: "Thai postcodes are five digits, for example 10100 or 50000.",
+  },
 } as const satisfies Record<string, CountryMeta>;

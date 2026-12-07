@@ -935,6 +935,94 @@ for (const [code, [province, locality]] of Object.entries(zaKnown)) {
   check(entry.locality === locality, `ZA: postcode ${code} should be ${locality}`);
 }
 
+// --- Brazil -------------------------------------------------------------------
+
+const BR = join(HERE, "..", "src", "countries", "br", "data");
+const brPostcodes = await read(BR, "postcodes.json");
+const brMembers = await read(BR, "members.json");
+const brExecutive = await read(BR, "executive.json");
+
+check(
+  Object.keys(brPostcodes.postcodes).length > 5500,
+  `BR: expected >5,500 CEPs, got ${Object.keys(brPostcodes.postcodes).length}`,
+);
+const brStates = new Set(
+  Object.values(brPostcodes.postcodes).flatMap((entry) => entry.states),
+);
+check(brStates.size === 27, `BR: expected 27 states/DF, got ${brStates.size}`);
+check(
+  brMembers.members.filter((member) => member.chamber === "deputies").length === 513,
+  "BR: expected 513 sitting deputies",
+);
+check(
+  brMembers.members.filter((member) => member.chamber === "senate").length === 81,
+  "BR: expected 81 sitting senators",
+);
+check(brExecutive.officials.length === 2, "BR: expected 2 government officials");
+check(
+  brExecutive.officials.some(
+    (official) => official.name === "Luiz Inácio Lula da Silva" && official.role.includes("President"),
+  ),
+  "BR: expected Lula as President",
+);
+const brKnown = {
+  "01310-100": "SP",
+  "20040-020": "RJ",
+  "70040-010": "DF",
+  "40010-000": "BA",
+  "90010-000": "RS",
+};
+for (const [code, state] of Object.entries(brKnown)) {
+  const digits = code.replace("-", "");
+  const entry = brPostcodes.postcodes[digits];
+  const actual = entry ? entry.states : [brPostcodes.prefixes[digits.slice(0, 2)]];
+  check(actual.includes(state), `BR: CEP ${code} should be in ${state}, got ${actual.join(",")}`);
+}
+
+// --- Thailand -----------------------------------------------------------------
+
+const TH = join(HERE, "..", "src", "countries", "th", "data");
+const thPostcodes = await read(TH, "postcodes.json");
+const thMembers = await read(TH, "members.json");
+const thExecutive = await read(TH, "executive.json");
+
+check(
+  Object.keys(thPostcodes.postcodes).length > 700,
+  `TH: expected >700 postcodes, got ${Object.keys(thPostcodes.postcodes).length}`,
+);
+check(Object.keys(thPostcodes.provinces).length === 77, "TH: expected 77 provinces");
+check(
+  thMembers.members.filter((member) => member.chamber === "house").length === 499,
+  "TH: expected 499 sitting House members",
+);
+check(
+  thMembers.members.filter((member) => member.chamber === "house" && !member.province).length ===
+    100,
+  "TH: expected 100 party-list members",
+);
+check(
+  thMembers.members.filter((member) => member.chamber === "senate").length === 200,
+  "TH: expected 200 senators",
+);
+check(thExecutive.officials.length === 2, "TH: expected 2 government officials");
+check(
+  thExecutive.officials.some(
+    (official) => official.name === "Anutin Charnvirakul" && official.role.includes("Prime Minister"),
+  ),
+  "TH: expected Anutin Charnvirakul as Prime Minister",
+);
+const thKnown = {
+  10100: "10",
+  40000: "40",
+  50000: "50",
+  83000: "83",
+};
+for (const [code, province] of Object.entries(thKnown)) {
+  const entry = thPostcodes.postcodes[code];
+  check(Boolean(entry), `TH: postcode ${code} should resolve`);
+  if (entry) check(entry.province === province, `TH: postcode ${code} should be province ${province}`);
+}
+
 // --- report -------------------------------------------------------------------
 
 if (failures.length) {
@@ -962,3 +1050,5 @@ console.log(`  AT: ${Object.keys(atPostcodes.postcodes).length} postcodes, ${atS
 console.log(`  IN: ${Object.keys(inPostcodes.postcodes).length} PIN codes, ${inStates.size} states/UTs, ${inMembers.members.filter((member) => member.chamber === "lok-sabha").length} Lok Sabha, ${inMembers.members.filter((member) => member.chamber === "rajya-sabha" && member.state).length} elected Rajya Sabha, ${inMembers.members.filter((member) => member.chamber === "rajya-sabha" && !member.state).length} nominated, ${Object.keys(inParties.logos).length} party logos`);
 console.log(`  CN: ${Object.keys(cnPostcodes.postcodes).length} postcodes, ${cnProvinces.size} mainland provinces, ${cnMembers.members.length} NPC deputies, ${cnExecutive.officials.length} government officials`);
 console.log(`  ZA: ${Object.keys(zaPostcodes.postcodes).length} postcodes, ${zaProvinces.size} provinces, ${zaMembers.members.filter((member) => member.chamber === "national-assembly").length} National Assembly, ${zaMembers.members.filter((member) => member.chamber === "ncop").length} NCOP, ${zaMembers.members.filter((member) => member.chamber === "national-assembly" && !member.province).length} national-list, ${zaExecutive.officials.length} government officials, ${Object.keys(zaParties.logos).length} party logos`);
+console.log(`  BR: ${Object.keys(brPostcodes.postcodes).length} CEPs, ${brStates.size} states/DF, ${brMembers.members.filter((member) => member.chamber === "deputies").length} deputies, ${brMembers.members.filter((member) => member.chamber === "senate").length} senators, ${brExecutive.officials.length} government officials`);
+console.log(`  TH: ${Object.keys(thPostcodes.postcodes).length} postcodes, ${Object.keys(thPostcodes.provinces).length} provinces, ${thMembers.members.filter((member) => member.chamber === "house").length} House, ${thMembers.members.filter((member) => member.chamber === "house" && !member.province).length} party-list, ${thMembers.members.filter((member) => member.chamber === "senate").length} Senate, ${thExecutive.officials.length} government officials`);

@@ -1,0 +1,4040 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "GeoNames TH postal-code export (CC BY 4.0); province codes from Open Admin Data Thailand (CC BY 4.0)",
+  "note": "Five-digit postcodes are resolved to their province by the two-digit prefix. The exact GeoNames entry, when present, supplies the locality and district.",
+  "provinces": {
+    "10": "Bangkok",
+    "11": "Samut Prakan",
+    "12": "Nonthaburi",
+    "13": "Pathum Thani",
+    "14": "Phra Nakhon Si Ayutthaya",
+    "15": "Ang Thong",
+    "16": "Loburi",
+    "17": "Sing Buri",
+    "18": "Chai Nat",
+    "19": "Saraburi",
+    "20": "Chon Buri",
+    "21": "Rayong",
+    "22": "Chanthaburi",
+    "23": "Trat",
+    "24": "Chachoengsao",
+    "25": "Prachin Buri",
+    "26": "Nakhon Nayok",
+    "27": "Sa Kaeo",
+    "30": "Nakhon Ratchasima",
+    "31": "Buri Ram",
+    "32": "Surin",
+    "33": "Si Sa Ket",
+    "34": "Ubon Ratchathani",
+    "35": "Yasothon",
+    "36": "Chaiyaphum",
+    "37": "Amnat Charoen",
+    "38": "Buogkan",
+    "39": "Nong Bua Lam Phu",
+    "40": "Khon Kaen",
+    "41": "Udon Thani",
+    "42": "Loei",
+    "43": "Nong Khai",
+    "44": "Maha Sarakham",
+    "45": "Roi Et",
+    "46": "Kalasin",
+    "47": "Sakon Nakhon",
+    "48": "Nakhon Phanom",
+    "49": "Mukdahan",
+    "50": "Chiang Mai",
+    "51": "Lamphun",
+    "52": "Lampang",
+    "53": "Uttaradit",
+    "54": "Phrae",
+    "55": "Nan",
+    "56": "Phayao",
+    "57": "Chiang Rai",
+    "58": "Mae Hong Son",
+    "60": "Nakhon Sawan",
+    "61": "Uthai Thani",
+    "62": "Kamphaeng Phet",
+    "63": "Tak",
+    "64": "Sukhothai",
+    "65": "Phitsanulok",
+    "66": "Phichit",
+    "67": "Phetchabun",
+    "70": "Ratchaburi",
+    "71": "Kanchanaburi",
+    "72": "Suphan Buri",
+    "73": "Nakhon Pathom",
+    "74": "Samut Sakhon",
+    "75": "Samut Songkhram",
+    "76": "Phetchaburi",
+    "77": "Prachuap Khiri Khan",
+    "80": "Nakhon Si Thammarat",
+    "81": "Krabi",
+    "82": "Phangnga",
+    "83": "Phuket",
+    "84": "Surat Thani",
+    "85": "Ranong",
+    "86": "Chumphon",
+    "90": "Songkhla",
+    "91": "Satun",
+    "92": "Trang",
+    "93": "Phatthalung",
+    "94": "Pattani",
+    "95": "Yala",
+    "96": "Narathiwat"
+  },
+  "prefixes": {
+    "10": "10",
+    "11": "11",
+    "12": "12",
+    "13": "13",
+    "14": "14",
+    "15": "15",
+    "16": "16",
+    "17": "17",
+    "18": "18",
+    "19": "19",
+    "20": "20",
+    "21": "21",
+    "22": "22",
+    "23": "23",
+    "24": "24",
+    "25": "25",
+    "26": "26",
+    "27": "27",
+    "30": "30",
+    "31": "31",
+    "32": "32",
+    "33": "33",
+    "34": "34",
+    "35": "35",
+    "36": "36",
+    "37": "37",
+    "38": "38",
+    "39": "39",
+    "40": "40",
+    "41": "41",
+    "42": "42",
+    "43": "43",
+    "44": "44",
+    "45": "45",
+    "46": "46",
+    "47": "47",
+    "48": "48",
+    "49": "49",
+    "50": "50",
+    "51": "51",
+    "52": "52",
+    "53": "53",
+    "54": "54",
+    "55": "55",
+    "56": "56",
+    "57": "57",
+    "58": "58",
+    "60": "60",
+    "61": "61",
+    "62": "62",
+    "63": "63",
+    "64": "64",
+    "65": "65",
+    "66": "66",
+    "67": "67",
+    "70": "70",
+    "71": "71",
+    "72": "72",
+    "73": "73",
+    "74": "74",
+    "75": "75",
+    "76": "76",
+    "77": "77",
+    "80": "80",
+    "81": "81",
+    "82": "82",
+    "83": "83",
+    "84": "84",
+    "85": "85",
+    "86": "86",
+    "90": "90",
+    "91": "91",
+    "92": "92",
+    "93": "93",
+    "94": "94",
+    "95": "95",
+    "96": "96"
+  },
+  "postcodes": {
+    "10100": {
+      "locality": "Samphanthawong",
+      "districts": [],
+      "province": "10"
+    },
+    "10110": {
+      "locality": "Wattana",
+      "districts": [],
+      "province": "10"
+    },
+    "10120": {
+      "locality": "Yannawa",
+      "districts": [],
+      "province": "10"
+    },
+    "10130": {
+      "locality": "Phra Pradaeng",
+      "districts": [],
+      "province": "11"
+    },
+    "10140": {
+      "locality": "Thung Khru",
+      "districts": [],
+      "province": "10"
+    },
+    "10150": {
+      "locality": "Bang Bon",
+      "districts": [],
+      "province": "10"
+    },
+    "10160": {
+      "locality": "Nong Khaem",
+      "districts": [],
+      "province": "10"
+    },
+    "10170": {
+      "locality": "Taling Chan",
+      "districts": [],
+      "province": "10"
+    },
+    "10200": {
+      "locality": "Phra Nakhon",
+      "districts": [],
+      "province": "10"
+    },
+    "10210": {
+      "locality": "Lak Si",
+      "districts": [],
+      "province": "10"
+    },
+    "10220": {
+      "locality": "Bang Khen",
+      "districts": [],
+      "province": "10"
+    },
+    "10230": {
+      "locality": "Khanna Yao",
+      "districts": [],
+      "province": "10"
+    },
+    "10240": {
+      "locality": "Bang Kapi",
+      "districts": [],
+      "province": "10"
+    },
+    "10250": {
+      "locality": "Suang Luang",
+      "districts": [],
+      "province": "10"
+    },
+    "10260": {
+      "locality": "Bang Na",
+      "districts": [],
+      "province": "10"
+    },
+    "10270": {
+      "locality": "Muang Samut Prakan",
+      "districts": [],
+      "province": "11"
+    },
+    "10290": {
+      "locality": "Phra Samut Chedi",
+      "districts": [],
+      "province": "11"
+    },
+    "10300": {
+      "locality": "Dusit",
+      "districts": [],
+      "province": "10"
+    },
+    "10310": {
+      "locality": "Wangthong Lang",
+      "districts": [],
+      "province": "10"
+    },
+    "10320": {
+      "locality": "Huai Khwang",
+      "districts": [],
+      "province": "10"
+    },
+    "10330": {
+      "locality": "Pahtum Wan",
+      "districts": [],
+      "province": "10"
+    },
+    "10400": {
+      "locality": "Ding Daeng",
+      "districts": [],
+      "province": "10"
+    },
+    "10500": {
+      "locality": "Bang Rak",
+      "districts": [],
+      "province": "10"
+    },
+    "10510": {
+      "locality": "Khlong Samwa",
+      "districts": [],
+      "province": "10"
+    },
+    "10520": {
+      "locality": "Lat Krabang",
+      "districts": [],
+      "province": "10"
+    },
+    "10530": {
+      "locality": "Nong Chok",
+      "districts": [],
+      "province": "10"
+    },
+    "10540": {
+      "locality": "Bang Phli",
+      "districts": [],
+      "province": "11"
+    },
+    "10560": {
+      "locality": "Bang Bo",
+      "districts": [],
+      "province": "11"
+    },
+    "10600": {
+      "locality": "Khlong San",
+      "districts": [],
+      "province": "10"
+    },
+    "10700": {
+      "locality": "Bang Plat",
+      "districts": [],
+      "province": "10"
+    },
+    "10800": {
+      "locality": "Bang Su",
+      "districts": [],
+      "province": "10"
+    },
+    "11000": {
+      "locality": "Muang Nonthaburi",
+      "districts": [],
+      "province": "12"
+    },
+    "11110": {
+      "locality": "Bang Bua Thong",
+      "districts": [],
+      "province": "12"
+    },
+    "11120": {
+      "locality": "Pak Kret",
+      "districts": [],
+      "province": "12"
+    },
+    "11130": {
+      "locality": "Bang Kruai",
+      "districts": [],
+      "province": "12"
+    },
+    "11140": {
+      "locality": "Bang Yai",
+      "districts": [],
+      "province": "12"
+    },
+    "11150": {
+      "locality": "Sai Noi",
+      "districts": [],
+      "province": "12"
+    },
+    "12000": {
+      "locality": "Muang Pathum Thani",
+      "districts": [],
+      "province": "13"
+    },
+    "12110": {
+      "locality": "Thanyaburi",
+      "districts": [],
+      "province": "13"
+    },
+    "12120": {
+      "locality": "Khlong Luang",
+      "districts": [],
+      "province": "13"
+    },
+    "12140": {
+      "locality": "Lat Lum Kaeo",
+      "districts": [],
+      "province": "13"
+    },
+    "12150": {
+      "locality": "Lam Luk Ka",
+      "districts": [],
+      "province": "13"
+    },
+    "12160": {
+      "locality": "Sam Khok",
+      "districts": [],
+      "province": "13"
+    },
+    "12170": {
+      "locality": "Nong Sua",
+      "districts": [],
+      "province": "13"
+    },
+    "13000": {
+      "locality": "Pharnakhon Si Ayutthaya",
+      "districts": [],
+      "province": "14"
+    },
+    "13110": {
+      "locality": "Sena",
+      "districts": [],
+      "province": "14"
+    },
+    "13120": {
+      "locality": "Pak Hai",
+      "districts": [],
+      "province": "14"
+    },
+    "13130": {
+      "locality": "Tha Rua",
+      "districts": [],
+      "province": "14"
+    },
+    "13140": {
+      "locality": "Phachi",
+      "districts": [],
+      "province": "14"
+    },
+    "13150": {
+      "locality": "Maha Rat",
+      "districts": [],
+      "province": "14"
+    },
+    "13160": {
+      "locality": "Bang Pa-In",
+      "districts": [],
+      "province": "14"
+    },
+    "13170": {
+      "locality": "Wang Noi",
+      "districts": [],
+      "province": "14"
+    },
+    "13190": {
+      "locality": "Bang Sai",
+      "districts": [],
+      "province": "14"
+    },
+    "13210": {
+      "locality": "Uthai",
+      "districts": [],
+      "province": "14"
+    },
+    "13220": {
+      "locality": "Bang Pahan",
+      "districts": [],
+      "province": "14"
+    },
+    "13230": {
+      "locality": "Lat Bua Luang",
+      "districts": [],
+      "province": "14"
+    },
+    "13240": {
+      "locality": "Ban Phraek",
+      "districts": [],
+      "province": "14"
+    },
+    "13250": {
+      "locality": "Bang Ban",
+      "districts": [],
+      "province": "14"
+    },
+    "13260": {
+      "locality": "Nakhon Luang",
+      "districts": [],
+      "province": "14"
+    },
+    "13270": {
+      "locality": "Bang Sai",
+      "districts": [],
+      "province": "14"
+    },
+    "14000": {
+      "locality": "Muang ANG THONG",
+      "districts": [],
+      "province": "15"
+    },
+    "14110": {
+      "locality": "Wiset Chai Chan",
+      "districts": [],
+      "province": "15"
+    },
+    "14120": {
+      "locality": "Pho Thong",
+      "districts": [],
+      "province": "15"
+    },
+    "14130": {
+      "locality": "Pa Mok",
+      "districts": [],
+      "province": "15"
+    },
+    "14140": {
+      "locality": "Chaiyo",
+      "districts": [],
+      "province": "15"
+    },
+    "14150": {
+      "locality": "Sawaengha",
+      "districts": [],
+      "province": "15"
+    },
+    "14160": {
+      "locality": "Samko",
+      "districts": [],
+      "province": "15"
+    },
+    "15000": {
+      "locality": "Muang Lopburi",
+      "districts": [],
+      "province": "16"
+    },
+    "15110": {
+      "locality": "Ban Mi",
+      "districts": [],
+      "province": "16"
+    },
+    "15120": {
+      "locality": "Khok Samrong",
+      "districts": [],
+      "province": "16"
+    },
+    "15130": {
+      "locality": "Tha Luang",
+      "districts": [],
+      "province": "16"
+    },
+    "15140": {
+      "locality": "Phattana Nikhom",
+      "districts": [],
+      "province": "16"
+    },
+    "15150": {
+      "locality": "Tha Wung",
+      "districts": [],
+      "province": "16"
+    },
+    "15170": {
+      "locality": "Nong Muang",
+      "districts": [],
+      "province": "16"
+    },
+    "15190": {
+      "locality": "Lum Sunthi",
+      "districts": [],
+      "province": "16"
+    },
+    "15240": {
+      "locality": "Sa Bot",
+      "districts": [],
+      "province": "16"
+    },
+    "15250": {
+      "locality": "Khok Charoen",
+      "districts": [],
+      "province": "16"
+    },
+    "16000": {
+      "locality": "Muang Sing Buri",
+      "districts": [],
+      "province": "17"
+    },
+    "16110": {
+      "locality": "In Buri",
+      "districts": [],
+      "province": "17"
+    },
+    "16120": {
+      "locality": "Phrom Buri",
+      "districts": [],
+      "province": "17"
+    },
+    "16130": {
+      "locality": "Bang Rachan",
+      "districts": [],
+      "province": "17"
+    },
+    "16140": {
+      "locality": "Tha Chang",
+      "districts": [],
+      "province": "17"
+    },
+    "16150": {
+      "locality": "Khai Bang Rachan",
+      "districts": [],
+      "province": "17"
+    },
+    "17000": {
+      "locality": "Muang Chainat",
+      "districts": [],
+      "province": "18"
+    },
+    "17100": {
+      "locality": "Nong Mamong",
+      "districts": [],
+      "province": "18"
+    },
+    "17110": {
+      "locality": "Manorom",
+      "districts": [],
+      "province": "18"
+    },
+    "17120": {
+      "locality": "Wat Sing",
+      "districts": [],
+      "province": "18"
+    },
+    "17130": {
+      "locality": "Non Kham",
+      "districts": [],
+      "province": "18"
+    },
+    "17140": {
+      "locality": "Sankhaburi",
+      "districts": [],
+      "province": "18"
+    },
+    "17150": {
+      "locality": "Sanphaya",
+      "districts": [],
+      "province": "18"
+    },
+    "18000": {
+      "locality": "Chaloem Phakiat",
+      "districts": [],
+      "province": "19"
+    },
+    "18110": {
+      "locality": "Kaeng Khoi",
+      "districts": [],
+      "province": "19"
+    },
+    "18120": {
+      "locality": "Phra Phutthabat",
+      "districts": [],
+      "province": "19"
+    },
+    "18130": {
+      "locality": "Ban Mo",
+      "districts": [],
+      "province": "19"
+    },
+    "18140": {
+      "locality": "Nong Khae",
+      "districts": [],
+      "province": "19"
+    },
+    "18150": {
+      "locality": "Wihan Daeng",
+      "districts": [],
+      "province": "19"
+    },
+    "18160": {
+      "locality": "Sao Hai",
+      "districts": [],
+      "province": "19"
+    },
+    "18170": {
+      "locality": "Nong Saeng",
+      "districts": [],
+      "province": "19"
+    },
+    "18180": {
+      "locality": "Muak Lek",
+      "districts": [],
+      "province": "19"
+    },
+    "18190": {
+      "locality": "Nong Doan",
+      "districts": [],
+      "province": "19"
+    },
+    "18210": {
+      "locality": "Don Phut",
+      "districts": [],
+      "province": "19"
+    },
+    "18220": {
+      "locality": "Wang Muang",
+      "districts": [],
+      "province": "19"
+    },
+    "20000": {
+      "locality": "Muang Chonburi",
+      "districts": [],
+      "province": "20"
+    },
+    "20110": {
+      "locality": "Si Racha",
+      "districts": [],
+      "province": "20"
+    },
+    "20120": {
+      "locality": "Ko Sichang",
+      "districts": [],
+      "province": "20"
+    },
+    "20140": {
+      "locality": "Phanat Nikhom",
+      "districts": [],
+      "province": "20"
+    },
+    "20150": {
+      "locality": "Bang Lamung",
+      "districts": [],
+      "province": "20"
+    },
+    "20160": {
+      "locality": "Phan Thong",
+      "districts": [],
+      "province": "20"
+    },
+    "20170": {
+      "locality": "Ban Bung",
+      "districts": [],
+      "province": "20"
+    },
+    "20180": {
+      "locality": "Sattahip",
+      "districts": [],
+      "province": "20"
+    },
+    "20190": {
+      "locality": "Nong Yai",
+      "districts": [],
+      "province": "20"
+    },
+    "20240": {
+      "locality": "Ko Chan",
+      "districts": [],
+      "province": "20"
+    },
+    "20270": {
+      "locality": "Bo Thong",
+      "districts": [],
+      "province": "20"
+    },
+    "21000": {
+      "locality": "Muang Rayong",
+      "districts": [],
+      "province": "21"
+    },
+    "21110": {
+      "locality": "Klaeng",
+      "districts": [],
+      "province": "21"
+    },
+    "21120": {
+      "locality": "Ban Khai",
+      "districts": [],
+      "province": "21"
+    },
+    "21130": {
+      "locality": "Ban Chang",
+      "districts": [],
+      "province": "21"
+    },
+    "21140": {
+      "locality": "Pluak Daeng",
+      "districts": [],
+      "province": "21"
+    },
+    "21180": {
+      "locality": "Nikhom Pattana",
+      "districts": [],
+      "province": "21"
+    },
+    "21210": {
+      "locality": "Wang Chan",
+      "districts": [],
+      "province": "21"
+    },
+    "22000": {
+      "locality": "Muang Chanthaburi",
+      "districts": [],
+      "province": "22"
+    },
+    "22110": {
+      "locality": "Khlung",
+      "districts": [],
+      "province": "22"
+    },
+    "22120": {
+      "locality": "Tha Mai",
+      "districts": [],
+      "province": "22"
+    },
+    "22130": {
+      "locality": "Laem Sing",
+      "districts": [],
+      "province": "22"
+    },
+    "22140": {
+      "locality": "Pong Nam Ron",
+      "districts": [],
+      "province": "22"
+    },
+    "22150": {
+      "locality": "Makham",
+      "districts": [],
+      "province": "22"
+    },
+    "22160": {
+      "locality": "Kaeng Hang Maew",
+      "districts": [],
+      "province": "22"
+    },
+    "22180": {
+      "locality": "Soi Dao",
+      "districts": [],
+      "province": "22"
+    },
+    "22210": {
+      "locality": "Khao Kitchakut",
+      "districts": [],
+      "province": "22"
+    },
+    "23000": {
+      "locality": "Ko Kud",
+      "districts": [],
+      "province": "23"
+    },
+    "23110": {
+      "locality": "Khlong Yai",
+      "districts": [],
+      "province": "23"
+    },
+    "23120": {
+      "locality": "Ko Chang",
+      "districts": [],
+      "province": "23"
+    },
+    "23130": {
+      "locality": "Khao Saming",
+      "districts": [],
+      "province": "23"
+    },
+    "23140": {
+      "locality": "Bo Rai",
+      "districts": [],
+      "province": "23"
+    },
+    "24000": {
+      "locality": "Muang Chachoengsao",
+      "districts": [],
+      "province": "24"
+    },
+    "24110": {
+      "locality": "Bang Khla",
+      "districts": [],
+      "province": "24"
+    },
+    "24120": {
+      "locality": "Phanom Sarakham",
+      "districts": [],
+      "province": "24"
+    },
+    "24130": {
+      "locality": "Bang Pakong",
+      "districts": [],
+      "province": "24"
+    },
+    "24140": {
+      "locality": "Ban Pho",
+      "districts": [],
+      "province": "24"
+    },
+    "24150": {
+      "locality": "Bang Nam Prieo",
+      "districts": [],
+      "province": "24"
+    },
+    "24160": {
+      "locality": "Sanam Chai Khet",
+      "districts": [],
+      "province": "24"
+    },
+    "24190": {
+      "locality": "Paeng Yao",
+      "districts": [],
+      "province": "24"
+    },
+    "25000": {
+      "locality": "Muang Prachinburi",
+      "districts": [],
+      "province": "25"
+    },
+    "25110": {
+      "locality": "Kabin Buri",
+      "districts": [],
+      "province": "25"
+    },
+    "25130": {
+      "locality": "Prachantakham",
+      "districts": [],
+      "province": "25"
+    },
+    "25140": {
+      "locality": "Si Maha Phot",
+      "districts": [],
+      "province": "25"
+    },
+    "25150": {
+      "locality": "Ban Sang",
+      "districts": [],
+      "province": "25"
+    },
+    "25190": {
+      "locality": "Si Mahosot",
+      "districts": [],
+      "province": "25"
+    },
+    "25220": {
+      "locality": "Na Di",
+      "districts": [],
+      "province": "25"
+    },
+    "26000": {
+      "locality": "Muang Nakhon Nayok",
+      "districts": [],
+      "province": "26"
+    },
+    "26110": {
+      "locality": "Ban Na",
+      "districts": [],
+      "province": "26"
+    },
+    "26120": {
+      "locality": "Ongkarak",
+      "districts": [],
+      "province": "26"
+    },
+    "26130": {
+      "locality": "Pak Phli",
+      "districts": [],
+      "province": "26"
+    },
+    "27000": {
+      "locality": "Khao Chakhun",
+      "districts": [],
+      "province": "27"
+    },
+    "27120": {
+      "locality": "Wang Nam Yen",
+      "districts": [],
+      "province": "27"
+    },
+    "27160": {
+      "locality": "Wattana Nakhon",
+      "districts": [],
+      "province": "27"
+    },
+    "27180": {
+      "locality": "Ta Phraya",
+      "districts": [],
+      "province": "27"
+    },
+    "27250": {
+      "locality": "Wang Sombun",
+      "districts": [],
+      "province": "27"
+    },
+    "27260": {
+      "locality": "Khlong Hat",
+      "districts": [],
+      "province": "27"
+    },
+    "30000": {
+      "locality": "Muang Nakhon Ratchasima",
+      "districts": [],
+      "province": "30"
+    },
+    "30110": {
+      "locality": "Phimai",
+      "districts": [],
+      "province": "30"
+    },
+    "30120": {
+      "locality": "Bua Lai",
+      "districts": [],
+      "province": "30"
+    },
+    "30130": {
+      "locality": "Pak Chong",
+      "districts": [],
+      "province": "30"
+    },
+    "30140": {
+      "locality": "Sikhiu",
+      "districts": [],
+      "province": "30"
+    },
+    "30150": {
+      "locality": "Pak Thong Chai",
+      "districts": [],
+      "province": "30"
+    },
+    "30160": {
+      "locality": "Non Sung",
+      "districts": [],
+      "province": "30"
+    },
+    "30170": {
+      "locality": "Sung Noen",
+      "districts": [],
+      "province": "30"
+    },
+    "30180": {
+      "locality": "Prathai",
+      "districts": [],
+      "province": "30"
+    },
+    "30190": {
+      "locality": "Chok Chai",
+      "districts": [],
+      "province": "30"
+    },
+    "30210": {
+      "locality": "Dan Khun Thot",
+      "districts": [],
+      "province": "30"
+    },
+    "30220": {
+      "locality": "Phra Thomgkom",
+      "districts": [],
+      "province": "30"
+    },
+    "30230": {
+      "locality": "Chakkarat",
+      "districts": [],
+      "province": "30"
+    },
+    "30240": {
+      "locality": "Huai Thalaeng",
+      "districts": [],
+      "province": "30"
+    },
+    "30250": {
+      "locality": "Khon Buri",
+      "districts": [],
+      "province": "30"
+    },
+    "30260": {
+      "locality": "Khong",
+      "districts": [],
+      "province": "30"
+    },
+    "30270": {
+      "locality": "Chum Phuang",
+      "districts": [],
+      "province": "30"
+    },
+    "30280": {
+      "locality": "Kham Thale So",
+      "districts": [],
+      "province": "30"
+    },
+    "30290": {
+      "locality": "Kham Sakae Saeng",
+      "districts": [],
+      "province": "30"
+    },
+    "30330": {
+      "locality": "Soeng Sang",
+      "districts": [],
+      "province": "30"
+    },
+    "30350": {
+      "locality": "Ban Luam",
+      "districts": [],
+      "province": "30"
+    },
+    "30360": {
+      "locality": "Non Daeng",
+      "districts": [],
+      "province": "30"
+    },
+    "30370": {
+      "locality": "Wang Nam Khyo",
+      "districts": [],
+      "province": "30"
+    },
+    "30410": {
+      "locality": "Nong Bunnak",
+      "districts": [],
+      "province": "30"
+    },
+    "30430": {
+      "locality": "Sida",
+      "districts": [],
+      "province": "30"
+    },
+    "30440": {
+      "locality": "Kang Sanam Nang",
+      "districts": [],
+      "province": "30"
+    },
+    "31000": {
+      "locality": "Ban Dan",
+      "districts": [],
+      "province": "31"
+    },
+    "31110": {
+      "locality": "Non Suwan",
+      "districts": [],
+      "province": "31"
+    },
+    "31120": {
+      "locality": "Phutthaisong",
+      "districts": [],
+      "province": "31"
+    },
+    "31130": {
+      "locality": "Lam Phai Mat",
+      "districts": [],
+      "province": "31"
+    },
+    "31140": {
+      "locality": "Prakhon Chai",
+      "districts": [],
+      "province": "31"
+    },
+    "31150": {
+      "locality": "Kandong",
+      "districts": [],
+      "province": "31"
+    },
+    "31160": {
+      "locality": "Krasang",
+      "districts": [],
+      "province": "31"
+    },
+    "31170": {
+      "locality": "Lahan Sai",
+      "districts": [],
+      "province": "31"
+    },
+    "31180": {
+      "locality": "Ban Kruat",
+      "districts": [],
+      "province": "31"
+    },
+    "31190": {
+      "locality": "Khu Muang",
+      "districts": [],
+      "province": "31"
+    },
+    "31210": {
+      "locality": "Nong Ki",
+      "districts": [],
+      "province": "31"
+    },
+    "31220": {
+      "locality": "Pak Kam",
+      "districts": [],
+      "province": "31"
+    },
+    "31230": {
+      "locality": "Na Pho",
+      "districts": [],
+      "province": "31"
+    },
+    "31240": {
+      "locality": "Nong Hong",
+      "districts": [],
+      "province": "31"
+    },
+    "31250": {
+      "locality": "Ban Phlapphla",
+      "districts": [],
+      "province": "31"
+    },
+    "31260": {
+      "locality": "Non Dindaeng",
+      "districts": [],
+      "province": "31"
+    },
+    "33000": {
+      "locality": "Muang Sisaket",
+      "districts": [],
+      "province": "33"
+    },
+    "33110": {
+      "locality": "Kantharalak",
+      "districts": [],
+      "province": "33"
+    },
+    "33120": {
+      "locality": "Uthumphon Phisai",
+      "districts": [],
+      "province": "33"
+    },
+    "33130": {
+      "locality": "Nam Kliang",
+      "districts": [],
+      "province": "33"
+    },
+    "33140": {
+      "locality": "Pu Sing",
+      "districts": [],
+      "province": "33"
+    },
+    "33150": {
+      "locality": "Khun Han",
+      "districts": [],
+      "province": "33"
+    },
+    "33160": {
+      "locality": "Rasi Salai",
+      "districts": [],
+      "province": "33"
+    },
+    "33170": {
+      "locality": "Prang Ku",
+      "districts": [],
+      "province": "33"
+    },
+    "33180": {
+      "locality": "Phrai Bung",
+      "districts": [],
+      "province": "33"
+    },
+    "33190": {
+      "locality": "Yang Chum Noi",
+      "districts": [],
+      "province": "33"
+    },
+    "33210": {
+      "locality": "Huai Thap Than",
+      "districts": [],
+      "province": "33"
+    },
+    "33220": {
+      "locality": "Bung Bun",
+      "districts": [],
+      "province": "33"
+    },
+    "33230": {
+      "locality": "Phayu",
+      "districts": [],
+      "province": "33"
+    },
+    "33240": {
+      "locality": "Si Rattana",
+      "districts": [],
+      "province": "33"
+    },
+    "33250": {
+      "locality": "Non Khun",
+      "districts": [],
+      "province": "33"
+    },
+    "33270": {
+      "locality": "Wang Hin",
+      "districts": [],
+      "province": "33"
+    },
+    "34000": {
+      "locality": "Don Moddang",
+      "districts": [],
+      "province": "34"
+    },
+    "34110": {
+      "locality": "Phibun Mangsahan",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "34130": {
+      "locality": "Trakan Puetphon",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "34140": {
+      "locality": "Muang Samsib",
+      "districts": [],
+      "province": "34"
+    },
+    "34150": {
+      "locality": "Khuang Nai",
+      "districts": [],
+      "province": "34"
+    },
+    "34160": {
+      "locality": "Det Udom",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "34170": {
+      "locality": "Khemarat",
+      "districts": [],
+      "province": "34"
+    },
+    "34190": {
+      "locality": "Sawang Werarong",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "34220": {
+      "locality": "Khong Chiam",
+      "districts": [],
+      "province": "34"
+    },
+    "34230": {
+      "locality": "Buntharik",
+      "districts": [],
+      "province": "34"
+    },
+    "34250": {
+      "locality": "Si Muang Mai",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "34260": {
+      "locality": "Nam Khun",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "34270": {
+      "locality": "Kut Khaopun",
+      "districts": [],
+      "province": "34"
+    },
+    "34280": {
+      "locality": "Na Chaluai",
+      "districts": [],
+      "province": "34"
+    },
+    "34330": {
+      "locality": "Tan Sum",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "34340": {
+      "locality": "Po Sai",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "34350": {
+      "locality": "Sirinhon",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "34360": {
+      "locality": "Samrong",
+      "districts": [
+        "Na Tan"
+      ],
+      "province": "34"
+    },
+    "35000": {
+      "locality": "Muang Yasothon",
+      "districts": [],
+      "province": "35"
+    },
+    "35110": {
+      "locality": "Kham Khuan Kaeo",
+      "districts": [],
+      "province": "35"
+    },
+    "35120": {
+      "locality": "Thai Chaloen",
+      "districts": [],
+      "province": "35"
+    },
+    "35130": {
+      "locality": "Maha Chana Chai",
+      "districts": [],
+      "province": "35"
+    },
+    "35140": {
+      "locality": "Kud Chum",
+      "districts": [],
+      "province": "35"
+    },
+    "35150": {
+      "locality": "Pa Tiu",
+      "districts": [],
+      "province": "35"
+    },
+    "35160": {
+      "locality": "Kho Wang",
+      "districts": [],
+      "province": "35"
+    },
+    "35170": {
+      "locality": "Sai Mun",
+      "districts": [],
+      "province": "35"
+    },
+    "36000": {
+      "locality": "Muang Chaiyaphum",
+      "districts": [],
+      "province": "36"
+    },
+    "36110": {
+      "locality": "Phu Khieo",
+      "districts": [],
+      "province": "36"
+    },
+    "36120": {
+      "locality": "Kaset Sombun",
+      "districts": [],
+      "province": "36"
+    },
+    "36130": {
+      "locality": "Chaturat",
+      "districts": [],
+      "province": "36"
+    },
+    "36140": {
+      "locality": "Khon Sawan",
+      "districts": [],
+      "province": "36"
+    },
+    "36150": {
+      "locality": "Kaeng Khro",
+      "districts": [],
+      "province": "36"
+    },
+    "36160": {
+      "locality": "Bamnet Narong",
+      "districts": [],
+      "province": "36"
+    },
+    "36170": {
+      "locality": "Ban Khwao",
+      "districts": [],
+      "province": "36"
+    },
+    "36180": {
+      "locality": "Khon San",
+      "districts": [],
+      "province": "36"
+    },
+    "36190": {
+      "locality": "Ban Thaen",
+      "districts": [],
+      "province": "36"
+    },
+    "36210": {
+      "locality": "Nong Bua Daeng",
+      "districts": [],
+      "province": "36"
+    },
+    "36230": {
+      "locality": "Thep Satthit",
+      "districts": [],
+      "province": "36"
+    },
+    "36250": {
+      "locality": "Nong Bua Rawe",
+      "districts": [],
+      "province": "36"
+    },
+    "36260": {
+      "locality": "Phakdi Chumpon",
+      "districts": [],
+      "province": "36"
+    },
+    "37000": {
+      "locality": "Lua Amnart",
+      "districts": [],
+      "province": "37"
+    },
+    "37110": {
+      "locality": "Phathumratvongsa",
+      "districts": [],
+      "province": "37"
+    },
+    "37180": {
+      "locality": "Phana",
+      "districts": [],
+      "province": "37"
+    },
+    "37210": {
+      "locality": "Chanunman",
+      "districts": [],
+      "province": "37"
+    },
+    "37240": {
+      "locality": "Hua Taphan",
+      "districts": [],
+      "province": "37"
+    },
+    "37290": {
+      "locality": "Senangkhanikhorn",
+      "districts": [],
+      "province": "37"
+    },
+    "39000": {
+      "locality": "Muang Nong Bua Lam Phu",
+      "districts": [],
+      "province": "39"
+    },
+    "39140": {
+      "locality": "Nong Sang",
+      "districts": [],
+      "province": "39"
+    },
+    "39170": {
+      "locality": "Nawang",
+      "districts": [],
+      "province": "39"
+    },
+    "39180": {
+      "locality": "Si Bun Ruang",
+      "districts": [],
+      "province": "39"
+    },
+    "39270": {
+      "locality": "Suwannakhuha",
+      "districts": [],
+      "province": "39"
+    },
+    "40000": {
+      "locality": "Muang Khonkaen",
+      "districts": [],
+      "province": "40"
+    },
+    "40110": {
+      "locality": "Non Silla",
+      "districts": [],
+      "province": "40"
+    },
+    "40120": {
+      "locality": "Phon",
+      "districts": [],
+      "province": "40"
+    },
+    "40130": {
+      "locality": "Chum Phae",
+      "districts": [],
+      "province": "40"
+    },
+    "40140": {
+      "locality": "Nam Phong",
+      "districts": [],
+      "province": "40"
+    },
+    "40150": {
+      "locality": "Phu Wiang",
+      "districts": [],
+      "province": "40"
+    },
+    "40160": {
+      "locality": "Mancha Khiri",
+      "districts": [],
+      "province": "40"
+    },
+    "40170": {
+      "locality": "Kranuan",
+      "districts": [],
+      "province": "40"
+    },
+    "40180": {
+      "locality": "Chonnabot",
+      "districts": [],
+      "province": "40"
+    },
+    "40190": {
+      "locality": "Nong Song Hong",
+      "districts": [],
+      "province": "40"
+    },
+    "40210": {
+      "locality": "Nong Rua",
+      "districts": [],
+      "province": "40"
+    },
+    "40220": {
+      "locality": "Si Chomphu",
+      "districts": [],
+      "province": "40"
+    },
+    "40230": {
+      "locality": "Waeng Noi",
+      "districts": [],
+      "province": "40"
+    },
+    "40250": {
+      "locality": "Ubolratana",
+      "districts": [],
+      "province": "40"
+    },
+    "40270": {
+      "locality": "Ban Fang",
+      "districts": [],
+      "province": "40"
+    },
+    "40280": {
+      "locality": "Khao Suan Kwang",
+      "districts": [],
+      "province": "40"
+    },
+    "40320": {
+      "locality": "Phra Yun",
+      "districts": [],
+      "province": "40"
+    },
+    "40330": {
+      "locality": "Waeng Yai",
+      "districts": [],
+      "province": "40"
+    },
+    "40340": {
+      "locality": "Puai Noi",
+      "districts": [],
+      "province": "40"
+    },
+    "40350": {
+      "locality": "Phu Pha Man",
+      "districts": [],
+      "province": "40"
+    },
+    "41000": {
+      "locality": "Muang Udon Thani",
+      "districts": [],
+      "province": "41"
+    },
+    "41110": {
+      "locality": "Phrachuk Siliakram",
+      "districts": [],
+      "province": "41"
+    },
+    "41130": {
+      "locality": "Ku Khaew",
+      "districts": [],
+      "province": "41"
+    },
+    "41150": {
+      "locality": "Phen",
+      "districts": [],
+      "province": "41"
+    },
+    "41190": {
+      "locality": "Ban Dung",
+      "districts": [],
+      "province": "41"
+    },
+    "41210": {
+      "locality": "Nam Som",
+      "districts": [],
+      "province": "41"
+    },
+    "41220": {
+      "locality": "Nong Wua So",
+      "districts": [],
+      "province": "41"
+    },
+    "41230": {
+      "locality": "Si That",
+      "districts": [],
+      "province": "41"
+    },
+    "41240": {
+      "locality": "Non Sa-at",
+      "districts": [],
+      "province": "41"
+    },
+    "41250": {
+      "locality": "Kut Chab",
+      "districts": [],
+      "province": "41"
+    },
+    "41260": {
+      "locality": "Sang Khom",
+      "districts": [],
+      "province": "41"
+    },
+    "41290": {
+      "locality": "Chaiwan",
+      "districts": [],
+      "province": "41"
+    },
+    "41310": {
+      "locality": "Thung Fon",
+      "districts": [],
+      "province": "41"
+    },
+    "41340": {
+      "locality": "Nong Saeng",
+      "districts": [],
+      "province": "41"
+    },
+    "41380": {
+      "locality": "Na Yung",
+      "districts": [],
+      "province": "41"
+    },
+    "42000": {
+      "locality": "Muang Loei",
+      "districts": [],
+      "province": "42"
+    },
+    "42110": {
+      "locality": "Chiang Khan",
+      "districts": [],
+      "province": "42"
+    },
+    "42120": {
+      "locality": "Dan Sai",
+      "districts": [],
+      "province": "42"
+    },
+    "42130": {
+      "locality": "Wang Saphung",
+      "districts": [],
+      "province": "42"
+    },
+    "42140": {
+      "locality": "Tha Li",
+      "districts": [],
+      "province": "42"
+    },
+    "42150": {
+      "locality": "Pak Chom",
+      "districts": [],
+      "province": "42"
+    },
+    "42160": {
+      "locality": "Phu Rua",
+      "districts": [],
+      "province": "42"
+    },
+    "42170": {
+      "locality": "Na Haeo",
+      "districts": [],
+      "province": "42"
+    },
+    "42180": {
+      "locality": "Phu Kradung",
+      "districts": [],
+      "province": "42"
+    },
+    "42210": {
+      "locality": "Na Duang",
+      "districts": [],
+      "province": "42"
+    },
+    "42230": {
+      "locality": "Phu Luang",
+      "districts": [],
+      "province": "42"
+    },
+    "42240": {
+      "locality": "Pha Khao",
+      "districts": [],
+      "province": "42"
+    },
+    "43000": {
+      "locality": "Muang Nong Khai",
+      "districts": [],
+      "province": "43"
+    },
+    "43100": {
+      "locality": "Sra Khai",
+      "districts": [],
+      "province": "43"
+    },
+    "43110": {
+      "locality": "Tha Bo",
+      "districts": [],
+      "province": "43"
+    },
+    "43120": {
+      "locality": "Fao Rai",
+      "districts": [],
+      "province": "43"
+    },
+    "43130": {
+      "locality": "Po Tak",
+      "districts": [],
+      "province": "43"
+    },
+    "43140": {
+      "locality": "Bung Kan",
+      "districts": [],
+      "province": "43"
+    },
+    "43150": {
+      "locality": "Seka",
+      "districts": [],
+      "province": "43"
+    },
+    "43160": {
+      "locality": "Sang Khom",
+      "districts": [],
+      "province": "43"
+    },
+    "43170": {
+      "locality": "So Phisai",
+      "districts": [],
+      "province": "43"
+    },
+    "43180": {
+      "locality": "Phon Charoen",
+      "districts": [],
+      "province": "43"
+    },
+    "43190": {
+      "locality": "Pak Khat",
+      "districts": [],
+      "province": "43"
+    },
+    "43210": {
+      "locality": "Si Wilai",
+      "districts": [],
+      "province": "43"
+    },
+    "43220": {
+      "locality": "Bung Khong Long",
+      "districts": [],
+      "province": "43"
+    },
+    "44000": {
+      "locality": "Muang Maha Sarakham",
+      "districts": [],
+      "province": "44"
+    },
+    "44110": {
+      "locality": "Phayakkhaphum Phisai",
+      "districts": [],
+      "province": "44"
+    },
+    "44120": {
+      "locality": "Wapi Pathum",
+      "districts": [],
+      "province": "44"
+    },
+    "44130": {
+      "locality": "Borabu",
+      "districts": [],
+      "province": "44"
+    },
+    "44140": {
+      "locality": "Kosum Phisai",
+      "districts": [],
+      "province": "44"
+    },
+    "44150": {
+      "locality": "Kantharawichai",
+      "districts": [],
+      "province": "44"
+    },
+    "44160": {
+      "locality": "Chiang Yun",
+      "districts": [],
+      "province": "44"
+    },
+    "44170": {
+      "locality": "Na Chuak",
+      "districts": [],
+      "province": "44"
+    },
+    "44180": {
+      "locality": "Na Dun",
+      "districts": [],
+      "province": "44"
+    },
+    "44190": {
+      "locality": "Kae Dam",
+      "districts": [],
+      "province": "44"
+    },
+    "44210": {
+      "locality": "Yang Si Surat",
+      "districts": [],
+      "province": "44"
+    },
+    "45000": {
+      "locality": "Chang Han",
+      "districts": [],
+      "province": "45"
+    },
+    "45110": {
+      "locality": "Phon Thong",
+      "districts": [],
+      "province": "45"
+    },
+    "45120": {
+      "locality": "Salaphum",
+      "districts": [],
+      "province": "45"
+    },
+    "45130": {
+      "locality": "Suwannaphum",
+      "districts": [],
+      "province": "45"
+    },
+    "45140": {
+      "locality": "Phaanom Phrai",
+      "districts": [],
+      "province": "45"
+    },
+    "45150": {
+      "locality": "Kaset Wisai",
+      "districts": [],
+      "province": "45"
+    },
+    "45160": {
+      "locality": "At Samat",
+      "districts": [],
+      "province": "45"
+    },
+    "45170": {
+      "locality": "Tung Khaoluang",
+      "districts": [],
+      "province": "45"
+    },
+    "45180": {
+      "locality": "Chaturaphak Phiman",
+      "districts": [],
+      "province": "45"
+    },
+    "45190": {
+      "locality": "Pathum Rat",
+      "districts": [],
+      "province": "45"
+    },
+    "45210": {
+      "locality": "Nong Phok",
+      "districts": [],
+      "province": "45"
+    },
+    "45220": {
+      "locality": "Muang Suang",
+      "districts": [],
+      "province": "45"
+    },
+    "45230": {
+      "locality": "Pho Chai",
+      "districts": [],
+      "province": "45"
+    },
+    "45240": {
+      "locality": "Phon Sai",
+      "districts": [],
+      "province": "45"
+    },
+    "45250": {
+      "locality": "Moeiyawadi",
+      "districts": [],
+      "province": "45"
+    },
+    "46000": {
+      "locality": "Donchan",
+      "districts": [],
+      "province": "46"
+    },
+    "46110": {
+      "locality": "Kuchinarai",
+      "districts": [],
+      "province": "46"
+    },
+    "46120": {
+      "locality": "Yang Talat",
+      "districts": [],
+      "province": "46"
+    },
+    "46130": {
+      "locality": "Kamalasai",
+      "districts": [],
+      "province": "46"
+    },
+    "46140": {
+      "locality": "Sahatsakhan",
+      "districts": [],
+      "province": "46"
+    },
+    "46150": {
+      "locality": "Somdet",
+      "districts": [],
+      "province": "46"
+    },
+    "46160": {
+      "locality": "Khao Wong",
+      "districts": [],
+      "province": "46"
+    },
+    "46170": {
+      "locality": "Huai Mek",
+      "districts": [],
+      "province": "46"
+    },
+    "46180": {
+      "locality": "Kham Muang",
+      "districts": [],
+      "province": "46"
+    },
+    "46190": {
+      "locality": "Tha Khantho",
+      "districts": [],
+      "province": "46"
+    },
+    "46210": {
+      "locality": "Rong Kham",
+      "districts": [],
+      "province": "46"
+    },
+    "46220": {
+      "locality": "Nong Kung Si",
+      "districts": [],
+      "province": "46"
+    },
+    "46230": {
+      "locality": "Na Mon",
+      "districts": [],
+      "province": "46"
+    },
+    "46240": {
+      "locality": "Huai Phung",
+      "districts": [],
+      "province": "46"
+    },
+    "47000": {
+      "locality": "Muang Sakon Nakhon",
+      "districts": [],
+      "province": "47"
+    },
+    "47110": {
+      "locality": "Sawang Daen Din",
+      "districts": [],
+      "province": "47"
+    },
+    "47120": {
+      "locality": "Wanon Niwat",
+      "districts": [],
+      "province": "47"
+    },
+    "47130": {
+      "locality": "Phanna Nikhom",
+      "districts": [],
+      "province": "47"
+    },
+    "47140": {
+      "locality": "Ban Muang",
+      "districts": [],
+      "province": "47"
+    },
+    "47150": {
+      "locality": "Waritchaphum",
+      "districts": [],
+      "province": "47"
+    },
+    "47160": {
+      "locality": "Phang Khon",
+      "districts": [],
+      "province": "47"
+    },
+    "47170": {
+      "locality": "Akat Amnuai",
+      "districts": [],
+      "province": "47"
+    },
+    "47180": {
+      "locality": "Phu Phan",
+      "districts": [],
+      "province": "47"
+    },
+    "47190": {
+      "locality": "Song Dao",
+      "districts": [],
+      "province": "47"
+    },
+    "47210": {
+      "locality": "Kusuman",
+      "districts": [],
+      "province": "47"
+    },
+    "47230": {
+      "locality": "Pon Nakaew",
+      "districts": [],
+      "province": "47"
+    },
+    "47250": {
+      "locality": "Kham Ta Kla",
+      "districts": [],
+      "province": "47"
+    },
+    "47260": {
+      "locality": "Tao Ngoi",
+      "districts": [],
+      "province": "47"
+    },
+    "47270": {
+      "locality": "Nikhom Nam Un",
+      "districts": [],
+      "province": "47"
+    },
+    "47280": {
+      "locality": "Khok Si Supan",
+      "districts": [],
+      "province": "47"
+    },
+    "47290": {
+      "locality": "Charoensin",
+      "districts": [],
+      "province": "47"
+    },
+    "48000": {
+      "locality": "Muang Nakhon Phanom",
+      "districts": [],
+      "province": "48"
+    },
+    "48110": {
+      "locality": "That Phanom",
+      "districts": [],
+      "province": "48"
+    },
+    "48120": {
+      "locality": "Tha Songkhram",
+      "districts": [],
+      "province": "48"
+    },
+    "48130": {
+      "locality": "Wang Yang",
+      "districts": [],
+      "province": "48"
+    },
+    "48140": {
+      "locality": "Na Thom",
+      "districts": [],
+      "province": "48"
+    },
+    "48150": {
+      "locality": "Si Songkhram",
+      "districts": [],
+      "province": "48"
+    },
+    "48160": {
+      "locality": "Pla Pak",
+      "districts": [],
+      "province": "48"
+    },
+    "48170": {
+      "locality": "Renu Nakhon",
+      "districts": [],
+      "province": "48"
+    },
+    "48180": {
+      "locality": "Na Wa",
+      "districts": [],
+      "province": "48"
+    },
+    "48190": {
+      "locality": "Phon Sawan",
+      "districts": [],
+      "province": "48"
+    },
+    "49000": {
+      "locality": "Muang Mukdahan",
+      "districts": [],
+      "province": "49"
+    },
+    "49110": {
+      "locality": "Khamcha-I",
+      "districts": [],
+      "province": "49"
+    },
+    "49120": {
+      "locality": "Don Tan",
+      "districts": [],
+      "province": "49"
+    },
+    "49130": {
+      "locality": "Nikhom Kham Soi",
+      "districts": [],
+      "province": "49"
+    },
+    "49140": {
+      "locality": "Don Luang",
+      "districts": [],
+      "province": "49"
+    },
+    "49150": {
+      "locality": "Wan Yai",
+      "districts": [],
+      "province": "49"
+    },
+    "49160": {
+      "locality": "Nong Sung",
+      "districts": [],
+      "province": "49"
+    },
+    "50000": {
+      "locality": "Muang Chiang Mai",
+      "districts": [],
+      "province": "50"
+    },
+    "50110": {
+      "locality": "Fang",
+      "districts": [],
+      "province": "50"
+    },
+    "50120": {
+      "locality": "San Pa Tong",
+      "districts": [],
+      "province": "50"
+    },
+    "50130": {
+      "locality": "Mae On",
+      "districts": [],
+      "province": "50"
+    },
+    "50140": {
+      "locality": "Saraphi",
+      "districts": [],
+      "province": "50"
+    },
+    "50150": {
+      "locality": "Mae Taeng",
+      "districts": [],
+      "province": "50"
+    },
+    "50160": {
+      "locality": "Chom Thong",
+      "districts": [],
+      "province": "50"
+    },
+    "50170": {
+      "locality": "Chiang Dao",
+      "districts": [],
+      "province": "50"
+    },
+    "50180": {
+      "locality": "Mae Rim",
+      "districts": [],
+      "province": "50"
+    },
+    "50190": {
+      "locality": "Phrao",
+      "districts": [],
+      "province": "50"
+    },
+    "50210": {
+      "locality": "San Sai",
+      "districts": [],
+      "province": "50"
+    },
+    "50220": {
+      "locality": "Doi Saket",
+      "districts": [],
+      "province": "50"
+    },
+    "50230": {
+      "locality": "Hang Dong",
+      "districts": [],
+      "province": "50"
+    },
+    "50240": {
+      "locality": "Hot",
+      "districts": [],
+      "province": "50"
+    },
+    "50250": {
+      "locality": "Samoeng",
+      "districts": [],
+      "province": "50"
+    },
+    "50260": {
+      "locality": "Doi Tao",
+      "districts": [],
+      "province": "50"
+    },
+    "50270": {
+      "locality": "Mae Chaem",
+      "districts": [],
+      "province": "50"
+    },
+    "50280": {
+      "locality": "Mae Ai",
+      "districts": [],
+      "province": "50"
+    },
+    "50310": {
+      "locality": "Omkoi",
+      "districts": [],
+      "province": "50"
+    },
+    "50320": {
+      "locality": "Chai Prakarn",
+      "districts": [],
+      "province": "50"
+    },
+    "50350": {
+      "locality": "Weang Hang",
+      "districts": [],
+      "province": "50"
+    },
+    "50360": {
+      "locality": "Mae Wang",
+      "districts": [],
+      "province": "50"
+    },
+    "51000": {
+      "locality": "Muang Lamphun",
+      "districts": [],
+      "province": "51"
+    },
+    "51110": {
+      "locality": "Li",
+      "districts": [],
+      "province": "51"
+    },
+    "51120": {
+      "locality": "Wiang Nonglong",
+      "districts": [],
+      "province": "51"
+    },
+    "51130": {
+      "locality": "Ban Hong",
+      "districts": [],
+      "province": "51"
+    },
+    "51140": {
+      "locality": "Mae Tha",
+      "districts": [],
+      "province": "51"
+    },
+    "51160": {
+      "locality": "Thung Hua Chang",
+      "districts": [],
+      "province": "51"
+    },
+    "51180": {
+      "locality": "Ban Thi",
+      "districts": [],
+      "province": "51"
+    },
+    "52000": {
+      "locality": "Muang Lampang",
+      "districts": [],
+      "province": "52"
+    },
+    "52110": {
+      "locality": "Ngao",
+      "districts": [],
+      "province": "52"
+    },
+    "52120": {
+      "locality": "Chae Hom",
+      "districts": [],
+      "province": "52"
+    },
+    "52130": {
+      "locality": "Ko Kha",
+      "districts": [],
+      "province": "52"
+    },
+    "52140": {
+      "locality": "Wang Nua",
+      "districts": [],
+      "province": "52"
+    },
+    "52150": {
+      "locality": "Mae Tha",
+      "districts": [],
+      "province": "52"
+    },
+    "52160": {
+      "locality": "Thoen",
+      "districts": [],
+      "province": "52"
+    },
+    "52170": {
+      "locality": "Sop Prap",
+      "districts": [],
+      "province": "52"
+    },
+    "52180": {
+      "locality": "Mae Phrik",
+      "districts": [],
+      "province": "52"
+    },
+    "52190": {
+      "locality": "Hang Chat",
+      "districts": [],
+      "province": "52"
+    },
+    "52210": {
+      "locality": "Soem Ngam",
+      "districts": [],
+      "province": "52"
+    },
+    "52220": {
+      "locality": "Mae Mo",
+      "districts": [],
+      "province": "52"
+    },
+    "52240": {
+      "locality": "Muang Pan",
+      "districts": [],
+      "province": "52"
+    },
+    "53000": {
+      "locality": "Muang Uttaradit",
+      "districts": [],
+      "province": "53"
+    },
+    "53110": {
+      "locality": "Nam Pat",
+      "districts": [],
+      "province": "53"
+    },
+    "53120": {
+      "locality": "Phichai",
+      "districts": [],
+      "province": "53"
+    },
+    "53130": {
+      "locality": "Laplae",
+      "districts": [],
+      "province": "53"
+    },
+    "53140": {
+      "locality": "Tron",
+      "districts": [],
+      "province": "53"
+    },
+    "53150": {
+      "locality": "Tha Pla",
+      "districts": [],
+      "province": "53"
+    },
+    "53160": {
+      "locality": "Fak Tha",
+      "districts": [],
+      "province": "53"
+    },
+    "53180": {
+      "locality": "Ban Khok",
+      "districts": [],
+      "province": "53"
+    },
+    "53230": {
+      "locality": "Tong Saen Khan",
+      "districts": [],
+      "province": "53"
+    },
+    "54000": {
+      "locality": "Muang Phrae",
+      "districts": [],
+      "province": "54"
+    },
+    "54120": {
+      "locality": "Song",
+      "districts": [],
+      "province": "54"
+    },
+    "54130": {
+      "locality": "Sung Men",
+      "districts": [],
+      "province": "54"
+    },
+    "54140": {
+      "locality": "Den Chai",
+      "districts": [],
+      "province": "54"
+    },
+    "54150": {
+      "locality": "Long",
+      "districts": [],
+      "province": "54"
+    },
+    "54160": {
+      "locality": "Wang Chin",
+      "districts": [],
+      "province": "54"
+    },
+    "54170": {
+      "locality": "Nong Muangkhai",
+      "districts": [],
+      "province": "54"
+    },
+    "55000": {
+      "locality": "Muang Nan",
+      "districts": [],
+      "province": "55"
+    },
+    "55110": {
+      "locality": "Wiang Sa",
+      "districts": [],
+      "province": "55"
+    },
+    "55120": {
+      "locality": "Pua",
+      "districts": [],
+      "province": "55"
+    },
+    "55130": {
+      "locality": "Chaloem Phrakiat",
+      "districts": [],
+      "province": "55"
+    },
+    "55140": {
+      "locality": "Tha Wang Pha",
+      "districts": [],
+      "province": "55"
+    },
+    "55150": {
+      "locality": "Na Noi",
+      "districts": [],
+      "province": "55"
+    },
+    "55160": {
+      "locality": "Song Khaew",
+      "districts": [],
+      "province": "55"
+    },
+    "55170": {
+      "locality": "Mae Charim",
+      "districts": [],
+      "province": "55"
+    },
+    "55180": {
+      "locality": "Na Mun",
+      "districts": [],
+      "province": "55"
+    },
+    "55190": {
+      "locality": "Ban Luang",
+      "districts": [],
+      "province": "55"
+    },
+    "55220": {
+      "locality": "Bo Klua",
+      "districts": [],
+      "province": "55"
+    },
+    "56000": {
+      "locality": "Muang Phayao",
+      "districts": [],
+      "province": "56"
+    },
+    "56110": {
+      "locality": "Chiang Kham",
+      "districts": [],
+      "province": "56"
+    },
+    "56120": {
+      "locality": "Dok Kham Tai",
+      "districts": [],
+      "province": "56"
+    },
+    "56130": {
+      "locality": "Mae Chai",
+      "districts": [],
+      "province": "56"
+    },
+    "56140": {
+      "locality": "Pong",
+      "districts": [],
+      "province": "56"
+    },
+    "56150": {
+      "locality": "Chun",
+      "districts": [],
+      "province": "56"
+    },
+    "56160": {
+      "locality": "Chiacg Muan",
+      "districts": [],
+      "province": "56"
+    },
+    "57000": {
+      "locality": "Muang Chiang Rai",
+      "districts": [],
+      "province": "57"
+    },
+    "57110": {
+      "locality": "Mae Chan",
+      "districts": [],
+      "province": "57"
+    },
+    "57120": {
+      "locality": "Phan",
+      "districts": [],
+      "province": "57"
+    },
+    "57130": {
+      "locality": "Mae Sai",
+      "districts": [],
+      "province": "57"
+    },
+    "57140": {
+      "locality": "Chiang Khong",
+      "districts": [],
+      "province": "57"
+    },
+    "57150": {
+      "locality": "Chiang Saen",
+      "districts": [],
+      "province": "57"
+    },
+    "57160": {
+      "locality": "Thoeng",
+      "districts": [],
+      "province": "57"
+    },
+    "57170": {
+      "locality": "Wiang Pa Pao",
+      "districts": [],
+      "province": "57"
+    },
+    "57180": {
+      "locality": "Mae Suai",
+      "districts": [],
+      "province": "57"
+    },
+    "57190": {
+      "locality": "Pa Daet",
+      "districts": [],
+      "province": "57"
+    },
+    "57210": {
+      "locality": "Wiang Chai",
+      "districts": [],
+      "province": "57"
+    },
+    "57250": {
+      "locality": "Mae Lao",
+      "districts": [],
+      "province": "57"
+    },
+    "57290": {
+      "locality": "Phaya Mengrai",
+      "districts": [],
+      "province": "57"
+    },
+    "57310": {
+      "locality": "Wiang Kaen",
+      "districts": [],
+      "province": "57"
+    },
+    "57340": {
+      "locality": "Khun Tan",
+      "districts": [],
+      "province": "57"
+    },
+    "58000": {
+      "locality": "Muang Mae Hong Son",
+      "districts": [],
+      "province": "58"
+    },
+    "58110": {
+      "locality": "Sop Moei",
+      "districts": [],
+      "province": "58"
+    },
+    "58120": {
+      "locality": "Mae La Noi",
+      "districts": [],
+      "province": "58"
+    },
+    "58130": {
+      "locality": "Pai",
+      "districts": [],
+      "province": "58"
+    },
+    "58140": {
+      "locality": "Khun Yuam",
+      "districts": [],
+      "province": "58"
+    },
+    "58150": {
+      "locality": "Pang Mapha",
+      "districts": [],
+      "province": "58"
+    },
+    "60000": {
+      "locality": "Muang Nakhon Sawan",
+      "districts": [],
+      "province": "60"
+    },
+    "60110": {
+      "locality": "Nong Bua",
+      "districts": [],
+      "province": "60"
+    },
+    "60120": {
+      "locality": "Chumsaeng",
+      "districts": [],
+      "province": "60"
+    },
+    "60130": {
+      "locality": "Phayuha Khiri",
+      "districts": [],
+      "province": "60"
+    },
+    "60140": {
+      "locality": "Takhli",
+      "districts": [],
+      "province": "60"
+    },
+    "60150": {
+      "locality": "Mae Poen",
+      "districts": [],
+      "province": "60"
+    },
+    "60160": {
+      "locality": "Tha Tako",
+      "districts": [],
+      "province": "60"
+    },
+    "60170": {
+      "locality": "Krok Phra",
+      "districts": [],
+      "province": "60"
+    },
+    "60180": {
+      "locality": "Banphot Phisai",
+      "districts": [],
+      "province": "60"
+    },
+    "60190": {
+      "locality": "Tak Fa",
+      "districts": [],
+      "province": "60"
+    },
+    "60220": {
+      "locality": "Phaisali",
+      "districts": [],
+      "province": "60"
+    },
+    "60230": {
+      "locality": "Kao Lieo",
+      "districts": [],
+      "province": "60"
+    },
+    "61000": {
+      "locality": "Muang Uthai Thani",
+      "districts": [],
+      "province": "61"
+    },
+    "61110": {
+      "locality": "Nong Chang",
+      "districts": [],
+      "province": "61"
+    },
+    "61120": {
+      "locality": "Thap Than",
+      "districts": [],
+      "province": "61"
+    },
+    "61130": {
+      "locality": "Nong Khayang",
+      "districts": [],
+      "province": "61"
+    },
+    "61140": {
+      "locality": "Ban Rai",
+      "districts": [],
+      "province": "61"
+    },
+    "61150": {
+      "locality": "Sawang Arom",
+      "districts": [],
+      "province": "61"
+    },
+    "61160": {
+      "locality": "Lan Sak",
+      "districts": [],
+      "province": "61"
+    },
+    "61170": {
+      "locality": "Huai Khot",
+      "districts": [],
+      "province": "61"
+    },
+    "62000": {
+      "locality": "Muang Kamphaeng Phet",
+      "districts": [],
+      "province": "62"
+    },
+    "62110": {
+      "locality": "Phran Kratai",
+      "districts": [],
+      "province": "62"
+    },
+    "62120": {
+      "locality": "Khlong Khlung",
+      "districts": [],
+      "province": "62"
+    },
+    "62130": {
+      "locality": "Khanu Woralaksaburi",
+      "districts": [],
+      "province": "62"
+    },
+    "62150": {
+      "locality": "Sai Ngam",
+      "districts": [],
+      "province": "62"
+    },
+    "62170": {
+      "locality": "Lan Krabue",
+      "districts": [],
+      "province": "62"
+    },
+    "62180": {
+      "locality": "Khlong Lan",
+      "districts": [],
+      "province": "62"
+    },
+    "62190": {
+      "locality": "Saithong Wattana",
+      "districts": [],
+      "province": "62"
+    },
+    "62210": {
+      "locality": "Bung Samakki",
+      "districts": [],
+      "province": "62"
+    },
+    "63000": {
+      "locality": "Wang Chaw",
+      "districts": [],
+      "province": "63"
+    },
+    "63110": {
+      "locality": "Mae Sot",
+      "districts": [],
+      "province": "63"
+    },
+    "63120": {
+      "locality": "Ban Tak",
+      "districts": [],
+      "province": "63"
+    },
+    "63130": {
+      "locality": "Sam Ngao",
+      "districts": [],
+      "province": "63"
+    },
+    "63140": {
+      "locality": "Mae Ramat",
+      "districts": [],
+      "province": "63"
+    },
+    "63150": {
+      "locality": "Tha Song Yang",
+      "districts": [],
+      "province": "63"
+    },
+    "63160": {
+      "locality": "Phob Phra",
+      "districts": [],
+      "province": "63"
+    },
+    "63170": {
+      "locality": "Umphang",
+      "districts": [],
+      "province": "63"
+    },
+    "64000": {
+      "locality": "Muang Sukhothai",
+      "districts": [],
+      "province": "64"
+    },
+    "64110": {
+      "locality": "Sawankhalok",
+      "districts": [],
+      "province": "64"
+    },
+    "64120": {
+      "locality": "Si Samrong",
+      "districts": [],
+      "province": "64"
+    },
+    "64130": {
+      "locality": "Si Satchanalai",
+      "districts": [],
+      "province": "64"
+    },
+    "64140": {
+      "locality": "Ban Dan Lan Hoi",
+      "districts": [],
+      "province": "64"
+    },
+    "64150": {
+      "locality": "Thung Saliam",
+      "districts": [],
+      "province": "64"
+    },
+    "64160": {
+      "locality": "Khiri Mat",
+      "districts": [],
+      "province": "64"
+    },
+    "64170": {
+      "locality": "Kong Krailat",
+      "districts": [],
+      "province": "64"
+    },
+    "64180": {
+      "locality": "Si Nakhon",
+      "districts": [],
+      "province": "64"
+    },
+    "65000": {
+      "locality": "Muang Phitsanulok",
+      "districts": [],
+      "province": "65"
+    },
+    "65110": {
+      "locality": "Bang Krathum",
+      "districts": [],
+      "province": "65"
+    },
+    "65120": {
+      "locality": "Nakhon Thai",
+      "districts": [],
+      "province": "65"
+    },
+    "65130": {
+      "locality": "Wang Thong",
+      "districts": [],
+      "province": "65"
+    },
+    "65140": {
+      "locality": "Bang Rakam",
+      "districts": [],
+      "province": "65"
+    },
+    "65150": {
+      "locality": "Phrom Phiram",
+      "districts": [],
+      "province": "65"
+    },
+    "65160": {
+      "locality": "Wat Bot",
+      "districts": [],
+      "province": "65"
+    },
+    "65170": {
+      "locality": "Chat Trakan",
+      "districts": [],
+      "province": "65"
+    },
+    "65190": {
+      "locality": "Noen Maprang",
+      "districts": [],
+      "province": "65"
+    },
+    "66000": {
+      "locality": "Muang Phichit",
+      "districts": [],
+      "province": "66"
+    },
+    "66110": {
+      "locality": "Taphan Hin",
+      "districts": [],
+      "province": "66"
+    },
+    "66120": {
+      "locality": "Bang Mun Nak",
+      "districts": [],
+      "province": "66"
+    },
+    "66130": {
+      "locality": "Pho Thale",
+      "districts": [],
+      "province": "66"
+    },
+    "66140": {
+      "locality": "Sam Ngam",
+      "districts": [],
+      "province": "66"
+    },
+    "66150": {
+      "locality": "Tab Khlo",
+      "districts": [],
+      "province": "66"
+    },
+    "66160": {
+      "locality": "Sak Lek",
+      "districts": [],
+      "province": "66"
+    },
+    "66180": {
+      "locality": "Wang Sai Phun",
+      "districts": [],
+      "province": "66"
+    },
+    "66190": {
+      "locality": "Pho Prathap Chang",
+      "districts": [],
+      "province": "66"
+    },
+    "66210": {
+      "locality": "Dong Charoen",
+      "districts": [],
+      "province": "66"
+    },
+    "67000": {
+      "locality": "Muang Phetchabun",
+      "districts": [],
+      "province": "76"
+    },
+    "67110": {
+      "locality": "Lom Sak",
+      "districts": [],
+      "province": "76"
+    },
+    "67120": {
+      "locality": "Lom Kao",
+      "districts": [],
+      "province": "76"
+    },
+    "67130": {
+      "locality": "Wichian Buri",
+      "districts": [],
+      "province": "76"
+    },
+    "67140": {
+      "locality": "Nong Phai",
+      "districts": [],
+      "province": "76"
+    },
+    "67150": {
+      "locality": "Chon Daen",
+      "districts": [],
+      "province": "76"
+    },
+    "67160": {
+      "locality": "Bung Sam Phan",
+      "districts": [],
+      "province": "76"
+    },
+    "67170": {
+      "locality": "Si Thep",
+      "districts": [],
+      "province": "76"
+    },
+    "67240": {
+      "locality": "Wang Pong",
+      "districts": [],
+      "province": "76"
+    },
+    "67260": {
+      "locality": "Nam Nao",
+      "districts": [],
+      "province": "76"
+    },
+    "67270": {
+      "locality": "Khao Kho",
+      "districts": [],
+      "province": "76"
+    },
+    "70000": {
+      "locality": "Muang Ratchaburi",
+      "districts": [],
+      "province": "70"
+    },
+    "70110": {
+      "locality": "Ban Pong",
+      "districts": [],
+      "province": "70"
+    },
+    "70120": {
+      "locality": "Photharam",
+      "districts": [],
+      "province": "70"
+    },
+    "70130": {
+      "locality": "Damnoen Saduak",
+      "districts": [],
+      "province": "70"
+    },
+    "70140": {
+      "locality": "Pak Tho",
+      "districts": [],
+      "province": "70"
+    },
+    "70150": {
+      "locality": "Chom Bung",
+      "districts": [],
+      "province": "70"
+    },
+    "70160": {
+      "locality": "Bang Phae",
+      "districts": [],
+      "province": "70"
+    },
+    "70170": {
+      "locality": "Wat Phleng",
+      "districts": [],
+      "province": "70"
+    },
+    "70180": {
+      "locality": "Suan Phung",
+      "districts": [],
+      "province": "70"
+    },
+    "71000": {
+      "locality": "Muang Kanchanaburi",
+      "districts": [],
+      "province": "71"
+    },
+    "71110": {
+      "locality": "Tha Muang",
+      "districts": [],
+      "province": "71"
+    },
+    "71120": {
+      "locality": "Tha Maka",
+      "districts": [],
+      "province": "71"
+    },
+    "71140": {
+      "locality": "Phanom Thuan",
+      "districts": [],
+      "province": "71"
+    },
+    "71150": {
+      "locality": "Sai Yok",
+      "districts": [],
+      "province": "71"
+    },
+    "71160": {
+      "locality": "Bo Phloi",
+      "districts": [],
+      "province": "71"
+    },
+    "71170": {
+      "locality": "Huai Khaiaw",
+      "districts": [],
+      "province": "71"
+    },
+    "71180": {
+      "locality": "Thong Phaphum",
+      "districts": [],
+      "province": "71"
+    },
+    "71210": {
+      "locality": "Lao Khwan",
+      "districts": [],
+      "province": "71"
+    },
+    "71220": {
+      "locality": "Nong Prue",
+      "districts": [],
+      "province": "71"
+    },
+    "71240": {
+      "locality": "Sangkhla Buri",
+      "districts": [],
+      "province": "71"
+    },
+    "71250": {
+      "locality": "Si Sawat",
+      "districts": [],
+      "province": "71"
+    },
+    "71260": {
+      "locality": "Dan Makham Tia",
+      "districts": [],
+      "province": "71"
+    },
+    "72000": {
+      "locality": "Muang Suphan Buri",
+      "districts": [],
+      "province": "72"
+    },
+    "72110": {
+      "locality": "Song Phi Nong",
+      "districts": [],
+      "province": "72"
+    },
+    "72120": {
+      "locality": "Doembang Nangbuat",
+      "districts": [],
+      "province": "72"
+    },
+    "72130": {
+      "locality": "Sam Chuk",
+      "districts": [],
+      "province": "72"
+    },
+    "72140": {
+      "locality": "Si Prachan",
+      "districts": [],
+      "province": "72"
+    },
+    "72150": {
+      "locality": "Bang Pla Ma",
+      "districts": [],
+      "province": "72"
+    },
+    "72160": {
+      "locality": "U-Thong",
+      "districts": [],
+      "province": "72"
+    },
+    "72170": {
+      "locality": "Don Chedi",
+      "districts": [],
+      "province": "72"
+    },
+    "72180": {
+      "locality": "Dan Chang",
+      "districts": [],
+      "province": "72"
+    },
+    "72240": {
+      "locality": "Nong Yasai",
+      "districts": [],
+      "province": "72"
+    },
+    "73000": {
+      "locality": "Muang Nakhon Pathom",
+      "districts": [],
+      "province": "73"
+    },
+    "73110": {
+      "locality": "Sam Phran",
+      "districts": [],
+      "province": "73"
+    },
+    "73120": {
+      "locality": "Nakhon Chaisi",
+      "districts": [],
+      "province": "73"
+    },
+    "73130": {
+      "locality": "Bang Len",
+      "districts": [],
+      "province": "73"
+    },
+    "73140": {
+      "locality": "Khamphaeng Saen",
+      "districts": [],
+      "province": "73"
+    },
+    "73150": {
+      "locality": "Don Tum",
+      "districts": [],
+      "province": "73"
+    },
+    "73170": {
+      "locality": "Phutha Monthon",
+      "districts": [],
+      "province": "73"
+    },
+    "74000": {
+      "locality": "Muang Samut Sakhon",
+      "districts": [],
+      "province": "74"
+    },
+    "74110": {
+      "locality": "Krathum Baen",
+      "districts": [],
+      "province": "74"
+    },
+    "74120": {
+      "locality": "Ban Phaeo",
+      "districts": [],
+      "province": "74"
+    },
+    "75000": {
+      "locality": "Muang Samut Songkhram",
+      "districts": [],
+      "province": "75"
+    },
+    "75110": {
+      "locality": "Amphawa",
+      "districts": [],
+      "province": "75"
+    },
+    "75120": {
+      "locality": "Bang Khonthi",
+      "districts": [],
+      "province": "75"
+    },
+    "76000": {
+      "locality": "Muang Phetchaburi",
+      "districts": [],
+      "province": "76"
+    },
+    "76110": {
+      "locality": "Ban Laem",
+      "districts": [],
+      "province": "76"
+    },
+    "76120": {
+      "locality": "Cha-Am",
+      "districts": [],
+      "province": "76"
+    },
+    "76130": {
+      "locality": "Tha Yang",
+      "districts": [],
+      "province": "76"
+    },
+    "76140": {
+      "locality": "Khao Yoi",
+      "districts": [],
+      "province": "76"
+    },
+    "76150": {
+      "locality": "Ban Lat",
+      "districts": [],
+      "province": "76"
+    },
+    "76160": {
+      "locality": "Nong Ya Plong",
+      "districts": [],
+      "province": "76"
+    },
+    "76170": {
+      "locality": "Kang Krachan",
+      "districts": [],
+      "province": "76"
+    },
+    "77000": {
+      "locality": "Muang prachuap Khirikan",
+      "districts": [],
+      "province": "77"
+    },
+    "77110": {
+      "locality": "Hua Hin",
+      "districts": [],
+      "province": "77"
+    },
+    "77120": {
+      "locality": "Pran Buri",
+      "districts": [],
+      "province": "77"
+    },
+    "77130": {
+      "locality": "Thap Sakae",
+      "districts": [],
+      "province": "77"
+    },
+    "77140": {
+      "locality": "Bang Saphan",
+      "districts": [],
+      "province": "77"
+    },
+    "77150": {
+      "locality": "Kui Buri",
+      "districts": [],
+      "province": "77"
+    },
+    "77170": {
+      "locality": "Bang Saphan Noi",
+      "districts": [],
+      "province": "77"
+    },
+    "77180": {
+      "locality": "Samaroiyod",
+      "districts": [],
+      "province": "77"
+    },
+    "80000": {
+      "locality": "Muang Nakhon Si Thammarat",
+      "districts": [],
+      "province": "80"
+    },
+    "80110": {
+      "locality": "Thung Song",
+      "districts": [],
+      "province": "80"
+    },
+    "80120": {
+      "locality": "Sichon",
+      "districts": [],
+      "province": "80"
+    },
+    "80130": {
+      "locality": "Chula Phon",
+      "districts": [],
+      "province": "80"
+    },
+    "80140": {
+      "locality": "Pak Phanang",
+      "districts": [],
+      "province": "80"
+    },
+    "80150": {
+      "locality": "Chawang",
+      "districts": [],
+      "province": "80"
+    },
+    "80160": {
+      "locality": "Nob Pitam",
+      "districts": [],
+      "province": "80"
+    },
+    "80170": {
+      "locality": "Hua Sai",
+      "districts": [],
+      "province": "80"
+    },
+    "80180": {
+      "locality": "Cha-uat",
+      "districts": [],
+      "province": "80"
+    },
+    "80190": {
+      "locality": "Chian Yai",
+      "districts": [],
+      "province": "80"
+    },
+    "80210": {
+      "locality": "Khanom",
+      "districts": [],
+      "province": "80"
+    },
+    "80220": {
+      "locality": "Na Bon",
+      "districts": [],
+      "province": "80"
+    },
+    "80230": {
+      "locality": "Lan Saka",
+      "districts": [],
+      "province": "80"
+    },
+    "80240": {
+      "locality": "Thung Yai",
+      "districts": [],
+      "province": "80"
+    },
+    "80250": {
+      "locality": "Chang Khlang",
+      "districts": [],
+      "province": "80"
+    },
+    "80260": {
+      "locality": "Tham Punnara",
+      "districts": [],
+      "province": "80"
+    },
+    "80270": {
+      "locality": "Phipun",
+      "districts": [],
+      "province": "80"
+    },
+    "80320": {
+      "locality": "Phromkhiri",
+      "districts": [],
+      "province": "80"
+    },
+    "80360": {
+      "locality": "Bang Khan",
+      "districts": [],
+      "province": "80"
+    },
+    "81000": {
+      "locality": "Muang Krabi",
+      "districts": [],
+      "province": "81"
+    },
+    "81110": {
+      "locality": "Ao Luk",
+      "districts": [],
+      "province": "81"
+    },
+    "81120": {
+      "locality": "Khlong Thom",
+      "districts": [],
+      "province": "81"
+    },
+    "81130": {
+      "locality": "Nua Khlong",
+      "districts": [],
+      "province": "81"
+    },
+    "81140": {
+      "locality": "Khao Phanom",
+      "districts": [],
+      "province": "81"
+    },
+    "81150": {
+      "locality": "Ko Lanta",
+      "districts": [],
+      "province": "81"
+    },
+    "81160": {
+      "locality": "Plai Phraya",
+      "districts": [],
+      "province": "81"
+    },
+    "82000": {
+      "locality": "Muang Phang Nga",
+      "districts": [],
+      "province": "82"
+    },
+    "82110": {
+      "locality": "Takua Pa",
+      "districts": [],
+      "province": "82"
+    },
+    "82120": {
+      "locality": "Thai Muang",
+      "districts": [],
+      "province": "82"
+    },
+    "82130": {
+      "locality": "Takua Thung",
+      "districts": [],
+      "province": "82"
+    },
+    "82150": {
+      "locality": "Khura Buri",
+      "districts": [],
+      "province": "82"
+    },
+    "82160": {
+      "locality": "Koh Yao",
+      "districts": [],
+      "province": "82"
+    },
+    "82170": {
+      "locality": "Kapong",
+      "districts": [],
+      "province": "82"
+    },
+    "82180": {
+      "locality": "Thap Put",
+      "districts": [],
+      "province": "82"
+    },
+    "83000": {
+      "locality": "Muang Phuket",
+      "districts": [],
+      "province": "83"
+    },
+    "83110": {
+      "locality": "Thalang",
+      "districts": [],
+      "province": "83"
+    },
+    "83120": {
+      "locality": "Kathu",
+      "districts": [],
+      "province": "83"
+    },
+    "84000": {
+      "locality": "Muang Surat Thani",
+      "districts": [],
+      "province": "84"
+    },
+    "84110": {
+      "locality": "Chaiya",
+      "districts": [],
+      "province": "84"
+    },
+    "84120": {
+      "locality": "Ban Na San",
+      "districts": [],
+      "province": "84"
+    },
+    "84130": {
+      "locality": "Phunphin",
+      "districts": [],
+      "province": "84"
+    },
+    "84140": {
+      "locality": "Ko Samui",
+      "districts": [],
+      "province": "84"
+    },
+    "84150": {
+      "locality": "Tha Chang",
+      "districts": [],
+      "province": "84"
+    },
+    "84160": {
+      "locality": "Kanchanadit",
+      "districts": [],
+      "province": "84"
+    },
+    "84170": {
+      "locality": "Tha Chana",
+      "districts": [],
+      "province": "84"
+    },
+    "84180": {
+      "locality": "Wiphawadi",
+      "districts": [],
+      "province": "84"
+    },
+    "84190": {
+      "locality": "Wiang Sa",
+      "districts": [],
+      "province": "84"
+    },
+    "84210": {
+      "locality": "Phrasaeng",
+      "districts": [],
+      "province": "84"
+    },
+    "84220": {
+      "locality": "Don Sak",
+      "districts": [],
+      "province": "84"
+    },
+    "84230": {
+      "locality": "Ban Ta Khun",
+      "districts": [],
+      "province": "84"
+    },
+    "84240": {
+      "locality": "Ban Na Doem",
+      "districts": [],
+      "province": "84"
+    },
+    "84250": {
+      "locality": "Phanom",
+      "districts": [],
+      "province": "84"
+    },
+    "84260": {
+      "locality": "Khian Sa",
+      "districts": [],
+      "province": "84"
+    },
+    "84280": {
+      "locality": "Ko Phangan",
+      "districts": [],
+      "province": "84"
+    },
+    "84310": {
+      "locality": "Lamai Beach",
+      "districts": [],
+      "province": "80"
+    },
+    "85000": {
+      "locality": "Muang Ranong",
+      "districts": [],
+      "province": "85"
+    },
+    "85110": {
+      "locality": "Kra Buri",
+      "districts": [],
+      "province": "85"
+    },
+    "85120": {
+      "locality": "Suk Samran",
+      "districts": [],
+      "province": "85"
+    },
+    "85130": {
+      "locality": "La-Un",
+      "districts": [],
+      "province": "85"
+    },
+    "86000": {
+      "locality": "Muang Chumphon",
+      "districts": [],
+      "province": "86"
+    },
+    "86110": {
+      "locality": "Lang Suan",
+      "districts": [],
+      "province": "86"
+    },
+    "86130": {
+      "locality": "Sawi",
+      "districts": [],
+      "province": "86"
+    },
+    "86140": {
+      "locality": "Tha Sae",
+      "districts": [],
+      "province": "86"
+    },
+    "86160": {
+      "locality": "Pathiu",
+      "districts": [],
+      "province": "86"
+    },
+    "86170": {
+      "locality": "Lamae",
+      "districts": [],
+      "province": "86"
+    },
+    "86180": {
+      "locality": "Phato",
+      "districts": [],
+      "province": "86"
+    },
+    "86220": {
+      "locality": "Thung Tako",
+      "districts": [],
+      "province": "86"
+    },
+    "90000": {
+      "locality": "Muang Songkhla",
+      "districts": [],
+      "province": "90"
+    },
+    "90110": {
+      "locality": "Bang Klam",
+      "districts": [],
+      "province": "90"
+    },
+    "90120": {
+      "locality": "Sa Dao",
+      "districts": [],
+      "province": "90"
+    },
+    "90130": {
+      "locality": "Chana",
+      "districts": [],
+      "province": "90"
+    },
+    "90140": {
+      "locality": "Ranot",
+      "districts": [],
+      "province": "90"
+    },
+    "90150": {
+      "locality": "Thepha",
+      "districts": [],
+      "province": "90"
+    },
+    "90160": {
+      "locality": "Na Thawi",
+      "districts": [],
+      "province": "90"
+    },
+    "90180": {
+      "locality": "Rattapum",
+      "districts": [],
+      "province": "90"
+    },
+    "90190": {
+      "locality": "Sating Phra",
+      "districts": [],
+      "province": "90"
+    },
+    "90210": {
+      "locality": "Sabayoi",
+      "districts": [],
+      "province": "90"
+    },
+    "90220": {
+      "locality": "Kuan Niang",
+      "districts": [],
+      "province": "90"
+    },
+    "90230": {
+      "locality": "Khlong Hoykhong",
+      "districts": [],
+      "province": "90"
+    },
+    "90270": {
+      "locality": "Krasae Sin",
+      "districts": [],
+      "province": "90"
+    },
+    "90310": {
+      "locality": "Na Mom",
+      "districts": [],
+      "province": "90"
+    },
+    "90330": {
+      "locality": "Singha Nakorn",
+      "districts": [],
+      "province": "90"
+    },
+    "91000": {
+      "locality": "Muang Satun",
+      "districts": [],
+      "province": "91"
+    },
+    "91110": {
+      "locality": "Langu",
+      "districts": [],
+      "province": "91"
+    },
+    "91120": {
+      "locality": "Thung Wa",
+      "districts": [],
+      "province": "91"
+    },
+    "91130": {
+      "locality": "Khuan Ka Long",
+      "districts": [],
+      "province": "91"
+    },
+    "91150": {
+      "locality": "Tha Phae",
+      "districts": [],
+      "province": "91"
+    },
+    "91160": {
+      "locality": "Khuan Doan",
+      "districts": [],
+      "province": "91"
+    },
+    "92000": {
+      "locality": "Muang Trang",
+      "districts": [],
+      "province": "92"
+    },
+    "92110": {
+      "locality": "Kantang",
+      "districts": [],
+      "province": "92"
+    },
+    "92120": {
+      "locality": "Palian",
+      "districts": [],
+      "province": "92"
+    },
+    "92130": {
+      "locality": "Huai Yot",
+      "districts": [],
+      "province": "92"
+    },
+    "92140": {
+      "locality": "Yan Tak Kao",
+      "districts": [],
+      "province": "92"
+    },
+    "92150": {
+      "locality": "Sikao",
+      "districts": [],
+      "province": "92"
+    },
+    "92160": {
+      "locality": "Rachada",
+      "districts": [],
+      "province": "92"
+    },
+    "92170": {
+      "locality": "Na Yong",
+      "districts": [],
+      "province": "92"
+    },
+    "92220": {
+      "locality": "Wang Wiset",
+      "districts": [],
+      "province": "92"
+    },
+    "93000": {
+      "locality": "Muang Phatthalung",
+      "districts": [],
+      "province": "93"
+    },
+    "93110": {
+      "locality": "Khuan Khanun",
+      "districts": [],
+      "province": "93"
+    },
+    "93120": {
+      "locality": "Pak Phayun",
+      "districts": [],
+      "province": "93"
+    },
+    "93130": {
+      "locality": "Khao Chaison",
+      "districts": [],
+      "province": "93"
+    },
+    "93140": {
+      "locality": "Bang Kaeo",
+      "districts": [],
+      "province": "93"
+    },
+    "93160": {
+      "locality": "Tamot",
+      "districts": [],
+      "province": "93"
+    },
+    "93170": {
+      "locality": "Pa Bon",
+      "districts": [],
+      "province": "93"
+    },
+    "93180": {
+      "locality": "Kong Ra",
+      "districts": [],
+      "province": "93"
+    },
+    "93190": {
+      "locality": "Si Ban Phot",
+      "districts": [],
+      "province": "93"
+    },
+    "94000": {
+      "locality": "Muang Pattani",
+      "districts": [],
+      "province": "94"
+    },
+    "94110": {
+      "locality": "Sai Buri",
+      "districts": [],
+      "province": "94"
+    },
+    "94120": {
+      "locality": "Khok Pho",
+      "districts": [],
+      "province": "94"
+    },
+    "94130": {
+      "locality": "Panare",
+      "districts": [],
+      "province": "94"
+    },
+    "94140": {
+      "locality": "Mayo",
+      "districts": [],
+      "province": "94"
+    },
+    "94150": {
+      "locality": "Yaring",
+      "districts": [],
+      "province": "94"
+    },
+    "94160": {
+      "locality": "Yarang",
+      "districts": [],
+      "province": "94"
+    },
+    "94170": {
+      "locality": "Nong Chik",
+      "districts": [],
+      "province": "94"
+    },
+    "94180": {
+      "locality": "Mae Lan",
+      "districts": [],
+      "province": "94"
+    },
+    "94220": {
+      "locality": "Mai Kaen",
+      "districts": [],
+      "province": "94"
+    },
+    "94230": {
+      "locality": "Kpho",
+      "districts": [],
+      "province": "94"
+    },
+    "95000": {
+      "locality": "Muang Yala",
+      "districts": [],
+      "province": "95"
+    },
+    "95110": {
+      "locality": "Betong",
+      "districts": [],
+      "province": "95"
+    },
+    "95120": {
+      "locality": "Ka Bung",
+      "districts": [],
+      "province": "95"
+    },
+    "95130": {
+      "locality": "Bannang Sata",
+      "districts": [],
+      "province": "95"
+    },
+    "95140": {
+      "locality": "Raman",
+      "districts": [],
+      "province": "95"
+    },
+    "95150": {
+      "locality": "Than To",
+      "districts": [],
+      "province": "95"
+    },
+    "96000": {
+      "locality": "Muang Narathiwat",
+      "districts": [],
+      "province": "96"
+    },
+    "96110": {
+      "locality": "Tak Bai",
+      "districts": [],
+      "province": "96"
+    },
+    "96120": {
+      "locality": "Sungai Kolok",
+      "districts": [],
+      "province": "96"
+    },
+    "96130": {
+      "locality": "Jao I Rong",
+      "districts": [],
+      "province": "96"
+    },
+    "96140": {
+      "locality": "Sungai Padi",
+      "districts": [],
+      "province": "96"
+    },
+    "96150": {
+      "locality": "Ruso",
+      "districts": [],
+      "province": "96"
+    },
+    "96160": {
+      "locality": "Waeng",
+      "districts": [],
+      "province": "96"
+    },
+    "96170": {
+      "locality": "Bacho",
+      "districts": [],
+      "province": "96"
+    },
+    "96180": {
+      "locality": "Yi-Ngo",
+      "districts": [],
+      "province": "96"
+    },
+    "96190": {
+      "locality": "Sukhirin",
+      "districts": [],
+      "province": "96"
+    },
+    "96210": {
+      "locality": "Si Sakhon",
+      "districts": [],
+      "province": "96"
+    },
+    "96220": {
+      "locality": "Chanae",
+      "districts": [],
+      "province": "96"
+    }
+  }
+}

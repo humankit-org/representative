@@ -528,9 +528,37 @@ why instead of shipping guessed officeholders.
   A seven-digit postcode cannot be reliably resolved to a governorate from
   open data, so the country is cut.
 - [ ] 18. South Africa
-- [ ] 18. South Africa
-- [ ] 19. Brazil
-- [ ] 20. Thailand
+- [x] 18. South Africa
+  Done: 3,266 postcodes, 9 provinces, 395 National Assembly members (198
+  national-list at-large + 197 regional), 54 NCOP permanent delegates, 36
+  government officials, 2 party logos, 4 panels: National Assembly → NCOP →
+  National list → Government.
+  Sources: Who Serves public roll (from Parliament's official lists and People's
+  Assembly) for members; GeoNames ZA postcode centroids assigned to provinces
+  with the geoBoundaries ADM1 layer; Cabinet and Presidency lists for the
+  executive. Five NA seats were vacant. The 36 NCOP special delegates are not
+  listed. Municipal councils, mayors and provincial legislatures are not
+  included.
+- [x] 19. Brazil
+  Done: 5,525 CEPs, 27 states/DF, 513 sitting deputies, 81 sitting senators,
+  President Lula and Vice President Alckmin, 3 panels: Chamber of Deputies →
+  Senate → Government.
+  Sources: Câmara dos Deputados open data API, Senate open data API, GeoNames
+  BR. Both houses are elected by state, so the whole state delegation is listed.
+  GeoNames only carries 5,525 general CEPs, so an unlisted CEP is resolved to its
+  state by two-digit prefix. State assemblies, governors and municipal
+  governments are not included. The Council of Ministers is not listed.
+- [x] 20. Thailand
+  Done: 771 postcodes, 77 provinces, 499 sitting House members (399
+  constituency + 100 party-list), 200 non-partisan senators, the King and Prime
+  Minister, 4 panels: House of Representatives → Party list → Senate →
+  Government.
+  Sources: OpenSanctions House and Senate datasets (from the official
+  Parliament rosters); Open Admin Data Thailand for bilingual province names;
+  GeoNames TH for postcodes. The House has one constituency vacancy. Province
+  is resolved from the five-digit postcode prefix. Provincial councils and
+  municipal governments are not included. The Council of Ministers is not
+  listed. Party logos are not included.
 - [ ] 21. Singapore
 - [ ] 22. Australia
 - [ ] 23. Russia

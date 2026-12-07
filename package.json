@@ -18,6 +18,8 @@
     "refresh:in": "node scripts/refresh-in.mjs",
     "refresh:cn": "node scripts/refresh-cn.mjs",
     "refresh:za": "node scripts/refresh-za.mjs",
+    "refresh:br": "node scripts/refresh-br.mjs",
+    "refresh:th": "node scripts/refresh-th.mjs",
     "refresh:parties": "node scripts/refresh-party-logos.mjs"
   },
   "dependencies": {

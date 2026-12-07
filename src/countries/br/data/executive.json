@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Presidência da República",
+  "note": "The President and Vice President are listed. The full Council of Ministers is not included: there is no single stable machine-readable roster covering every ministry.",
+  "officials": [
+    {
+      "name": "Luiz Inácio Lula da Silva",
+      "role": "President of Brazil",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.gov.br/planalto/"
+    },
+    {
+      "name": "Geraldo Alckmin",
+      "role": "Vice President of Brazil",
+      "party": "Brazilian Socialist Party",
+      "sourceUrl": "https://www.gov.br/planalto/"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Royal Thai Government and the Palace; verified 7 December 2026",
+  "note": "The King and the Prime Minister are listed. The Council of Ministers is not included.",
+  "officials": [
+    {
+      "name": "Vajiralongkorn",
+      "role": "King of Thailand",
+      "party": "Non-partisan",
+      "sourceUrl": "https://www.royaloffice.th/"
+    },
+    {
+      "name": "Anutin Charnvirakul",
+      "role": "Prime Minister of Thailand",
+      "party": "Bhumjaithai Party",
+      "sourceUrl": "https://www.thaigov.go.th/"
+    }
+  ]
+}
