@@ -601,10 +601,50 @@ why instead of shipping guessed officeholders.
   available as unlicensed third-party scrapes. The official National Assembly
   site also serves only a partial, script-driven House table. Without reliable
   postcode geography the lookup would be guesswork, so the country is cut.
-- [ ] 29. Japan
-- [ ] 30. South Korea
-- [ ] 31. North Korea
-- [ ] 32. Vietnam
+- [x] 29. Japan
+  Done: 951 postcode prefixes plus 8,311 full-postcode exceptions for prefixes
+  that straddle prefectural borders; 47 prefectures; 464 sitting Representatives
+  (289 district, 175 proportional from 11 regional blocs); 246 sitting
+  Councillors (146 district, 100 national proportional); Prime Minister
+  Takaichi Sanae and 18 cabinet ministers; 5 panels: Representatives →
+  Representatives (proportional) → Councillors → Councillors (proportional) →
+  Government.
+  Sources: OpenSanctions jp_shugiin (from the official Shugiin roster) for the
+  House of Representatives; the official sangiin.go.jp roster for the House of
+  Councillors; GeoNames JP. A postcode resolves to its prefecture. The
+  single-member district is not identified by the postcode, so every district
+  member for the prefecture is listed. The Tottori–Shimane and Tokushima–Kochi
+  districts are shared. The Emperor is not listed.
+- [x] 30. South Korea
+  Done: 452 postcode prefixes plus 4,207 full-postcode exceptions for prefixes
+  that span districts; 253 district + 46 proportional National Assembly members
+  (299 sitting, 1 district vacancy); President Lee Jae-myung and Prime Minister
+  Han Seong-sook; 3 panels: National Assembly → Proportional representation →
+  Government.
+  Sources: OpenSanctions kr_assembly (from assembly.go.kr) and GeoNames KR.
+  Korean postcodes are five digits; the first three normally identify a
+  city/district, so the lookup matches the postcode's si/gun/gu against
+  constituency names. Where a city is split into suffix-only constituencies
+  without district names (for example Suwon), all members for the city are
+  listed. The 2026 Gwangju–Jeonnam integration is reflected. The cabinet is not
+  listed.
+- [x] 31. North Korea — **cut**
+  There is no free postcode geography (GeoNames has no KP postal-code export,
+  404) and no public, machine-readable Supreme People's Assembly roster with
+  constituencies. The only OpenSanctions material is a think-tank reports
+  dataset and sanctions lists. Without a roster or a postcode-to-area join,
+  there is nothing honest to show.
+- [x] 32. Vietnam
+  Done: 3,321 postal codes (one per commune/ward), 34 provinces, 500 deputies
+  of the 16th National Assembly (2026–2031); President Tô Lâm and Prime
+  Minister Lê Minh Hưng; 2 panels: National Assembly → Government.
+  Sources: the official 16th Assembly roster PDF (Resolution 232/NQ-HDBCQG,
+  21 March 2026, quochoi.vn), parsed with `scripts/parse-vn-pdf.py`; the
+  MIT-licensed Vietnamese Provinces Database for the 2025 postal codes and
+  administrative units. The 16th Assembly has 182 multi-member constituencies,
+  so every deputy for the postcode's province is listed. The official roster
+  does not list party affiliation; the election result was 482 Communist Party
+  deputies and 18 independents. The cabinet is not listed.
 - [x] 33. Portugal
   Done: 750 postcode prefixes, 230 Assembly members, President António José
   Seguro and Prime Minister Luís Montenegro, 2 panels: Assembly → Government.
@@ -612,9 +652,37 @@ why instead of shipping guessed officeholders.
   PT. The first four postcode digits identify the district, so every member for
   the district is listed. Municipal councils, mayors and the autonomous regional
   legislatures are not included. The cabinet is not listed.
-- [ ] 34. Hungary
-- [ ] 35. Greece
-- [ ] 36. Taiwan
+- [x] 34. Hungary
+  Done: 3,046 postcodes, 20 counties, 106 district + 93 national-list members
+  of the 199-seat National Assembly (2026–2030); President András Baka and
+  Prime Minister Péter Magyar; 3 panels: National Assembly → National list →
+  Government.
+  Sources: OpenSanctions hu_national_assembly (from the official Parliament
+  roster), GeoNames HU. 36 non-constituency occupancy records were collapsed
+  to one per member. A postcode resolves to its settlement and county; the
+  postcode does not identify the single-member district, so every district
+  member for the county is listed. The 93 national-list members are listed as
+  an at-large panel. Local governments, county assemblies and the European
+  Parliament delegation are not included. The cabinet is not listed.
+- [x] 35. Greece — **cut**
+  There is no free postcode geography: GeoNames has no GR postal-code export
+  (404) and the official ELTA data is not openly published. The OpenSanctions
+  roster has no constituency field and carries 315 unique "current" records for
+  a 300-seat chamber, so it cannot be trusted as a current roster. The official
+  Hellenic Parliament site blocks automated access (403). Without a reliable
+  roster-to-area join there is nothing honest to show.
+- [x] 36. Taiwan
+  Done: 368 three-digit postcodes from Chunghwa Post, 113 members of the 11th
+  Legislative Yuan (73 district, 34 national proportional, 6 indigenous);
+  President Lai Ching-te and Premier Cho Jung-tai; 4 panels: Legislative Yuan →
+  National proportional representation → Indigenous seats → Government.
+  Sources: OpenSanctions tw_legislature (from the official Legislative Yuan
+  roster) and the Chunghwa Post 3-digit table on data.gov.tw (Open Government
+  Data License 1.0, distributed by DataHub). A postcode resolves to its
+  district and city/county; the numbered constituency is not encoded in the
+  postcode, so every district member for the city/county is listed. The six
+  indigenous members are elected nationwide and shown for every postcode.
+  City and county councils are not included. The cabinet is not listed.
 
 ### Votes-on-an-official research
 

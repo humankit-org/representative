@@ -1,0 +1,2963 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Chunghwa Post 3-digit postal-code table (data.gov.tw, Open Government Data License 1.0), distributed by DataHub",
+  "note": "368 three-digit postal codes. Each resolves to one or more districts; codes 300 and 600 span two cities/counties.",
+  "postcodes": {
+    "100": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "中正區"
+        }
+      ]
+    },
+    "103": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "大同區"
+        }
+      ]
+    },
+    "104": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "中山區"
+        }
+      ]
+    },
+    "105": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "松山區"
+        }
+      ]
+    },
+    "106": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "大安區"
+        }
+      ]
+    },
+    "108": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "萬華區"
+        }
+      ]
+    },
+    "110": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "信義區"
+        }
+      ]
+    },
+    "111": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "士林區"
+        }
+      ]
+    },
+    "112": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "北投區"
+        }
+      ]
+    },
+    "114": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "內湖區"
+        }
+      ]
+    },
+    "115": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "南港區"
+        }
+      ]
+    },
+    "116": {
+      "places": [
+        {
+          "city": "臺北市",
+          "district": "文山區"
+        }
+      ]
+    },
+    "200": {
+      "places": [
+        {
+          "city": "基隆市",
+          "district": "仁愛區"
+        }
+      ]
+    },
+    "201": {
+      "places": [
+        {
+          "city": "基隆市",
+          "district": "信義區"
+        }
+      ]
+    },
+    "202": {
+      "places": [
+        {
+          "city": "基隆市",
+          "district": "中正區"
+        }
+      ]
+    },
+    "203": {
+      "places": [
+        {
+          "city": "基隆市",
+          "district": "中山區"
+        }
+      ]
+    },
+    "204": {
+      "places": [
+        {
+          "city": "基隆市",
+          "district": "安樂區"
+        }
+      ]
+    },
+    "205": {
+      "places": [
+        {
+          "city": "基隆市",
+          "district": "暖暖區"
+        }
+      ]
+    },
+    "206": {
+      "places": [
+        {
+          "city": "基隆市",
+          "district": "七堵區"
+        }
+      ]
+    },
+    "207": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "萬里區"
+        }
+      ]
+    },
+    "208": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "金山區"
+        }
+      ]
+    },
+    "209": {
+      "places": [
+        {
+          "city": "連江縣",
+          "district": "南竿鄉"
+        }
+      ]
+    },
+    "210": {
+      "places": [
+        {
+          "city": "連江縣",
+          "district": "北竿鄉"
+        }
+      ]
+    },
+    "211": {
+      "places": [
+        {
+          "city": "連江縣",
+          "district": "莒光鄉"
+        }
+      ]
+    },
+    "212": {
+      "places": [
+        {
+          "city": "連江縣",
+          "district": "東引鄉"
+        }
+      ]
+    },
+    "220": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "板橋區"
+        }
+      ]
+    },
+    "221": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "汐止區"
+        }
+      ]
+    },
+    "222": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "深坑區"
+        }
+      ]
+    },
+    "223": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "石碇區"
+        }
+      ]
+    },
+    "224": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "瑞芳區"
+        }
+      ]
+    },
+    "226": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "平溪區"
+        }
+      ]
+    },
+    "227": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "雙溪區"
+        }
+      ]
+    },
+    "228": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "貢寮區"
+        }
+      ]
+    },
+    "231": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "新店區"
+        }
+      ]
+    },
+    "232": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "坪林區"
+        }
+      ]
+    },
+    "233": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "烏來區"
+        }
+      ]
+    },
+    "234": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "永和區"
+        }
+      ]
+    },
+    "235": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "中和區"
+        }
+      ]
+    },
+    "236": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "土城區"
+        }
+      ]
+    },
+    "237": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "三峽區"
+        }
+      ]
+    },
+    "238": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "樹林區"
+        }
+      ]
+    },
+    "239": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "鶯歌區"
+        }
+      ]
+    },
+    "241": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "三重區"
+        }
+      ]
+    },
+    "242": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "新莊區"
+        }
+      ]
+    },
+    "243": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "泰山區"
+        }
+      ]
+    },
+    "244": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "林口區"
+        }
+      ]
+    },
+    "247": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "蘆洲區"
+        }
+      ]
+    },
+    "248": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "五股區"
+        }
+      ]
+    },
+    "249": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "八里區"
+        }
+      ]
+    },
+    "251": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "淡水區"
+        }
+      ]
+    },
+    "252": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "三芝區"
+        }
+      ]
+    },
+    "253": {
+      "places": [
+        {
+          "city": "新北市",
+          "district": "石門區"
+        }
+      ]
+    },
+    "260": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "宜蘭市"
+        }
+      ]
+    },
+    "261": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "頭城鎮"
+        }
+      ]
+    },
+    "262": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "礁溪鄉"
+        }
+      ]
+    },
+    "263": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "壯圍鄉"
+        }
+      ]
+    },
+    "264": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "員山鄉"
+        }
+      ]
+    },
+    "265": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "羅東鎮"
+        }
+      ]
+    },
+    "266": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "三星鄉"
+        }
+      ]
+    },
+    "267": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "大同鄉"
+        }
+      ]
+    },
+    "268": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "五結鄉"
+        }
+      ]
+    },
+    "269": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "冬山鄉"
+        }
+      ]
+    },
+    "270": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "蘇澳鎮"
+        }
+      ]
+    },
+    "272": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "南澳鄉"
+        }
+      ]
+    },
+    "290": {
+      "places": [
+        {
+          "city": "宜蘭縣",
+          "district": "釣魚臺列嶼"
+        }
+      ]
+    },
+    "300": {
+      "places": [
+        {
+          "city": "新竹市",
+          "district": "北區"
+        },
+        {
+          "city": "新竹市",
+          "district": "東區"
+        },
+        {
+          "city": "新竹市",
+          "district": "香山區"
+        }
+      ]
+    },
+    "302": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "竹北市"
+        }
+      ]
+    },
+    "303": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "湖口鄉"
+        }
+      ]
+    },
+    "304": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "新豐鄉"
+        }
+      ]
+    },
+    "305": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "新埔鎮"
+        }
+      ]
+    },
+    "306": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "關西鎮"
+        }
+      ]
+    },
+    "307": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "芎林鄉"
+        }
+      ]
+    },
+    "308": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "寶山鄉"
+        }
+      ]
+    },
+    "310": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "竹東鎮"
+        }
+      ]
+    },
+    "311": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "五峰鄉"
+        }
+      ]
+    },
+    "312": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "橫山鄉"
+        }
+      ]
+    },
+    "313": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "尖石鄉"
+        }
+      ]
+    },
+    "314": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "北埔鄉"
+        }
+      ]
+    },
+    "315": {
+      "places": [
+        {
+          "city": "新竹縣",
+          "district": "峨眉鄉"
+        }
+      ]
+    },
+    "320": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "中壢區"
+        }
+      ]
+    },
+    "324": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "平鎮區"
+        }
+      ]
+    },
+    "325": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "龍潭區"
+        }
+      ]
+    },
+    "326": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "楊梅區"
+        }
+      ]
+    },
+    "327": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "新屋區"
+        }
+      ]
+    },
+    "328": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "觀音區"
+        }
+      ]
+    },
+    "330": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "桃園區"
+        }
+      ]
+    },
+    "333": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "龜山區"
+        }
+      ]
+    },
+    "334": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "八德區"
+        }
+      ]
+    },
+    "335": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "大溪區"
+        }
+      ]
+    },
+    "336": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "復興區"
+        }
+      ]
+    },
+    "337": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "大園區"
+        }
+      ]
+    },
+    "338": {
+      "places": [
+        {
+          "city": "桃園市",
+          "district": "蘆竹區"
+        }
+      ]
+    },
+    "350": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "竹南鎮"
+        }
+      ]
+    },
+    "351": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "頭份市"
+        }
+      ]
+    },
+    "352": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "三灣鄉"
+        }
+      ]
+    },
+    "353": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "南庄鄉"
+        }
+      ]
+    },
+    "354": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "獅潭鄉"
+        }
+      ]
+    },
+    "356": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "後龍鎮"
+        }
+      ]
+    },
+    "357": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "通霄鎮"
+        }
+      ]
+    },
+    "358": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "苑裡鎮"
+        }
+      ]
+    },
+    "360": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "苗栗市"
+        }
+      ]
+    },
+    "361": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "造橋鄉"
+        }
+      ]
+    },
+    "362": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "頭屋鄉"
+        }
+      ]
+    },
+    "363": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "公館鄉"
+        }
+      ]
+    },
+    "364": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "大湖鄉"
+        }
+      ]
+    },
+    "365": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "泰安鄉"
+        }
+      ]
+    },
+    "366": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "銅鑼鄉"
+        }
+      ]
+    },
+    "367": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "三義鄉"
+        }
+      ]
+    },
+    "368": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "西湖鄉"
+        }
+      ]
+    },
+    "369": {
+      "places": [
+        {
+          "city": "苗栗縣",
+          "district": "卓蘭鎮"
+        }
+      ]
+    },
+    "400": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "中區"
+        }
+      ]
+    },
+    "401": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "東區"
+        }
+      ]
+    },
+    "402": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "南區"
+        }
+      ]
+    },
+    "403": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "西區"
+        }
+      ]
+    },
+    "404": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "北區"
+        }
+      ]
+    },
+    "406": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "北屯區"
+        }
+      ]
+    },
+    "407": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "西屯區"
+        }
+      ]
+    },
+    "408": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "南屯區"
+        }
+      ]
+    },
+    "411": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "太平區"
+        }
+      ]
+    },
+    "412": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "大里區"
+        }
+      ]
+    },
+    "413": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "霧峰區"
+        }
+      ]
+    },
+    "414": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "烏日區"
+        }
+      ]
+    },
+    "420": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "豐原區"
+        }
+      ]
+    },
+    "421": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "后里區"
+        }
+      ]
+    },
+    "422": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "石岡區"
+        }
+      ]
+    },
+    "423": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "東勢區"
+        }
+      ]
+    },
+    "424": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "和平區"
+        }
+      ]
+    },
+    "426": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "新社區"
+        }
+      ]
+    },
+    "427": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "潭子區"
+        }
+      ]
+    },
+    "428": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "大雅區"
+        }
+      ]
+    },
+    "429": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "神岡區"
+        }
+      ]
+    },
+    "432": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "大肚區"
+        }
+      ]
+    },
+    "433": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "沙鹿區"
+        }
+      ]
+    },
+    "434": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "龍井區"
+        }
+      ]
+    },
+    "435": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "梧棲區"
+        }
+      ]
+    },
+    "436": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "清水區"
+        }
+      ]
+    },
+    "437": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "大甲區"
+        }
+      ]
+    },
+    "438": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "外埔區"
+        }
+      ]
+    },
+    "439": {
+      "places": [
+        {
+          "city": "臺中市",
+          "district": "大安區"
+        }
+      ]
+    },
+    "500": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "彰化市"
+        }
+      ]
+    },
+    "502": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "芬園鄉"
+        }
+      ]
+    },
+    "503": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "花壇鄉"
+        }
+      ]
+    },
+    "504": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "秀水鄉"
+        }
+      ]
+    },
+    "505": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "鹿港鎮"
+        }
+      ]
+    },
+    "506": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "福興鄉"
+        }
+      ]
+    },
+    "507": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "線西鄉"
+        }
+      ]
+    },
+    "508": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "和美鎮"
+        }
+      ]
+    },
+    "509": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "伸港鄉"
+        }
+      ]
+    },
+    "510": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "員林市"
+        }
+      ]
+    },
+    "511": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "社頭鄉"
+        }
+      ]
+    },
+    "512": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "永靖鄉"
+        }
+      ]
+    },
+    "513": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "埔心鄉"
+        }
+      ]
+    },
+    "514": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "溪湖鎮"
+        }
+      ]
+    },
+    "515": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "大村鄉"
+        }
+      ]
+    },
+    "516": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "埔鹽鄉"
+        }
+      ]
+    },
+    "520": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "田中鎮"
+        }
+      ]
+    },
+    "521": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "北斗鎮"
+        }
+      ]
+    },
+    "522": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "田尾鄉"
+        }
+      ]
+    },
+    "523": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "埤頭鄉"
+        }
+      ]
+    },
+    "524": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "溪州鄉"
+        }
+      ]
+    },
+    "525": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "竹塘鄉"
+        }
+      ]
+    },
+    "526": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "二林鎮"
+        }
+      ]
+    },
+    "527": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "大城鄉"
+        }
+      ]
+    },
+    "528": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "芳苑鄉"
+        }
+      ]
+    },
+    "530": {
+      "places": [
+        {
+          "city": "彰化縣",
+          "district": "二水鄉"
+        }
+      ]
+    },
+    "540": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "南投市"
+        }
+      ]
+    },
+    "541": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "中寮鄉"
+        }
+      ]
+    },
+    "542": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "草屯鎮"
+        }
+      ]
+    },
+    "544": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "國姓鄉"
+        }
+      ]
+    },
+    "545": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "埔里鎮"
+        }
+      ]
+    },
+    "546": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "仁愛鄉"
+        }
+      ]
+    },
+    "551": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "名間鄉"
+        }
+      ]
+    },
+    "552": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "集集鎮"
+        }
+      ]
+    },
+    "553": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "水里鄉"
+        }
+      ]
+    },
+    "555": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "魚池鄉"
+        }
+      ]
+    },
+    "556": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "信義鄉"
+        }
+      ]
+    },
+    "557": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "竹山鎮"
+        }
+      ]
+    },
+    "558": {
+      "places": [
+        {
+          "city": "南投縣",
+          "district": "鹿谷鄉"
+        }
+      ]
+    },
+    "600": {
+      "places": [
+        {
+          "city": "嘉義市",
+          "district": "東區"
+        },
+        {
+          "city": "嘉義市",
+          "district": "西區"
+        }
+      ]
+    },
+    "602": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "番路鄉"
+        }
+      ]
+    },
+    "603": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "梅山鄉"
+        }
+      ]
+    },
+    "604": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "竹崎鄉"
+        }
+      ]
+    },
+    "605": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "阿里山鄉"
+        }
+      ]
+    },
+    "606": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "中埔鄉"
+        }
+      ]
+    },
+    "607": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "大埔鄉"
+        }
+      ]
+    },
+    "608": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "水上鄉"
+        }
+      ]
+    },
+    "611": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "鹿草鄉"
+        }
+      ]
+    },
+    "612": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "太保市"
+        }
+      ]
+    },
+    "613": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "朴子市"
+        }
+      ]
+    },
+    "614": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "東石鄉"
+        }
+      ]
+    },
+    "615": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "六腳鄉"
+        }
+      ]
+    },
+    "616": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "新港鄉"
+        }
+      ]
+    },
+    "621": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "民雄鄉"
+        }
+      ]
+    },
+    "622": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "大林鎮"
+        }
+      ]
+    },
+    "623": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "溪口鄉"
+        }
+      ]
+    },
+    "624": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "義竹鄉"
+        }
+      ]
+    },
+    "625": {
+      "places": [
+        {
+          "city": "嘉義縣",
+          "district": "布袋鎮"
+        }
+      ]
+    },
+    "630": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "斗南鎮"
+        }
+      ]
+    },
+    "631": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "大埤鄉"
+        }
+      ]
+    },
+    "632": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "虎尾鎮"
+        }
+      ]
+    },
+    "633": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "土庫鎮"
+        }
+      ]
+    },
+    "634": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "褒忠鄉"
+        }
+      ]
+    },
+    "635": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "東勢鄉"
+        }
+      ]
+    },
+    "636": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "臺西鄉"
+        }
+      ]
+    },
+    "637": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "崙背鄉"
+        }
+      ]
+    },
+    "638": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "麥寮鄉"
+        }
+      ]
+    },
+    "640": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "斗六市"
+        }
+      ]
+    },
+    "643": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "林內鄉"
+        }
+      ]
+    },
+    "646": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "古坑鄉"
+        }
+      ]
+    },
+    "647": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "莿桐鄉"
+        }
+      ]
+    },
+    "648": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "西螺鎮"
+        }
+      ]
+    },
+    "649": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "二崙鄉"
+        }
+      ]
+    },
+    "651": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "北港鎮"
+        }
+      ]
+    },
+    "652": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "水林鄉"
+        }
+      ]
+    },
+    "653": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "口湖鄉"
+        }
+      ]
+    },
+    "654": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "四湖鄉"
+        }
+      ]
+    },
+    "655": {
+      "places": [
+        {
+          "city": "雲林縣",
+          "district": "元長鄉"
+        }
+      ]
+    },
+    "700": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "中西區"
+        }
+      ]
+    },
+    "701": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "東區"
+        }
+      ]
+    },
+    "702": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "南區"
+        }
+      ]
+    },
+    "704": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "北區"
+        }
+      ]
+    },
+    "708": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "安平區"
+        }
+      ]
+    },
+    "709": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "安南區"
+        }
+      ]
+    },
+    "710": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "永康區"
+        }
+      ]
+    },
+    "711": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "歸仁區"
+        }
+      ]
+    },
+    "712": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "新化區"
+        }
+      ]
+    },
+    "713": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "左鎮區"
+        }
+      ]
+    },
+    "714": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "玉井區"
+        }
+      ]
+    },
+    "715": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "楠西區"
+        }
+      ]
+    },
+    "716": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "南化區"
+        }
+      ]
+    },
+    "717": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "仁德區"
+        }
+      ]
+    },
+    "718": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "關廟區"
+        }
+      ]
+    },
+    "719": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "龍崎區"
+        }
+      ]
+    },
+    "720": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "官田區"
+        }
+      ]
+    },
+    "721": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "麻豆區"
+        }
+      ]
+    },
+    "722": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "佳里區"
+        }
+      ]
+    },
+    "723": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "西港區"
+        }
+      ]
+    },
+    "724": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "七股區"
+        }
+      ]
+    },
+    "725": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "將軍區"
+        }
+      ]
+    },
+    "726": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "學甲區"
+        }
+      ]
+    },
+    "727": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "北門區"
+        }
+      ]
+    },
+    "730": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "新營區"
+        }
+      ]
+    },
+    "731": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "後壁區"
+        }
+      ]
+    },
+    "732": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "白河區"
+        }
+      ]
+    },
+    "733": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "東山區"
+        }
+      ]
+    },
+    "734": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "六甲區"
+        }
+      ]
+    },
+    "735": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "下營區"
+        }
+      ]
+    },
+    "736": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "柳營區"
+        }
+      ]
+    },
+    "737": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "鹽水區"
+        }
+      ]
+    },
+    "741": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "善化區"
+        }
+      ]
+    },
+    "742": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "大內區"
+        }
+      ]
+    },
+    "743": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "山上區"
+        }
+      ]
+    },
+    "744": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "新市區"
+        }
+      ]
+    },
+    "745": {
+      "places": [
+        {
+          "city": "臺南市",
+          "district": "安定區"
+        }
+      ]
+    },
+    "800": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "新興區"
+        }
+      ]
+    },
+    "801": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "前金區"
+        }
+      ]
+    },
+    "802": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "苓雅區"
+        }
+      ]
+    },
+    "803": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "鹽埕區"
+        }
+      ]
+    },
+    "804": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "鼓山區"
+        }
+      ]
+    },
+    "805": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "旗津區"
+        }
+      ]
+    },
+    "806": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "前鎮區"
+        }
+      ]
+    },
+    "807": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "三民區"
+        }
+      ]
+    },
+    "811": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "楠梓區"
+        }
+      ]
+    },
+    "812": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "小港區"
+        }
+      ]
+    },
+    "813": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "左營區"
+        }
+      ]
+    },
+    "814": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "仁武區"
+        }
+      ]
+    },
+    "815": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "大社區"
+        }
+      ]
+    },
+    "817": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "東沙群島"
+        }
+      ]
+    },
+    "819": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "南沙群島"
+        }
+      ]
+    },
+    "820": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "岡山區"
+        }
+      ]
+    },
+    "821": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "路竹區"
+        }
+      ]
+    },
+    "822": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "阿蓮區"
+        }
+      ]
+    },
+    "823": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "田寮區"
+        }
+      ]
+    },
+    "824": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "燕巢區"
+        }
+      ]
+    },
+    "825": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "橋頭區"
+        }
+      ]
+    },
+    "826": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "梓官區"
+        }
+      ]
+    },
+    "827": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "彌陀區"
+        }
+      ]
+    },
+    "828": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "永安區"
+        }
+      ]
+    },
+    "829": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "湖內區"
+        }
+      ]
+    },
+    "830": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "鳳山區"
+        }
+      ]
+    },
+    "831": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "大寮區"
+        }
+      ]
+    },
+    "832": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "林園區"
+        }
+      ]
+    },
+    "833": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "鳥松區"
+        }
+      ]
+    },
+    "840": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "大樹區"
+        }
+      ]
+    },
+    "842": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "旗山區"
+        }
+      ]
+    },
+    "843": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "美濃區"
+        }
+      ]
+    },
+    "844": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "六龜區"
+        }
+      ]
+    },
+    "845": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "內門區"
+        }
+      ]
+    },
+    "846": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "杉林區"
+        }
+      ]
+    },
+    "847": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "甲仙區"
+        }
+      ]
+    },
+    "848": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "桃源區"
+        }
+      ]
+    },
+    "849": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "那瑪夏區"
+        }
+      ]
+    },
+    "851": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "茂林區"
+        }
+      ]
+    },
+    "852": {
+      "places": [
+        {
+          "city": "高雄市",
+          "district": "茄萣區"
+        }
+      ]
+    },
+    "880": {
+      "places": [
+        {
+          "city": "澎湖縣",
+          "district": "馬公市"
+        }
+      ]
+    },
+    "881": {
+      "places": [
+        {
+          "city": "澎湖縣",
+          "district": "西嶼鄉"
+        }
+      ]
+    },
+    "882": {
+      "places": [
+        {
+          "city": "澎湖縣",
+          "district": "望安鄉"
+        }
+      ]
+    },
+    "883": {
+      "places": [
+        {
+          "city": "澎湖縣",
+          "district": "七美鄉"
+        }
+      ]
+    },
+    "884": {
+      "places": [
+        {
+          "city": "澎湖縣",
+          "district": "白沙鄉"
+        }
+      ]
+    },
+    "885": {
+      "places": [
+        {
+          "city": "澎湖縣",
+          "district": "湖西鄉"
+        }
+      ]
+    },
+    "890": {
+      "places": [
+        {
+          "city": "金門縣",
+          "district": "金沙鎮"
+        }
+      ]
+    },
+    "891": {
+      "places": [
+        {
+          "city": "金門縣",
+          "district": "金湖鎮"
+        }
+      ]
+    },
+    "892": {
+      "places": [
+        {
+          "city": "金門縣",
+          "district": "金寧鄉"
+        }
+      ]
+    },
+    "893": {
+      "places": [
+        {
+          "city": "金門縣",
+          "district": "金城鎮"
+        }
+      ]
+    },
+    "894": {
+      "places": [
+        {
+          "city": "金門縣",
+          "district": "烈嶼鄉"
+        }
+      ]
+    },
+    "896": {
+      "places": [
+        {
+          "city": "金門縣",
+          "district": "烏坵鄉"
+        }
+      ]
+    },
+    "900": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "屏東市"
+        }
+      ]
+    },
+    "901": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "三地門鄉"
+        }
+      ]
+    },
+    "902": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "霧臺鄉"
+        }
+      ]
+    },
+    "903": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "瑪家鄉"
+        }
+      ]
+    },
+    "904": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "九如鄉"
+        }
+      ]
+    },
+    "905": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "里港鄉"
+        }
+      ]
+    },
+    "906": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "高樹鄉"
+        }
+      ]
+    },
+    "907": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "鹽埔鄉"
+        }
+      ]
+    },
+    "908": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "長治鄉"
+        }
+      ]
+    },
+    "909": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "麟洛鄉"
+        }
+      ]
+    },
+    "911": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "竹田鄉"
+        }
+      ]
+    },
+    "912": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "內埔鄉"
+        }
+      ]
+    },
+    "913": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "萬丹鄉"
+        }
+      ]
+    },
+    "920": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "潮州鎮"
+        }
+      ]
+    },
+    "921": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "泰武鄉"
+        }
+      ]
+    },
+    "922": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "來義鄉"
+        }
+      ]
+    },
+    "923": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "萬巒鄉"
+        }
+      ]
+    },
+    "924": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "崁頂鄉"
+        }
+      ]
+    },
+    "925": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "新埤鄉"
+        }
+      ]
+    },
+    "926": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "南州鄉"
+        }
+      ]
+    },
+    "927": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "林邊鄉"
+        }
+      ]
+    },
+    "928": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "東港鎮"
+        }
+      ]
+    },
+    "929": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "琉球鄉"
+        }
+      ]
+    },
+    "931": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "佳冬鄉"
+        }
+      ]
+    },
+    "932": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "新園鄉"
+        }
+      ]
+    },
+    "940": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "枋寮鄉"
+        }
+      ]
+    },
+    "941": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "枋山鄉"
+        }
+      ]
+    },
+    "942": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "春日鄉"
+        }
+      ]
+    },
+    "943": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "獅子鄉"
+        }
+      ]
+    },
+    "944": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "車城鄉"
+        }
+      ]
+    },
+    "945": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "牡丹鄉"
+        }
+      ]
+    },
+    "946": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "恆春鎮"
+        }
+      ]
+    },
+    "947": {
+      "places": [
+        {
+          "city": "屏東縣",
+          "district": "滿州鄉"
+        }
+      ]
+    },
+    "950": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "臺東市"
+        }
+      ]
+    },
+    "951": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "綠島鄉"
+        }
+      ]
+    },
+    "952": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "蘭嶼鄉"
+        }
+      ]
+    },
+    "953": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "延平鄉"
+        }
+      ]
+    },
+    "954": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "卑南鄉"
+        }
+      ]
+    },
+    "955": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "鹿野鄉"
+        }
+      ]
+    },
+    "956": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "關山鎮"
+        }
+      ]
+    },
+    "957": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "海端鄉"
+        }
+      ]
+    },
+    "958": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "池上鄉"
+        }
+      ]
+    },
+    "959": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "東河鄉"
+        }
+      ]
+    },
+    "961": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "成功鎮"
+        }
+      ]
+    },
+    "962": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "長濱鄉"
+        }
+      ]
+    },
+    "963": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "太麻里鄉"
+        }
+      ]
+    },
+    "964": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "金峰鄉"
+        }
+      ]
+    },
+    "965": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "大武鄉"
+        }
+      ]
+    },
+    "966": {
+      "places": [
+        {
+          "city": "臺東縣",
+          "district": "達仁鄉"
+        }
+      ]
+    },
+    "970": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "花蓮市"
+        }
+      ]
+    },
+    "971": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "新城鄉"
+        }
+      ]
+    },
+    "972": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "秀林鄉"
+        }
+      ]
+    },
+    "973": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "吉安鄉"
+        }
+      ]
+    },
+    "974": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "壽豐鄉"
+        }
+      ]
+    },
+    "975": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "鳳林鎮"
+        }
+      ]
+    },
+    "976": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "光復鄉"
+        }
+      ]
+    },
+    "977": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "豐濱鄉"
+        }
+      ]
+    },
+    "978": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "瑞穗鄉"
+        }
+      ]
+    },
+    "979": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "萬榮鄉"
+        }
+      ]
+    },
+    "981": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "玉里鎮"
+        }
+      ]
+    },
+    "982": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "卓溪鄉"
+        }
+      ]
+    },
+    "983": {
+      "places": [
+        {
+          "city": "花蓮縣",
+          "district": "富里鄉"
+        }
+      ]
+    }
+  }
+}

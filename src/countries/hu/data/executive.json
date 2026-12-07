@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Sándor Palace and the Prime Minister's Office; verified 7 December 2026",
+  "note": "The President and Prime Minister are listed. The cabinet is not included.",
+  "officials": [
+    {
+      "name": "András Baka",
+      "role": "President of Hungary",
+      "party": "Independent",
+      "sourceUrl": "https://www.sandorpalota.hu/"
+    },
+    {
+      "name": "Péter Magyar",
+      "role": "Prime Minister of Hungary",
+      "party": "TISZA",
+      "sourceUrl": "https://miniszterelnok.hu/"
+    }
+  ]
+}

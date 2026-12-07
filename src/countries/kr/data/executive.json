@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Office of the President and the Prime Minister's Office; verified 7 December 2026",
+  "note": "The President and Prime Minister are listed. The cabinet is not included.",
+  "officials": [
+    {
+      "name": "Lee Jae-myung",
+      "role": "President of South Korea",
+      "party": "Democratic Party",
+      "sourceUrl": "https://www.president.go.kr/"
+    },
+    {
+      "name": "Han Seong-sook",
+      "role": "Prime Minister of South Korea",
+      "party": "Independent",
+      "sourceUrl": "https://www.opm.go.kr/"
+    }
+  ]
+}

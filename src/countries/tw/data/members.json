@@ -1,0 +1,1024 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "OpenSanctions tw_legislature, aggregated from the official Legislative Yuan roster",
+  "note": "113 sitting members of the 11th Legislative Yuan: 73 district, 34 national proportional and 6 indigenous seats.",
+  "members": [
+    {
+      "id": "tw:ly:Q137878881",
+      "name": "邱慧洳",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Taiwan People's Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q124293469",
+      "name": "翁曉玲",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8347775",
+      "name": "Chiu Yi Ying",
+      "constituency": "高雄市第1選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "高雄市"
+    },
+    {
+      "id": "tw:ly:Q8349723",
+      "name": "Lee Kun-Tse",
+      "constituency": "高雄市第5選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "高雄市"
+    },
+    {
+      "id": "tw:ly:Q8349768",
+      "name": "Daihua Lin",
+      "constituency": "高雄市第4選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "高雄市"
+    },
+    {
+      "id": "tw:ly:Q24838336",
+      "name": "YU HAO",
+      "constituency": "南投縣第2選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "南投縣"
+    },
+    {
+      "id": "tw:ly:Q55696463",
+      "name": "吳沛憶",
+      "constituency": "臺北市第5選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺北市"
+    },
+    {
+      "id": "tw:ly:Q19825797",
+      "name": "賴瑞隆",
+      "constituency": "高雄市第8選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "高雄市"
+    },
+    {
+      "id": "tw:ly:Q132743596",
+      "name": "劉書彬",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Taiwan People's Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8277906",
+      "name": "謝龍介",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q85885106",
+      "name": "CHENPEI-YU",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q137917659",
+      "name": "HUNGYU-SHIANG",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Taiwan People's Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q47673767",
+      "name": "李柏毅",
+      "constituency": "高雄市第3選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "高雄市"
+    },
+    {
+      "id": "tw:ly:Q56025529",
+      "name": "黃捷",
+      "constituency": "高雄市第6選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "高雄市"
+    },
+    {
+      "id": "tw:ly:Q85352105",
+      "name": "王正旭",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8349077",
+      "name": "Hsu Chih-Chieh",
+      "constituency": "高雄市第7選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "高雄市"
+    },
+    {
+      "id": "tw:ly:Q124412278",
+      "name": "林月琴",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8348633",
+      "name": "黃仁杼",
+      "constituency": "平地原住民選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "indigenous",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8350686",
+      "name": "楊曜",
+      "constituency": "澎湖縣選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "澎湖縣"
+    },
+    {
+      "id": "tw:ly:Q8350180",
+      "name": "Shen Fa-Hui",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8279858",
+      "name": "MaWen-Chun",
+      "constituency": "南投縣第1選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "南投縣"
+    },
+    {
+      "id": "tw:ly:Q137878879",
+      "name": "蔡春綢",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Taiwan People's Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8350455",
+      "name": "Wu Szu-Yao",
+      "constituency": "臺北市第1選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺北市"
+    },
+    {
+      "id": "tw:ly:Q8273082",
+      "name": "Chen Hsueh-Sheng",
+      "constituency": "連江縣選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "連江縣"
+    },
+    {
+      "id": "tw:ly:Q30946589",
+      "name": "LAI HUI-YUAN",
+      "constituency": "臺南市第1選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺南市"
+    },
+    {
+      "id": "tw:ly:Q8279212",
+      "name": "張嘉郡",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q124293466",
+      "name": "邱若華",
+      "constituency": "桃園市第6選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "桃園市"
+    },
+    {
+      "id": "tw:ly:Q56283483",
+      "name": "林沛祥",
+      "constituency": "基隆市選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "基隆市"
+    },
+    {
+      "id": "tw:ly:Q8350478",
+      "name": "吳秉叡",
+      "constituency": "新北市第4選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q19825673",
+      "name": "Lin Chun-Hsien",
+      "constituency": "臺南市第5選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺南市"
+    },
+    {
+      "id": "tw:ly:Q8350279",
+      "name": "蔡其昌",
+      "constituency": "臺中市第1選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺中市"
+    },
+    {
+      "id": "tw:ly:Q17027222",
+      "name": "鄭天財Sra Kacaw",
+      "constituency": "平地原住民選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "indigenous",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q78116451",
+      "name": "HSIEH YI-FONG",
+      "constituency": "彰化縣第3選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "彰化縣"
+    },
+    {
+      "id": "tw:ly:Q8278820",
+      "name": "Yen Kuan-Heng",
+      "constituency": "臺中市第2選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺中市"
+    },
+    {
+      "id": "tw:ly:Q28417359",
+      "name": "洪孟楷",
+      "constituency": "新北市第1選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q8275493",
+      "name": "Lai Shyh-Bao",
+      "constituency": "臺北市第8選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺北市"
+    },
+    {
+      "id": "tw:ly:Q8954159",
+      "name": "范雲",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q56259834",
+      "name": "牛煦庭",
+      "constituency": "桃園市第1選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "桃園市"
+    },
+    {
+      "id": "tw:ly:Q124293475",
+      "name": "LU Hsien-Yi",
+      "constituency": "山地原住民選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "indigenous",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q50063892",
+      "name": "陳俊宇",
+      "constituency": "宜蘭縣選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "宜蘭縣"
+    },
+    {
+      "id": "tw:ly:Q8357162",
+      "name": "林淑芬",
+      "constituency": "新北市第2選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q8350388",
+      "name": "蔡易餘",
+      "constituency": "嘉義縣第1選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "嘉義縣"
+    },
+    {
+      "id": "tw:ly:Q15914861",
+      "name": "徐巧芯",
+      "constituency": "臺北市第7選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺北市"
+    },
+    {
+      "id": "tw:ly:Q15933742",
+      "name": "蘇清泉",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q67934538",
+      "name": "WanMei-Ling",
+      "constituency": "桃園市第4選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "桃園市"
+    },
+    {
+      "id": "tw:ly:Q117746504",
+      "name": "許宇甄",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q9342208",
+      "name": "Hsu Chung-Hsin",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Taiwan People's Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8956378",
+      "name": "Fu Kun-Chi",
+      "constituency": "花蓮縣選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "花蓮縣"
+    },
+    {
+      "id": "tw:ly:Q85881335",
+      "name": "LinChu-Yin",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q85879854",
+      "name": "ChangChih-Lun",
+      "constituency": "新北市第8選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q709508",
+      "name": "王定宇",
+      "constituency": "臺南市第6選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺南市"
+    },
+    {
+      "id": "tw:ly:Q8350423",
+      "name": "Wang Shih-Cheng",
+      "constituency": "臺北市第2選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺北市"
+    },
+    {
+      "id": "tw:ly:Q67934535",
+      "name": "LinSzu-Ming",
+      "constituency": "新竹縣第2選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新竹縣"
+    },
+    {
+      "id": "tw:ly:Q123690163",
+      "name": "LIAOWEI-HSIANG",
+      "constituency": "臺中市第4選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺中市"
+    },
+    {
+      "id": "tw:ly:Q30941045",
+      "name": "Lu Ming-Che",
+      "constituency": "桃園市第3選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "桃園市"
+    },
+    {
+      "id": "tw:ly:Q121904956",
+      "name": "丁學忠",
+      "constituency": "雲林縣第1選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "雲林縣"
+    },
+    {
+      "id": "tw:ly:Q9067119",
+      "name": "王鴻薇",
+      "constituency": "臺北市第3選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺北市"
+    },
+    {
+      "id": "tw:ly:Q120696852",
+      "name": "黃建賓",
+      "constituency": "臺東縣選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺東縣"
+    },
+    {
+      "id": "tw:ly:Q19653988",
+      "name": "陳素月",
+      "constituency": "彰化縣第4選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "彰化縣"
+    },
+    {
+      "id": "tw:ly:Q20063502",
+      "name": "LEE YEN HSIU",
+      "constituency": "臺北市第4選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺北市"
+    },
+    {
+      "id": "tw:ly:Q78123037",
+      "name": "LohMeei-Ling",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q697862",
+      "name": "高金素梅",
+      "constituency": "山地原住民選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "indigenous",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q137878882",
+      "name": "王安祥",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Taiwan People's Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8974428",
+      "name": "鄭正鈐",
+      "constituency": "新竹市選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新竹市"
+    },
+    {
+      "id": "tw:ly:Q9355126",
+      "name": "Kuo Yu Ching",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8275203",
+      "name": "LIN TE FU",
+      "constituency": "新北市第9選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q8274095",
+      "name": "Kuo-Yu Han",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q60994502",
+      "name": "陳冠廷",
+      "constituency": "嘉義縣第2選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "嘉義縣"
+    },
+    {
+      "id": "tw:ly:Q8278752",
+      "name": "YANGCHIUNG-YING",
+      "constituency": "臺中市第3選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺中市"
+    },
+    {
+      "id": "tw:ly:Q60994406",
+      "name": "王義川",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q6393270",
+      "name": "KerChien-Ming",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q7198343",
+      "name": "陳瑩",
+      "constituency": "平地原住民選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "indigenous",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8279716",
+      "name": "LO CHIH CHIANG",
+      "constituency": "臺北市第6選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺北市"
+    },
+    {
+      "id": "tw:ly:Q8279603",
+      "name": "Chiang Chi-Chen",
+      "constituency": "臺中市第8選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺中市"
+    },
+    {
+      "id": "tw:ly:Q8351019",
+      "name": "ChuangJui-Hsiung",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8351814",
+      "name": "Chung Chia-Pin",
+      "constituency": "屏東縣第1選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "屏東縣"
+    },
+    {
+      "id": "tw:ly:Q78117354",
+      "name": "Ting-Wei Lo",
+      "constituency": "臺中市第6選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺中市"
+    },
+    {
+      "id": "tw:ly:Q96156873",
+      "name": "SHENPAO-YANG",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q28416376",
+      "name": "Ko Chih-En",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q48896684",
+      "name": "陳玉珍",
+      "constituency": "金門縣選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "金門縣"
+    },
+    {
+      "id": "tw:ly:Q8275466",
+      "name": "羅明才",
+      "constituency": "新北市第11選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q50067722",
+      "name": "Chen Hsiu-Pao",
+      "constituency": "彰化縣第1選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "彰化縣"
+    },
+    {
+      "id": "tw:ly:Q124293467",
+      "name": "Ngalim Tiunn",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q50086854",
+      "name": "CHIUCHENG-CHUN",
+      "constituency": "苗栗縣第2選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "苗栗縣"
+    },
+    {
+      "id": "tw:ly:Q24832900",
+      "name": "LEE KUEN-CHENG",
+      "constituency": "新北市第3選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q124293471",
+      "name": "林倩綺",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8348788",
+      "name": "Ho Hsin-Chun",
+      "constituency": "臺中市第7選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺中市"
+    },
+    {
+      "id": "tw:ly:Q21055059",
+      "name": "WuTsung-Hsien",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q81840652",
+      "name": "WuLi-Hua",
+      "constituency": "山地原住民選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "indigenous",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q16926972",
+      "name": "CHENCHING-Lung",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Taiwan People's Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q22774447",
+      "name": "葛如鈞",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q78123040",
+      "name": "WangMei-Hui",
+      "constituency": "嘉義市選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "嘉義市"
+    },
+    {
+      "id": "tw:ly:Q19849414",
+      "name": "吳琪銘",
+      "constituency": "新北市第10選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q10919979",
+      "name": "LUYU-LING",
+      "constituency": "桃園市第5選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "桃園市"
+    },
+    {
+      "id": "tw:ly:Q8347718",
+      "name": "Chiu Chih-Wei",
+      "constituency": "高雄市第2選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "高雄市"
+    },
+    {
+      "id": "tw:ly:Q8347820",
+      "name": "陳亭妃",
+      "constituency": "臺南市第3選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺南市"
+    },
+    {
+      "id": "tw:ly:Q123329291",
+      "name": "涂權吉",
+      "constituency": "桃園市第2選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "桃園市"
+    },
+    {
+      "id": "tw:ly:Q8273248",
+      "name": "CHEN CHAO MING",
+      "constituency": "苗栗縣第1選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "苗栗縣"
+    },
+    {
+      "id": "tw:ly:Q124293470",
+      "name": "陳菁徽",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q19825781",
+      "name": "Su Chiao-Hui",
+      "constituency": "新北市第5選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q65061339",
+      "name": "葉元之",
+      "constituency": "新北市第7選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q15905278",
+      "name": "林宜瑾",
+      "constituency": "臺南市第4選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺南市"
+    },
+    {
+      "id": "tw:ly:Q8349646",
+      "name": "Liu Chien-Kuo",
+      "constituency": "雲林縣第2選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "雲林縣"
+    },
+    {
+      "id": "tw:ly:Q8349282",
+      "name": "黃秀芳",
+      "constituency": "彰化縣第2選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "彰化縣"
+    },
+    {
+      "id": "tw:ly:Q123329146",
+      "name": "徐富癸",
+      "constituency": "屏東縣第2選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "屏東縣"
+    },
+    {
+      "id": "tw:ly:Q85885131",
+      "name": "陳昭姿",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Taiwan People's Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q8350806",
+      "name": "張宏陸",
+      "constituency": "新北市第6選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    },
+    {
+      "id": "tw:ly:Q22100706",
+      "name": "郭國文",
+      "constituency": "臺南市第2選舉區",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺南市"
+    },
+    {
+      "id": "tw:ly:Q22774561",
+      "name": "HUANG CHIEN HAO",
+      "constituency": "臺中市第5選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "臺中市"
+    },
+    {
+      "id": "tw:ly:Q8279711",
+      "name": "YU MIN WANG",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q9141091",
+      "name": "徐欣瑩",
+      "constituency": "新竹縣第1選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新竹縣"
+    },
+    {
+      "id": "tw:ly:Q16239618",
+      "name": "陳永康",
+      "constituency": "全國不分區及僑居國外國民",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "national",
+      "city": null
+    },
+    {
+      "id": "tw:ly:Q85879615",
+      "name": "廖先翔",
+      "constituency": "新北市第12選舉區",
+      "party": "Kuomintang",
+      "sourceUrl": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=112",
+      "kind": "district",
+      "city": "新北市"
+    }
+  ]
+}

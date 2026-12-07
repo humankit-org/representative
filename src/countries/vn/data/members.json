@@ -1,0 +1,4507 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Official 16th National Assembly roster (Resolution 232/NQ-HDBCQG, 21 March 2026, quochoi.vn)",
+  "note": "500 deputies elected on 15 March 2026 for the 2026–2031 term, from 182 multi-member constituencies in 34 provinces and cities. The official roster does not list party affiliation; the election result was 482 Communist Party deputies and 18 independents.",
+  "members": [
+    {
+      "id": "vn:na:to-lam-01",
+      "name": "Tô Lâm",
+      "dob": "10/7/1957",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luu-nam-tien-01",
+      "name": "Lưu Nam Tiến",
+      "dob": "19/8/1975",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-hoang-truong-01",
+      "name": "Nguyễn Hoàng Trường",
+      "dob": "13/10/1981",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-viet-anh-01",
+      "name": "Trần Việt Anh",
+      "dob": "22/10/1975",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:duong-minh-anh-01",
+      "name": "Dương Minh Ánh",
+      "dob": "01/9/1975",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:huynh-quyet-thang-01",
+      "name": "Huỳnh Quyết Thắng",
+      "dob": "24/5/1967",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-kim-anh-01",
+      "name": "Lê Kim Anh",
+      "dob": "07/01/1975",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-hong-chuong-01",
+      "name": "Nguyễn Thị Hồng Chương",
+      "dob": "19/5/1979",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-lan-hieu-01",
+      "name": "Nguyễn Lân Hiếu",
+      "dob": "14/9/1972",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phung-thi-hong-ha-01",
+      "name": "Phùng Thị Hồng Hà",
+      "dob": "01/5/1971",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ho-sy-hung-01",
+      "name": "Hồ Sỹ Hùng",
+      "dob": "14/4/1968",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-xuan-ky-01",
+      "name": "Nguyễn Xuân Kỳ",
+      "dob": "15/4/1975",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-hong-ha-01",
+      "name": "Lê Hồng Hà",
+      "dob": "20/02/1972",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-nhi-ha-01",
+      "name": "Trần Thị Nhị Hà",
+      "dob": "25/11/1973",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-hoai-son-01",
+      "name": "Bùi Hoài Sơn",
+      "dob": "24/10/1975",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thanh-ha-01",
+      "name": "Trần Thanh Hà",
+      "dob": "27/4/1975",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:duong-duc-hai-01",
+      "name": "Dương Đức Hải",
+      "dob": "13/3/1977",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dang-minh-chau-hoa-thuong-thich-bao-nghiem-01",
+      "name": "Đặng Minh Châu (Hòa Thượng Thích Bảo Nghiêm)",
+      "dob": "27/12/1956",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thu-dung-01",
+      "name": "Nguyễn Thị Thu Dung",
+      "dob": "04/8/1969",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-minh-son-01",
+      "name": "Hoàng Minh Sơn",
+      "dob": "25/9/1969",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-ngoc-viet-01",
+      "name": "Nguyễn Ngọc Việt",
+      "dob": "02/8/1981",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-lan-01",
+      "name": "Nguyễn Thị Lan",
+      "dob": "10/5/1974",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-phuong-thuy-01",
+      "name": "Nguyễn Phương Thủy",
+      "dob": "18/9/1974",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:to-huy-vu-01",
+      "name": "Tô Huy Vũ",
+      "dob": "01/6/1980",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-thang-01",
+      "name": "Nguyễn Văn Thắng",
+      "dob": "14/01/1979",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ta-dinh-thi-01",
+      "name": "Tạ Đình Thi",
+      "dob": "24/9/1973",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-tuyen-01",
+      "name": "Nguyễn Thị Tuyến",
+      "dob": "25/7/1971",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-duy-ngoc-01",
+      "name": "Nguyễn Duy Ngọc",
+      "dob": "27/8/1964",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:lam-thi-phuong-thanh-01",
+      "name": "Lâm Thị Phương Thanh",
+      "dob": "26/7/1967",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-nhat-thanh-01",
+      "name": "Lê Nhật Thành",
+      "dob": "07/8/1975",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:do-duc-hong-ha-01",
+      "name": "Đỗ Đức Hồng Hà",
+      "dob": "30/8/1969",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-kim-son-01",
+      "name": "Nguyễn Kim Sơn",
+      "dob": "18/11/1966",
+      "province": "Hà Nội",
+      "provinceKey": "HA NOI",
+      "provinceEn": "Hanoi",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-the-duy-79",
+      "name": "Nguyễn Thế Duy",
+      "dob": "06/01/1994",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-huy-khanh-79",
+      "name": "Vũ Huy Khánh",
+      "dob": "02/7/1974",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vo-van-minh-79",
+      "name": "Võ Văn Minh",
+      "dob": "10/12/1972",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-rien-linh-muc-nguyen-van-rien-79",
+      "name": "Nguyễn Văn Riễn (Linh Mục Nguyễn Văn Riễn)",
+      "dob": "20/12/1955",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tao-duc-thang-79",
+      "name": "Tào Đức Thắng",
+      "dob": "15/7/1973",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-pham-duy-trang-79",
+      "name": "Nguyễn Phạm Duy Trang",
+      "dob": "26/01/1982",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ta-van-dep-79",
+      "name": "Tạ Văn Đẹp",
+      "dob": "31/12/1975",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:truong-thi-bich-hanh-79",
+      "name": "Trương Thị Bích Hạnh",
+      "dob": "28/10/1975",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-van-kham-79",
+      "name": "Lê Văn Khảm",
+      "dob": "20/3/1969",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-khanh-hai-79",
+      "name": "Lê Khánh Hải",
+      "dob": "27/5/1966",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-ngoc-son-79",
+      "name": "Lê Ngọc Sơn",
+      "dob": "16/02/1972",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-trung-79",
+      "name": "Nguyễn Thành Trung",
+      "dob": "14/3/1976",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vo-ngoc-thanh-truc-79",
+      "name": "Võ Ngọc Thanh Trúc",
+      "dob": "27/02/1981",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:duong-minh-tuan-79",
+      "name": "Dương Minh Tuấn",
+      "dob": "24/11/1974",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:do-duc-hien-79",
+      "name": "Đỗ Đức Hiển",
+      "dob": "14/9/1977",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-luu-quang-79",
+      "name": "Trần Lưu Quang",
+      "dob": "30/8/1967",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-vu-trung-79",
+      "name": "Nguyễn Vũ Trung",
+      "dob": "25/01/1972",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-van-dong-79",
+      "name": "Lê Văn Đông",
+      "dob": "16/4/1975",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-quang-manh-79",
+      "name": "Lê Quang Mạnh",
+      "dob": "14/4/1974",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-anh-tuan-79",
+      "name": "Trần Anh Tuấn",
+      "dob": "02/7/1974",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-minh-duc-79",
+      "name": "Nguyễn Minh Đức",
+      "dob": "19/7/1969",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-trong-nhan-79",
+      "name": "Phạm Trọng Nhân",
+      "dob": "20/3/1972",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:truong-minh-huy-vu-79",
+      "name": "Trương Minh Huy Vũ",
+      "dob": "17/5/1984",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-quoc-hung-79",
+      "name": "Lê Quốc Hùng",
+      "dob": "20/8/1966",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trieu-le-khanh-79",
+      "name": "Triệu Lệ Khánh",
+      "dob": "03/8/1977",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-hoang-ngan-79",
+      "name": "Trần Hoàng Ngân",
+      "dob": "26/10/1964",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-hong-hanh-79",
+      "name": "Nguyễn Thị Hồng Hạnh",
+      "dob": "11/01/1974",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-van-thanh-79",
+      "name": "Phạm Văn Thanh",
+      "dob": "08/12/1972",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-dieu-thuy-79",
+      "name": "Trần Thị Diệu Thúy",
+      "dob": "08/3/1977",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thanh-mai-79",
+      "name": "Nguyễn Thị Thanh Mai",
+      "dob": "01/12/1974",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vo-hoang-ngan-79",
+      "name": "Võ Hoàng Ngân",
+      "dob": "08/8/1978",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-than-79",
+      "name": "Nguyễn Văn Thân",
+      "dob": "02/02/1955",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thanh-man-79",
+      "name": "Trần Thanh Mẫn",
+      "dob": "12/8/1962",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:duong-van-thang-79",
+      "name": "Dương Văn Thăng",
+      "dob": "08/3/1969",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-tung-79",
+      "name": "Nguyễn Thanh Tùng",
+      "dob": "11/6/1974",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:do-thanh-binh-79",
+      "name": "Đỗ Thanh Bình",
+      "dob": "15/3/1967",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-khanh-phong-lan-79",
+      "name": "Phạm Khánh Phong Lan",
+      "dob": "17/5/1970",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-sang-79",
+      "name": "Nguyễn Thanh Sang",
+      "dob": "09/10/1969",
+      "province": "Hồ Chí Minh",
+      "provinceKey": "HO CHI MINH",
+      "provinceEn": "Ho Chi Minh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-ngoc-chau-31",
+      "name": "Lê Ngọc Châu",
+      "dob": "26/01/1972",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-minh-hung-31",
+      "name": "Lê Minh Hưng",
+      "dob": "11/12/1970",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-trung-thanh-31",
+      "name": "Bùi Trung Thành",
+      "dob": "10/10/1976",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-xuan-hai-31",
+      "name": "Bùi Xuân Hải",
+      "dob": "28/02/1972",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-manh-hung-31",
+      "name": "Lê Mạnh Hùng",
+      "dob": "24/10/1973",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-thu-xanh-31",
+      "name": "Phạm Thu Xanh",
+      "dob": "20/10/1965",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:to-dinh-son-31",
+      "name": "Tô Đình Sơn",
+      "dob": "19/10/1972",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:la-thanh-tan-31",
+      "name": "Lã Thanh Tân",
+      "dob": "02/10/1967",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-mai-thoa-31",
+      "name": "Nguyễn Thị Mai Thoa",
+      "dob": "05/7/1974",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-thuy-chinh-31",
+      "name": "Phạm Thúy Chinh",
+      "dob": "15/01/1970",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-trung-31",
+      "name": "Nguyễn Thành Trung",
+      "dob": "29/02/1976",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:don-tuan-phong-31",
+      "name": "Đôn Tuấn Phong",
+      "dob": "27/7/1970",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-van-tuyen-31",
+      "name": "Hoàng Văn Tuyên",
+      "dob": "16/3/1975",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-tri-vu-31",
+      "name": "Lê Trí Vũ",
+      "dob": "07/10/1978",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-hai-ha-31",
+      "name": "Trần Thị Hải Hà",
+      "dob": "01/11/1978",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-lan-phuong-31",
+      "name": "Trần Lan Phương",
+      "dob": "06/11/1975",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-van-tien-31",
+      "name": "Vũ Văn Tiến",
+      "dob": "06/10/1982",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-viet-nga-31",
+      "name": "Nguyễn Thị Việt Nga",
+      "dob": "29/9/1976",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-ngoc-son-31",
+      "name": "Nguyễn Ngọc Sơn",
+      "dob": "25/5/1975",
+      "province": "Hải Phòng",
+      "provinceKey": "HAI PHONG",
+      "provinceEn": "Haiphong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-duy-anh-48",
+      "name": "Phan Duy Anh",
+      "dob": "15/12/1980",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-manh-huy-48",
+      "name": "Trần Mạnh Huy",
+      "dob": "23/01/1973",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-cam-tu-48",
+      "name": "Trần Cẩm Tú",
+      "dob": "25/8/1961",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-dai-dong-48",
+      "name": "Nguyễn Đại Đồng",
+      "dob": "13/10/1979",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-duy-minh-48",
+      "name": "Nguyễn Duy Minh",
+      "dob": "26/7/1982",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-ngoc-quang-48",
+      "name": "Lê Ngọc Quang",
+      "dob": "21/01/1974",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-xuan-nghiem-48",
+      "name": "Nguyễn Xuân Nghiêm",
+      "dob": "20/5/1986",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vuong-quoc-thang-48",
+      "name": "Vương Quốc Thắng",
+      "dob": "14/5/1975",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ta-van-ha-48",
+      "name": "Tạ Văn Hạ",
+      "dob": "24/01/1970",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-thi-thuy-linh-48",
+      "name": "Phan Thị Thúy Linh",
+      "dob": "24/01/1978",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-khanh-ngoc-48",
+      "name": "Nguyễn Khánh Ngọc",
+      "dob": "02/9/1964",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-phi-hung-48",
+      "name": "Nguyễn Phi Hùng",
+      "dob": "22/02/1978",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-hai-long-48",
+      "name": "Nguyễn Hải Long",
+      "dob": "20/02/1976",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-anh-tuan-48",
+      "name": "Nguyễn Anh Tuấn",
+      "dob": "26/11/1979",
+      "province": "Đà Nẵng",
+      "provinceKey": "DA NANG",
+      "provinceEn": "Da Nang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-anh-cong-92",
+      "name": "Hoàng Anh Công",
+      "dob": "28/3/1971",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:huynh-van-hung-92",
+      "name": "Huỳnh Văn Hung",
+      "dob": "17/10/1975",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-quang-tung-92",
+      "name": "Lê Quang Tùng",
+      "dob": "30/10/1971",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-manh-hung-92",
+      "name": "Nguyễn Mạnh Hùng",
+      "dob": "15/7/1975",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dao-chi-nghia-92",
+      "name": "Đào Chí Nghĩa",
+      "dob": "12/6/1982",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-kieu-anh-tho-92",
+      "name": "Phạm Kiều Anh Thơ",
+      "dob": "20/12/1987",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-tuan-anh-92",
+      "name": "Nguyễn Tuấn Anh",
+      "dob": "11/8/1975",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-danh-hiep-92",
+      "name": "Vũ Danh Hiệp",
+      "dob": "09/6/1981",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-duc-thang-92",
+      "name": "Trần Đức Thắng",
+      "dob": "11/8/1973",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thi-thanh-lam-92",
+      "name": "Lê Thị Thanh Lam",
+      "dob": "30/11/1974",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-minh-nam-92",
+      "name": "Lê Minh Nam",
+      "dob": "28/02/1975",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-phuong-92",
+      "name": "Nguyễn Thanh Phương",
+      "dob": "03/4/1965",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trieu-thi-ngoc-diem-92",
+      "name": "Triệu Thị Ngọc Diễm",
+      "dob": "02/02/1985",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-thanh-tung-92",
+      "name": "Hoàng Thanh Tùng",
+      "dob": "25/12/1966",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:to-ai-vang-92",
+      "name": "Tô Ái Vang",
+      "dob": "29/5/1975",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ly-duc-thuong-toa-ly-minh-duc-92",
+      "name": "Lý Đức (Thượng Tọa Lý Minh Đức)",
+      "dob": "24/4/1970",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-thi-minh-hue-92",
+      "name": "Phạm Thị Minh Huệ",
+      "dob": "02/3/1984",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:lam-van-man-92",
+      "name": "Lâm Văn Mẫn",
+      "dob": "10/12/1970",
+      "province": "Cần Thơ",
+      "provinceKey": "CAN THO",
+      "provinceEn": "Can Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-hai-nam-46",
+      "name": "Nguyễn Hải Nam",
+      "dob": "02/10/1977",
+      "province": "Huế",
+      "provinceKey": "HUE",
+      "provinceEn": "Hue",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-suu-nguyen-thi-huong-ke-suu-46",
+      "name": "Nguyễn Thị Sửu (Nguyễn Thị Hường, Kê Sửu)",
+      "dob": "09/11/1973",
+      "province": "Huế",
+      "provinceKey": "HUE",
+      "provinceEn": "Hue",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-quoc-doan-46",
+      "name": "Nguyễn Quốc Đoàn",
+      "dob": "26/8/1975",
+      "province": "Huế",
+      "provinceKey": "HUE",
+      "provinceEn": "Hue",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-tien-hung-46",
+      "name": "Nguyễn Tiến Hùng",
+      "dob": "05/01/1975",
+      "province": "Huế",
+      "provinceKey": "HUE",
+      "provinceEn": "Hue",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vo-thanh-tung-46",
+      "name": "Võ Thanh Tùng",
+      "dob": "17/7/1979",
+      "province": "Huế",
+      "provinceKey": "HUE",
+      "provinceEn": "Hue",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-dinh-trung-46",
+      "name": "Nguyễn Đình Trung",
+      "dob": "19/4/1973",
+      "province": "Huế",
+      "provinceKey": "HUE",
+      "provinceEn": "Hue",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-xuan-46",
+      "name": "Nguyễn Thanh Xuân",
+      "dob": "10/9/1982",
+      "province": "Huế",
+      "provinceKey": "HUE",
+      "provinceEn": "Hue",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-tien-nam-46",
+      "name": "Nguyễn Tiến Nam",
+      "dob": "02/11/1974",
+      "province": "Huế",
+      "provinceKey": "HUE",
+      "provinceEn": "Hue",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-hoai-trung-46",
+      "name": "Lê Hoài Trung",
+      "dob": "27/4/1961",
+      "province": "Huế",
+      "provinceKey": "HUE",
+      "provinceEn": "Hue",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:chau-quynh-dao-91",
+      "name": "Châu Quỳnh Dao",
+      "dob": "18/5/1977",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-tien-hai-91",
+      "name": "Nguyễn Tiến Hải",
+      "dob": "31/8/1965",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-van-thang-91",
+      "name": "Phạm Văn Thắng",
+      "dob": "20/8/1974",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-duy-bang-91",
+      "name": "Phan Duy Bằng",
+      "dob": "04/11/1989",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luong-quoc-doan-91",
+      "name": "Lương Quốc Đoàn",
+      "dob": "21/12/1970",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trinh-lam-sinh-91",
+      "name": "Trình Lam Sinh",
+      "dob": "01/01/1972",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-ngoc-hai-91",
+      "name": "Phạm Ngọc Hải",
+      "dob": "17/8/1974",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ho-duc-thang-91",
+      "name": "Hồ Đức Thắng",
+      "dob": "03/4/1983",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-huynh-thanh-van-91",
+      "name": "Phạm Huỳnh Thanh Vân",
+      "dob": "04/10/1978",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:truong-ho-hai-91",
+      "name": "Trương Hồ Hải",
+      "dob": "17/02/1976",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trinh-trung-tin-91",
+      "name": "Trịnh Trung Tín",
+      "dob": "12/12/1983",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vo-thi-anh-xuan-91",
+      "name": "Võ Thị Ánh Xuân",
+      "dob": "08/01/1970",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-han-91",
+      "name": "Nguyễn Văn Hận",
+      "dob": "19/8/1971",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-trung-thanh-91",
+      "name": "Lê Trung Thành",
+      "dob": "16/5/1975",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-danh-tu-91",
+      "name": "Nguyễn Danh Tú",
+      "dob": "16/10/1981",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-ngoc-hung-91",
+      "name": "Nguyễn Ngọc Hùng",
+      "dob": "03/02/1975",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ly-anh-thu-91",
+      "name": "Lý Anh Thư",
+      "dob": "05/5/1976",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-phuong-tuan-91",
+      "name": "Nguyễn Phương Tuấn",
+      "dob": "20/3/1975",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-quynh-lien-91",
+      "name": "Nguyễn Quỳnh Liên",
+      "dob": "01/11/1981",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:huynh-kim-minh-tam-91",
+      "name": "Huỳnh Kim Minh Tâm",
+      "dob": "08/02/1984",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-viet-thang-91",
+      "name": "Nguyễn Việt Thắng",
+      "dob": "13/3/1972",
+      "province": "An Giang",
+      "provinceKey": "AN GIANG",
+      "provinceEn": "An Giang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:do-thi-viet-ha-24",
+      "name": "Đỗ Thị Việt Hà",
+      "dob": "29/7/1978",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-van-lam-24",
+      "name": "Trần Văn Lâm",
+      "dob": "27/01/1970",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:leo-thi-lich-24",
+      "name": "Leo Thị Lịch",
+      "dob": "23/9/1969",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-duc-hung-24",
+      "name": "Nguyễn Đức Hùng",
+      "dob": "08/11/1989",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-huong-24",
+      "name": "Nguyễn Thị Hương",
+      "dob": "29/10/1973",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-van-tuan-24",
+      "name": "Trần Văn Tuấn",
+      "dob": "03/6/1970",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:do-van-chien-24",
+      "name": "Đỗ Văn Chiến",
+      "dob": "10/11/1962",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-van-cuong-24",
+      "name": "Vũ Văn Cường",
+      "dob": "10/3/1980",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-van-thinh-24",
+      "name": "Phạm Văn Thịnh",
+      "dob": "13/12/1981",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dao-hong-lan-24",
+      "name": "Đào Hồng Lan",
+      "dob": "23/7/1971",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-quy-24",
+      "name": "Nguyễn Thị Quý",
+      "dob": "25/4/1983",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-ngoc-bao-24",
+      "name": "Nguyễn Ngọc Bảo",
+      "dob": "16/7/1967",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-nhu-so-24",
+      "name": "Nguyễn Như So",
+      "dob": "23/8/1957",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-van-24",
+      "name": "Trần Thị Vân",
+      "dob": "22/02/1975",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-kim-anh-24",
+      "name": "Nguyễn Thị Kim Anh",
+      "dob": "11/3/1973",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-van-dang-24",
+      "name": "Trần Văn Đăng",
+      "dob": "10/6/1990",
+      "province": "Bắc Ninh",
+      "provinceKey": "BAC NINH",
+      "provinceEn": "Bac Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-ho-hai-96",
+      "name": "Nguyễn Hồ Hải",
+      "dob": "26/10/1977",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dinh-ngoc-minh-96",
+      "name": "Đinh Ngọc Minh",
+      "dob": "03/5/1967",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:truong-dung-tien-96",
+      "name": "Trương Dũng Tiến",
+      "dob": "25/10/1963",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-chi-hieu-96",
+      "name": "Phan Chí Hiếu",
+      "dob": "06/10/1969",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-duy-thanh-96",
+      "name": "Nguyễn Duy Thanh",
+      "dob": "12/3/1983",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ho-viet-trieu-96",
+      "name": "Hồ Việt Triều",
+      "dob": "12/8/1973",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luong-van-anh-96",
+      "name": "Lương Văn Anh",
+      "dob": "03/7/1975",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-phuong-bac-96",
+      "name": "Nguyễn Phương Bắc",
+      "dob": "11/3/1978",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-my-hanh-96",
+      "name": "Nguyễn Thị Mỹ Hạnh",
+      "dob": "08/4/1986",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-hoa-ry-96",
+      "name": "Trần Thị Hoa Ry",
+      "dob": "11/4/1976",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-binh-tan-96",
+      "name": "Nguyễn Bình Tân",
+      "dob": "23/12/1974",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thi-ngoc-linh-96",
+      "name": "Lê Thị Ngọc Linh",
+      "dob": "22/7/1982",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-hoai-nam-96",
+      "name": "Trần Hoài Nam",
+      "dob": "23/7/1976",
+      "province": "Cà Mau",
+      "provinceKey": "CA MAU",
+      "provinceEn": "Ca Mau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:duong-mac-kien-04",
+      "name": "Dương Mạc Kiên",
+      "dob": "28/02/1984",
+      "province": "Cao Bằng",
+      "provinceKey": "CAO BANG",
+      "provinceEn": "Cao Bang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-hong-minh-04",
+      "name": "Trần Hồng Minh",
+      "dob": "04/11/1967",
+      "province": "Cao Bằng",
+      "provinceKey": "CAO BANG",
+      "provinceEn": "Cao Bang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:be-xuan-truong-04",
+      "name": "Bế Xuân Trường",
+      "dob": "19/12/1957",
+      "province": "Cao Bằng",
+      "provinceKey": "CAO BANG",
+      "provinceEn": "Cao Bang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ta-le-thanh-04",
+      "name": "Tạ Lê Thanh",
+      "dob": "22/11/1982",
+      "province": "Cao Bằng",
+      "provinceKey": "CAO BANG",
+      "provinceEn": "Cao Bang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:be-thanh-tinh-04",
+      "name": "Bế Thanh Tịnh",
+      "dob": "07/8/1970",
+      "province": "Cao Bằng",
+      "provinceKey": "CAO BANG",
+      "provinceEn": "Cao Bang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:doan-thi-le-an-04",
+      "name": "Đoàn Thị Lê An",
+      "dob": "26/02/1979",
+      "province": "Cao Bằng",
+      "provinceKey": "CAO BANG",
+      "provinceEn": "Cao Bang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:sam-minh-ho-04",
+      "name": "Sầm Minh Hồ",
+      "dob": "28/7/1976",
+      "province": "Cao Bằng",
+      "provinceKey": "CAO BANG",
+      "provinceEn": "Cao Bang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thai-hoc-66",
+      "name": "Nguyễn Thái Học",
+      "dob": "07/02/1972",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-thanh-toan-66",
+      "name": "Bùi Thanh Toàn",
+      "dob": "14/12/1981",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-dao-an-xuan-66",
+      "name": "Lê Đào An Xuân",
+      "dob": "09/01/1983",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:do-chi-nghia-66",
+      "name": "Đỗ Chí Nghĩa",
+      "dob": "05/01/1975",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-quang-tam-66",
+      "name": "Trần Quang Tâm",
+      "dob": "25/9/1978",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luong-minh-tung-66",
+      "name": "Lương Minh Tùng",
+      "dob": "19/11/1986",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:y-bhen-kdoh-66",
+      "name": "Y Bhen Kđoh",
+      "dob": "28/12/1984",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ngo-trung-thanh-66",
+      "name": "Ngô Trung Thành",
+      "dob": "29/01/1975",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thi-thanh-xuan-66",
+      "name": "Lê Thị Thanh Xuân",
+      "dob": "15/12/1977",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:do-khac-huong-66",
+      "name": "Đỗ Khắc Hưởng",
+      "dob": "02/9/1971",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thu-nguyet-66",
+      "name": "Nguyễn Thị Thu Nguyệt",
+      "dob": "25/9/1972",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luong-nguyen-minh-triet-66",
+      "name": "Lương Nguyễn Minh Triết",
+      "dob": "15/10/1976",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:be-trung-anh-66",
+      "name": "Bế Trung Anh",
+      "dob": "25/10/1966",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-hoang-giang-66",
+      "name": "Nguyễn Hoàng Giang",
+      "dob": "06/9/1974",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-nghi-66",
+      "name": "Nguyễn Thanh Nghị",
+      "dob": "12/8/1976",
+      "province": "Đắk Lắk",
+      "provinceKey": "DAK LAK",
+      "provinceEn": "Dak Lak",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-tien-dung-11",
+      "name": "Trần Tiến Dũng",
+      "dob": "07/3/1975",
+      "province": "Điện Biên",
+      "provinceKey": "DIEN BIEN",
+      "provinceEn": "Dien Bien",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:lo-thi-luyen-11",
+      "name": "Lò Thị Luyến",
+      "dob": "02/02/1974",
+      "province": "Điện Biên",
+      "provinceKey": "DIEN BIEN",
+      "provinceEn": "Dien Bien",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-tien-thien-thuong-toa-thich-duc-thien-11",
+      "name": "Nguyễn Tiến Thiện (Thượng Tọa Thích Đức Thiện)",
+      "dob": "05/4/1966",
+      "province": "Điện Biên",
+      "provinceKey": "DIEN BIEN",
+      "provinceEn": "Dien Bien",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ly-mi-le-11",
+      "name": "Lỳ Mì Lé",
+      "dob": "05/02/2001",
+      "province": "Điện Biên",
+      "provinceKey": "DIEN BIEN",
+      "provinceEn": "Dien Bien",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ta-thi-yen-11",
+      "name": "Tạ Thị Yên",
+      "dob": "18/11/1972",
+      "province": "Điện Biên",
+      "provinceKey": "DIEN BIEN",
+      "provinceEn": "Dien Bien",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-a-bang-11",
+      "name": "Vừ A Bằng",
+      "dob": "31/8/1974",
+      "province": "Điện Biên",
+      "provinceKey": "DIEN BIEN",
+      "provinceEn": "Dien Bien",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-thang-11",
+      "name": "Nguyễn Văn Thắng",
+      "dob": "12/9/1973",
+      "province": "Điện Biên",
+      "provinceKey": "DIEN BIEN",
+      "provinceEn": "Dien Bien",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-tran-phuong-ha-75",
+      "name": "Nguyễn Trần Phương Hà",
+      "dob": "05/11/1991",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-minh-tri-75",
+      "name": "Lê Minh Trí",
+      "dob": "01/11/1960",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-hong-van-75",
+      "name": "Vũ Hồng Văn",
+      "dob": "03/02/1976",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-hoang-hai-75",
+      "name": "Lê Hoàng Hải",
+      "dob": "02/8/1970",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dang-doan-thanh-75",
+      "name": "Đặng Doãn Thành",
+      "dob": "18/12/1978",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-xuan-thong-75",
+      "name": "Bùi Xuân Thống",
+      "dob": "17/4/1976",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-nu-thuy-duong-75",
+      "name": "Lê Nữ Thuỳ Dương",
+      "dob": "09/12/1976",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-tan-linh-75",
+      "name": "Nguyễn Tấn Linh",
+      "dob": "11/9/1977",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-cong-long-75",
+      "name": "Nguyễn Công Long",
+      "dob": "05/4/1970",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trinh-xuan-an-75",
+      "name": "Trịnh Xuân An",
+      "dob": "16/5/1982",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-hai-ha-75",
+      "name": "Vũ Hải Hà",
+      "dob": "01/3/1969",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dang-anh-tuan-75",
+      "name": "Đặng Anh Tuấn",
+      "dob": "19/11/1981",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:van-thuy-anh-75",
+      "name": "Văn Thúy Anh",
+      "dob": "21/7/1990",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-quoc-dung-75",
+      "name": "Nguyễn Quốc Dũng",
+      "dob": "05/01/1982",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-trung-kien-75",
+      "name": "Nguyễn Trung Kiên",
+      "dob": "03/4/1977",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dieu-huynh-sang-75",
+      "name": "Điểu Huỳnh Sang",
+      "dob": "25/12/1980",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:truong-thi-dieu-thuy-75",
+      "name": "Trương Thị Diệu Thúy",
+      "dob": "15/11/1978",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-van-trinh-75",
+      "name": "Phạm Văn Trinh",
+      "dob": "09/4/1976",
+      "province": "Đồng Nai",
+      "provinceKey": "DONG NAI",
+      "provinceEn": "Dong Nai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trinh-thi-mui-trinh-thuy-mui-82",
+      "name": "Trịnh Thị Mùi (Trịnh Thúy Mùi)",
+      "dob": "17/10/1962",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:huynh-van-ngon-82",
+      "name": "Huỳnh Văn Ngon",
+      "dob": "10/3/1971",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:doan-hung-vu-82",
+      "name": "Đoàn Hùng Vũ",
+      "dob": "12/3/1974",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vo-thi-hoai-ngoc-82",
+      "name": "Võ Thị Hoài Ngọc",
+      "dob": "31/10/1977",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-trung-quan-82",
+      "name": "Lê Trung Quân",
+      "dob": "24/01/1989",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:do-thi-thu-thao-82",
+      "name": "Đỗ Thị Thu Thảo",
+      "dob": "18/11/1975",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-van-hoa-82",
+      "name": "Phạm Văn Hòa",
+      "dob": "02/10/1962",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thuy-lam-82",
+      "name": "Nguyễn Thị Thúy Lam",
+      "dob": "02/11/1988",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:duong-trung-y-82",
+      "name": "Dương Trung Ý",
+      "dob": "30/9/1971",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-cam-82",
+      "name": "Nguyễn Thanh Cầm",
+      "dob": "11/8/1975",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:chau-thi-my-phuong-82",
+      "name": "Châu Thị Mỹ Phương",
+      "dob": "20/7/1972",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-thi-tho-82",
+      "name": "Hoàng Thị Thơ",
+      "dob": "25/12/1973",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-tan-cuong-82",
+      "name": "Nguyễn Tân Cương",
+      "dob": "12/02/1966",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-muoi-82",
+      "name": "Nguyễn Văn Mười",
+      "dob": "07/12/1972",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-hong-phuong-82",
+      "name": "Nguyễn Thị Hồng Phượng",
+      "dob": "15/5/1975",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-minh-son-82",
+      "name": "Nguyễn Minh Sơn",
+      "dob": "21/02/1972",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ta-minh-tam-82",
+      "name": "Tạ Minh Tâm",
+      "dob": "07/11/1978",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-uyen-trang-82",
+      "name": "Nguyễn Thị Uyên Trang",
+      "dob": "31/8/1982",
+      "province": "Đồng Tháp",
+      "provinceKey": "DONG THAP",
+      "provinceEn": "Dong Thap",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-hong-dien-52",
+      "name": "Nguyễn Hồng Diên",
+      "dob": "16/3/1965",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ly-tiet-hanh-52",
+      "name": "Lý Tiết Hạnh",
+      "dob": "30/10/1972",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-hong-quan-52",
+      "name": "Vũ Hồng Quân",
+      "dob": "06/4/1991",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dong-ngoc-ba-52",
+      "name": "Đồng Ngọc Ba",
+      "dob": "01/9/1972",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-canh-52",
+      "name": "Nguyễn Văn Cảnh",
+      "dob": "07/12/1977",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-kim-kha-52",
+      "name": "Trần Kim Kha",
+      "dob": "24/12/1979",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:huynh-thi-anh-thao-52",
+      "name": "Huỳnh Thị Anh Thảo",
+      "dob": "16/11/1982",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-minh-trong-52",
+      "name": "Trần Minh Trọng",
+      "dob": "25/8/1973",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-hoang-anh-52",
+      "name": "Lê Hoàng Anh",
+      "dob": "30/7/1973",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dinh-ngoc-quy-52",
+      "name": "Đinh Ngọc Quý",
+      "dob": "20/02/1973",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:chau-ngoc-tuan-52",
+      "name": "Châu Ngọc Tuấn",
+      "dob": "28/12/1970",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-mai-phuong-52",
+      "name": "Nguyễn Thị Mai Phương",
+      "dob": "10/8/1970",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:truong-trung-tuyen-52",
+      "name": "Trường Trung Tuyến",
+      "dob": "17/10/1981",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-quang-huy-52",
+      "name": "Bùi Quang Huy",
+      "dob": "25/3/1977",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:siu-huong-52",
+      "name": "Siu Hương",
+      "dob": "16/8/1983",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-ngoc-lam-52",
+      "name": "Phạm Ngọc Lâm",
+      "dob": "05/4/1978",
+      "province": "Gia Lai",
+      "provinceKey": "GIA LAI",
+      "provinceEn": "Gia Lai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-binh-nguyen-van-binh-42",
+      "name": "Nguyễn Thanh Bình (Nguyễn Văn Bình)",
+      "dob": "19/5/1957",
+      "province": "Hà Tĩnh",
+      "provinceKey": "HA TINH",
+      "provinceEn": "Ha Tinh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thanh-dong-42",
+      "name": "Lê Thành Đông",
+      "dob": "31/12/1985",
+      "province": "Hà Tĩnh",
+      "provinceKey": "HA TINH",
+      "provinceEn": "Ha Tinh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-thi-nguyet-thu-42",
+      "name": "Phan Thị Nguyệt Thu",
+      "dob": "29/9/1974",
+      "province": "Hà Tĩnh",
+      "provinceKey": "HA TINH",
+      "provinceEn": "Ha Tinh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-dong-42",
+      "name": "Nguyễn Thành Đồng",
+      "dob": "02/12/1985",
+      "province": "Hà Tĩnh",
+      "provinceKey": "HA TINH",
+      "provinceEn": "Ha Tinh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-duy-lam-42",
+      "name": "Nguyễn Duy Lâm",
+      "dob": "27/8/1972",
+      "province": "Hà Tĩnh",
+      "provinceKey": "HA TINH",
+      "provinceEn": "Ha Tinh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-thi-quynh-tho-42",
+      "name": "Bùi Thị Quỳnh Thơ",
+      "dob": "28/8/1976",
+      "province": "Hà Tĩnh",
+      "provinceKey": "HA TINH",
+      "provinceEn": "Ha Tinh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-dinh-gia-42",
+      "name": "Trần Đình Gia",
+      "dob": "11/11/1969",
+      "province": "Hà Tĩnh",
+      "provinceKey": "HA TINH",
+      "provinceEn": "Ha Tinh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-ha-my-42",
+      "name": "Nguyễn Hà My",
+      "dob": "22/3/1995",
+      "province": "Hà Tĩnh",
+      "provinceKey": "HA TINH",
+      "provinceEn": "Ha Tinh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-gia-tuc-42",
+      "name": "Phạm Gia Túc",
+      "dob": "22/5/1965",
+      "province": "Hà Tĩnh",
+      "provinceKey": "HA TINH",
+      "provinceEn": "Ha Tinh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thanh-binh-33",
+      "name": "Nguyễn Thị Thanh Bình",
+      "dob": "18/7/1982",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thuy-ngan-33",
+      "name": "Nguyễn Thị Thúy Ngần",
+      "dob": "20/01/1972",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thi-thuy-sen-33",
+      "name": "Lê Thị Thúy Sen",
+      "dob": "11/6/1976",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-quoc-viet-33",
+      "name": "Trần Quốc Việt",
+      "dob": "22/9/1987",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-huu-nghia-33",
+      "name": "Nguyễn Hữu Nghĩa",
+      "dob": "13/3/1972",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-tuan-phong-33",
+      "name": "Nguyễn Tuấn Phong",
+      "dob": "29/12/1983",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luong-tam-quang-33",
+      "name": "Lương Tam Quang",
+      "dob": "17/10/1965",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-hong-luyen-33",
+      "name": "Vũ Hồng Luyến",
+      "dob": "29/3/1983",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-dai-thang-33",
+      "name": "Nguyễn Đại Thắng",
+      "dob": "22/8/1975",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thuy-trang-33",
+      "name": "Nguyễn Thị Thùy Trang",
+      "dob": "21/8/1982",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-huy-33",
+      "name": "Nguyễn Văn Huy",
+      "dob": "02/01/1979",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:doan-thi-thanh-mai-33",
+      "name": "Đoàn Thị Thanh Mai",
+      "dob": "13/11/1971",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-hong-viet-33",
+      "name": "Nguyễn Hồng Việt",
+      "dob": "18/4/1977",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-an-33",
+      "name": "Nguyễn Văn An",
+      "dob": "30/11/1968",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-duc-hieu-33",
+      "name": "Phan Đức Hiếu",
+      "dob": "19/5/1974",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:thai-thi-thu-huong-33",
+      "name": "Thái Thị Thu Hường",
+      "dob": "06/8/1974",
+      "province": "Hưng Yên",
+      "provinceKey": "HUNG YEN",
+      "provinceEn": "Hung Yen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-huu-phuoc-56",
+      "name": "Nguyễn Hữu Phước",
+      "dob": "07/02/1976",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nghiem-xuan-thanh-56",
+      "name": "Nghiêm Xuân Thành",
+      "dob": "02/11/1969",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phung-duc-tien-56",
+      "name": "Phùng Đức Tiến",
+      "dob": "24/10/1964",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-khac-dinh-56",
+      "name": "Nguyễn Khắc Định",
+      "dob": "03/01/1964",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-ngan-56",
+      "name": "Nguyễn Thanh Ngân",
+      "dob": "09/11/1984",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-huu-tri-56",
+      "name": "Lê Hữu Trí",
+      "dob": "13/02/1968",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phung-khanh-tai-56",
+      "name": "Phùng Khánh Tài",
+      "dob": "31/01/1971",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:chamale-a-thi-thuy-56",
+      "name": "Chamalé A Thị Thủy",
+      "dob": "20/4/1983",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-minh-tuan-56",
+      "name": "Phạm Minh Tuấn",
+      "dob": "03/8/1972",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-manh-cuong-56",
+      "name": "Bùi Mạnh Cường",
+      "dob": "27/9/1979",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-dai-duong-56",
+      "name": "Vũ Đại Dương",
+      "dob": "26/01/1973",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dang-thi-my-huong-56",
+      "name": "Đàng Thị Mỹ Hương",
+      "dob": "24/6/1973",
+      "province": "Khánh Hoà",
+      "provinceKey": "KHANH HOA",
+      "provinceEn": "Khanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-quoc-khanh-12",
+      "name": "Hoàng Quốc Khánh",
+      "dob": "30/9/1974",
+      "province": "Lai Châu",
+      "provinceKey": "LAI CHAU",
+      "provinceEn": "Lai Chau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ha-thi-nga-12",
+      "name": "Hà Thị Nga",
+      "dob": "20/02/1969",
+      "province": "Lai Châu",
+      "provinceKey": "LAI CHAU",
+      "provinceEn": "Lai Chau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-minh-dao-12",
+      "name": "Vũ Minh Đạo",
+      "dob": "06/01/1974",
+      "province": "Lai Châu",
+      "provinceKey": "LAI CHAU",
+      "provinceEn": "Lai Chau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:sung-a-ho-12",
+      "name": "Sùng A Hồ",
+      "dob": "03/3/1976",
+      "province": "Lai Châu",
+      "provinceKey": "LAI CHAU",
+      "provinceEn": "Lai Chau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ca-thi-tham-12",
+      "name": "Cà Thị Thắm",
+      "dob": "14/7/1988",
+      "province": "Lai Châu",
+      "provinceKey": "LAI CHAU",
+      "provinceEn": "Lai Chau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trieu-kim-thang-12",
+      "name": "Triệu Kim Thắng",
+      "dob": "30/3/1975",
+      "province": "Lai Châu",
+      "provinceKey": "LAI CHAU",
+      "provinceEn": "Lai Chau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-huu-toan-12",
+      "name": "Nguyễn Hữu Toàn",
+      "dob": "30/10/1968",
+      "province": "Lai Châu",
+      "provinceKey": "LAI CHAU",
+      "provinceEn": "Lai Chau",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dang-duc-hiep-68",
+      "name": "Đặng Đức Hiệp",
+      "dob": "01/5/1972",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-ngoc-68",
+      "name": "Nguyễn Văn Ngọc",
+      "dob": "01/3/1984",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-quang-68",
+      "name": "Nguyễn Văn Quảng",
+      "dob": "23/8/1969",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:cil-bri-68",
+      "name": "Cil Bri",
+      "dob": "18/5/1977",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:lam-van-doan-68",
+      "name": "Lâm Văn Đoan",
+      "dob": "30/01/1976",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trinh-thi-tu-anh-68",
+      "name": "Trịnh Thị Tú Anh",
+      "dob": "17/8/1980",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-hien-68",
+      "name": "Nguyễn Văn Hiển",
+      "dob": "16/02/1974",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:y-thanh-ha-nie-kdam-68",
+      "name": "Y Thanh Hà Niê Kđăm",
+      "dob": "23/12/1973",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-hong-nguyen-68",
+      "name": "Trần Hồng Nguyên",
+      "dob": "26/5/1969",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-oanh-68",
+      "name": "Trần Thị Oanh",
+      "dob": "22/5/1977",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-nam-tien-68",
+      "name": "Phạm Nam Tiến",
+      "dob": "01/11/1968",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:huynh-ngoc-liem-68",
+      "name": "Huỳnh Ngọc Liêm",
+      "dob": "14/12/1976",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:linh-muc-le-nguyen-thao-le-nguyen-thao-68",
+      "name": "Linh Mục Lê Nguyên Thao (Lê Nguyên Thao)",
+      "dob": "10/6/1984",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-thi-hong-yen-68",
+      "name": "Phạm Thị Hồng Yến",
+      "dob": "07/8/1975",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-truong-giang-68",
+      "name": "Nguyễn Trường Giang",
+      "dob": "07/8/1971",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-duc-hoai-68",
+      "name": "Phạm Đức Hoài",
+      "dob": "27/02/1973",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:duong-khac-mai-68",
+      "name": "Dương Khắc Mai",
+      "dob": "09/6/1969",
+      "province": "Lâm Đồng",
+      "provinceKey": "LAM DONG",
+      "provinceEn": "Lam Dong",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phung-duc-chinh-20",
+      "name": "Phùng Đức Chính",
+      "dob": "02/12/1978",
+      "province": "Lạng Sơn",
+      "provinceKey": "LANG SON",
+      "provinceEn": "Lang Son",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:doan-thu-ha-20",
+      "name": "Đoàn Thu Hà",
+      "dob": "10/5/1976",
+      "province": "Lạng Sơn",
+      "provinceKey": "LANG SON",
+      "provinceEn": "Lang Son",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-sy-thanh-20",
+      "name": "Trần Sỹ Thanh",
+      "dob": "16/3/1971",
+      "province": "Lạng Sơn",
+      "provinceKey": "LANG SON",
+      "provinceEn": "Lang Son",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-lich-20",
+      "name": "Nguyễn Văn Lịch",
+      "dob": "26/10/1975",
+      "province": "Lạng Sơn",
+      "provinceKey": "LANG SON",
+      "provinceEn": "Lang Son",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-hoang-tung-20",
+      "name": "Nguyễn Hoàng Tùng",
+      "dob": "26/12/1977",
+      "province": "Lạng Sơn",
+      "provinceKey": "LANG SON",
+      "provinceEn": "Lang Son",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-dang-an-20",
+      "name": "Nguyễn Đặng Ân",
+      "dob": "04/12/1970",
+      "province": "Lạng Sơn",
+      "provinceKey": "LANG SON",
+      "provinceEn": "Lang Son",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hua-duc-viet-20",
+      "name": "Hứa Đức Việt",
+      "dob": "06/12/1981",
+      "province": "Lạng Sơn",
+      "provinceKey": "LANG SON",
+      "provinceEn": "Lang Son",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:sung-a-lenh-15",
+      "name": "Sùng A Lềnh",
+      "dob": "16/8/1975",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-thi-phuong-15",
+      "name": "Phạm Thị Phương",
+      "dob": "20/3/1991",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-thi-thanh-tra-15",
+      "name": "Phạm Thị Thanh Trà",
+      "dob": "21/01/1964",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trang-a-duong-15",
+      "name": "Tráng A Dương",
+      "dob": "24/4/1977",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ly-huong-15",
+      "name": "Lý Hương",
+      "dob": "26/9/1995",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:si-thi-mai-anh-15",
+      "name": "Sí Thị Mai Anh",
+      "dob": "10/10/1991",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trinh-viet-hung-15",
+      "name": "Trịnh Việt Hùng",
+      "dob": "01/10/1977",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ha-duc-minh-15",
+      "name": "Hà Đức Minh",
+      "dob": "28/4/1987",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:giang-thi-dung-15",
+      "name": "Giàng Thị Dung",
+      "dob": "17/12/1975",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-trung-15",
+      "name": "Nguyễn Thành Trung",
+      "dob": "26/10/1982",
+      "province": "Lào Cai",
+      "provinceKey": "LAO CAI",
+      "provinceEn": "Lao Cai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-minh-hieu-40",
+      "name": "Hoàng Minh Hiếu",
+      "dob": "17/8/1976",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-thi-thu-trang-40",
+      "name": "Hoàng Thị Thu Trang",
+      "dob": "11/10/1981",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:lo-thi-bao-vy-40",
+      "name": "Lo Thị Bảo Vy",
+      "dob": "24/3/2002",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ngo-nam-cuong-40",
+      "name": "Ngô Nam Cường",
+      "dob": "08/3/1974",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-sy-hoi-40",
+      "name": "Nguyễn Sỹ Hội",
+      "dob": "19/5/1960",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-anh-son-40",
+      "name": "Phan Anh Sơn",
+      "dob": "30/8/1975",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:doan-minh-huan-40",
+      "name": "Đoàn Minh Huấn",
+      "dob": "03/4/1971",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-khac-than-40",
+      "name": "Nguyễn Khắc Thận",
+      "dob": "15/3/1974",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-minh-tu-40",
+      "name": "Nguyễn Thị Minh Tú",
+      "dob": "03/10/1980",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luong-dinh-hung-40",
+      "name": "Lương Đình Hưng",
+      "dob": "02/4/1971",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-nhat-minh-40",
+      "name": "Trần Nhật Minh",
+      "dob": "09/4/1970",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-phu-binh-40",
+      "name": "Phạm Phú Bình",
+      "dob": "12/3/1973",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:thai-thi-an-chung-40",
+      "name": "Thái Thị An Chung",
+      "dob": "10/11/1973",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-thi-lan-anh-40",
+      "name": "Vũ Thị Lan Anh",
+      "dob": "05/12/1977",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thi-hoai-chung-40",
+      "name": "Lê Thị Hoài Chung",
+      "dob": "27/10/1973",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-duc-thuan-40",
+      "name": "Trần Đức Thuận",
+      "dob": "20/9/1968",
+      "province": "Nghệ An",
+      "provinceKey": "NGHE AN",
+      "provinceEn": "Nghe An",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-hien-37",
+      "name": "Trần Thị Hiền",
+      "dob": "22/12/1974",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thi-nga-37",
+      "name": "Lê Thị Nga",
+      "dob": "20/12/1964",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-hung-thang-37",
+      "name": "Phạm Hùng Thắng",
+      "dob": "17/5/1974",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-anh-tuan-37",
+      "name": "Phạm Anh Tuấn",
+      "dob": "10/02/1973",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-cong-37",
+      "name": "Nguyễn Thành Công",
+      "dob": "10/7/1984",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-van-manh-37",
+      "name": "Bùi Văn Mạnh",
+      "dob": "26/9/1976",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-hong-thanh-37",
+      "name": "Trần Thị Hồng Thanh",
+      "dob": "06/4/1977",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thanh-37",
+      "name": "Nguyễn Thị Thanh",
+      "dob": "10/02/1967",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:mai-van-tuat-37",
+      "name": "Mai Văn Tuất",
+      "dob": "23/9/1970",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-hai-dung-37",
+      "name": "Nguyễn Hải Dũng",
+      "dob": "11/11/1967",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:to-thanh-quyet-37",
+      "name": "Tô Thành Quyết",
+      "dob": "27/7/1972",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-trong-cuong-37",
+      "name": "Phạm Trọng Cường",
+      "dob": "17/02/1975",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-bich-dao-37",
+      "name": "Nguyễn Thị Bích Đào",
+      "dob": "08/10/1992",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-quoc-hung-37",
+      "name": "Nguyễn Quốc Hùng",
+      "dob": "19/4/1969",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-the-anh-37",
+      "name": "Trần Thế Anh",
+      "dob": "18/9/1980",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:mai-thi-phuong-hoa-37",
+      "name": "Mai Thị Phương Hoa",
+      "dob": "25/11/1971",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-van-the-37",
+      "name": "Lê Văn Thế",
+      "dob": "26/6/1980",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-hoang-ha-37",
+      "name": "Nguyễn Hoàng Hà",
+      "dob": "30/7/1973",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-van-khai-37",
+      "name": "Trần Văn Khải",
+      "dob": "15/9/1975",
+      "province": "Ninh Bình",
+      "provinceKey": "NINH BINH",
+      "provinceEn": "Ninh Binh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:thai-quynh-mai-dung-25",
+      "name": "Thái Quỳnh Mai Dung",
+      "dob": "15/5/1977",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-dai-duong-25",
+      "name": "Phạm Đại Dương",
+      "dob": "06/02/1974",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:chau-van-minh-25",
+      "name": "Châu Văn Minh",
+      "dob": "11/02/1961",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-huu-dong-25",
+      "name": "Nguyễn Hữu Đông",
+      "dob": "20/9/1972",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-thanh-nam-25",
+      "name": "Bùi Thanh Nam",
+      "dob": "13/9/1989",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-minh-tuan-25",
+      "name": "Nguyễn Minh Tuấn",
+      "dob": "02/8/1975",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-tuan-anh-25",
+      "name": "Vũ Tuấn Anh",
+      "dob": "08/11/1969",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luu-thi-thuy-hang-25",
+      "name": "Lưu Thị Thúy Hằng",
+      "dob": "15/12/1988",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-hung-hung-25",
+      "name": "Phạm Hùng Hưng",
+      "dob": "31/5/1973",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vuong-kim-anh-25",
+      "name": "Vương Kim Ánh",
+      "dob": "01/01/1967",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-manh-25",
+      "name": "Nguyễn Văn Mạnh",
+      "dob": "15/4/1978",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dinh-cong-sy-25",
+      "name": "Đinh Công Sỹ",
+      "dob": "25/11/1979",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-thi-minh-hoai-25",
+      "name": "Bùi Thị Minh Hoài",
+      "dob": "12/01/1965",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-cao-son-25",
+      "name": "Nguyễn Cao Sơn",
+      "dob": "09/5/1969",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-thi-kim-tuyen-25",
+      "name": "Bùi Thị Kim Tuyến",
+      "dob": "16/12/1974",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-phu-ha-25",
+      "name": "Nguyễn Thị Phú Hà",
+      "dob": "17/3/1972",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dang-bich-ngoc-25",
+      "name": "Đặng Bích Ngọc",
+      "dob": "29/9/1980",
+      "province": "Phú Thọ",
+      "provinceKey": "PHU THO",
+      "provinceEn": "Phu Tho",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dinh-thi-phuong-lan-51",
+      "name": "Đinh Thị Phương Lan",
+      "dob": "05/6/1976",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:cao-tuan-si-51",
+      "name": "Cao Tuấn Sĩ",
+      "dob": "26/4/1975",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ha-thi-anh-thu-51",
+      "name": "Hà Thị Anh Thư",
+      "dob": "28/02/1977",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-hong-an-51",
+      "name": "Trần Thị Hồng An",
+      "dob": "11/12/1971",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-van-nghia-51",
+      "name": "Hoàng Văn Nghĩa",
+      "dob": "10/10/1972",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-the-phan-51",
+      "name": "Trần Thế Phan",
+      "dob": "25/6/1979",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dang-ngoc-huy-51",
+      "name": "Đặng Ngọc Huy",
+      "dob": "25/12/1975",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dinh-thi-hong-minh-51",
+      "name": "Đinh Thị Hồng Minh",
+      "dob": "11/4/1970",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-thu-phuoc-51",
+      "name": "Trần Thị Thu Phước",
+      "dob": "20/10/1976",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-hai-quan-51",
+      "name": "Vũ Hải Quân",
+      "dob": "01/8/1974",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nang-xo-vi-51",
+      "name": "Nàng Xô Vi",
+      "dob": "11/02/1996",
+      "province": "Quảng Ngãi",
+      "provinceKey": "QUANG NGAI",
+      "provinceEn": "Quang Ngai",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:dang-xuan-phuong-22",
+      "name": "Đặng Xuân Phương",
+      "dob": "25/11/1974",
+      "province": "Quảng Ninh",
+      "provinceKey": "QUANG NINH",
+      "provinceEn": "Quang Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luong-cong-quyet-hoa-thuong-thich-thanh-quyet-22",
+      "name": "Lương Công Quyết (Hòa Thượng Thích Thanh Quyết)",
+      "dob": "15/6/1962",
+      "province": "Quảng Ninh",
+      "provinceKey": "QUANG NINH",
+      "provinceEn": "Quang Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:chu-luong-tri-22",
+      "name": "Chu Lương Trí",
+      "dob": "27/9/1991",
+      "province": "Quảng Ninh",
+      "provinceKey": "QUANG NINH",
+      "provinceEn": "Quang Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:quan-minh-cuong-22",
+      "name": "Quản Minh Cường",
+      "dob": "26/6/1969",
+      "province": "Quảng Ninh",
+      "provinceKey": "QUANG NINH",
+      "provinceEn": "Quang Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-ngoc-lam-22",
+      "name": "Vũ Ngọc Lâm",
+      "dob": "13/7/1981",
+      "province": "Quảng Ninh",
+      "provinceKey": "QUANG NINH",
+      "provinceEn": "Quang Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-kim-nhung-22",
+      "name": "Trần Thị Kim Nhung",
+      "dob": "12/02/1973",
+      "province": "Quảng Ninh",
+      "provinceKey": "QUANG NINH",
+      "provinceEn": "Quang Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thu-ha-22",
+      "name": "Nguyễn Thị Thu Hà",
+      "dob": "04/02/1978",
+      "province": "Quảng Ninh",
+      "provinceKey": "QUANG NINH",
+      "provinceEn": "Quang Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-trong-hoa-22",
+      "name": "Lê Trọng Hòa",
+      "dob": "13/12/1975",
+      "province": "Quảng Ninh",
+      "provinceKey": "QUANG NINH",
+      "provinceEn": "Quang Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ngo-van-tuan-22",
+      "name": "Ngô Văn Tuấn",
+      "dob": "02/8/1971",
+      "province": "Quảng Ninh",
+      "provinceKey": "QUANG NINH",
+      "provinceEn": "Quang Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-nam-hai-44",
+      "name": "Hoàng Nam Hải",
+      "dob": "17/3/1976",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-liem-44",
+      "name": "Nguyễn Thanh Liêm",
+      "dob": "02/11/1975",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-ngoc-ha-44",
+      "name": "Nguyễn Ngọc Hà",
+      "dob": "14/5/1972",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ly-kieu-van-44",
+      "name": "Ly Kiều Vân",
+      "dob": "20/01/1976",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-khanh-vu-44",
+      "name": "Nguyễn Khánh Vũ",
+      "dob": "05/10/1980",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-vu-khiem-44",
+      "name": "Trần Vũ Khiêm",
+      "dob": "01/6/1973",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-minh-tam-nguyen-thi-minh-tam-44",
+      "name": "Nguyễn Minh Tâm (Nguyễn Thị Minh Tâm)",
+      "dob": "19/3/1972",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-huy-tien-44",
+      "name": "Nguyễn Huy Tiến",
+      "dob": "09/9/1968",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vo-tien-nghi-44",
+      "name": "Võ Tiến Nghị",
+      "dob": "20/5/1976",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-xuan-tan-44",
+      "name": "Hoàng Xuân Tân",
+      "dob": "09/12/1975",
+      "province": "Quảng Trị",
+      "provinceKey": "QUANG TRI",
+      "provinceEn": "Quang Tri",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:quang-van-huong-14",
+      "name": "Quàng Văn Hương",
+      "dob": "03/7/1969",
+      "province": "Sơn La",
+      "provinceKey": "SON LA",
+      "provinceEn": "Son La",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-van-nghiem-14",
+      "name": "Hoàng Văn Nghiệm",
+      "dob": "02/9/1968",
+      "province": "Sơn La",
+      "provinceKey": "SON LA",
+      "provinceEn": "Son La",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:lo-van-tho-14",
+      "name": "Lò Văn Thọ",
+      "dob": "27/8/1977",
+      "province": "Sơn La",
+      "provinceKey": "SON LA",
+      "provinceEn": "Son La",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-ngan-hoan-14",
+      "name": "Hoàng Ngân Hoàn",
+      "dob": "27/10/1978",
+      "province": "Sơn La",
+      "provinceKey": "SON LA",
+      "provinceEn": "Son La",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:lo-viet-phuong-14",
+      "name": "Lò Việt Phương",
+      "dob": "17/6/1973",
+      "province": "Sơn La",
+      "provinceKey": "SON LA",
+      "provinceEn": "Son La",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luong-van-tham-14",
+      "name": "Lường Văn Thâm",
+      "dob": "15/4/1986",
+      "province": "Sơn La",
+      "provinceKey": "SON LA",
+      "provinceEn": "Son La",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-hong-14",
+      "name": "Nguyễn Thị Hồng",
+      "dob": "27/3/1968",
+      "province": "Sơn La",
+      "provinceKey": "SON LA",
+      "provinceEn": "Son La",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:lo-thi-huyen-14",
+      "name": "Lò Thị Huyền",
+      "dob": "27/3/1999",
+      "province": "Sơn La",
+      "provinceKey": "SON LA",
+      "provinceEn": "Son La",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trang-a-tenh-14",
+      "name": "Tráng A Tếnh",
+      "dob": "09/11/1974",
+      "province": "Sơn La",
+      "provinceKey": "SON LA",
+      "provinceEn": "Son La",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:chu-manh-hung-80",
+      "name": "Chu Mạnh Hùng",
+      "dob": "08/4/1973",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-tan-toi-80",
+      "name": "Lê Tấn Tới",
+      "dob": "04/4/1969",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-dinh-xuan-80",
+      "name": "Nguyễn Đình Xuân",
+      "dob": "20/10/1971",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-thi-my-dung-80",
+      "name": "Phan Thị Mỹ Dung",
+      "dob": "28/11/1974",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-hai-phu-80",
+      "name": "Trần Hải Phú",
+      "dob": "27/8/1989",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-duy-tien-80",
+      "name": "Nguyễn Duy Tiến",
+      "dob": "04/7/1978",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thi-song-an-80",
+      "name": "Lê Thị Song An",
+      "dob": "11/10/1977",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-cong-dinh-80",
+      "name": "Lê Công Đỉnh",
+      "dob": "20/8/1981",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-trong-nghia-80",
+      "name": "Nguyễn Trọng Nghĩa",
+      "dob": "06/3/1962",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trinh-ngoc-phuong-80",
+      "name": "Trịnh Ngọc Phương",
+      "dob": "07/8/1970",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-tam-80",
+      "name": "Nguyễn Thành Tâm",
+      "dob": "05/01/1979",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:do-hoang-viet-80",
+      "name": "Đỗ Hoàng Việt",
+      "dob": "09/10/1973",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-quang-ham-80",
+      "name": "Hoàng Quang Hàm",
+      "dob": "03/5/1970",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-hung-thai-80",
+      "name": "Phạm Hùng Thái",
+      "dob": "14/10/1970",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-thi-thanh-thuy-80",
+      "name": "Hoàng Thị Thanh Thúy",
+      "dob": "02/9/1984",
+      "province": "Tây Ninh",
+      "provinceKey": "TAY NINH",
+      "provinceEn": "Tay Ninh",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-van-giang-19",
+      "name": "Phan Văn Giang",
+      "dob": "14/10/1960",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-cong-hoang-19",
+      "name": "Nguyễn Công Hoàng",
+      "dob": "26/11/1974",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ngo-tuan-anh-19",
+      "name": "Ngô Tuấn Anh",
+      "dob": "06/10/1972",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-hai-19",
+      "name": "Nguyễn Thanh Hải",
+      "dob": "02/10/1970",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-duy-chinh-19",
+      "name": "Hoàng Duy Chinh",
+      "dob": "15/9/1968",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-thi-thu-thuy-19",
+      "name": "Phạm Thị Thu Thủy",
+      "dob": "18/6/1983",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-dang-binh-19",
+      "name": "Nguyễn Đăng Bình",
+      "dob": "08/5/1978",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ho-thi-kim-ngan-19",
+      "name": "Hồ Thị Kim Ngân",
+      "dob": "02/3/1978",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ha-sy-huan-19",
+      "name": "Hà Sỹ Huân",
+      "dob": "16/6/1978",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-thuy-19",
+      "name": "Nguyễn Thị Thủy",
+      "dob": "15/12/1977",
+      "province": "Thái Nguyên",
+      "provinceKey": "THAI NGUYEN",
+      "provinceEn": "Thai Nguyen",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-the-anh-38",
+      "name": "Phạm Thế Anh",
+      "dob": "02/9/1982",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-van-cuong-38",
+      "name": "Lê Văn Cường",
+      "dob": "28/8/1978",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-cong-nguyen-38",
+      "name": "Phạm Công Nguyên",
+      "dob": "27/02/1975",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-van-dung-38",
+      "name": "Bùi Văn Dũng",
+      "dob": "13/8/1969",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:bui-manh-khoa-38",
+      "name": "Bùi Mạnh Khoa",
+      "dob": "02/6/1972",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:cao-manh-linh-38",
+      "name": "Cao Mạnh Linh",
+      "dob": "23/01/1982",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-tien-dung-38",
+      "name": "Vũ Tiến Dũng",
+      "dob": "01/01/1972",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thanh-hoan-38",
+      "name": "Lê Thanh Hoàn",
+      "dob": "01/8/1976",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:pham-van-sam-38",
+      "name": "Phạm Văn Sâm",
+      "dob": "05/7/1974",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:luong-thi-hoa-38",
+      "name": "Lương Thị Hoa",
+      "dob": "21/8/1977",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trieu-the-hung-38",
+      "name": "Triệu Thế Hùng",
+      "dob": "14/8/1971",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-duc-thai-38",
+      "name": "Lê Đức Thái",
+      "dob": "30/4/1967",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-the-kinh-38",
+      "name": "Trần Thế Kính",
+      "dob": "21/6/1976",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-le-ngoc-linh-38",
+      "name": "Nguyễn Lê Ngọc Linh",
+      "dob": "08/9/1990",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-thi-thuy-linh-38",
+      "name": "Phan Thị Thùy Linh",
+      "dob": "06/7/1982",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-doan-anh-38",
+      "name": "Nguyễn Doãn Anh",
+      "dob": "10/10/1967",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:cao-thi-xuan-38",
+      "name": "Cao Thị Xuân",
+      "dob": "18/9/1969",
+      "province": "Thanh Hoá",
+      "provinceKey": "THANH HOA",
+      "provinceEn": "Thanh Hoa",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:le-thi-kim-dung-08",
+      "name": "Lê Thị Kim Dung",
+      "dob": "10/02/1974",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ly-van-huan-08",
+      "name": "Lý Văn Huấn",
+      "dob": "13/10/1971",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-dac-vinh-08",
+      "name": "Nguyễn Đắc Vinh",
+      "dob": "25/11/1972",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-viet-ha-08",
+      "name": "Nguyễn Việt Hà",
+      "dob": "03/12/1985",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ma-thi-thuy-08",
+      "name": "Ma Thị Thúy",
+      "dob": "03/10/1978",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:lo-thi-viet-ha-08",
+      "name": "Lò Thị Việt Hà",
+      "dob": "15/11/1977",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vuong-thi-huong-08",
+      "name": "Vương Thị Hương",
+      "dob": "28/9/1988",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:trinh-van-quyet-08",
+      "name": "Trịnh Văn Quyết",
+      "dob": "22/01/1966",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:hoang-ngoc-dinh-08",
+      "name": "Hoàng Ngọc Định",
+      "dob": "22/12/1973",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ly-thi-lan-08",
+      "name": "Lý Thị Lan",
+      "dob": "12/9/1974",
+      "province": "Tuyên Quang",
+      "provinceKey": "TUYEN QUANG",
+      "provinceEn": "Tuyen Quang",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thanh-phong-86",
+      "name": "Nguyễn Thanh Phong",
+      "dob": "10/10/1976",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-van-thang-86",
+      "name": "Trần Văn Thắng",
+      "dob": "21/4/1975",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ho-thanh-tuan-86",
+      "name": "Hồ Thanh Tuấn",
+      "dob": "24/8/1971",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-tri-cuong-86",
+      "name": "Trần Trí Cường",
+      "dob": "25/7/1988",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-dao-tung-86",
+      "name": "Nguyễn Đào Tùng",
+      "dob": "29/5/1975",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vu-hung-vuong-86",
+      "name": "Vũ Hùng Vương",
+      "dob": "19/7/1951",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tong-thi-hanh-86",
+      "name": "Tống Thị Hạnh",
+      "dob": "07/12/1977",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-van-hanh-86",
+      "name": "Nguyễn Văn Hạnh",
+      "dob": "05/01/1979",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-quoc-tuan-86",
+      "name": "Trần Quốc Tuấn",
+      "dob": "08/02/1970",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:thach-phuoc-binh-86",
+      "name": "Thạch Phước Bình",
+      "dob": "28/9/1978",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:ngo-sy-cuong-86",
+      "name": "Ngô Sỹ Cường",
+      "dob": "19/11/1977",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-van-lau-86",
+      "name": "Trần Văn Lâu",
+      "dob": "05/3/1970",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:vo-van-hoi-86",
+      "name": "Võ Văn Hội",
+      "dob": "25/4/1971",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:tran-thi-thanh-lam-86",
+      "name": "Trần Thị Thanh Lam",
+      "dob": "29/9/1979",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-kim-thoa-86",
+      "name": "Nguyễn Thị Kim Thoa",
+      "dob": "13/11/1980",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:phan-van-mai-86",
+      "name": "Phan Văn Mãi",
+      "dob": "25/02/1973",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-thi-yen-nhi-86",
+      "name": "Nguyễn Thị Yến Nhi",
+      "dob": "07/6/1980",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    },
+    {
+      "id": "vn:na:nguyen-truc-son-86",
+      "name": "Nguyễn Trúc Sơn",
+      "dob": "08/6/1971",
+      "province": "Vĩnh Long",
+      "provinceKey": "VINH LONG",
+      "provinceEn": "Vinh Long",
+      "sourceUrl": "https://quochoi.vn/tintuc/Pages/su-kien-noi-bat.aspx?ItemID=99126"
+    }
+  ]
+}

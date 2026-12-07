@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Office of the President and the Executive Yuan; verified 7 December 2026",
+  "note": "The President and Premier are listed. The cabinet is not included.",
+  "officials": [
+    {
+      "name": "Lai Ching-te",
+      "role": "President of Taiwan",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://www.president.gov.tw/"
+    },
+    {
+      "name": "Cho Jung-tai",
+      "role": "Premier of Taiwan",
+      "party": "Democratic Progressive Party",
+      "sourceUrl": "https://english.ey.gov.tw/"
+    }
+  ]
+}

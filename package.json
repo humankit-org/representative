@@ -26,6 +26,11 @@
     "refresh:id": "node scripts/refresh-id.mjs",
     "refresh:pt": "node scripts/refresh-pt.mjs",
     "refresh:pk": "node scripts/refresh-pk.mjs",
+    "refresh:jp": "node scripts/refresh-jp.mjs",
+    "refresh:kr": "node scripts/refresh-kr.mjs",
+    "refresh:vn": "node scripts/refresh-vn.mjs",
+    "refresh:hu": "node scripts/refresh-hu.mjs",
+    "refresh:tw": "node scripts/refresh-tw.mjs",
     "refresh:parties": "node scripts/refresh-party-logos.mjs"
   },
   "dependencies": {

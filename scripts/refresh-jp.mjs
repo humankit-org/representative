@@ -91,7 +91,7 @@ const GEONAMES_ADMIN1 = {
   "Fukushima Ken": "Fukushima",
   "Gifu Ken": "Gifu",
   "Gumma Ken": "Gunma",
-  Hiroshima: "Hiroshima",
+  "Hiroshima Ken": "Hiroshima",
   Hokkaido: "Hokkaido",
   "Hyogo Ken": "Hyogo",
   "Ibaraki Ken": "Ibaraki",
@@ -466,7 +466,7 @@ const executive = {
   source:
     "Prime Minister's Office of Japan, List of Ministers (Takaichi Reshuffled Cabinet, 2 November 2026)",
   note:
-    "The Prime Minister and the 19 cabinet ministers are listed. State ministers, parliamentary vice-ministers and the Emperor are not included.",
+    "The Prime Minister and the 18 cabinet ministers are listed. State ministers, parliamentary vice-ministers and the Emperor are not included.",
   officials: [
     ["TAKAICHI Sanae", "Prime Minister", "Liberal Democratic Party"],
     ["FUJII Hisayuki", "Minister for Internal Affairs and Communications", "Liberal Democratic Party"],
@@ -573,6 +573,7 @@ for (const [prefix, bucket] of [...prefixRows.entries()].sort(([a], [b]) => a.lo
     prefecture,
     localities,
     sample: bucket.samples.get(prefecture),
+    ambiguous: ranked.length > 1,
   };
   if (ranked.length > 1) {
     ambiguous++;
@@ -606,6 +607,7 @@ await writeFile(
         "OpenSanctions jp_shugiin (House of Representatives, from the official Shugiin roster) and the official House of Councillors roster (sangiin.go.jp)",
       note:
         "464 sitting Representatives (289 district, 175 proportional; 1 seat vacant) and 246 sitting Councillors (146 district, 100 proportional; 2 seats vacant). Chamber presidents sit outside their party caucuses and are shown as independents.",
+      blocs: PREFECTURE_TO_BLOC,
       members,
     },
     null,

@@ -1251,6 +1251,265 @@ for (const [code, province] of Object.entries(pkKnown)) {
   );
 }
 
+// --- Japan --------------------------------------------------------------------
+
+const JP = join(HERE, "..", "src", "countries", "jp", "data");
+const jpPostcodes = await read(JP, "postcodes.json");
+const jpMembers = await read(JP, "members.json");
+const jpExecutive = await read(JP, "executive.json");
+
+check(
+  Object.keys(jpPostcodes.prefixes).length === 951,
+  `JP: expected 951 postcode prefixes, got ${Object.keys(jpPostcodes.prefixes).length}`,
+);
+check(
+  Object.keys(jpPostcodes.exceptions).length === 8311,
+  `JP: expected 8,311 cross-prefecture exceptions, got ${Object.keys(jpPostcodes.exceptions).length}`,
+);
+check(Object.keys(jpMembers.blocs).length === 47, "JP: expected 47 prefectures in the bloc map");
+const jpRepresentatives = jpMembers.members.filter((member) => member.chamber === "representatives");
+const jpCouncillors = jpMembers.members.filter((member) => member.chamber === "councillors");
+check(jpRepresentatives.length === 464, "JP: expected 464 sitting Representatives");
+check(
+  jpRepresentatives.filter((member) => member.kind === "district").length === 289,
+  "JP: expected 289 district Representatives",
+);
+check(
+  jpRepresentatives.filter((member) => member.kind === "proportional").length === 175,
+  "JP: expected 175 proportional Representatives",
+);
+check(jpCouncillors.length === 246, "JP: expected 246 sitting Councillors");
+check(
+  jpCouncillors.filter((member) => member.kind === "district").length === 146,
+  "JP: expected 146 district Councillors",
+);
+check(
+  jpCouncillors.filter((member) => member.kind === "proportional").length === 100,
+  "JP: expected 100 proportional Councillors",
+);
+check(jpExecutive.officials.length === 19, "JP: expected 19 government officials");
+check(
+  jpExecutive.officials.some(
+    (official) => official.name === "TAKAICHI Sanae" && official.role === "Prime Minister",
+  ),
+  "JP: expected TAKAICHI Sanae as Prime Minister",
+);
+check(
+  jpMembers.members.every((member) => !member.name.includes("\uFFFD")),
+  "JP: expected no corrupted names",
+);
+const jpKnown = {
+  "100-0001": "Tokyo",
+  "530-0001": "Osaka",
+  "060-0001": "Hokkaido",
+  "900-0015": "Okinawa",
+  "680-0001": "Tottori",
+  "690-0001": "Shimane",
+};
+for (const [code, prefecture] of Object.entries(jpKnown)) {
+  const digits = code.replace(/\D/g, "");
+  const entry =
+    jpPostcodes.exceptions[code] ?? jpPostcodes.prefixes[digits.slice(0, 3)];
+  check(
+    entry?.prefecture === prefecture,
+    `JP: postcode ${code} should be ${prefecture}`,
+  );
+}
+
+// --- South Korea --------------------------------------------------------------
+
+const KR = join(HERE, "..", "src", "countries", "kr", "data");
+const krPostcodes = await read(KR, "postcodes.json");
+const krMembers = await read(KR, "members.json");
+const krExecutive = await read(KR, "executive.json");
+
+check(
+  Object.keys(krPostcodes.prefixes).length === 452,
+  `KR: expected 452 postcode prefixes, got ${Object.keys(krPostcodes.prefixes).length}`,
+);
+check(
+  Object.keys(krPostcodes.exceptions).length === 4207,
+  `KR: expected 4,207 cross-district exceptions, got ${Object.keys(krPostcodes.exceptions).length}`,
+);
+const krDistrict = krMembers.members.filter((member) => !member.proportional);
+const krProportional = krMembers.members.filter((member) => member.proportional);
+check(krMembers.members.length === 299, "KR: expected 299 sitting Assembly members");
+check(krDistrict.length === 253, "KR: expected 253 district members");
+check(krProportional.length === 46, "KR: expected 46 proportional members");
+check(krExecutive.officials.length === 2, "KR: expected 2 government officials");
+check(
+  krExecutive.officials.some(
+    (official) => official.name === "Lee Jae-myung" && official.role.includes("President"),
+  ),
+  "KR: expected Lee Jae-myung as President",
+);
+check(
+  krExecutive.officials.some(
+    (official) => official.name === "Han Seong-sook" && official.role.includes("Prime Minister"),
+  ),
+  "KR: expected Han Seong-sook as Prime Minister",
+);
+check(
+  krMembers.members.every((member) => !member.name.includes("\uFFFD")),
+  "KR: expected no corrupted names",
+);
+const krKnown = {
+  "63000": ["제주", "제주시"],
+  "06236": ["서울", "강남구"],
+  "28500": ["충북", "청주시 청원구"],
+  "58000": ["전남광주통합특별시", "순천시"],
+  "30000": ["세종", ""],
+};
+for (const [code, [province, district]] of Object.entries(krKnown)) {
+  const entry = krPostcodes.exceptions[code] ?? krPostcodes.prefixes[code.slice(0, 3)];
+  check(
+    entry?.province === province && entry?.district === district,
+    `KR: postcode ${code} should be ${province}/${district}`,
+  );
+}
+
+// --- Vietnam ------------------------------------------------------------------
+
+const VN = join(HERE, "..", "src", "countries", "vn", "data");
+const vnPostcodes = await read(VN, "postcodes.json");
+const vnMembers = await read(VN, "members.json");
+const vnExecutive = await read(VN, "executive.json");
+
+check(
+  Object.keys(vnPostcodes.postcodes).length === 3321,
+  `VN: expected 3,321 postcodes, got ${Object.keys(vnPostcodes.postcodes).length}`,
+);
+check(vnMembers.members.length === 500, "VN: expected 500 National Assembly deputies");
+check(
+  new Set(vnMembers.members.map((member) => member.province)).size === 34,
+  "VN: expected deputies in all 34 provinces",
+);
+check(vnExecutive.officials.length === 2, "VN: expected 2 government officials");
+check(
+  vnExecutive.officials.some(
+    (official) => official.name === "Tô Lâm" && official.role.includes("President"),
+  ),
+  "VN: expected Tô Lâm as President",
+);
+check(
+  vnExecutive.officials.some(
+    (official) => official.name === "Lê Minh Hưng" && official.role.includes("Prime Minister"),
+  ),
+  "VN: expected Lê Minh Hưng as Prime Minister",
+);
+check(
+  vnMembers.members.every((member) => !member.name.includes("\uFFFD")),
+  "VN: expected no corrupted names",
+);
+const vnKnown = {
+  "11120": "Hà Nội",
+  "75123": "Hồ Chí Minh",
+  "50611": "Đà Nẵng",
+  "49133": "Huế",
+  "94107": "Cần Thơ",
+};
+for (const [code, province] of Object.entries(vnKnown)) {
+  check(
+    vnPostcodes.postcodes[code]?.province === province,
+    `VN: postcode ${code} should be ${province}`,
+  );
+}
+
+// --- Hungary ------------------------------------------------------------------
+
+const HU = join(HERE, "..", "src", "countries", "hu", "data");
+const huPostcodes = await read(HU, "postcodes.json");
+const huMembers = await read(HU, "members.json");
+const huExecutive = await read(HU, "executive.json");
+
+check(
+  Object.keys(huPostcodes.postcodes).length === 3046,
+  `HU: expected 3,046 postcodes, got ${Object.keys(huPostcodes.postcodes).length}`,
+);
+const huDistrict = huMembers.members.filter((member) => !member.nationalList);
+const huNational = huMembers.members.filter((member) => member.nationalList);
+check(huMembers.members.length === 199, "HU: expected 199 National Assembly members");
+check(huDistrict.length === 106, "HU: expected 106 district members");
+check(huNational.length === 93, "HU: expected 93 national-list members");
+check(huExecutive.officials.length === 2, "HU: expected 2 government officials");
+check(
+  huExecutive.officials.some(
+    (official) => official.name === "András Baka" && official.role.includes("President"),
+  ),
+  "HU: expected András Baka as President",
+);
+check(
+  huExecutive.officials.some(
+    (official) => official.name === "Péter Magyar" && official.role.includes("Prime Minister"),
+  ),
+  "HU: expected Péter Magyar as Prime Minister",
+);
+check(
+  huMembers.members.every((member) => !member.name.includes("\uFFFD")),
+  "HU: expected no corrupted names",
+);
+const huKnown = {
+  1051: "Budapest",
+  4024: "Hajdú-Bihar",
+  6720: "Csongrád",
+  7621: "Baranya",
+  9021: "Győr-Moson-Sopron",
+};
+for (const [code, county] of Object.entries(huKnown)) {
+  check(
+    huPostcodes.postcodes[code]?.county === county,
+    `HU: postcode ${code} should be ${county}`,
+  );
+}
+
+// --- Taiwan -------------------------------------------------------------------
+
+const TW = join(HERE, "..", "src", "countries", "tw", "data");
+const twPostcodes = await read(TW, "postcodes.json");
+const twMembers = await read(TW, "members.json");
+const twExecutive = await read(TW, "executive.json");
+
+check(
+  Object.keys(twPostcodes.postcodes).length === 368,
+  `TW: expected 368 postcodes, got ${Object.keys(twPostcodes.postcodes).length}`,
+);
+const twDistrict = twMembers.members.filter((member) => member.kind === "district");
+const twNational = twMembers.members.filter((member) => member.kind === "national");
+const twIndigenous = twMembers.members.filter((member) => member.kind === "indigenous");
+check(twMembers.members.length === 113, "TW: expected 113 Legislative Yuan members");
+check(twDistrict.length === 73, "TW: expected 73 district members");
+check(twNational.length === 34, "TW: expected 34 national proportional members");
+check(twIndigenous.length === 6, "TW: expected 6 indigenous members");
+check(twExecutive.officials.length === 2, "TW: expected 2 government officials");
+check(
+  twExecutive.officials.some(
+    (official) => official.name === "Lai Ching-te" && official.role.includes("President"),
+  ),
+  "TW: expected Lai Ching-te as President",
+);
+check(
+  twExecutive.officials.some(
+    (official) => official.name === "Cho Jung-tai" && official.role.includes("Premier"),
+  ),
+  "TW: expected Cho Jung-tai as Premier",
+);
+check(
+  twMembers.members.every((member) => !member.name.includes("\uFFFD")),
+  "TW: expected no corrupted names",
+);
+const twKnown = {
+  100: "臺北市",
+  800: "高雄市",
+  300: "新竹市",
+  600: "嘉義市",
+};
+for (const [code, city] of Object.entries(twKnown)) {
+  check(
+    twPostcodes.postcodes[code]?.places?.[0]?.city === city,
+    `TW: postcode ${code} should be in ${city}`,
+  );
+}
+
 // --- report -------------------------------------------------------------------
 
 if (failures.length) {
@@ -1286,3 +1545,8 @@ console.log(`  MY: ${Object.keys(myPostcodes.postcodes).length} postcodes, ${myS
 console.log(`  ID: ${Object.keys(idPostcodes.postcodes).length} postcodes, ${idProvinces.size} provinces, ${idMembers.members.length} DPR members, ${idExecutive.officials.length} government officials`);
 console.log(`  PT: ${Object.keys(ptPostcodes.postcodes).length} postcode prefixes, ${ptMembers.members.length} Assembly members, ${ptExecutive.officials.length} government officials`);
 console.log(`  PK: ${Object.keys(pkPostcodes.postcodes).length} postcodes, ${pkAssembly.length} National Assembly, ${pkSenate.length} Senate, ${pkExecutive.officials.length} government officials`);
+console.log(`  JP: ${Object.keys(jpPostcodes.prefixes).length} postcode prefixes, ${Object.keys(jpMembers.blocs).length} prefectures, ${jpRepresentatives.length} Representatives, ${jpCouncillors.length} Councillors, ${jpExecutive.officials.length} government officials`);
+console.log(`  KR: ${Object.keys(krPostcodes.prefixes).length} postcode prefixes, ${krDistrict.length} district + ${krProportional.length} proportional Assembly members, ${krExecutive.officials.length} government officials`);
+console.log(`  VN: ${Object.keys(vnPostcodes.postcodes).length} postcodes, 34 provinces, ${vnMembers.members.length} National Assembly deputies, ${vnExecutive.officials.length} government officials`);
+console.log(`  HU: ${Object.keys(huPostcodes.postcodes).length} postcodes, ${huDistrict.length} district + ${huNational.length} national-list members, ${huExecutive.officials.length} government officials`);
+console.log(`  TW: ${Object.keys(twPostcodes.postcodes).length} postcodes, ${twDistrict.length} district + ${twNational.length} proportional + ${twIndigenous.length} indigenous members, ${twExecutive.officials.length} government officials`);

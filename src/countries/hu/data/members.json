@@ -1,0 +1,1997 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "OpenSanctions hu_national_assembly, aggregated from the official Hungarian National Assembly roster",
+  "note": "199 sitting members of the 2026–2030 National Assembly: 106 single-member district members and 93 national-list members. The source's 36 additional non-constituency occupancies are collapsed to one record per person.",
+  "members": [
+    {
+      "id": "hu:na:Q126180597",
+      "name": "Radics Béla",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139715442",
+      "name": "Balogh Mihály",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139328115",
+      "name": "Kincse Csongor",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1220884",
+      "name": "Németh Zsolt",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139663238",
+      "name": "Kőszegi Krisztián",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q80545244",
+      "name": "Szentkirályi Alexandra",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139579187",
+      "name": "Czirbus Gábor",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139678805",
+      "name": "Gyöngyösi István",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1253088",
+      "name": "Rétvári Bence",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Christian Democratic People's Party",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q99980592",
+      "name": "Koncz Zsófia",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139678858",
+      "name": "Gyuk Zsolt",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139494826",
+      "name": "Szűcs Dóra",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q63224381",
+      "name": "Dócs Dávid",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Our Homeland Movement",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139693965",
+      "name": "Havasi Balázs",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q111884634",
+      "name": "Vitályos Eszter",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139338810",
+      "name": "Varga Lőrinc Mihály",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139568479",
+      "name": "Kalázdi-Kerekes Kinga",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139718284",
+      "name": "Tóth Tamás",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q30093130",
+      "name": "Witzmann Mihály",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q774389",
+      "name": "Apáti István",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Our Homeland Movement",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q16194594",
+      "name": "Horváth László",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1468102",
+      "name": "Zsigó Róbert",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139681168",
+      "name": "Hantosi István",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139329001",
+      "name": "Németh Csilla",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q131287967",
+      "name": "Csibi Krisztina",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139382386",
+      "name": "Hajdu Márton",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139670361",
+      "name": "Bóka Zsolt",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139665230",
+      "name": "Berki Ákos",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1123346",
+      "name": "Kármán András",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q3331988",
+      "name": "Kocsis Máté",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139305831",
+      "name": "Strompová Viktória",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q118369556",
+      "name": "Bóka János",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139380122",
+      "name": "Molnár Zoltán",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q111836018",
+      "name": "Nagy Bálint",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139669802",
+      "name": "Bicskei László",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q16201211",
+      "name": "Seszták Miklós",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Christian Democratic People's Party",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1288461",
+      "name": "Simicskó István",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Christian Democratic People's Party",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139715538",
+      "name": "Veres Ádám",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q5550584",
+      "name": "Gulyás Gergely",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q639328",
+      "name": "Dúró Dóra",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Our Homeland Movement",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q133728717",
+      "name": "Németh Balázs Lajos",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q137866666",
+      "name": "Orbán Anita",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q20438122",
+      "name": "Tuzson Bence",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q138019840",
+      "name": "Kardosné Gyurkó Kata",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139718225",
+      "name": "Szabó Tibor",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q63224348",
+      "name": "Szabadi István",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Our Homeland Movement",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q63224232",
+      "name": "Hegedűs Barbara",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q105086584",
+      "name": "Takács Árpád",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139710248",
+      "name": "Kovács Petra Judit",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139718133",
+      "name": "Tóth Norbert",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q16195271",
+      "name": "Pócs János",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139329164",
+      "name": "Melléthei-Barna Márton",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139710826",
+      "name": "Pásztor Anett",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q126488073",
+      "name": "Hankó Balázs",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q115631482",
+      "name": "Latorcai Csaba",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Christian Democratic People's Party",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q832910",
+      "name": "Toroczkai László",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Our Homeland Movement",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139715458",
+      "name": "Kaprinyák Tibor",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q124488292",
+      "name": "Magyar Péter",
+      "constituency": "Budapest 3. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139694574",
+      "name": "Járosi Péter",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q129947609",
+      "name": "Máthé Zsuzsa",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Christian Democratic People's Party",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139666352",
+      "name": "Sóti Anikó Zsuzsanna",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q138376658",
+      "name": "Hegedűs Zsolt Csaba",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q138302593",
+      "name": "Kapitány István",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139577039",
+      "name": "Schummer Orsolya",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q55753231",
+      "name": "Juhász Hajnalka",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Christian Democratic People's Party",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q938969",
+      "name": "Szekeres Pál",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139678659",
+      "name": "Gyömbér Dávid",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139710299",
+      "name": "Simon Zsuzsánna",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139694201",
+      "name": "Horváth Nándor Zsolt",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q15229428",
+      "name": "Hidvéghi Balázs",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139499459",
+      "name": "Molnárné Dr. Lezsák Anna",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139678412",
+      "name": "Császár Martin",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139292052",
+      "name": "Papp Zsolt",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q126179181",
+      "name": "Szalai Piroska",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139553246",
+      "name": "Borsós Gabriella",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q55752876",
+      "name": "Héjj Dávid",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q115596613",
+      "name": "Takács Péter",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q792654",
+      "name": "Bencsik János",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q140884675",
+      "name": "Hortay Olivér",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q55753721",
+      "name": "Nacsa Lőrinc",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Christian Democratic People's Party",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139670788",
+      "name": "Bugya László",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q140885002",
+      "name": "Palóc André",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1218911",
+      "name": "Novák Előd",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Our Homeland Movement",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139713462",
+      "name": "Sasi-Nagy Edit",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139701422",
+      "name": "Kiss Máté Zsolt",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139382379",
+      "name": "Rák Richárd",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139505216",
+      "name": "Jójárt Erika",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139713515",
+      "name": "Simon Krisztián Márk",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139579283",
+      "name": "Panyi Miklós",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q16729643",
+      "name": "Hargitai János",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Christian Democratic People's Party",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q5625635",
+      "name": "Balla György",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139678390",
+      "name": "Czakó Czirbus Pál",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139579441",
+      "name": "Szűcs Gábor",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "Fidesz",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139383551",
+      "name": "Halmai Ferenc",
+      "constituency": "Jász-Nagykun-Szolnok 2. OEVK",
+      "county": "Jász-Nagykun-Szolnok",
+      "countyKey": "jasz-nagykun-szolnok",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372102",
+      "name": "Ruzsa Diána",
+      "constituency": "Baranya 1. OEVK",
+      "county": "Baranya",
+      "countyKey": "baranya",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q854883",
+      "name": "Bódis Kriszta",
+      "constituency": "Budapest 2. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139328995",
+      "name": "Csőszi Attila",
+      "constituency": "Bács-Kiskun 1. OEVK",
+      "county": "Bács-Kiskun",
+      "countyKey": "bacs-kiskun",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1214130",
+      "name": "Nagy Ervin",
+      "constituency": "Fejér 4. OEVK",
+      "county": "Fejér",
+      "countyKey": "fejer",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q2448503",
+      "name": "Kulcsár Krisztián",
+      "constituency": "Budapest 10. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139492952",
+      "name": "Szijjártó Gábor",
+      "constituency": "Tolna 2. OEVK",
+      "county": "Tolna",
+      "countyKey": "tolna",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139495897",
+      "name": "Szafkó Zoltán Péter",
+      "constituency": "Nógrád 1. OEVK",
+      "county": "Nógrád",
+      "countyKey": "nograd",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q107171051",
+      "name": "Ruszin-Szendi Romulusz",
+      "constituency": "Hajdú-Bihar 5. OEVK",
+      "county": "Hajdú-Bihar",
+      "countyKey": "hajdu-bihar",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q589138",
+      "name": "Gyopáros Alpár",
+      "constituency": "Győr-Moson-Sopron 3. OEVK",
+      "county": "Győr-Moson-Sopron",
+      "countyKey": "gyor-moson-sopron",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139458506",
+      "name": "Bilisics Zita",
+      "constituency": "Pest 9. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139460132",
+      "name": "Bögi Viktória",
+      "constituency": "Fejér 3. OEVK",
+      "county": "Fejér",
+      "countyKey": "fejer",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139383839",
+      "name": "Farkas Csongor",
+      "constituency": "Jász-Nagykun-Szolnok 4. OEVK",
+      "county": "Jász-Nagykun-Szolnok",
+      "countyKey": "jasz-nagykun-szolnok",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139379941",
+      "name": "Dicső Viktória",
+      "constituency": "Szabolcs-Szatmár-Bereg 3. OEVK",
+      "county": "Szabolcs-Szatmár-Bereg",
+      "countyKey": "szabolcs-szatmar-bereg",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q138659964",
+      "name": "Tanács Zoltán",
+      "constituency": "Budapest 1. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372042",
+      "name": "Szabó Alexandra",
+      "constituency": "Budapest 14. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139329000",
+      "name": "Bodóczi István",
+      "constituency": "Békés 1. OEVK",
+      "county": "Békés",
+      "countyKey": "bekes",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139452591",
+      "name": "Lovkó Csaba",
+      "constituency": "Zala 3. OEVK",
+      "county": "Zala",
+      "countyKey": "zala",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q16201735",
+      "name": "Varga Gábor",
+      "constituency": "Fejér 5. OEVK",
+      "county": "Fejér",
+      "countyKey": "fejer",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139460393",
+      "name": "Csák László",
+      "constituency": "Hajdú-Bihar 3. OEVK",
+      "county": "Hajdú-Bihar",
+      "countyKey": "hajdu-bihar",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139494348",
+      "name": "Sárosi József",
+      "constituency": "Tolna 1. OEVK",
+      "county": "Tolna",
+      "countyKey": "tolna",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372068",
+      "name": "Kapronczai Balázs",
+      "constituency": "Baranya 4. OEVK",
+      "county": "Baranya",
+      "countyKey": "baranya",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q140690552",
+      "name": "Kovács Gyula",
+      "constituency": "Bács-Kiskun 4. OEVK",
+      "county": "Bács-Kiskun",
+      "countyKey": "bacs-kiskun",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139376119",
+      "name": "Gáspár Levente",
+      "constituency": "Veszprém 1. OEVK",
+      "county": "Veszprém",
+      "countyKey": "veszprem",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139418132",
+      "name": "Barna-Szabó Tímea",
+      "constituency": "Szabolcs-Szatmár-Bereg 6. OEVK",
+      "county": "Szabolcs-Szatmár-Bereg",
+      "countyKey": "szabolcs-szatmar-bereg",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372054",
+      "name": "Stumpf Péter",
+      "constituency": "Csongrád 1. OEVK",
+      "county": "Csongrád",
+      "countyKey": "csongrad",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139488516",
+      "name": "Csatári Ernő",
+      "constituency": "Somogy 4. OEVK",
+      "county": "Somogy",
+      "countyKey": "somogy",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372072",
+      "name": "Gombár Dávid",
+      "constituency": "Békés 2. OEVK",
+      "county": "Békés",
+      "countyKey": "bekes",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139380408",
+      "name": "Hallerné Dr. Nagy Anikó",
+      "constituency": "Győr-Moson-Sopron 4. OEVK",
+      "county": "Győr-Moson-Sopron",
+      "countyKey": "gyor-moson-sopron",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139328996",
+      "name": "Göröghné Bocskai Éva",
+      "constituency": "Hajdú-Bihar 6. OEVK",
+      "county": "Hajdú-Bihar",
+      "countyKey": "hajdu-bihar",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139495984",
+      "name": "Porpáczy Krisztina",
+      "constituency": "Győr-Moson-Sopron 5. OEVK",
+      "county": "Győr-Moson-Sopron",
+      "countyKey": "gyor-moson-sopron",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q125542353",
+      "name": "Tarr Zoltán",
+      "constituency": "Budapest 16. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372109",
+      "name": "Kovács Áron",
+      "constituency": "Baranya 2. OEVK",
+      "county": "Baranya",
+      "countyKey": "baranya",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139470145",
+      "name": "Kátai-Németh Vilmos",
+      "constituency": "Budapest 9. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139382375",
+      "name": "Varga Balázs",
+      "constituency": "Zala 2. OEVK",
+      "county": "Zala",
+      "countyKey": "zala",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139495873",
+      "name": "Szimon Renáta",
+      "constituency": "Pest 11. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139393042",
+      "name": "Csontos Bence",
+      "constituency": "Bács-Kiskun 6. OEVK",
+      "county": "Bács-Kiskun",
+      "countyKey": "bacs-kiskun",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139382669",
+      "name": "Ujvári Szilvia",
+      "constituency": "Veszprém 4. OEVK",
+      "county": "Veszprém",
+      "countyKey": "veszprem",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q140690550",
+      "name": "Molnár János",
+      "constituency": "Bács-Kiskun 2. OEVK",
+      "county": "Bács-Kiskun",
+      "countyKey": "bacs-kiskun",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139488830",
+      "name": "Lőrincz Viktória",
+      "constituency": "Somogy 1. OEVK",
+      "county": "Somogy",
+      "countyKey": "somogy",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139492462",
+      "name": "Polgár György",
+      "constituency": "Pest 12. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q47506736",
+      "name": "Radnai Márk",
+      "constituency": "Komárom-Esztergom 2. OEVK",
+      "county": "Komárom-Esztergom",
+      "countyKey": "komarom-esztergom",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q138773478",
+      "name": "Gajdos László",
+      "constituency": "Szabolcs-Szatmár-Bereg 1. OEVK",
+      "county": "Szabolcs-Szatmár-Bereg",
+      "countyKey": "szabolcs-szatmar-bereg",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139495806",
+      "name": "Trompler Ildikó",
+      "constituency": "Pest 7. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139386675",
+      "name": "Árvay Nikolett",
+      "constituency": "Komárom-Esztergom 3. OEVK",
+      "county": "Komárom-Esztergom",
+      "countyKey": "komarom-esztergom",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139492821",
+      "name": "Tompa Enikő",
+      "constituency": "Hajdú-Bihar 2. OEVK",
+      "county": "Hajdú-Bihar",
+      "countyKey": "hajdu-bihar",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q125707304",
+      "name": "Bujdosó Andrea Anna",
+      "constituency": "Pest 3. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q125709804",
+      "name": "Sopov Ildikó Éva",
+      "constituency": "Komárom-Esztergom 1. OEVK",
+      "county": "Komárom-Esztergom",
+      "countyKey": "komarom-esztergom",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139286168",
+      "name": "Csiszár Béla",
+      "constituency": "Fejér 1. OEVK",
+      "county": "Fejér",
+      "countyKey": "fejer",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q126173925",
+      "name": "Porcher Áron",
+      "constituency": "Budapest 15. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q494955",
+      "name": "Rost Andrea",
+      "constituency": "Jász-Nagykun-Szolnok 1. OEVK",
+      "county": "Jász-Nagykun-Szolnok",
+      "countyKey": "jasz-nagykun-szolnok",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139461519",
+      "name": "Boda Nikoletta",
+      "constituency": "Budapest 11. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139292267",
+      "name": "Bárkányi Bence",
+      "constituency": "Csongrád 3. OEVK",
+      "county": "Csongrád",
+      "countyKey": "csongrad",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139457752",
+      "name": "Balajti István",
+      "constituency": "Pest 8. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139393131",
+      "name": "Jelencsik József",
+      "constituency": "Pest 1. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139286170",
+      "name": "Ráki Zsolt",
+      "constituency": "Békés 3. OEVK",
+      "county": "Békés",
+      "countyKey": "bekes",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139328997",
+      "name": "Diószegi Judit",
+      "constituency": "Győr-Moson-Sopron 1. OEVK",
+      "county": "Győr-Moson-Sopron",
+      "countyKey": "gyor-moson-sopron",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q140753919",
+      "name": "Lontay László",
+      "constituency": "Borsod-Abaúj-Zemplén 5. OEVK",
+      "county": "Borsod-Abaúj-Zemplén",
+      "countyKey": "borsod-abauj-zemplen",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139417086",
+      "name": "Szakács Péter Lajos",
+      "constituency": "Szabolcs-Szatmár-Bereg 2. OEVK",
+      "county": "Szabolcs-Szatmár-Bereg",
+      "countyKey": "szabolcs-szatmar-bereg",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139328999",
+      "name": "Bódis Péter",
+      "constituency": "Heves 1. OEVK",
+      "county": "Heves",
+      "countyKey": "heves",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q6845361",
+      "name": "Balla Mihály",
+      "constituency": "Nógrád 2. OEVK",
+      "county": "Nógrád",
+      "countyKey": "nograd",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1469363",
+      "name": "Ágh Péter",
+      "constituency": "Vas 2. OEVK",
+      "county": "Vas",
+      "countyKey": "vas",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q140753912",
+      "name": "Hatala-Orosz Csaba",
+      "constituency": "Borsod-Abaúj-Zemplén 4. OEVK",
+      "county": "Borsod-Abaúj-Zemplén",
+      "countyKey": "borsod-abauj-zemplen",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139377660",
+      "name": "László Endre Márton",
+      "constituency": "Pest 6. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139250693",
+      "name": "Koncz Áron",
+      "constituency": "Budapest 4. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139328994",
+      "name": "Gurzó Mária",
+      "constituency": "Békés 4. OEVK",
+      "county": "Békés",
+      "countyKey": "bekes",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139387156",
+      "name": "Bakos Csaba Attila",
+      "constituency": "Somogy 3. OEVK",
+      "county": "Somogy",
+      "countyKey": "somogy",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139328998",
+      "name": "Juhász Áron",
+      "constituency": "Heves 3. OEVK",
+      "county": "Heves",
+      "countyKey": "heves",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139436933",
+      "name": "Tóthmajor Balázs",
+      "constituency": "Pest 4. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139488794",
+      "name": "Karsai-Juhász Katalin",
+      "constituency": "Bács-Kiskun 5. OEVK",
+      "county": "Bács-Kiskun",
+      "countyKey": "bacs-kiskun",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372088",
+      "name": "Trentin Balázs",
+      "constituency": "Budapest 7. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372076",
+      "name": "Juhász Roland Csongor",
+      "constituency": "Borsod-Abaúj-Zemplén 1. OEVK",
+      "county": "Borsod-Abaúj-Zemplén",
+      "countyKey": "borsod-abauj-zemplen",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139488921",
+      "name": "Muhari Gergely",
+      "constituency": "Pest 14. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q55753818",
+      "name": "F. Kovács Sándor",
+      "constituency": "Jász-Nagykun-Szolnok 3. OEVK",
+      "county": "Jász-Nagykun-Szolnok",
+      "countyKey": "jasz-nagykun-szolnok",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139395986",
+      "name": "Cseh Tamás",
+      "constituency": "Tolna 3. OEVK",
+      "county": "Tolna",
+      "countyKey": "tolna",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139328993",
+      "name": "Czipa András",
+      "constituency": "Borsod-Abaúj-Zemplén 2. OEVK",
+      "county": "Borsod-Abaúj-Zemplén",
+      "countyKey": "borsod-abauj-zemplen",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139380168",
+      "name": "Tárkányi Zsolt",
+      "constituency": "Hajdú-Bihar 1. OEVK",
+      "county": "Hajdú-Bihar",
+      "countyKey": "hajdu-bihar",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139286062",
+      "name": "Gajda Attila",
+      "constituency": "Csongrád 2. OEVK",
+      "county": "Csongrád",
+      "countyKey": "csongrad",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139374531",
+      "name": "Velkey György László",
+      "constituency": "Budapest 6. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139496161",
+      "name": "Néher András",
+      "constituency": "Győr-Moson-Sopron 2. OEVK",
+      "county": "Győr-Moson-Sopron",
+      "countyKey": "gyor-moson-sopron",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q16152024",
+      "name": "Vitányi István József",
+      "constituency": "Hajdú-Bihar 4. OEVK",
+      "county": "Hajdú-Bihar",
+      "countyKey": "hajdu-bihar",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139413103",
+      "name": "Hende Máté",
+      "constituency": "Pest 13. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139392665",
+      "name": "Miskolczi Orsolya",
+      "constituency": "Pest 5. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q31094741",
+      "name": "Kovács Sándor",
+      "constituency": "Szabolcs-Szatmár-Bereg 5. OEVK",
+      "county": "Szabolcs-Szatmár-Bereg",
+      "countyKey": "szabolcs-szatmar-bereg",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139437024",
+      "name": "Perticsné Kácsor Andrea",
+      "constituency": "Pest 10. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139286091",
+      "name": "Ferenczi Gábor",
+      "constituency": "Csongrád 4. OEVK",
+      "county": "Csongrád",
+      "countyKey": "csongrad",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139373240",
+      "name": "Virágh Gabriella Mária",
+      "constituency": "Budapest 8. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1321047",
+      "name": "Tilki Attila",
+      "constituency": "Szabolcs-Szatmár-Bereg 4. OEVK",
+      "county": "Szabolcs-Szatmár-Bereg",
+      "countyKey": "szabolcs-szatmar-bereg",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q137752192",
+      "name": "Pósfai Gábor",
+      "constituency": "Pest 2. OEVK",
+      "county": "Pest",
+      "countyKey": "pest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139387469",
+      "name": "Balatincz Péter",
+      "constituency": "Veszprém 3. OEVK",
+      "county": "Veszprém",
+      "countyKey": "veszprem",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139964339",
+      "name": "Lukács Gábor",
+      "constituency": "Országos lista",
+      "county": null,
+      "countyKey": null,
+      "party": "TISZA",
+      "nationalList": true,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139251164",
+      "name": "Weigand István",
+      "constituency": "Budapest 5. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139373685",
+      "name": "Nagy Márta",
+      "constituency": "Zala 1. OEVK",
+      "county": "Zala",
+      "countyKey": "zala",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q136408471",
+      "name": "Forsthoffer Ágnes",
+      "constituency": "Veszprém 2. OEVK",
+      "county": "Veszprém",
+      "countyKey": "veszprem",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139380365",
+      "name": "Rápli Róbert",
+      "constituency": "Vas 1. OEVK",
+      "county": "Vas",
+      "countyKey": "vas",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139328992",
+      "name": "Rózsahegyi Áron",
+      "constituency": "Baranya 3. OEVK",
+      "county": "Baranya",
+      "countyKey": "baranya",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372063",
+      "name": "Judák Zsolt",
+      "constituency": "Bács-Kiskun 3. OEVK",
+      "county": "Bács-Kiskun",
+      "countyKey": "bacs-kiskun",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q135119197",
+      "name": "Csuzda Gábor",
+      "constituency": "Borsod-Abaúj-Zemplén 3. OEVK",
+      "county": "Borsod-Abaúj-Zemplén",
+      "countyKey": "borsod-abauj-zemplen",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139760870",
+      "name": "Jakab Zsuzsanna",
+      "constituency": "Budapest 12. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q257826",
+      "name": "Csézy Erzsébet",
+      "constituency": "Borsod-Abaúj-Zemplén 7. OEVK",
+      "county": "Borsod-Abaúj-Zemplén",
+      "countyKey": "borsod-abauj-zemplen",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139372107",
+      "name": "Kiss János",
+      "constituency": "Heves 2. OEVK",
+      "county": "Heves",
+      "countyKey": "heves",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139286063",
+      "name": "Bihari Zoltán",
+      "constituency": "Borsod-Abaúj-Zemplén 6. OEVK",
+      "county": "Borsod-Abaúj-Zemplén",
+      "countyKey": "borsod-abauj-zemplen",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q140795624",
+      "name": "Müller Anna",
+      "constituency": "Budapest 13. OEVK",
+      "county": "Budapest",
+      "countyKey": "budapest",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q1400478",
+      "name": "V. Németh Zsolt",
+      "constituency": "Vas 3. OEVK",
+      "county": "Vas",
+      "countyKey": "vas",
+      "party": "Fidesz",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139329002",
+      "name": "Borics Mihály",
+      "constituency": "Fejér 2. OEVK",
+      "county": "Fejér",
+      "countyKey": "fejer",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    },
+    {
+      "id": "hu:na:Q139760655",
+      "name": "Benke József",
+      "constituency": "Somogy 2. OEVK",
+      "county": "Somogy",
+      "countyKey": "somogy",
+      "party": "TISZA",
+      "nationalList": false,
+      "sourceUrl": "https://www.parlament.hu/web/guest/az-orszaggyules-tagjai"
+    }
+  ]
+}

@@ -167,4 +167,34 @@ export const COUNTRY_META = {
     postcodePlaceholder: "Postcode, e.g. 44000",
     postcodeHint: "Pakistani postcodes are five digits, for example 44000 or 54000.",
   },
+  jp: {
+    code: "jp",
+    label: "Japan",
+    postcodePlaceholder: "Postcode, e.g. 100-0001",
+    postcodeHint: "Japanese postcodes are seven digits, for example 100-0001 or 530-0001.",
+  },
+  kr: {
+    code: "kr",
+    label: "South Korea",
+    postcodePlaceholder: "Postcode, e.g. 06236",
+    postcodeHint: "South Korean postcodes are five digits, for example 06236 or 63000.",
+  },
+  vn: {
+    code: "vn",
+    label: "Vietnam",
+    postcodePlaceholder: "Mã bưu chính, e.g. 11120",
+    postcodeHint: "Vietnamese postcodes are five digits, for example 11120 or 75123.",
+  },
+  hu: {
+    code: "hu",
+    label: "Hungary",
+    postcodePlaceholder: "Postcode, e.g. 1051",
+    postcodeHint: "Hungarian postcodes are four digits, for example 1051 or 4024.",
+  },
+  tw: {
+    code: "tw",
+    label: "Taiwan",
+    postcodePlaceholder: "Postcode, e.g. 100",
+    postcodeHint: "Taiwanese postcodes are three digits; a full 3+2 or 3+3 code also works.",
+  },
 } as const satisfies Record<string, CountryMeta>;
