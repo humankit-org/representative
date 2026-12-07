@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Swiss Federal Assembly OData service; departments and presidency verified against admin.ch",
+  "note": "The 2026 presidential year has Guy Parmelin as President and Ignazio Cassis as Vice President. Guy Parmelin has announced his resignation; the Federal Assembly elects his successor on 9 December 2026, so the government snapshot must be refreshed after that date.",
+  "councillors": [
+    {
+      "id": "ch:fc:1108",
+      "personNumber": 1108,
+      "name": "Guy Parmelin",
+      "party": "Swiss People's Party",
+      "partyAbbreviation": "SVP",
+      "role": "President of the Confederation",
+      "department": "Federal Department of Economic Affairs, Education and Research",
+      "canton": "VD",
+      "sourceUrl": "https://www.parlament.ch/en/biografie?councillorid=1108"
+    },
+    {
+      "id": "ch:fc:3828",
+      "personNumber": 3828,
+      "name": "Ignazio Cassis",
+      "party": "FDP.The Liberals",
+      "partyAbbreviation": "FDP",
+      "role": "Vice President of the Federal Council",
+      "department": "Federal Department of Foreign Affairs",
+      "canton": "TI",
+      "sourceUrl": "https://www.parlament.ch/en/biografie?councillorid=3828"
+    },
+    {
+      "id": "ch:fc:4062",
+      "personNumber": 4062,
+      "name": "Karin Keller-Sutter",
+      "party": "FDP.The Liberals",
+      "partyAbbreviation": "FDP",
+      "role": "Federal Councillor",
+      "department": "Federal Department of Finance",
+      "canton": "SG",
+      "sourceUrl": "https://www.parlament.ch/en/biografie?councillorid=4062"
+    },
+    {
+      "id": "ch:fc:4100",
+      "personNumber": 4100,
+      "name": "Albert Rösti",
+      "party": "Swiss People's Party",
+      "partyAbbreviation": "SVP",
+      "role": "Federal Councillor",
+      "department": "Federal Department of the Environment, Transport, Energy and Communications",
+      "canton": "BE",
+      "sourceUrl": "https://www.parlament.ch/en/biografie?councillorid=4100"
+    },
+    {
+      "id": "ch:fc:4238",
+      "personNumber": 4238,
+      "name": "Elisabeth Baume-Schneider",
+      "party": "Social Democratic Party",
+      "partyAbbreviation": "SP",
+      "role": "Federal Councillor",
+      "department": "Federal Department of Home Affairs",
+      "canton": "JU",
+      "sourceUrl": "https://www.parlament.ch/en/biografie?councillorid=4238"
+    },
+    {
+      "id": "ch:fc:4032",
+      "personNumber": 4032,
+      "name": "Beat Jans",
+      "party": "Social Democratic Party",
+      "partyAbbreviation": "SP",
+      "role": "Federal Councillor",
+      "department": "Federal Department of Justice and Police",
+      "canton": "BS",
+      "sourceUrl": "https://www.parlament.ch/en/biografie?councillorid=4032"
+    },
+    {
+      "id": "ch:fc:14904",
+      "personNumber": 14904,
+      "name": "Martin Pfister",
+      "party": "The Centre",
+      "partyAbbreviation": "Centre",
+      "role": "Federal Councillor",
+      "department": "Federal Department of Defence, Civil Protection and Sport",
+      "canton": "ZG",
+      "sourceUrl": "https://www.parlament.ch/en/biografie?councillorid=14904"
+    }
+  ],
+  "chancellor": {
+    "id": "ch:chancellor:4231",
+    "personNumber": 4231,
+    "name": "Viktor Rossi",
+    "party": "Green Liberal Party",
+    "partyAbbreviation": "GLP",
+    "role": "Federal Chancellor",
+    "canton": "BE",
+    "sourceUrl": "https://www.parlament.ch/en/biografie?councillorid=4231"
+  }
+}

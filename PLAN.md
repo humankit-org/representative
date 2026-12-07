@@ -448,6 +448,55 @@ November, and there is no consolidated national roster of municipal and
 regional board chairs. Municipality and county are shown as geography, with
 the Riksdag constituency; this is the documented gap for the local tier.
 
+### 11–36. Requested country expansion
+
+One at a time, in this order. Research live sources first; if a country has no
+free, current, machine-readable source for its national tier, cut it and record
+why instead of shipping guessed officeholders.
+
+- [x] 11. Switzerland
+  Done: 3,358 postcodes, 26 cantons, 200 National Council, 46 Council of
+  States, the seven-member Federal Council plus the Federal Chancellor, 8 party
+  logos, 3 panels: National Council → Council of States → Federal Council.
+  Sources: swisstopo AMTOVZ (official postcode/locality/municipality register),
+  GeoNames CH for PO-box codes the register omits, and the Federal Assembly
+  OData service (ws.parlament.ch). Both chambers are elected per canton, so a
+  postcode lists every member for its canton(s). No cantonal or municipal tier:
+  there is no national machine-readable roster for those. The government is the
+  7 December 2026 snapshot; Guy Parmelin resigned and the Federal Assembly elects
+  his successor on 9 December 2026.
+- [ ] 12. Mexico
+- [ ] 13. Austria
+- [ ] 14. India
+- [ ] 15. China
+- [ ] 16. Iran
+- [ ] 17. Egypt
+- [ ] 18. South Africa
+- [ ] 19. Brazil
+- [ ] 20. Thailand
+- [ ] 21. Singapore
+- [ ] 22. Australia
+- [ ] 23. Russia
+- [ ] 24. Malaysia
+- [ ] 25. New Zealand
+- [ ] 26. Indonesia
+- [ ] 27. Pakistan
+- [ ] 28. Nigeria
+- [ ] 29. Japan
+- [ ] 30. South Korea
+- [ ] 31. North Korea
+- [ ] 32. Vietnam
+- [ ] 33. Portugal
+- [ ] 34. Hungary
+- [ ] 35. Greece
+- [ ] 36. Taiwan
+
+### Votes-on-an-official research
+
+- [ ] Research per-country machine-readable roll-call/vote data
+- [ ] Decide the UI and data model (official detail page, recent votes)
+- [ ] Prototype with the country that has the best source
+
 ## Conventions
 
 - Levels are declared by each country and rendered left → right in that order.

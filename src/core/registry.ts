@@ -23,6 +23,7 @@ const LOADERS: Record<string, () => Promise<CountryModule>> = {
   ca: () => import("@/countries/ca").then((module) => module.ca),
   no: () => import("@/countries/no").then((module) => module.no),
   se: () => import("@/countries/se").then((module) => module.se),
+  ch: () => import("@/countries/ch").then((module) => module.ch),
 };
 
 /** Metadata only — safe to call without loading any country data. */

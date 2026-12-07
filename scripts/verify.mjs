@@ -558,6 +558,60 @@ check(
   "SE: the Riksdag snapshot should explain the missing Speaker",
 );
 
+// --- Switzerland -------------------------------------------------------------
+
+const CH = join(HERE, "..", "src", "countries", "ch", "data");
+const chPostcodes = await read(CH, "postcodes.json");
+const chMembers = await read(CH, "members.json");
+const chExecutive = await read(CH, "executive.json");
+const chParties = await read(CH, "parties.json");
+
+check(
+  Object.keys(chPostcodes.postcodes).length > 3300,
+  `CH: expected >3,300 postcodes, got ${Object.keys(chPostcodes.postcodes).length}`,
+);
+const chCantons = new Set(
+  Object.values(chPostcodes.postcodes).flatMap((entry) => entry.cantons),
+);
+check(chCantons.size === 26, `CH: expected 26 cantons, got ${chCantons.size}`);
+check(
+  chMembers.members.filter((member) => member.council === "national").length === 200,
+  "CH: expected 200 National Council members",
+);
+check(
+  chMembers.members.filter((member) => member.council === "states").length === 46,
+  "CH: expected 46 Council of States members",
+);
+check(chExecutive.councillors.length === 7, "CH: expected 7 federal councillors");
+check(Boolean(chExecutive.chancellor), "CH: expected a Federal Chancellor");
+check(
+  chExecutive.councillors.some(
+    (member) => member.name === "Guy Parmelin" && member.role.includes("President"),
+  ),
+  "CH: expected Guy Parmelin as President of the Confederation in 2026",
+);
+check(Object.keys(chParties.logos).length >= 8, "CH: expected at least 8 party logos");
+
+const chKnown = {
+  8001: ["Zürich", ["ZH"]],
+  1201: ["Genève", ["GE"]],
+  3001: ["Bern", ["BE"]],
+  4001: ["Basel", ["BS"]],
+  6000: ["Luzern 7", ["LU"]],
+  9000: ["St. Gallen", ["SG"]],
+  9100: ["Herisau", ["AR", "SG"]],
+};
+for (const [code, [locality, cantons]] of Object.entries(chKnown)) {
+  const entry = chPostcodes.postcodes[code];
+  check(Boolean(entry), `CH: postcode ${code} should resolve`);
+  if (!entry) continue;
+  check(entry.locality === locality, `CH: postcode ${code} should be ${locality}`);
+  check(
+    entry.cantons.join(",") === cantons.join(","),
+    `CH: postcode ${code} should be in ${cantons.join(",")}, got ${entry.cantons.join(",")}`,
+  );
+}
+
 
 
 const deStates = new Set(
@@ -622,3 +676,4 @@ console.log(`  US: ${Object.keys(usGeo.zctas).length} ZCTAs, ${usCongress.house.
 console.log(`  CA: live Represent API, ${caMnas.mnas.length} Quebec MNAs + ${caMnas.vacancies.length} vacancy, ${caMap.features.length} Quebec riding polygons, ${Object.keys(caParties.logos).length} party logos`);
 console.log(`  NO: ${Object.keys(noPostcodes.postcodes).length} postcodes, ${Object.keys(noMayors.mayors).length} mayors, ${Object.keys(noMayors.countyMayors).length} county mayors, ${noStorting.members.length} Storting members, ${noExecutive.ministers.length} ministers, ${Object.keys(noParties.logos).length} party logos`);
 console.log(`  SE: ${Object.keys(sePostcodes.postcodes).length} postcodes, ${seMunicipalities.size} municipalities, ${seConstituencies.size} constituencies, ${seRiksdag.members.length} Riksdag members, ${seExecutive.ministers.length} ministers, ${seMeps.meps.length} sitting MEPs, ${Object.keys(seParties.logos).length} party logos`);
+console.log(`  CH: ${Object.keys(chPostcodes.postcodes).length} postcodes, ${chCantons.size} cantons, ${chMembers.members.filter((member) => member.council === "national").length} National Council, ${chMembers.members.filter((member) => member.council === "states").length} Council of States, ${chExecutive.councillors.length} federal councillors, ${Object.keys(chParties.logos).length} party logos`);

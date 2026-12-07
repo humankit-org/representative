@@ -175,6 +175,17 @@ const PARTIES = {
     },
     Liberalerna: "L v1.svg",
   },
+  ch: {
+    "Swiss People's Party": "SVP UDC Logo.svg",
+    "Social Democratic Party":
+      "Logo der Sozialdemokratischen Partei der Schweiz 2009, single.svg",
+    "FDP.The Liberals": "Logo FDP Die Liberalen de.svg",
+    "The Centre": "DieMitte-logo.svg",
+    "Green Party": "Green Party of Switzerland logo (with background).png",
+    "Green Liberal Party": "Logo Grünliberale Partei 12 2021.svg",
+    "Evangelical People's Party": "EVP Logo Deutsch 300dpi.jpg",
+    "Geneva Citizens' Movement": "MCG Swiss Party.png",
+  },
 };
 
 // observed label -> canonical label

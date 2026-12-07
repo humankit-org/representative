@@ -83,4 +83,10 @@ export const COUNTRY_META = {
     postcodePlaceholder: "Postcode, e.g. 111 20",
     postcodeHint: "Swedish postcodes are five digits in the form 111 20.",
   },
+  ch: {
+    code: "ch",
+    label: "Switzerland",
+    postcodePlaceholder: "Postcode, e.g. 8001",
+    postcodeHint: "Swiss postcodes are four digits, for example 8001 or 1201.",
+  },
 } as const satisfies Record<string, CountryMeta>;
