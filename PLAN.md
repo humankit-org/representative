@@ -475,7 +475,17 @@ why instead of shipping guessed officeholders.
   resolves to its state and municipality, not its federal district, so every
   member returned for the state is listed. State governors, state congresses and
   municipal governments are not included. The federal cabinet is not listed.
-- [ ] 13. Austria
+- [x] 13. Austria
+  Done: 2,380 postcodes, 9 states, 183 National Council members (164 state
+  members + 19 federal-list members at-large), 60 Federal Council members, the
+  Federal President and the 14-member Stocker government, 5 party logos, 4
+  panels: National Council → Federal Council → National list → Federal
+  Government.
+  Sources: Parliament Austria Open Data dataset 409 (CC BY 4.0) with per-person
+  ?json=TRUE pages for names and portraits; GeoNames AT for postcodes; Federal
+  Chancellery for the cabinet. Federal Council members are delegated by the nine
+  Landtage, not directly elected. State parliaments and municipal councils are
+  not included. The EU tier is not included yet.
 - [ ] 14. India
 - [ ] 15. China
 - [ ] 16. Iran

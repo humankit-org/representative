@@ -27175,16 +27175,13 @@
       ]
     },
     "8010": {
-      "locality": "Graz,07.Bez.:Liebenau",
+      "locality": "Graz",
       "localities": [
-        "Graz,07.Bez.:Liebenau",
-        "Graz,08.Bez.:Sankt Peter",
-        "Graz,11.Bez.:Mariatrost",
-        "Graz,01.Bez.:Innere Stadt",
-        "Graz,02.Bez.:Sankt Leonhard",
-        "Graz,03.Bez.:Geidorf",
-        "Graz,06.Bez.:Jakomini",
-        "Graz,09.Bez.:Waltendorf"
+        "Graz",
+        "Hönigtal",
+        "Schaftal",
+        "Edelsbach bei Graz",
+        "Kainbach"
       ],
       "municipalities": [
         "Graz Stadt",
@@ -27255,14 +27252,9 @@
       ]
     },
     "8020": {
-      "locality": "Graz,16.Bez.:Straßgang",
+      "locality": "Graz",
       "localities": [
-        "Graz,16.Bez.:Straßgang",
-        "Graz,04.Bez.:Lend",
-        "Graz,05.Bez.:Gries",
-        "Graz,14.Bez.:Eggenberg",
-        "Graz,15.Bez.:Wetzelsdorf",
-        "Graz,17.Bez.:Puntigam"
+        "Graz"
       ],
       "municipalities": [
         "Graz Stadt"
@@ -27308,10 +27300,9 @@
       ]
     },
     "8036": {
-      "locality": "Graz,03.Bez.:Geidorf",
+      "locality": "Graz",
       "localities": [
-        "Graz,03.Bez.:Geidorf",
-        "Graz,10.Bez.:Ries"
+        "Graz"
       ],
       "municipalities": [
         "Graz Stadt"
@@ -27321,11 +27312,9 @@
       ]
     },
     "8041": {
-      "locality": "Graz,08.Bez.:Sankt Peter",
+      "locality": "Graz",
       "localities": [
-        "Graz,08.Bez.:Sankt Peter",
-        "Graz,07.Bez.:Liebenau",
-        "Graz,06.Bez.:Jakomini"
+        "Graz"
       ],
       "municipalities": [
         "Graz Stadt"
@@ -27335,12 +27324,9 @@
       ]
     },
     "8042": {
-      "locality": "Graz,08.Bez.:Sankt Peter",
+      "locality": "Graz",
       "localities": [
-        "Graz,08.Bez.:Sankt Peter",
-        "Graz,09.Bez.:Waltendorf",
-        "Graz,07.Bez.:Liebenau",
-        "Graz,06.Bez.:Jakomini"
+        "Graz"
       ],
       "municipalities": [
         "Graz Stadt"
@@ -27350,11 +27336,9 @@
       ]
     },
     "8043": {
-      "locality": "Graz,11.Bez.:Mariatrost",
+      "locality": "Graz",
       "localities": [
-        "Graz,11.Bez.:Mariatrost",
-        "Graz,12.Bez.:Andritz",
-        "Graz,03.Bez.:Geidorf"
+        "Graz"
       ],
       "municipalities": [
         "Graz Stadt"
@@ -27364,16 +27348,16 @@
       ]
     },
     "8044": {
-      "locality": "Graz,12.Bez.:Andritz",
+      "locality": "Graz",
       "localities": [
-        "Graz,12.Bez.:Andritz",
-        "Graz,10.Bez.:Ries",
-        "Graz,11.Bez.:Mariatrost",
+        "Graz",
         "Niederschöckl",
         "Fölling",
         "Rabnitz",
         "Schaftal",
-        "Weinitzen"
+        "Weinitzen",
+        "Oberschöckl",
+        "Purgstall bei Eggersdorf"
       ],
       "municipalities": [
         "Graz Stadt",
@@ -27384,9 +27368,9 @@
       ]
     },
     "8045": {
-      "locality": "Graz,12.Bez.:Andritz",
+      "locality": "Graz",
       "localities": [
-        "Graz,12.Bez.:Andritz",
+        "Graz",
         "Oberschöckl",
         "Hohenberg",
         "Hochgreit",
@@ -27403,9 +27387,9 @@
       ]
     },
     "8046": {
-      "locality": "Graz,12.Bez.:Andritz",
+      "locality": "Graz",
       "localities": [
-        "Graz,12.Bez.:Andritz",
+        "Graz",
         "Neudorf",
         "Sankt Veit",
         "Eichberg",
@@ -27423,11 +27407,9 @@
       ]
     },
     "8047": {
-      "locality": "Graz,09.Bez.:Waltendorf",
+      "locality": "Graz",
       "localities": [
-        "Graz,09.Bez.:Waltendorf",
-        "Graz,10.Bez.:Ries",
-        "Graz,02.Bez.:Sankt Leonhard",
+        "Graz",
         "Hart bei Graz",
         "Kainbach",
         "Hönigtal"
@@ -27465,11 +27447,9 @@
       ]
     },
     "8051": {
-      "locality": "Graz,04.Bez.:Lend",
+      "locality": "Graz",
       "localities": [
-        "Graz,04.Bez.:Lend",
-        "Graz,14.Bez.:Eggenberg",
-        "Graz,13.Bez.:Gösting",
+        "Graz",
         "Thal"
       ],
       "municipalities": [
@@ -27481,12 +27461,9 @@
       ]
     },
     "8052": {
-      "locality": "Graz,13.Bez.:Gösting",
+      "locality": "Graz",
       "localities": [
-        "Graz,13.Bez.:Gösting",
-        "Graz,14.Bez.:Eggenberg",
-        "Graz,16.Bez.:Straßgang",
-        "Graz,15.Bez.:Wetzelsdorf",
+        "Graz",
         "Mantscha",
         "Oberberg",
         "Thal",
@@ -27501,12 +27478,9 @@
       ]
     },
     "8053": {
-      "locality": "Graz,14.Bez.:Eggenberg",
+      "locality": "Graz",
       "localities": [
-        "Graz,14.Bez.:Eggenberg",
-        "Graz,05.Bez.:Gries",
-        "Graz,15.Bez.:Wetzelsdorf",
-        "Graz,16.Bez.:Straßgang"
+        "Graz"
       ],
       "municipalities": [
         "Graz Stadt"
@@ -27516,16 +27490,16 @@
       ]
     },
     "8054": {
-      "locality": "Graz,17.Bez.:Puntigam",
+      "locality": "Graz",
       "localities": [
-        "Graz,17.Bez.:Puntigam",
-        "Graz,16.Bez.:Straßgang",
+        "Graz",
         "Mühlriegl",
         "Neupirka",
         "Windorf",
         "Riederhof",
         "Pirka",
-        "Mantscha"
+        "Mantscha",
+        "Hautzendorf"
       ],
       "municipalities": [
         "Graz Stadt",
@@ -27536,11 +27510,9 @@
       ]
     },
     "8055": {
-      "locality": "Graz,05.Bez.:Gries",
+      "locality": "Graz",
       "localities": [
-        "Graz,05.Bez.:Gries",
-        "Graz,16.Bez.:Straßgang",
-        "Graz,17.Bez.:Puntigam",
+        "Graz",
         "Seiersberg"
       ],
       "municipalities": [
@@ -27652,9 +27624,9 @@
       ]
     },
     "8073": {
-      "locality": "Graz,17.Bez.:Puntigam",
+      "locality": "Graz",
       "localities": [
-        "Graz,17.Bez.:Puntigam",
+        "Graz",
         "Neupirka",
         "Abtissendorf",
         "Feldkirchen bei Graz",
@@ -27672,10 +27644,9 @@
       ]
     },
     "8074": {
-      "locality": "Graz,08.Bez.:Sankt Peter",
+      "locality": "Graz",
       "localities": [
-        "Graz,08.Bez.:Sankt Peter",
-        "Graz,07.Bez.:Liebenau",
+        "Graz",
         "Lamberg",
         "Dürwagersbach",
         "Grambach",
@@ -33349,16 +33320,16 @@
       ]
     },
     "9020": {
-      "locality": "Klagenfurt,01.Bez.:Innere Stadt",
+      "locality": "Klagenfurt",
       "localities": [
-        "Klagenfurt,01.Bez.:Innere Stadt",
-        "Klagenfurt,11.Bez.:St. Ruprecht",
-        "Klagenfurt,10.Bez.:St. Peter",
-        "Klagenfurt,02.Bez.:Innere Stadt",
-        "Klagenfurt,04.Bez.:Innere Stadt",
-        "Klagenfurt,05.Bez.:St.Veiter Vorstadt",
-        "Klagenfurt,06.Bez.:Völkermarkt.Vorst.",
-        "Klagenfurt,07.Bez.:Viktringer Vorstadt"
+        "Klagenfurt",
+        "Walddorf",
+        "Poppichl",
+        "Portendorf",
+        "Kreuzbichl",
+        "Gundersdorf",
+        "Gottesbichl",
+        "Farchern"
       ],
       "municipalities": [
         "Klagenfurt am Wörthersee",
@@ -33441,10 +33412,9 @@
       ]
     },
     "9061": {
-      "locality": "Klagenfurt,14.Bez.:Wölfnitz",
+      "locality": "Klagenfurt",
       "localities": [
-        "Klagenfurt,14.Bez.:Wölfnitz",
-        "Klagenfurt,09.Bez.:Annabichl",
+        "Klagenfurt",
         "Ziegelsdorf",
         "Tultschnig",
         "Nußberg",
@@ -33479,16 +33449,16 @@
       ]
     },
     "9063": {
-      "locality": "Klagenfurt,14.Bez.:Wölfnitz",
+      "locality": "Klagenfurt",
       "localities": [
-        "Klagenfurt,14.Bez.:Wölfnitz",
-        "Klagenfurt,09.Bez.:Annabichl",
+        "Klagenfurt",
         "Dellach",
         "Töltschach",
         "Meiselberg",
         "Sagrad",
         "Willersdorf",
-        "Prikalitz"
+        "Prikalitz",
+        "Stuttern"
       ],
       "municipalities": [
         "Klagenfurt am Wörthersee",
@@ -33578,16 +33548,16 @@
       ]
     },
     "9073": {
-      "locality": "Klagenfurt,13.Bez.:Viktring",
+      "locality": "Klagenfurt",
       "localities": [
-        "Klagenfurt,13.Bez.:Viktring",
-        "Klagenfurt,11.Bez.:St. Ruprecht",
+        "Klagenfurt",
         "Thal",
         "Maiernigg",
         "Lambichl",
         "Tretram",
         "Schwanein",
-        "Rotschitzen"
+        "Rotschitzen",
+        "Aich"
       ],
       "municipalities": [
         "Klagenfurt am Wörthersee",
@@ -34199,10 +34169,9 @@
       ]
     },
     "9201": {
-      "locality": "Klagenfurt,12.Bez.:St. Martin",
+      "locality": "Klagenfurt",
       "localities": [
-        "Klagenfurt,12.Bez.:St. Martin",
-        "Klagenfurt,14.Bez.:Wölfnitz",
+        "Klagenfurt",
         "Hohenfeld",
         "Pörtschach am Wörther See",
         "Krumpendorf",

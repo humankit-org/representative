@@ -4,7 +4,7 @@ import { COUNTRY_META } from "@/core/country-meta";
 
 describe("registry", () => {
   it("advertises all countries from metadata alone", () => {
-    expect(supportedCountries().map((country) => country.code)).toEqual(["dk", "de", "fr", "it", "es", "pl", "gb", "nl", "us", "ca", "no", "se", "ch", "mx"]);
+    expect(supportedCountries().map((country) => country.code)).toEqual(["dk", "de", "fr", "it", "es", "pl", "gb", "nl", "us", "ca", "no", "se", "ch", "mx", "at"]);
     expect(COUNTRY_META.dk.postcodeHint).toContain("four digits");
     expect(COUNTRY_META.de.postcodeHint).toContain("five digits");
   });

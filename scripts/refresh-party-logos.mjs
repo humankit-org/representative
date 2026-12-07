@@ -194,6 +194,13 @@ const PARTIES = {
     "Labor Party": "Worker's Party logo (Mexico).svg",
     "Citizens' Movement": "Logo Partido Movimiento Ciudadano (México).svg",
   },
+  at: {
+    "Social Democratic Party of Austria": "Logo SPÖ.svg",
+    "Austrian People's Party": "Volkspartei Logo 2022.svg",
+    "Freedom Party of Austria": "Logo of Freedom Party of Austria.svg",
+    "NEOS – The New Austria": "NEOS logo 2022.svg",
+    "The Greens": "Die Grünen – Die Grüne Alternative.svg",
+  },
 };
 
 // observed label -> canonical label

@@ -722,6 +722,62 @@ for (const [code, [state, municipality]] of Object.entries(mxKnown)) {
 const mxStateDelegations = new Set(mxMembers.members.map((member) => member.state).filter(Boolean));
 check(mxStateDelegations.size === 32, "MX: sitting members must cover all 32 states");
 
+// --- Austria -----------------------------------------------------------------
+
+const AT = join(HERE, "..", "src", "countries", "at", "data");
+const atPostcodes = await read(AT, "postcodes.json");
+const atMembers = await read(AT, "members.json");
+const atExecutive = await read(AT, "executive.json");
+const atParties = await read(AT, "parties.json");
+
+check(
+  Object.keys(atPostcodes.postcodes).length > 2300,
+  `AT: expected >2,300 postcodes, got ${Object.keys(atPostcodes.postcodes).length}`,
+);
+const atStates = new Set(
+  Object.values(atPostcodes.postcodes).flatMap((entry) => entry.states),
+);
+check(atStates.size === 9, `AT: expected 9 states, got ${atStates.size}`);
+check(
+  atMembers.members.filter((member) => member.chamber === "national").length === 183,
+  "AT: expected 183 National Council members",
+);
+check(
+  atMembers.members.filter((member) => member.chamber === "federal").length === 60,
+  "AT: expected 60 Federal Council members",
+);
+check(
+  atMembers.members.filter((member) => member.chamber === "national" && !member.state).length ===
+    19,
+  "AT: expected 19 National Council federal-list members",
+);
+check(atExecutive.officials.length === 15, "AT: expected 15 government officials");
+check(
+  atExecutive.officials.some(
+    (official) => official.name === "Christian Stocker" && official.role === "Federal Chancellor",
+  ),
+  "AT: expected Christian Stocker as Federal Chancellor",
+);
+check(
+  atExecutive.officials.some((official) => official.name === "Alexander Van der Bellen"),
+  "AT: expected Alexander Van der Bellen as Federal President",
+);
+check(Object.keys(atParties.logos).length === 5, "AT: expected 5 party logos");
+
+const atKnown = {
+  1010: ["Wien", "Wien, Innere Stadt"],
+  8010: ["Steiermark", "Graz"],
+  4020: ["Oberösterreich", "Linz"],
+  6020: ["Tirol", "Pradl"],
+};
+for (const [code, [state, locality]] of Object.entries(atKnown)) {
+  const entry = atPostcodes.postcodes[code];
+  check(Boolean(entry), `AT: postcode ${code} should resolve`);
+  if (!entry) continue;
+  check(entry.states.includes(state), `AT: postcode ${code} should be in ${state}`);
+  check(entry.locality === locality, `AT: postcode ${code} should be ${locality}`);
+}
+
 // --- report -------------------------------------------------------------------
 
 if (failures.length) {
@@ -745,3 +801,4 @@ console.log(`  NO: ${Object.keys(noPostcodes.postcodes).length} postcodes, ${Obj
 console.log(`  SE: ${Object.keys(sePostcodes.postcodes).length} postcodes, ${seMunicipalities.size} municipalities, ${seConstituencies.size} constituencies, ${seRiksdag.members.length} Riksdag members, ${seExecutive.ministers.length} ministers, ${seMeps.meps.length} sitting MEPs, ${Object.keys(seParties.logos).length} party logos`);
 console.log(`  CH: ${Object.keys(chPostcodes.postcodes).length} postcodes, ${chCantons.size} cantons, ${chMembers.members.filter((member) => member.council === "national").length} National Council, ${chMembers.members.filter((member) => member.council === "states").length} Council of States, ${chExecutive.councillors.length} federal councillors, ${Object.keys(chParties.logos).length} party logos`);
 console.log(`  MX: ${Object.keys(mxPostcodes.postcodes).length} postcodes, ${mxStates.size} federal entities, ${mxMembers.members.filter((member) => member.chamber === "deputies").length} deputies, ${mxMembers.members.filter((member) => member.chamber === "senate").length} senators, ${mxMembers.members.filter((member) => !member.state).length} national-list, ${Object.keys(mxParties.logos).length} party logos`);
+console.log(`  AT: ${Object.keys(atPostcodes.postcodes).length} postcodes, ${atStates.size} states, ${atMembers.members.filter((member) => member.chamber === "national").length} National Council, ${atMembers.members.filter((member) => member.chamber === "federal").length} Federal Council, ${atExecutive.officials.length} government officials, ${Object.keys(atParties.logos).length} party logos`);

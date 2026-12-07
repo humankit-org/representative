@@ -264,7 +264,9 @@ const members = current.map((entry) => {
       !state
         ? "Federal list"
         : entry.chamber === "national"
-          ? entry.mandate.wahlkreis || STATE_NAMES[state]
+          ? entry.mandate.wahlkreis === "Bundeswahlvorschlag"
+            ? `${STATE_NAMES[state]} · federal list`
+            : entry.mandate.wahlkreis || STATE_NAMES[state]
           : `Delegated by the ${STATE_NAMES[state]} Landtag`,
     party: PARTY_NAMES[partyCode] ?? partyCode,
     partyAbbreviation: partyCode,
