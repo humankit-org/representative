@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Prime Minister's Office and the Istana; verified 7 December 2026",
+  "note": "The President, Prime Minister and Deputy Prime Ministers are listed. The rest of the Cabinet is not included.",
+  "officials": [
+    {
+      "name": "Tharman Shanmugaratnam",
+      "role": "President of Singapore",
+      "party": "Independent",
+      "sourceUrl": "https://www.istana.gov.sg/"
+    },
+    {
+      "name": "Lawrence Wong",
+      "role": "Prime Minister of Singapore",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.pmo.gov.sg/"
+    },
+    {
+      "name": "Heng Swee Keat",
+      "role": "Deputy Prime Minister",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.pmo.gov.sg/"
+    },
+    {
+      "name": "Gan Kim Yong",
+      "role": "Deputy Prime Minister",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.pmo.gov.sg/"
+    }
+  ]
+}

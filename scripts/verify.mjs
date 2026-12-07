@@ -1023,6 +1023,96 @@ for (const [code, province] of Object.entries(thKnown)) {
   if (entry) check(entry.province === province, `TH: postcode ${code} should be province ${province}`);
 }
 
+// --- Singapore ----------------------------------------------------------------
+
+const SG = join(HERE, "..", "src", "countries", "sg", "data");
+const sgPostcodes = await read(SG, "postcodes.json");
+const sgMembers = await read(SG, "members.json");
+const sgExecutive = await read(SG, "executive.json");
+
+check(
+  Object.keys(sgPostcodes.postcodes).length > 120_000,
+  `SG: expected >120,000 postcodes, got ${Object.keys(sgPostcodes.postcodes).length}`,
+);
+check(Object.keys(sgPostcodes.constituencies).length === 33, "SG: expected 33 constituencies");
+check(
+  sgMembers.members.filter((member) => member.kind === "elected").length === 96,
+  "SG: expected 96 elected MPs",
+);
+check(
+  sgMembers.members.filter((member) => member.kind === "ncmp").length === 2,
+  "SG: expected 2 NCMPs",
+);
+check(
+  sgMembers.members.filter((member) => member.kind === "nmp").length === 9,
+  "SG: expected 9 NMPs",
+);
+check(sgExecutive.officials.length === 4, "SG: expected 4 government officials");
+check(
+  sgExecutive.officials.some(
+    (official) => official.name === "Lawrence Wong" && official.role.includes("Prime Minister"),
+  ),
+  "SG: expected Lawrence Wong as Prime Minister",
+);
+const sgKnown = {
+  "238823": "tanjong pagar",
+  "018956": "jalan besar",
+  "310001": "bishan-toa payoh",
+};
+for (const [code, constituency] of Object.entries(sgKnown)) {
+  check(
+    sgPostcodes.postcodes[code] === constituency,
+    `SG: postcode ${code} should be ${constituency}`,
+  );
+}
+
+// --- Australia -----------------------------------------------------------------
+
+const AU = join(HERE, "..", "src", "countries", "au", "data");
+const auPostcodes = await read(AU, "postcodes.json");
+const auMembers = await read(AU, "members.json");
+const auExecutive = await read(AU, "executive.json");
+
+check(
+  Object.keys(auPostcodes.postcodes).length > 2600,
+  `AU: expected >2,600 postcodes, got ${Object.keys(auPostcodes.postcodes).length}`,
+);
+const auStates = new Set(
+  Object.values(auPostcodes.postcodes).flatMap((entry) => entry.states),
+);
+check(auStates.size === 8, `AU: expected 8 states/territories, got ${auStates.size}`);
+check(
+  auMembers.members.filter((member) => member.chamber === "house").length === 150,
+  "AU: expected 150 House members",
+);
+check(
+  auMembers.members.filter((member) => member.chamber === "senate").length === 76,
+  "AU: expected 76 senators",
+);
+check(auExecutive.officials.length === 25, "AU: expected 25 government officials");
+check(
+  auExecutive.officials.some(
+    (official) => official.name === "Anthony Albanese" && official.role === "Prime Minister",
+  ),
+  "AU: expected Anthony Albanese as Prime Minister",
+);
+const auKnown = {
+  "2000": ["NSW", "Sydney"],
+  "3000": ["VIC", "Melbourne"],
+  "4000": ["QLD", "Brisbane"],
+  "0800": ["NT", "Solomon"],
+};
+for (const [code, [state, electorate]] of Object.entries(auKnown)) {
+  const entry = auPostcodes.postcodes[code];
+  check(Boolean(entry), `AU: postcode ${code} should resolve`);
+  if (!entry) continue;
+  check(entry.states.includes(state), `AU: postcode ${code} should be in ${state}`);
+  check(
+    entry.electorates.some((item) => item.name === electorate),
+    `AU: postcode ${code} should include ${electorate}`,
+  );
+}
+
 // --- report -------------------------------------------------------------------
 
 if (failures.length) {
@@ -1052,3 +1142,5 @@ console.log(`  CN: ${Object.keys(cnPostcodes.postcodes).length} postcodes, ${cnP
 console.log(`  ZA: ${Object.keys(zaPostcodes.postcodes).length} postcodes, ${zaProvinces.size} provinces, ${zaMembers.members.filter((member) => member.chamber === "national-assembly").length} National Assembly, ${zaMembers.members.filter((member) => member.chamber === "ncop").length} NCOP, ${zaMembers.members.filter((member) => member.chamber === "national-assembly" && !member.province).length} national-list, ${zaExecutive.officials.length} government officials, ${Object.keys(zaParties.logos).length} party logos`);
 console.log(`  BR: ${Object.keys(brPostcodes.postcodes).length} CEPs, ${brStates.size} states/DF, ${brMembers.members.filter((member) => member.chamber === "deputies").length} deputies, ${brMembers.members.filter((member) => member.chamber === "senate").length} senators, ${brExecutive.officials.length} government officials`);
 console.log(`  TH: ${Object.keys(thPostcodes.postcodes).length} postcodes, ${Object.keys(thPostcodes.provinces).length} provinces, ${thMembers.members.filter((member) => member.chamber === "house").length} House, ${thMembers.members.filter((member) => member.chamber === "house" && !member.province).length} party-list, ${thMembers.members.filter((member) => member.chamber === "senate").length} Senate, ${thExecutive.officials.length} government officials`);
+console.log(`  SG: ${Object.keys(sgPostcodes.postcodes).length} postcodes, ${Object.keys(sgPostcodes.constituencies).length} constituencies, ${sgMembers.members.filter((member) => member.kind === "elected").length} elected MPs, ${sgMembers.members.filter((member) => member.kind === "ncmp").length} NCMPs, ${sgMembers.members.filter((member) => member.kind === "nmp").length} NMPs, ${sgExecutive.officials.length} government officials`);
+console.log(`  AU: ${Object.keys(auPostcodes.postcodes).length} postcodes, ${auStates.size} states/territories, ${auMembers.members.filter((member) => member.chamber === "house").length} House, ${auMembers.members.filter((member) => member.chamber === "senate").length} Senate, ${auExecutive.officials.length} government officials`);

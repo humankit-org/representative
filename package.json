@@ -20,6 +20,8 @@
     "refresh:za": "node scripts/refresh-za.mjs",
     "refresh:br": "node scripts/refresh-br.mjs",
     "refresh:th": "node scripts/refresh-th.mjs",
+    "refresh:sg": "node scripts/refresh-sg.mjs",
+    "refresh:au": "node scripts/refresh-au.mjs",
     "refresh:parties": "node scripts/refresh-party-logos.mjs"
   },
   "dependencies": {

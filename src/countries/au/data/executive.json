@@ -1,0 +1,157 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Political Gadgets roster (APH Parliamentary Handbook) and the Governor-General's office",
+  "note": "The Governor-General, Prime Minister, Deputy Prime Minister, Treasurer and ministers are listed. Shadow ministers and parliamentary presiding officers are not.",
+  "officials": [
+    {
+      "name": "Sam Mostyn",
+      "role": "Governor-General of Australia",
+      "party": "Non-partisan",
+      "sourceUrl": "https://www.gg.gov.au/"
+    },
+    {
+      "name": "Anthony Albanese",
+      "role": "Prime Minister",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/anthony-albanese/"
+    },
+    {
+      "name": "Patrick Gorman",
+      "role": "Assistant Minister to the Prime Minister; Assistant Minister for the Public Service; Assistant Minister for Employment and Workplace Relations",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/patrick-gorman/"
+    },
+    {
+      "name": "Richard Marles",
+      "role": "Deputy Prime Minister; Minister for Defence",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/richard-marles/"
+    },
+    {
+      "name": "Jim Chalmers",
+      "role": "Treasurer",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/james-chalmers/"
+    },
+    {
+      "name": "Amanda Rishworth",
+      "role": "Minister for Employment and Workplace Relations",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/amanda-rishworth/"
+    },
+    {
+      "name": "Andrew Giles",
+      "role": "Minister for Skills and Training",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/andrew-giles/"
+    },
+    {
+      "name": "Anika Wells",
+      "role": "Minister for Sport; Minister for Communications",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/anika-wells/"
+    },
+    {
+      "name": "Anne Aly",
+      "role": "Minister for Small Business; Minister for International Development; Minister for Multicultural Affairs",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/anne-aly/"
+    },
+    {
+      "name": "Catherine King",
+      "role": "Minister for Infrastructure, Transport, Regional Development and Local Government",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/catherine-king/"
+    },
+    {
+      "name": "Chris Bowen",
+      "role": "Minister for Climate Change and Energy",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/christopher-bowen/"
+    },
+    {
+      "name": "Clare O'Neil",
+      "role": "Minister for Housing; Minister for Homelessness; Minister for Cities",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/clare-oneil/"
+    },
+    {
+      "name": "Jason Clare",
+      "role": "Minister for Education",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/jason-clare/"
+    },
+    {
+      "name": "Jenny McAllister",
+      "role": "Minister for the National Disability Insurance Scheme",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/jennifer-mcallister/"
+    },
+    {
+      "name": "Jess Walsh",
+      "role": "Minister for Early Childhood Education; Minister for Youth",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/jess-walsh/"
+    },
+    {
+      "name": "Julie Collins",
+      "role": "Minister for Agriculture, Fisheries and Forestry",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/julie-collins/"
+    },
+    {
+      "name": "Kristy McBain",
+      "role": "Minister for Regional Development, Local Government and Territories; Minister for Emergency Management",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/kristy-mcbain/"
+    },
+    {
+      "name": "Madeleine King",
+      "role": "Minister for Resources; Minister for Northern Australia",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/madeleine-king/"
+    },
+    {
+      "name": "Malarndirri McCarthy",
+      "role": "Minister for Indigenous Australians",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/malarndirri-mccarthy/"
+    },
+    {
+      "name": "Matt Keogh",
+      "role": "Minister for Veterans' Affairs; Minister for Defence Personnel",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/matt-keogh/"
+    },
+    {
+      "name": "Murray Watt",
+      "role": "Minister for the Environment and Water",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/murray-watt/"
+    },
+    {
+      "name": "Pat Conroy",
+      "role": "Minister for Pacific Island Affairs; Minister for Defence Industry",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/patrick-conroy/"
+    },
+    {
+      "name": "Sam Rae",
+      "role": "Minister for Aged Care and Seniors",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/sam-rae/"
+    },
+    {
+      "name": "Tanya Plibersek",
+      "role": "Minister for Social Services",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/tanya-plibersek/"
+    },
+    {
+      "name": "Tim Ayres",
+      "role": "Minister for Industry and Innovation; Minister for Science",
+      "party": "Australian Labor Party",
+      "sourceUrl": "https://politicalgadgets.com/politicians/timothy-ayres/"
+    }
+  ]
+}

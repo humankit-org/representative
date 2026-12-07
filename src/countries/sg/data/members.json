@@ -1,0 +1,970 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "OpenSanctions sg_parliament, aggregated from Parliament's list of current MPs",
+  "note": "The 15th Parliament has 96 elected MPs, 2 Non-Constituency MPs and 9 Nominated MPs. One Marine Parade-Braddell Heights seat has been vacant since July 2026.",
+  "members": [
+    {
+      "id": "sg:parl:Q16195647",
+      "name": "Liang Eng Hwa",
+      "kind": "elected",
+      "constituency": "bukit panjang",
+      "constituencyLabel": "Bukit Panjang",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/liang-eng-hwa"
+    },
+    {
+      "id": "sg:parl:Q97291727",
+      "name": "Xie Yao Quan",
+      "kind": "elected",
+      "constituency": "jurong central",
+      "constituencyLabel": "Jurong Central",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/xie-yao-quan"
+    },
+    {
+      "id": "sg:parl:Q137662279",
+      "name": "Kuah Boon Theng",
+      "kind": "nmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Nominated Member",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/kuah-boon-theng"
+    },
+    {
+      "id": "sg:parl:Q96882723",
+      "name": "Jamus Jerome Lim",
+      "kind": "elected",
+      "constituency": "sengkang",
+      "constituencyLabel": "Sengkang GRC",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/jamus-jerome-lim-chee-wui"
+    },
+    {
+      "id": "sg:parl:Q17722375",
+      "name": "Masagos Zulkifli Bin Masagos Mohamad",
+      "kind": "elected",
+      "constituency": "tampines",
+      "constituencyLabel": "Tampines GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/masagos-zulkifli-bin-masagos-mohamad"
+    },
+    {
+      "id": "sg:parl:Q97286417",
+      "name": "Shawn Huang Wei Zhong",
+      "kind": "elected",
+      "constituency": "west coast-jurong west",
+      "constituencyLabel": "West Coast-Jurong West GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/shawn-huang-wei-zhong"
+    },
+    {
+      "id": "sg:parl:Q57643",
+      "name": "Lee Hsien Loong",
+      "kind": "elected",
+      "constituency": "ang mo kio",
+      "constituencyLabel": "Ang Mo Kio GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/lee-hsien-loong"
+    },
+    {
+      "id": "sg:parl:sg-parl-c179e9aa9a29359a6b6d5e87aa6757cbba62cfbe",
+      "name": "Neo Kok Beng",
+      "kind": "nmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Nominated Member",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/neo-kok-beng"
+    },
+    {
+      "id": "sg:parl:Q16215002",
+      "name": "Zaqy Mohamad",
+      "kind": "elected",
+      "constituency": "marsiling-yew tee",
+      "constituencyLabel": "Marsiling-Yew Tee GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/zaqy-mohamad"
+    },
+    {
+      "id": "sg:parl:Q134519630",
+      "name": "Eileen Chong Pei Shan",
+      "kind": "ncmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/eileen-chong-pei-shan"
+    },
+    {
+      "id": "sg:parl:Q23416672",
+      "name": "Melvin Yong Yik Chye",
+      "kind": "elected",
+      "constituency": "radin mas",
+      "constituencyLabel": "Radin Mas",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/melvin-yong-yik-chye"
+    },
+    {
+      "id": "sg:parl:Q97731258",
+      "name": "Desmond Tan",
+      "kind": "elected",
+      "constituency": "pasir ris-changi",
+      "constituencyLabel": "Pasir Ris-Changi GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/desmond-tan-kok-ming"
+    },
+    {
+      "id": "sg:parl:Q55767889",
+      "name": "Dennis Tan Lip Fong",
+      "kind": "elected",
+      "constituency": "hougang",
+      "constituencyLabel": "Hougang",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/dennis-tan-lip-fong"
+    },
+    {
+      "id": "sg:parl:Q97355848",
+      "name": "Eric Chua",
+      "kind": "elected",
+      "constituency": "queenstown",
+      "constituencyLabel": "Queenstown",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/eric-chua-swee-leong"
+    },
+    {
+      "id": "sg:parl:Q16146711",
+      "name": "Ang Wei Neng",
+      "kind": "elected",
+      "constituency": "west coast-jurong west",
+      "constituencyLabel": "West Coast-Jurong West GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/ang-wei-neng"
+    },
+    {
+      "id": "sg:parl:Q15410291",
+      "name": "Ng Chee Meng",
+      "kind": "elected",
+      "constituency": "jalan kayu",
+      "constituencyLabel": "Jalan Kayu",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/ng-chee-meng"
+    },
+    {
+      "id": "sg:parl:Q27733955",
+      "name": "Gan Siow Huang",
+      "kind": "elected",
+      "constituency": "marymount",
+      "constituencyLabel": "Marymount",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/gan-siow-huang"
+    },
+    {
+      "id": "sg:parl:Q134381131",
+      "name": "Valerie Lee",
+      "kind": "elected",
+      "constituency": "pasir ris-changi",
+      "constituencyLabel": "Pasir Ris-Changi GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/valerie-lee"
+    },
+    {
+      "id": "sg:parl:Q134313098",
+      "name": "Shawn Loh",
+      "kind": "elected",
+      "constituency": "jalan besar",
+      "constituencyLabel": "Jalan Besar GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/shawn-loh-shou-en"
+    },
+    {
+      "id": "sg:parl:sg-parl-5ae068a6c701d60043fb7d836765ca2a9f0ada1f",
+      "name": "Janil Puthucheary",
+      "kind": "elected",
+      "constituency": "punggol",
+      "constituencyLabel": "Punggol GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/janil-puthucheary"
+    },
+    {
+      "id": "sg:parl:Q134320968",
+      "name": "Syed Harun Alhabsyi",
+      "kind": "elected",
+      "constituency": "nee soon",
+      "constituencyLabel": "Nee Soon GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/syed-harun-alhabsyi"
+    },
+    {
+      "id": "sg:parl:Q97292159",
+      "name": "Mariam Jaafar",
+      "kind": "elected",
+      "constituency": "sembawang",
+      "constituencyLabel": "Sembawang GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/mariam-jaafar"
+    },
+    {
+      "id": "sg:parl:Q97319868",
+      "name": "Tan Kiat How",
+      "kind": "elected",
+      "constituency": "east coast",
+      "constituencyLabel": "East Coast GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/tan-kiat-how"
+    },
+    {
+      "id": "sg:parl:Q7929569",
+      "name": "Vikram Nair",
+      "kind": "elected",
+      "constituency": "sembawang",
+      "constituencyLabel": "Sembawang GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/vikram-nair"
+    },
+    {
+      "id": "sg:parl:Q21663168",
+      "name": "Kwek Hian Chuan Henry",
+      "kind": "elected",
+      "constituency": "kebun baru",
+      "constituencyLabel": "Kebun Baru",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/kwek-hian-chuan-henry"
+    },
+    {
+      "id": "sg:parl:Q5591179",
+      "name": "Grace Fu Hai Yien",
+      "kind": "elected",
+      "constituency": "jurong east-bukit batok",
+      "constituencyLabel": "Jurong East-Bukit Batok GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/grace-fu-hai-yien"
+    },
+    {
+      "id": "sg:parl:Q134316452",
+      "name": "Charlene Chen",
+      "kind": "elected",
+      "constituency": "tampines",
+      "constituencyLabel": "Tampines GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/charlene-chan"
+    },
+    {
+      "id": "sg:parl:Q134312335",
+      "name": "Gho Sze Kee",
+      "kind": "elected",
+      "constituency": "mountbatten",
+      "constituencyLabel": "Mountbatten",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/gho-sze-kee"
+    },
+    {
+      "id": "sg:parl:Q134316428",
+      "name": "Abdul Muhaimin Abdul Malik",
+      "kind": "elected",
+      "constituency": "sengkang",
+      "constituencyLabel": "Sengkang GRC",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/abdul-muhaimin-bin-abdul-malik"
+    },
+    {
+      "id": "sg:parl:Q90874005",
+      "name": "Poh Li San",
+      "kind": "elected",
+      "constituency": "sembawang west",
+      "constituencyLabel": "Sembawang West",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/poh-li-san"
+    },
+    {
+      "id": "sg:parl:Q97309513",
+      "name": "Wan Rizal",
+      "kind": "elected",
+      "constituency": "jalan besar",
+      "constituencyLabel": "Jalan Besar GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/wan-rizal"
+    },
+    {
+      "id": "sg:parl:Q16213804",
+      "name": "Patrick Tay Teck Guan",
+      "kind": "elected",
+      "constituency": "pioneer",
+      "constituencyLabel": "Pioneer",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/patrick-tay-teck-guan"
+    },
+    {
+      "id": "sg:parl:Q134343015",
+      "name": "David Hoe",
+      "kind": "elected",
+      "constituency": "jurong east-bukit batok",
+      "constituencyLabel": "Jurong East-Bukit Batok GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/david-hoe-tech-chye"
+    },
+    {
+      "id": "sg:parl:Q20983254",
+      "name": "Chee Hong Tat",
+      "kind": "elected",
+      "constituency": "bishan-toa payoh",
+      "constituencyLabel": "Bishan-Toa Payoh GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/chee-hong-tat"
+    },
+    {
+      "id": "sg:parl:Q5113490",
+      "name": "Christopher de Souza",
+      "kind": "elected",
+      "constituency": "holland-bukit timah",
+      "constituencyLabel": "Holland-Bukit Timah GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/christopher-de-souza"
+    },
+    {
+      "id": "sg:parl:Q43433832",
+      "name": "Kenneth Poon",
+      "kind": "nmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Nominated Member",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/kenneth-poon"
+    },
+    {
+      "id": "sg:parl:Q97361989",
+      "name": "Sharael Taha",
+      "kind": "elected",
+      "constituency": "pasir ris-changi",
+      "constituencyLabel": "Pasir Ris-Changi GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/sharael-taha"
+    },
+    {
+      "id": "sg:parl:Q134316466",
+      "name": "Cassandra Lee",
+      "kind": "elected",
+      "constituency": "west coast-jurong west",
+      "constituencyLabel": "West Coast-Jurong West GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/cassandra-lee-shi-wee"
+    },
+    {
+      "id": "sg:parl:Q134313079",
+      "name": "Dinesh Vasu Dash",
+      "kind": "elected",
+      "constituency": "east coast",
+      "constituencyLabel": "East Coast GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/dinesh-vasu-dash"
+    },
+    {
+      "id": "sg:parl:Q5257739",
+      "name": "Denise Phua Lay Peng",
+      "kind": "elected",
+      "constituency": "jalan besar",
+      "constituencyLabel": "Jalan Besar GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/denise-phua-lay-peng"
+    },
+    {
+      "id": "sg:parl:Q134312229",
+      "name": "Jasmin Lau",
+      "kind": "elected",
+      "constituency": "ang mo kio",
+      "constituencyLabel": "Ang Mo Kio GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/jasmin-lau"
+    },
+    {
+      "id": "sg:parl:Q134312720",
+      "name": "Goh Hanyan",
+      "kind": "elected",
+      "constituency": "nee soon",
+      "constituencyLabel": "Nee Soon GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/goh-han-yan"
+    },
+    {
+      "id": "sg:parl:Q7093820",
+      "name": "Ong Ye Kung",
+      "kind": "elected",
+      "constituency": "sembawang",
+      "constituencyLabel": "Sembawang GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/ong-ye-kung"
+    },
+    {
+      "id": "sg:parl:sg-parl-fb4432caad056b488580ddaa2147f40deced8303",
+      "name": "Haresh Singaraju",
+      "kind": "nmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Nominated Member",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/haresh-singaraju"
+    },
+    {
+      "id": "sg:parl:Q134312742",
+      "name": "Alex Yeo",
+      "kind": "elected",
+      "constituency": "potong pasir",
+      "constituencyLabel": "Potong Pasir",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/alex-yeo-sheng-chye"
+    },
+    {
+      "id": "sg:parl:Q134319349",
+      "name": "Lee Hong Chuang BBM",
+      "kind": "elected",
+      "constituency": "jurong east-bukit batok",
+      "constituencyLabel": "Jurong East-Bukit Batok GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/lee-hong-chuang"
+    },
+    {
+      "id": "sg:parl:Q134312221",
+      "name": "Jeffrey Siow",
+      "kind": "elected",
+      "constituency": "chua chu kang",
+      "constituencyLabel": "Chua Chu Kang GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/jeffrey-siow"
+    },
+    {
+      "id": "sg:parl:Q97162298",
+      "name": "Chua Kheng Wee Louis",
+      "kind": "elected",
+      "constituency": "sengkang",
+      "constituencyLabel": "Sengkang GRC",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/louis-chua-kheng-wee"
+    },
+    {
+      "id": "sg:parl:Q134312689",
+      "name": "Victor Lye",
+      "kind": "elected",
+      "constituency": "ang mo kio",
+      "constituencyLabel": "Ang Mo Kio GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/victor-lye"
+    },
+    {
+      "id": "sg:parl:Q24006711",
+      "name": "Murali Pillai",
+      "kind": "elected",
+      "constituency": "jurong east-bukit batok",
+      "constituencyLabel": "Jurong East-Bukit Batok GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/murali-pillai"
+    },
+    {
+      "id": "sg:parl:Q134312337",
+      "name": "Fadli Fawzi",
+      "kind": "elected",
+      "constituency": "aljunied",
+      "constituencyLabel": "Aljunied GRC",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/muhammad-fadli-bin-mohammed-fawzi"
+    },
+    {
+      "id": "sg:parl:sg-parl-5c96a422cd2216fe77ce98166a32223ff7208886",
+      "name": "Gan Kim Yong",
+      "kind": "elected",
+      "constituency": "punggol",
+      "constituencyLabel": "Punggol GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/gan-kim-yong"
+    },
+    {
+      "id": "sg:parl:Q97161114",
+      "name": "Zhulkarnain Abdul Rahim",
+      "kind": "elected",
+      "constituency": "chua chu kang",
+      "constituencyLabel": "Chua Chu Kang GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/zhulkarnain-abdul-rahim"
+    },
+    {
+      "id": "sg:parl:Q23772395",
+      "name": "Sun Xueling",
+      "kind": "elected",
+      "constituency": "punggol",
+      "constituencyLabel": "Punggol GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/sun-xueling"
+    },
+    {
+      "id": "sg:parl:Q134312724",
+      "name": "Elysa Chen",
+      "kind": "elected",
+      "constituency": "bishan-toa payoh",
+      "constituencyLabel": "Bishan-Toa Payoh GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/elysa-chen"
+    },
+    {
+      "id": "sg:parl:Q20979710",
+      "name": "Darryl David",
+      "kind": "elected",
+      "constituency": "ang mo kio",
+      "constituencyLabel": "Ang Mo Kio GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/darryl-david"
+    },
+    {
+      "id": "sg:parl:Q134313071",
+      "name": "Hamid Razak",
+      "kind": "elected",
+      "constituency": "west coast-jurong west",
+      "constituencyLabel": "West Coast-Jurong West GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/hamid-razak"
+    },
+    {
+      "id": "sg:parl:Q134312339",
+      "name": "Kenneth Tiong",
+      "kind": "elected",
+      "constituency": "aljunied",
+      "constituencyLabel": "Aljunied GRC",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/kenneth-tiong-boon-kiat"
+    },
+    {
+      "id": "sg:parl:Q16204683",
+      "name": "Josephine Teo",
+      "kind": "elected",
+      "constituency": "jalan besar",
+      "constituencyLabel": "Jalan Besar GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/josephine-teo"
+    },
+    {
+      "id": "sg:parl:Q134316477",
+      "name": "Jackson Lam",
+      "kind": "elected",
+      "constituency": "nee soon",
+      "constituencyLabel": "Nee Soon GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/jackson-lam-weiliang"
+    },
+    {
+      "id": "sg:parl:Q134517727",
+      "name": "Low Wu Yang Andre",
+      "kind": "ncmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/andre-low-wu-yang"
+    },
+    {
+      "id": "sg:parl:sg-parl-9279b3bbb7d776486c90d40bfc4507620f6ebe19",
+      "name": "Mark Lee",
+      "kind": "nmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Nominated Member",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/mark-lee-kean-phi"
+    },
+    {
+      "id": "sg:parl:Q97360272",
+      "name": "Alvin Tan",
+      "kind": "elected",
+      "constituency": "tanjong pagar",
+      "constituencyLabel": "Tanjong Pagar GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/alvin-tan-sheng-hui"
+    },
+    {
+      "id": "sg:parl:Q134313075",
+      "name": "Foo Cexiang",
+      "kind": "elected",
+      "constituency": "tanjong pagar",
+      "constituencyLabel": "Tanjong Pagar GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/foo-cexiang"
+    },
+    {
+      "id": "sg:parl:Q97293053",
+      "name": "Rachel Ong",
+      "kind": "elected",
+      "constituency": "tanjong pagar",
+      "constituencyLabel": "Tanjong Pagar GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/rachel-ong-sin-yen"
+    },
+    {
+      "id": "sg:parl:Q5070296",
+      "name": "Chan Chun Sing",
+      "kind": "elected",
+      "constituency": "tanjong pagar",
+      "constituencyLabel": "Tanjong Pagar GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/chan-chun-sing"
+    },
+    {
+      "id": "sg:parl:sg-parl-d83f933606c20783e24959207e84c204ffd66c75",
+      "name": "Terence Ho",
+      "kind": "nmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Nominated Member",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/terence-ho"
+    },
+    {
+      "id": "sg:parl:Q134503432",
+      "name": "Gabriel Lam",
+      "kind": "elected",
+      "constituency": "sembawang",
+      "constituencyLabel": "Sembawang GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/gabriel-lam"
+    },
+    {
+      "id": "sg:parl:Q97016471",
+      "name": "He Ting Ru",
+      "kind": "elected",
+      "constituency": "sengkang",
+      "constituencyLabel": "Sengkang GRC",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/he-ting-ru"
+    },
+    {
+      "id": "sg:parl:Q134312704",
+      "name": "Ng Shi Xuan",
+      "kind": "elected",
+      "constituency": "sembawang",
+      "constituencyLabel": "Sembawang GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/ng-shi-xuan"
+    },
+    {
+      "id": "sg:parl:Q134313090",
+      "name": "Choo Pei Ling",
+      "kind": "elected",
+      "constituency": "chua chu kang",
+      "constituencyLabel": "Chua Chu Kang GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/choo-pei-ling"
+    },
+    {
+      "id": "sg:parl:Q134316476",
+      "name": "Cai Yinzhou",
+      "kind": "elected",
+      "constituency": "bishan-toa payoh",
+      "constituencyLabel": "Bishan-Toa Payoh GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/cai-yinzhou"
+    },
+    {
+      "id": "sg:parl:Q4841314",
+      "name": "Baey Yam Keng",
+      "kind": "elected",
+      "constituency": "tampines",
+      "constituencyLabel": "Tampines GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/baey-yam-keng"
+    },
+    {
+      "id": "sg:parl:Q6425864",
+      "name": "Koh Poh Koon",
+      "kind": "elected",
+      "constituency": "tampines",
+      "constituencyLabel": "Tampines GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/koh-poh-koon"
+    },
+    {
+      "id": "sg:parl:Q97142389",
+      "name": "Yip Hon Weng",
+      "kind": "elected",
+      "constituency": "yio chu kang",
+      "constituencyLabel": "Yio Chu Kang",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/yip-hon-weng"
+    },
+    {
+      "id": "sg:parl:Q72409737",
+      "name": "Tan See Leng",
+      "kind": "elected",
+      "constituency": "chua chu kang",
+      "constituencyLabel": "Chua Chu Kang GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/tan-see-leng"
+    },
+    {
+      "id": "sg:parl:Q6504758",
+      "name": "Lawrence Wong",
+      "kind": "elected",
+      "constituency": "marsiling-yew tee",
+      "constituencyLabel": "Marsiling-Yew Tee GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/lawrence-wong"
+    },
+    {
+      "id": "sg:parl:Q55752957",
+      "name": "Seah Kian Peng",
+      "kind": "elected",
+      "constituency": "marine parade-braddell heights",
+      "constituencyLabel": "Marine Parade-Braddell Heights GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/seah-kian-peng"
+    },
+    {
+      "id": "sg:parl:Q5549173",
+      "name": "Gerald Giam Yean Song",
+      "kind": "elected",
+      "constituency": "aljunied",
+      "constituencyLabel": "Aljunied GRC",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/gerald-giam-yean-song"
+    },
+    {
+      "id": "sg:parl:Q6187512",
+      "name": "Jessica Tan Soon Neo",
+      "kind": "elected",
+      "constituency": "east coast",
+      "constituencyLabel": "East Coast GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/jessica-tan-soon-neo"
+    },
+    {
+      "id": "sg:parl:Q20990654",
+      "name": "Rahayu Mahzam",
+      "kind": "elected",
+      "constituency": "jurong east-bukit batok",
+      "constituencyLabel": "Jurong East-Bukit Batok GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/rahayu-mahzam"
+    },
+    {
+      "id": "sg:parl:Q5264684",
+      "name": "Desmond Choo",
+      "kind": "elected",
+      "constituency": "tampines changkat",
+      "constituencyLabel": "Tampines Changkat",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/desmond-choo"
+    },
+    {
+      "id": "sg:parl:sg-parl-c26f4f3d6630067ca33316af457587b840e86a56",
+      "name": "Azhar Othman",
+      "kind": "nmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Nominated Member",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/azhar-othman"
+    },
+    {
+      "id": "sg:parl:Q134312711",
+      "name": "Lee Hui Ying",
+      "kind": "elected",
+      "constituency": "nee soon",
+      "constituencyLabel": "Nee Soon GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/lee-hui-ying"
+    },
+    {
+      "id": "sg:parl:Q20990655",
+      "name": "Saktiandi Supaat",
+      "kind": "elected",
+      "constituency": "bishan-toa payoh",
+      "constituencyLabel": "Bishan-Toa Payoh GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/saktiandi-supaat"
+    },
+    {
+      "id": "sg:parl:Q16215886",
+      "name": "Desmond Lee",
+      "kind": "elected",
+      "constituency": "west coast-jurong west",
+      "constituencyLabel": "West Coast-Jurong West GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/desmond-lee"
+    },
+    {
+      "id": "sg:parl:Q6324008",
+      "name": "K Shanmugam",
+      "kind": "elected",
+      "constituency": "nee soon",
+      "constituencyLabel": "Nee Soon GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/k-shanmugam"
+    },
+    {
+      "id": "sg:parl:sg-parl-f263d5195367dae6b24f90c7f8f35e61322cdfcf",
+      "name": "Sanjeev Kumar Tiwari",
+      "kind": "nmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Nominated Member",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/sanjeev-kumar-tiwari"
+    },
+    {
+      "id": "sg:parl:Q134080375",
+      "name": "Diana Pang Li Yen",
+      "kind": "elected",
+      "constituency": "marine parade-braddell heights",
+      "constituencyLabel": "Marine Parade-Braddell Heights GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/diana-pang-li-yen"
+    },
+    {
+      "id": "sg:parl:Q713945",
+      "name": "Sylvia Lim",
+      "kind": "elected",
+      "constituency": "aljunied",
+      "constituencyLabel": "Aljunied GRC",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/sylvia-lim"
+    },
+    {
+      "id": "sg:parl:Q134065059",
+      "name": "Goh Pei Ming",
+      "kind": "elected",
+      "constituency": "marine parade-braddell heights",
+      "constituencyLabel": "Marine Parade-Braddell Heights GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/goh-pei-ming"
+    },
+    {
+      "id": "sg:parl:Q6026908",
+      "name": "Indranee Rajah",
+      "kind": "elected",
+      "constituency": "pasir ris-changi",
+      "constituencyLabel": "Pasir Ris-Changi GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/indranee-rajah"
+    },
+    {
+      "id": "sg:parl:Q110886681",
+      "name": "David Neo",
+      "kind": "elected",
+      "constituency": "tampines",
+      "constituencyLabel": "Tampines GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/david-neo"
+    },
+    {
+      "id": "sg:parl:Q7245929",
+      "name": "Pritam Singh",
+      "kind": "elected",
+      "constituency": "aljunied",
+      "constituencyLabel": "Aljunied GRC",
+      "party": "Workers' Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/pritam-singh"
+    },
+    {
+      "id": "sg:parl:Q7807793",
+      "name": "Tin Pei Ling",
+      "kind": "elected",
+      "constituency": "marine parade-braddell heights",
+      "constituencyLabel": "Marine Parade-Braddell Heights GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/tin-pei-ling"
+    },
+    {
+      "id": "sg:parl:Q16214961",
+      "name": "Low Yen Ling",
+      "kind": "elected",
+      "constituency": "bukit gombak",
+      "constituencyLabel": "Bukit Gombak",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/low-yen-ling"
+    },
+    {
+      "id": "sg:parl:Q16221695",
+      "name": "Alex Yam Ziming",
+      "kind": "elected",
+      "constituency": "marsiling-yew tee",
+      "constituencyLabel": "Marsiling-Yew Tee GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/alex-yam-ziming"
+    },
+    {
+      "id": "sg:parl:sg-parl-aa69a57228736eb6614063877faa97ca6e74009b",
+      "name": "Kenneth Goh",
+      "kind": "nmp",
+      "constituency": null,
+      "constituencyLabel": null,
+      "party": "Nominated Member",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/kenneth-goh"
+    },
+    {
+      "id": "sg:parl:Q97707670",
+      "name": "Yeo Wan Ling",
+      "kind": "elected",
+      "constituency": "punggol",
+      "constituencyLabel": "Punggol GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/yeo-wan-ling"
+    },
+    {
+      "id": "sg:parl:Q97309785",
+      "name": "Hany Soh",
+      "kind": "elected",
+      "constituency": "marsiling-yew tee",
+      "constituencyLabel": "Marsiling-Yew Tee GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/hany-soh-hui-bin"
+    },
+    {
+      "id": "sg:parl:Q23772394",
+      "name": "Joan Pereira",
+      "kind": "elected",
+      "constituency": "tanjong pagar",
+      "constituencyLabel": "Tanjong Pagar GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/joan-pereira"
+    },
+    {
+      "id": "sg:parl:Q7517250",
+      "name": "Sim Ann",
+      "kind": "elected",
+      "constituency": "holland-bukit timah",
+      "constituencyLabel": "Holland-Bukit Timah GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/sim-ann"
+    },
+    {
+      "id": "sg:parl:Q7937671",
+      "name": "Vivian Balakrishnan",
+      "kind": "elected",
+      "constituency": "holland-bukit timah",
+      "constituencyLabel": "Holland-Bukit Timah GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/vivian-balakrishnan"
+    },
+    {
+      "id": "sg:parl:Q16057934",
+      "name": "Hazlina Abdul Halim",
+      "kind": "elected",
+      "constituency": "east coast",
+      "constituencyLabel": "East Coast GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/hazlina-binte-abdul-halim"
+    },
+    {
+      "id": "sg:parl:Q97287308",
+      "name": "Nadia Ahmad Samdin",
+      "kind": "elected",
+      "constituency": "ang mo kio",
+      "constituencyLabel": "Ang Mo Kio GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/nadia-ahmad-samdin"
+    },
+    {
+      "id": "sg:parl:Q5346875",
+      "name": "Edwin Tong Chun Fai",
+      "kind": "elected",
+      "constituency": "east coast",
+      "constituencyLabel": "East Coast GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/edwin-tong-chun-fai"
+    },
+    {
+      "id": "sg:parl:Q97359709",
+      "name": "Edward Chia Bing Hui",
+      "kind": "elected",
+      "constituency": "holland-bukit timah",
+      "constituencyLabel": "Holland-Bukit Timah GRC",
+      "party": "People's Action Party",
+      "sourceUrl": "https://www.parliament.gov.sg/mps/list-of-current-mps/mp/details/edward-chia-bing-hui"
+    }
+  ]
+}

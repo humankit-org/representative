@@ -131,4 +131,16 @@ export const COUNTRY_META = {
     postcodePlaceholder: "Postcode, e.g. 10100",
     postcodeHint: "Thai postcodes are five digits, for example 10100 or 50000.",
   },
+  sg: {
+    code: "sg",
+    label: "Singapore",
+    postcodePlaceholder: "Postcode, e.g. 238823",
+    postcodeHint: "Singapore postcodes are six digits, for example 238823 or 310001.",
+  },
+  au: {
+    code: "au",
+    label: "Australia",
+    postcodePlaceholder: "Postcode, e.g. 2000",
+    postcodeHint: "Australian postcodes are four digits, for example 2000 or 0800.",
+  },
 } as const satisfies Record<string, CountryMeta>;

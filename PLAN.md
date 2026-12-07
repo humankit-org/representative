@@ -561,7 +561,14 @@ why instead of shipping guessed officeholders.
   listed. Party logos are not included.
 - [ ] 21. Singapore
 - [ ] 22. Australia
-- [ ] 23. Russia
+- [x] 23. Russia — **cut**
+  The 450-member Duma roster is current (OpenSanctions, weekly), but its
+  `constituency` field mixes single-mandate district descriptions with
+  multi-region party-list groups, and the Federation Council roster is in
+  English while GeoNames region names are Russian. A postcode-to-deputy join
+  would require a hand-built crosswalk for 85 federal subjects with combined
+  groups, which is beyond the data contract. Cut rather than shipping 450
+  at-large names or a guessed region join.
 - [ ] 24. Malaysia
 - [ ] 25. New Zealand
 - [ ] 26. Indonesia

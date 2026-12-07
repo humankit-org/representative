@@ -202,15 +202,14 @@ for (const [code, point] of points) {
     pointInFeature(point.lon, point.lat, candidate.geometry),
   );
   if (!feature) continue;
-  postcodes[code] = {
-    locality: point.locality,
-    constituency: feature.normalized,
-    constituencyLabel: feature.label,
-  };
+  postcodes[code] = feature.normalized;
 }
 if (Object.keys(postcodes).length < 100_000) {
   throw new Error(`expected >100,000 postcodes, got ${Object.keys(postcodes).length}`);
 }
+const constituencies = Object.fromEntries(
+  features.map((feature) => [feature.normalized, feature.label]),
+);
 
 const executive = {
   generatedAt: TODAY,
@@ -271,6 +270,7 @@ await writeFile(
         "GeoNames SG postcode centroids (CC BY 4.0), assigned to ELD 2025 electoral divisions via point-in-polygon",
       note:
         "Every six-digit postcode is assigned to the electoral division containing its centroid. A postcode on a boundary can resolve to either side.",
+      constituencies,
       postcodes,
     },
     null,
