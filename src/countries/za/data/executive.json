@@ -1,0 +1,259 @@
+{
+  "generatedAt": "2026-09-27",
+  "source": "Who Serves public roll, from the official Cabinet and Presidency lists",
+  "note": "The President, Deputy President and Cabinet ministers are listed. Deputy ministers are not included.",
+  "officials": [
+    {
+      "id": "za:gov:parl-5196",
+      "name": "Willie Aucamp",
+      "role": "Minister of Agriculture",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/agriculture-ministry/willie-aucamp-mr"
+    },
+    {
+      "id": "za:gov:parl-9728",
+      "name": "Jack Brian Bloom",
+      "role": "Minister of Water and Sanitation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/water-and-sanitation-2-deputy-ministry/jack-bloom-dr"
+    },
+    {
+      "id": "za:gov:govza-inkosi-mzamo-buthelezi",
+      "name": "Inkosi Mzamo Buthelezi",
+      "role": "Minister of Public Service and Administration",
+      "party": null,
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/public-service-and-administration-ministry/inkosi-mzamo-buthelezi-mr"
+    },
+    {
+      "id": "za:gov:govza-firoz-cachalia",
+      "name": "Firoz Cachalia",
+      "role": "Minister of Police",
+      "party": null,
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/police-ministry/firoz-cachalia-prof"
+    },
+    {
+      "id": "za:gov:parl-5469",
+      "name": "Lydia Sindisiwe Chikunga",
+      "role": "Minister of Women, Youth and Persons with Disabilities",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/women-youth-and-persons-disabilities-ministry/sindisiwe-chikunga"
+    },
+    {
+      "id": "za:gov:parl-5497",
+      "name": "Barbara Dallas Creecy",
+      "role": "Minister of Transport",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/transport-ministry/barbara-creecy-ms"
+    },
+    {
+      "id": "za:gov:parl-5708",
+      "name": "Enoch Godongwana",
+      "role": "Minister of Finance",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/finance-ministry/enoch-godongwana-mr"
+    },
+    {
+      "id": "za:gov:parl-5727",
+      "name": "Petrus Johannes Groenewald",
+      "role": "Minister of Correctional Services",
+      "party": "Freedom Front Plus",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/correctional-services-ministry/petrus-johannes-pieter-groenewald"
+    },
+    {
+      "id": "za:gov:parl-5732",
+      "name": "Siviwe Gwarube",
+      "role": "Minister of Basic Education",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/basic-education-ministry/siviwe-gwarube-ms"
+    },
+    {
+      "id": "za:gov:parl-5747",
+      "name": "Velenkosini Fiki Hlabisa",
+      "role": "Minister of Cooperative Governance and Traditional Affairs",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/cooperative-governance-and-traditional-affairs-ministry"
+    },
+    {
+      "id": "za:gov:parl-5893",
+      "name": "Mmamoloko Tryphosa Kubayi",
+      "role": "Minister of Justice and Constitutional Development",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/justice-constitutional-development-ministry/mmamoloko-kubayi-ms"
+    },
+    {
+      "id": "za:gov:parl-5908",
+      "name": "Ronald Ozzy Lamola",
+      "role": "Minister of International Relations and Cooperation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/international-relations-and-cooperation-ministry/ronald-lamola"
+    },
+    {
+      "id": "za:gov:parl-5536",
+      "name": "Patricia De Lille",
+      "role": "Minister of Tourism",
+      "party": "Good Party",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/tourism-ministry/patricia-de-lille-ms"
+    },
+    {
+      "id": "za:gov:parl-5939",
+      "name": "Dean William Macpherson",
+      "role": "Minister of Public Works and Infrastructure",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/public-works-and-infrastructure-ministry/dean-william-macpherson"
+    },
+    {
+      "id": "za:gov:parl-5997",
+      "name": "Pemmy Castelina Pamela Majodina",
+      "role": "Minister of Water and Sanitation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/water-and-sanitation-ministry/pemmy-castelina-pamela-majodina-ms"
+    },
+    {
+      "id": "za:gov:parl-5987",
+      "name": "Mmoba Solomon Malatsi",
+      "role": "Minister of Communications and Digital Technologies",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/communications-and-digital-technologies-ministry/mmoba-solomon"
+    },
+    {
+      "id": "za:gov:parl-5979",
+      "name": "Kgwaridi Buti Manamela",
+      "role": "Minister of Higher Education",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/higher-education-ministry/buti-manamela-mr"
+    },
+    {
+      "id": "za:gov:parl-5975",
+      "name": "Gwede Samson Mantashe",
+      "role": "Minister of Mineral and Petroleum Resource",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/mineral-and-petroleum-resources-ministry/gwede-mantashe-mr"
+    },
+    {
+      "id": "za:gov:parl-5955",
+      "name": "Shipokoza Paulus Mashatile",
+      "role": "Deputy President",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/presidency/paul-shipokosa-mashatile-mr"
+    },
+    {
+      "id": "za:gov:parl-9723",
+      "name": "David John Maynier",
+      "role": "Minister of Forestry, Fisheries and the Environment",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/forestry-fisheries-and-environment-ministry/david-maynier-mr"
+    },
+    {
+      "id": "za:gov:parl-5861",
+      "name": "Edward Senzo Mchunu",
+      "role": "Minister",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/senzo-mchunu-mr"
+    },
+    {
+      "id": "za:gov:parl-5867",
+      "name": "Gayton McKenzie",
+      "role": "Minister of Sport, Arts and Culture",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/sport-arts-and-culture-ministry/gayton-mckenzie-mr"
+    },
+    {
+      "id": "za:gov:parl-5844",
+      "name": "Nomakhosazana Meth",
+      "role": "Minister of Employment and Labour",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/employment-and-labour-ministry/nomakhosazana-meth-ms"
+    },
+    {
+      "id": "za:gov:parl-5719",
+      "name": "Matsie Angelina Motshekga",
+      "role": "Minister of Defence and Military Veterans",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/defence-and-military-veterans-ministry/angie-motshekga-ms"
+    },
+    {
+      "id": "za:gov:parl-5715",
+      "name": "Pakishe Aaron Motsoaledi",
+      "role": "Minister of Health",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/health-ministry/aaron-motsoaledi-dr"
+    },
+    {
+      "id": "za:gov:parl-5653",
+      "name": "Stella Tembisa Ndabeni-Abrahams",
+      "role": "Minister of Small Business Development",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/small-business-development-ministry/stella-ndabeni-abrahams-ms"
+    },
+    {
+      "id": "za:gov:parl-5518",
+      "name": "Khumbudzo Phophi Silence Ntshavheni",
+      "role": "Minister in the Presidency",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/presidency-ministry/khumbudzo-ntshavheni-ms"
+    },
+    {
+      "id": "za:gov:parl-5509",
+      "name": "Mzwanele Nyhontso",
+      "role": "Minister of Land Reform and Rural Development",
+      "party": "Pan Africanist Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/land-reform-and-rural-development-ministry/mzwanele-nyhontso-mr"
+    },
+    {
+      "id": "za:gov:parl-5504",
+      "name": "Bonginkosi Emmanuel Nzimande",
+      "role": "Minister of Science, Technology and Innovation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/science-technology-and-innovation-ministry/blade-nzimande-prof"
+    },
+    {
+      "id": "za:gov:parl-5426",
+      "name": "Dina Deliwe Pule",
+      "role": "Minister of Social Development",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/social-development-ministry/dinah-pule-ms"
+    },
+    {
+      "id": "za:gov:govza-matamela-cyril-ramaphosa",
+      "name": "Matamela Cyril Ramaphosa",
+      "role": "President of the Republic",
+      "party": null,
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/presidency/matamela-cyril-ramaphosa-mr"
+    },
+    {
+      "id": "za:gov:parl-5403",
+      "name": "Kgosientso David Ramokgopa",
+      "role": "Minister of Electricity and Energy",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/electricity-and-energy-ministry/kgosientsho-ramokgopa-dr"
+    },
+    {
+      "id": "za:gov:parl-5407",
+      "name": "Maropene Lydia Ramokgopa",
+      "role": "Minister of Planning, Monitoring and Evaluation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/planning-monitoring-and-evaluation-ministry/maropene-ramokgopa"
+    },
+    {
+      "id": "za:gov:parl-5377",
+      "name": "Leon Amos Schreiber",
+      "role": "Minister of Home Affairs",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/home-affairs-ministry/leon-amos-schreiber-dr"
+    },
+    {
+      "id": "za:gov:parl-5343",
+      "name": "Thembisile Phumelele Simelane",
+      "role": "Minister of Human Settlements",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/human-settlements-ministry/thembisile"
+    },
+    {
+      "id": "za:gov:parl-6051",
+      "name": "Mpho Parks Franklyn Tau",
+      "role": "Minister of Trade, Industry and Competition",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.gov.za/about-government/contact-directory/trade-industry-and-competition-ministry/parks-tau-mr"
+    }
+  ]
+}

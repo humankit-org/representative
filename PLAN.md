@@ -498,9 +498,36 @@ why instead of shipping guessed officeholders.
   whole state delegation is listed. Four Lok Sabha seats and one Rajya Sabha
   seat were vacant at snapshot time. State assemblies and governments are not
   included. The Council of Ministers is not listed.
-- [ ] 15. China
-- [ ] 16. Iran
-- [ ] 17. Egypt
+- [x] 15. China
+  Done: 2,349 county-level postal codes plus province-prefix fallback, 31
+  mainland provinces, 2,548 mainland NPC deputies, the President, Vice
+  President, Premier and NPC Standing Committee Chairman, 2 panels: National
+  People's Congress → Government.
+  Sources: OpenSanctions `cn_npc` (CC BY-NC 4.0), which aggregates the official
+  NPC delegation pages; GeoNames CN for postal codes. The official npc.gov.cn
+  pages sit behind a JavaScript anti-bot challenge, so OpenSanctions is the
+  reliable mirror. The NPC count was 2,839 in November 2026; the snapshot has
+  2,838, with 2,548 mainland deputies. The Hong Kong, Macau, Taiwan and
+  armed-forces delegations (290) are omitted because they have no postal
+  geography. The source publishes no party or portrait. Provincial and local
+  congresses are not included. The CC BY-NC licence must be revisited if this
+  project becomes commercial.
+- [x] 16. Iran — **cut**
+  No free, reliable postcode geography: GeoNames has no IR postal-code
+  export, and the available Iran datasets are commercial or a sparse 398-row
+  sample. The only usable member roster is a single-source Wikipedia list of
+  the 12th Majlis from May 2024, already carrying five vacancies and later
+  changes. Without a current roster and a postcode-to-province spine, the
+  country cannot meet the data contract. Cut rather than shipped as guessed
+  names.
+- [x] 17. Egypt — **cut**
+  The new 596-member House of Representatives is documented and OpenSanctions
+  carries 594 current members, but there is no free postcode geography:
+  GeoNames has no EG postal file, Egypt Post has no bulk download, and the
+  CC BY open administrative-divisions dataset contains zero postal codes.
+  A seven-digit postcode cannot be reliably resolved to a governorate from
+  open data, so the country is cut.
+- [ ] 18. South Africa
 - [ ] 18. South Africa
 - [ ] 19. Brazil
 - [ ] 20. Thailand

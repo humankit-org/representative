@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "gov.cn and the NPC; the 14th NPC Standing Committee, verified 7 December 2026",
+  "note": "The State Council's ministers are not listed; only the President, Vice President, Premier and NPC Standing Committee Chairman are shown.",
+  "officials": [
+    {
+      "name": "Xi Jinping",
+      "role": "President of the People's Republic of China",
+      "party": "Chinese Communist Party",
+      "sourceUrl": "https://www.gov.cn/guoqing/2023-03/10/content_5744901.htm"
+    },
+    {
+      "name": "Han Zheng",
+      "role": "Vice President of the People's Republic of China",
+      "party": "Chinese Communist Party",
+      "sourceUrl": "https://www.gov.cn/guoqing/2023-03/10/content_5744902.htm"
+    },
+    {
+      "name": "Li Qiang",
+      "role": "Premier of the State Council",
+      "party": "Chinese Communist Party",
+      "sourceUrl": "https://www.gov.cn/guoqing/2023-03/12/content_5745961.htm"
+    },
+    {
+      "name": "Zhao Leji",
+      "role": "Chairman of the NPC Standing Committee",
+      "party": "Chinese Communist Party",
+      "sourceUrl": "http://www.npc.gov.cn/npc/c2/c30834/202303/t20230310_318177.html"
+    }
+  ]
+}

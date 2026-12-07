@@ -1,0 +1,10 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Wikimedia Commons Special:FilePath; ?width=64 thumbnails",
+  "note": "Only URLs that returned an image are included. Aliases are country-specific.",
+  "aliases": {},
+  "logos": {
+    "African National Congress": "https://commons.wikimedia.org/wiki/Special:FilePath/ANC%20Logo.jpg?width=64",
+    "Economic Freedom Fighters": "https://commons.wikimedia.org/wiki/Special:FilePath/EFF%20Flag%20HQ.jpg?width=64"
+  }
+}

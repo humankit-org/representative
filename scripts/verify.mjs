@@ -832,6 +832,109 @@ for (const [code, [state, district]] of Object.entries(inKnown)) {
   check(entry.districts.includes(district), `IN: PIN ${code} should include ${district}`);
 }
 
+// --- China -------------------------------------------------------------------
+
+const CN = join(HERE, "..", "src", "countries", "cn", "data");
+const cnPostcodes = await read(CN, "postcodes.json");
+const cnMembers = await read(CN, "members.json");
+const cnExecutive = await read(CN, "executive.json");
+
+check(
+  Object.keys(cnPostcodes.postcodes).length > 2300,
+  `CN: expected >2,300 postcodes, got ${Object.keys(cnPostcodes.postcodes).length}`,
+);
+check(Object.keys(cnPostcodes.prefixes).length === 31, "CN: expected 31 province prefixes");
+const cnProvinces = new Set(
+  Object.values(cnPostcodes.postcodes).flatMap((entry) => entry.states),
+);
+check(cnProvinces.size === 31, `CN: expected 31 mainland provinces, got ${cnProvinces.size}`);
+check(cnMembers.members.length === 2548, "CN: expected 2,548 mainland NPC deputies");
+check(
+  new Set(cnMembers.members.map((member) => member.delegation)).size === 31,
+  "CN: expected 31 mainland delegations",
+);
+check(cnExecutive.officials.length === 4, "CN: expected 4 government officials");
+check(
+  cnExecutive.officials.some(
+    (official) => official.name === "Xi Jinping" && official.role.includes("President"),
+  ),
+  "CN: expected Xi Jinping as President",
+);
+check(
+  cnExecutive.officials.some(
+    (official) => official.name === "Li Qiang" && official.role === "Premier of the State Council",
+  ),
+  "CN: expected Li Qiang as Premier",
+);
+
+const cnKnown = {
+  100000: ["Beijing", "Beijing"],
+  200000: ["Shanghai", "Shanghai"],
+  510000: ["Guangdong", "Guangzhou"],
+  850000: ["Tibet", "Lhasa"],
+};
+for (const [code, [province, locality]] of Object.entries(cnKnown)) {
+  const entry = cnPostcodes.postcodes[code];
+  check(Boolean(entry), `CN: postcode ${code} should resolve`);
+  if (!entry) continue;
+  check(entry.states.includes(province), `CN: postcode ${code} should be in ${province}`);
+  check(entry.locality === locality, `CN: postcode ${code} should be ${locality}`);
+}
+
+// --- South Africa -------------------------------------------------------------
+
+const ZA = join(HERE, "..", "src", "countries", "za", "data");
+const zaPostcodes = await read(ZA, "postcodes.json");
+const zaMembers = await read(ZA, "members.json");
+const zaExecutive = await read(ZA, "executive.json");
+const zaParties = await read(ZA, "parties.json");
+
+check(
+  Object.keys(zaPostcodes.postcodes).length > 3200,
+  `ZA: expected >3,200 postcodes, got ${Object.keys(zaPostcodes.postcodes).length}`,
+);
+const zaProvinces = new Set(
+  Object.values(zaPostcodes.postcodes).map((entry) => entry.province),
+);
+check(zaProvinces.size === 9, `ZA: expected 9 provinces, got ${zaProvinces.size}`);
+check(
+  zaMembers.members.filter((member) => member.chamber === "national-assembly").length === 395,
+  "ZA: expected 395 National Assembly members",
+);
+check(
+  zaMembers.members.filter((member) => member.chamber === "ncop").length === 54,
+  "ZA: expected 54 NCOP permanent delegates",
+);
+check(
+  zaMembers.members.filter(
+    (member) => member.chamber === "national-assembly" && !member.province,
+  ).length === 198,
+  "ZA: expected 198 national-list members",
+);
+check(zaExecutive.officials.length === 36, "ZA: expected 36 government officials");
+check(
+  zaExecutive.officials.some(
+    (official) => official.name.includes("Ramaphosa") && official.role.includes("President"),
+  ),
+  "ZA: expected Cyril Ramaphosa as President",
+);
+check(Object.keys(zaParties.logos).length === 2, "ZA: expected 2 party logos");
+
+const zaKnown = {
+  2001: ["gp", "Johannesburg"],
+  8001: ["wc", "Cape Town"],
+  4001: ["kzn", "Durban"],
+  9301: ["fs", "Bloemfontein"],
+  6001: ["ec", "Port Elizabeth"],
+};
+for (const [code, [province, locality]] of Object.entries(zaKnown)) {
+  const entry = zaPostcodes.postcodes[code];
+  check(Boolean(entry), `ZA: postcode ${code} should resolve`);
+  if (!entry) continue;
+  check(entry.province === province, `ZA: postcode ${code} should be in ${province}`);
+  check(entry.locality === locality, `ZA: postcode ${code} should be ${locality}`);
+}
+
 // --- report -------------------------------------------------------------------
 
 if (failures.length) {
@@ -857,3 +960,5 @@ console.log(`  CH: ${Object.keys(chPostcodes.postcodes).length} postcodes, ${chC
 console.log(`  MX: ${Object.keys(mxPostcodes.postcodes).length} postcodes, ${mxStates.size} federal entities, ${mxMembers.members.filter((member) => member.chamber === "deputies").length} deputies, ${mxMembers.members.filter((member) => member.chamber === "senate").length} senators, ${mxMembers.members.filter((member) => !member.state).length} national-list, ${Object.keys(mxParties.logos).length} party logos`);
 console.log(`  AT: ${Object.keys(atPostcodes.postcodes).length} postcodes, ${atStates.size} states, ${atMembers.members.filter((member) => member.chamber === "national").length} National Council, ${atMembers.members.filter((member) => member.chamber === "federal").length} Federal Council, ${atExecutive.officials.length} government officials, ${Object.keys(atParties.logos).length} party logos`);
 console.log(`  IN: ${Object.keys(inPostcodes.postcodes).length} PIN codes, ${inStates.size} states/UTs, ${inMembers.members.filter((member) => member.chamber === "lok-sabha").length} Lok Sabha, ${inMembers.members.filter((member) => member.chamber === "rajya-sabha" && member.state).length} elected Rajya Sabha, ${inMembers.members.filter((member) => member.chamber === "rajya-sabha" && !member.state).length} nominated, ${Object.keys(inParties.logos).length} party logos`);
+console.log(`  CN: ${Object.keys(cnPostcodes.postcodes).length} postcodes, ${cnProvinces.size} mainland provinces, ${cnMembers.members.length} NPC deputies, ${cnExecutive.officials.length} government officials`);
+console.log(`  ZA: ${Object.keys(zaPostcodes.postcodes).length} postcodes, ${zaProvinces.size} provinces, ${zaMembers.members.filter((member) => member.chamber === "national-assembly").length} National Assembly, ${zaMembers.members.filter((member) => member.chamber === "ncop").length} NCOP, ${zaMembers.members.filter((member) => member.chamber === "national-assembly" && !member.province).length} national-list, ${zaExecutive.officials.length} government officials, ${Object.keys(zaParties.logos).length} party logos`);

@@ -1,0 +1,4497 @@
+{
+  "generatedAt": "2026-09-27",
+  "source": "Who Serves public roll (whoservessa.com/data/roll.json), built from Parliament of South Africa member lists and People's Assembly",
+  "note": "The National Assembly has 395 members on the roll; five seats were vacant. The NCOP has 54 permanent delegates (six per province); the 36 special delegates are not listed. Provincial-list members are attached to their province; national-list members are shown at-large.",
+  "members": [
+    {
+      "id": "za:na:parl-6067",
+      "name": "Zelna Saira Abader",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6067"
+    },
+    {
+      "id": "za:na:parl-5164",
+      "name": "Alexandra Lilian Amelia Abrahams",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5164"
+    },
+    {
+      "id": "za:na:parl-5175",
+      "name": "Fadiel Adams",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "National Coloured Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5175"
+    },
+    {
+      "id": "za:na:parl-5181",
+      "name": "Rachel Cecilia Adams",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5181"
+    },
+    {
+      "id": "za:ncop:parl-5674",
+      "name": "Jeanne Marguerite Adriaanse",
+      "chamber": "ncop",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5674"
+    },
+    {
+      "id": "za:na:parl-5166",
+      "name": "Wendy Robyn Alexander",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5166"
+    },
+    {
+      "id": "za:na:parl-5187",
+      "name": "Mokgadi Johanna Aphiri",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5187"
+    },
+    {
+      "id": "za:na:parl-5679",
+      "name": "Laetitia Heloise Arries",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5679"
+    },
+    {
+      "id": "za:na:parl-5190",
+      "name": "Patrick George Atkinson",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5190"
+    },
+    {
+      "id": "za:na:parl-5196",
+      "name": "Willie Aucamp",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5196"
+    },
+    {
+      "id": "za:ncop:parl-5681",
+      "name": "Frederik Jacobus Badenhorst",
+      "chamber": "ncop",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5681"
+    },
+    {
+      "id": "za:na:parl-5202",
+      "name": "Michael Bagraim",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5202"
+    },
+    {
+      "id": "za:na:parl-5207",
+      "name": "Edwin Victor Baptie",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5207"
+    },
+    {
+      "id": "za:na:parl-8987",
+      "name": "Juliet Adileen Basson",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8987"
+    },
+    {
+      "id": "za:na:parl-5219",
+      "name": "Leonard Jones Basson",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5219"
+    },
+    {
+      "id": "za:na:parl-5224",
+      "name": "Andrew Gordon Bateman",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5224"
+    },
+    {
+      "id": "za:na:parl-5228",
+      "name": "Edwin Macrae Bath",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5228"
+    },
+    {
+      "id": "za:na:parl-5230",
+      "name": "Alan David Beesley",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "ActionSA",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5230"
+    },
+    {
+      "id": "za:ncop:parl-5643",
+      "name": "Hendrik Jacobus Van Den Berg",
+      "chamber": "ncop",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape delegation",
+      "party": "Freedom Front Plus",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5643"
+    },
+    {
+      "id": "za:na:parl-5252",
+      "name": "Darren Bergman",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5252"
+    },
+    {
+      "id": "za:na:parl-5257",
+      "name": "Tintswalo Joyce Bila",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5257"
+    },
+    {
+      "id": "za:na:parl-5265",
+      "name": "Nkhensani Kate Bilankulu",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5265"
+    },
+    {
+      "id": "za:ncop:parl-5500",
+      "name": "Mzamo Billy",
+      "chamber": "ncop",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5500"
+    },
+    {
+      "id": "za:na:parl-9728",
+      "name": "Jack Brian Bloom",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9728"
+    },
+    {
+      "id": "za:na:parl-5268",
+      "name": "Mazwikayise Brian Blose",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5268"
+    },
+    {
+      "id": "za:na:parl-5271",
+      "name": "Tsholofelo Katlego Bodlani",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5271"
+    },
+    {
+      "id": "za:na:parl-5274",
+      "name": "Nicole Jane Bollman",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5274"
+    },
+    {
+      "id": "za:na:parl-5278",
+      "name": "Shela Polly Boshielo",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5278"
+    },
+    {
+      "id": "za:ncop:parl-5578",
+      "name": "Hildegard Sonja Boshoff",
+      "chamber": "ncop",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5578"
+    },
+    {
+      "id": "za:na:parl-5282",
+      "name": "Wynand Johannes Boshoff",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Freedom Front Plus",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5282"
+    },
+    {
+      "id": "za:na:parl-5287",
+      "name": "Alvin Botes",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5287"
+    },
+    {
+      "id": "za:ncop:parl-5437",
+      "name": "Tamarin (Tammy) Breedt",
+      "chamber": "ncop",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State delegation",
+      "party": "Freedom Front Plus",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5437"
+    },
+    {
+      "id": "za:na:parl-5293",
+      "name": "Glynnis Breytenbach",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5293"
+    },
+    {
+      "id": "za:ncop:parl-5408",
+      "name": "Joseph Hendrik Pieter Britz",
+      "chamber": "ncop",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5408"
+    },
+    {
+      "id": "za:na:parl-5298",
+      "name": "Mark John Burke",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5298"
+    },
+    {
+      "id": "za:na:parl-5303",
+      "name": "Zolile Burns-Ncamashe",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5303"
+    },
+    {
+      "id": "za:na:parl-5311",
+      "name": "Elphas Mfakazeleni Buthelezi",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5311"
+    },
+    {
+      "id": "za:na:parl-8983",
+      "name": "Noma Buthelezi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8983"
+    },
+    {
+      "id": "za:na:parl-5319",
+      "name": "Ntuthukoyezwe Zuzifa Buthelezi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5319"
+    },
+    {
+      "id": "za:na:parl-5334",
+      "name": "Ian Cameron",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5334"
+    },
+    {
+      "id": "za:na:parl-5344",
+      "name": "Rosemary Nokuzola Capa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5344"
+    },
+    {
+      "id": "za:na:parl-9730",
+      "name": "Yusuf Cassim",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9730"
+    },
+    {
+      "id": "za:na:parl-5349",
+      "name": "Russel Nsikayezwe Cebekhulu",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5349"
+    },
+    {
+      "id": "za:na:parl-8977",
+      "name": "Zibuse Khayelihle Abednego Cele",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8977"
+    },
+    {
+      "id": "za:ncop:parl-5583",
+      "name": "Khanya Ceza",
+      "chamber": "ncop",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga delegation",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5583"
+    },
+    {
+      "id": "za:na:parl-5355",
+      "name": "Mosa Steve Chabane",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5355"
+    },
+    {
+      "id": "za:na:parl-5361",
+      "name": "Roger William Tobias Chance",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5361"
+    },
+    {
+      "id": "za:na:parl-5453",
+      "name": "Tshehofatso Meagan Chauke-Adonis",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5453"
+    },
+    {
+      "id": "za:na:parl-5462",
+      "name": "Mergan Chetty",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5462"
+    },
+    {
+      "id": "za:na:parl-5469",
+      "name": "Lydia Sindisiwe Chikunga",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5469"
+    },
+    {
+      "id": "za:na:parl-5474",
+      "name": "Delmaine Chesley Christians",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5474"
+    },
+    {
+      "id": "za:na:parl-5480",
+      "name": "Katherine Alexandra Christie",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5480"
+    },
+    {
+      "id": "za:na:parl-5485",
+      "name": "Michéle Odette Clarke",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5485"
+    },
+    {
+      "id": "za:na:parl-5491",
+      "name": "Erald Alzano Cloete",
+      "chamber": "national-assembly",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5491"
+    },
+    {
+      "id": "za:na:parl-5497",
+      "name": "Barbara Dallas Creecy",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5497"
+    },
+    {
+      "id": "za:na:parl-8649",
+      "name": "Marlon Vivienne Daniels",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8649"
+    },
+    {
+      "id": "za:na:parl-5525",
+      "name": "Sharon Winona Davids",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5525"
+    },
+    {
+      "id": "za:na:parl-5542",
+      "name": "Heloise Denner",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Freedom Front Plus",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5542"
+    },
+    {
+      "id": "za:ncop:parl-5416",
+      "name": "Mapule Gladys Dhlamini",
+      "chamber": "ncop",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5416"
+    },
+    {
+      "id": "za:na:parl-5550",
+      "name": "Betty Kedisaletse Diale",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5550"
+    },
+    {
+      "id": "za:na:parl-5557",
+      "name": "Angela Thokozile Didiza",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5557"
+    },
+    {
+      "id": "za:na:parl-5587",
+      "name": "Masefako Clarah Dikgale",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5587"
+    },
+    {
+      "id": "za:na:parl-5591",
+      "name": "Dikeledi Rosemary Direko",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5591"
+    },
+    {
+      "id": "za:na:parl-5594",
+      "name": "Sello Leon Dithebe",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5594"
+    },
+    {
+      "id": "za:na:parl-5600",
+      "name": "Mbali Dlamini",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5600"
+    },
+    {
+      "id": "za:na:parl-5602",
+      "name": "Mluleki Dlelanga",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5602"
+    },
+    {
+      "id": "za:na:parl-6132",
+      "name": "Wesley Marshall Douglas",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6132"
+    },
+    {
+      "id": "za:na:parl-5606",
+      "name": "Cameron Muir Dugmore",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5606"
+    },
+    {
+      "id": "za:na:parl-5610",
+      "name": "Mary-Ann Lindelwa Dunjwa",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5610"
+    },
+    {
+      "id": "za:na:parl-5616",
+      "name": "Janho Engelbrecht",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5616"
+    },
+    {
+      "id": "za:na:parl-5624",
+      "name": "Farhat Essack",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5624"
+    },
+    {
+      "id": "za:ncop:parl-5694",
+      "name": "Bino Jan Farmer",
+      "chamber": "ncop",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape delegation",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5694"
+    },
+    {
+      "id": "za:ncop:parl-5167",
+      "name": "Makhi Feni",
+      "chamber": "ncop",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5167"
+    },
+    {
+      "id": "za:ncop:parl-5590",
+      "name": "Desery Wellin Fienies",
+      "chamber": "ncop",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5590"
+    },
+    {
+      "id": "za:na:parl-5632",
+      "name": "Sakiena Frenchman",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "National Coloured Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5632"
+    },
+    {
+      "id": "za:na:parl-5636",
+      "name": "Cedric Thomas Frolick",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5636"
+    },
+    {
+      "id": "za:na:parl-8202",
+      "name": "Siyabonga Innocent Gama",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8202"
+    },
+    {
+      "id": "za:na:parl-8205",
+      "name": "Thulani Innocent Gamede",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8205"
+    },
+    {
+      "id": "za:na:parl-5647",
+      "name": "Stanford Makashule Gana",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "RISE Mzansi",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5647"
+    },
+    {
+      "id": "za:na:parl-5652",
+      "name": "Nqabisa Gantsho",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5652"
+    },
+    {
+      "id": "za:na:parl-5781",
+      "name": "Nonceba Agnes Gcaleka-Mazibuko",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5781"
+    },
+    {
+      "id": "za:na:parl-5667",
+      "name": "Sixolisa Gcilishe",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5667"
+    },
+    {
+      "id": "za:na:parl-6073",
+      "name": "Nhlanhla Bernard Gcwabaza",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6073"
+    },
+    {
+      "id": "za:ncop:parl-5705",
+      "name": "Virgill Gericke",
+      "chamber": "ncop",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape delegation",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5705"
+    },
+    {
+      "id": "za:na:parl-5687",
+      "name": "Knowledge Malusi Nkanyezi Gigaba",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5687"
+    },
+    {
+      "id": "za:na:parl-5695",
+      "name": "Nomalungelo Gina",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5695"
+    },
+    {
+      "id": "za:na:parl-5702",
+      "name": "Zuko Godlimpi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5702"
+    },
+    {
+      "id": "za:na:parl-5708",
+      "name": "Enoch Godongwana",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5708"
+    },
+    {
+      "id": "za:na:parl-5711",
+      "name": "Mimmy Martha Gondwe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5711"
+    },
+    {
+      "id": "za:ncop:parl-5685",
+      "name": "Nicholas Gotsell",
+      "chamber": "ncop",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5685"
+    },
+    {
+      "id": "za:na:parl-5720",
+      "name": "Yanga Govana",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5720"
+    },
+    {
+      "id": "za:ncop:parl-5508",
+      "name": "Les Govender",
+      "chamber": "ncop",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal delegation",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5508"
+    },
+    {
+      "id": "za:na:parl-5725",
+      "name": "Samantha Jane Graham-Maré",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5725"
+    },
+    {
+      "id": "za:na:parl-5727",
+      "name": "Petrus Johannes Groenewald",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Freedom Front Plus",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5727"
+    },
+    {
+      "id": "za:na:parl-5730",
+      "name": "Mondli Gungubele",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5730"
+    },
+    {
+      "id": "za:na:parl-5732",
+      "name": "Siviwe Gwarube",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5732"
+    },
+    {
+      "id": "za:na:parl-5734",
+      "name": "Nhlanhla Mzungezwa Hadebe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5734"
+    },
+    {
+      "id": "za:na:parl-5738",
+      "name": "Mzimasi Mike Hala",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5738"
+    },
+    {
+      "id": "za:na:parl-5740",
+      "name": "Fasiha Hassan-Duma",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5740"
+    },
+    {
+      "id": "za:na:parl-5742",
+      "name": "Christian Hattingh",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5742"
+    },
+    {
+      "id": "za:na:parl-8985",
+      "name": "Ernest Hendricks",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8985"
+    },
+    {
+      "id": "za:na:parl-5744",
+      "name": "Mogamad Ganief Ebrahim Hendricks",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Al Jama-ah",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5744"
+    },
+    {
+      "id": "za:na:parl-5747",
+      "name": "Velenkosini Fiki Hlabisa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5747"
+    },
+    {
+      "id": "za:na:parl-5214",
+      "name": "Nobuntu Lindumusa Hlazo-Webster",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Build One South Africa",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5214"
+    },
+    {
+      "id": "za:na:parl-5749",
+      "name": "Mkhuleko Hlengwa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5749"
+    },
+    {
+      "id": "za:na:parl-5751",
+      "name": "Altia Sthembile Hlongo",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5751"
+    },
+    {
+      "id": "za:na:parl-6126",
+      "name": "Mandlakayise John Hlophe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6126"
+    },
+    {
+      "id": "za:na:parl-5756",
+      "name": "Bantubonke Harrington Holomisa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "United Democratic Movement",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5756"
+    },
+    {
+      "id": "za:na:parl-5807",
+      "name": "Werner Horn",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5807"
+    },
+    {
+      "id": "za:na:parl-5811",
+      "name": "Christian Hans Heinrich Hunsinger",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5811"
+    },
+    {
+      "id": "za:na:parl-5815",
+      "name": "Haseenabanu Ismail",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5815"
+    },
+    {
+      "id": "za:na:parl-8953",
+      "name": "Imraan Ismail-Moosa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Al Jama-ah",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8953"
+    },
+    {
+      "id": "za:na:parl-5931",
+      "name": "Sylvia Elizabeth Izaks",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5931"
+    },
+    {
+      "id": "za:na:parl-8952",
+      "name": "Sisipho Palomina Jama",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8952"
+    },
+    {
+      "id": "za:na:parl-5825",
+      "name": "Dereleen Elana James",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "ActionSA",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5825"
+    },
+    {
+      "id": "za:na:parl-9744",
+      "name": "Theresa Jeyi",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9744"
+    },
+    {
+      "id": "za:na:parl-5839",
+      "name": "Ciska Jordaan",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5839"
+    },
+    {
+      "id": "za:ncop:parl-5503",
+      "name": "Thomas Mxolisi Kaunda",
+      "chamber": "ncop",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5503"
+    },
+    {
+      "id": "za:na:parl-5843",
+      "name": "Betty Motebele Kegakilwe",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5843"
+    },
+    {
+      "id": "za:na:parl-5848",
+      "name": "Pinky Sharon Kekana",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5848"
+    },
+    {
+      "id": "za:ncop:parl-5558",
+      "name": "Meisie Kennedy",
+      "chamber": "ncop",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo delegation",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5558"
+    },
+    {
+      "id": "za:na:parl-5854",
+      "name": "Gaolatlhe David Kgabo",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5854"
+    },
+    {
+      "id": "za:na:parl-5856",
+      "name": "Kabelo Kgobisa-Ngcaba",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5856"
+    },
+    {
+      "id": "za:na:parl-5863",
+      "name": "Karabo Lerato Khakhau",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5863"
+    },
+    {
+      "id": "za:na:parl-9395",
+      "name": "Zamakhanyase Khanyase",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9395"
+    },
+    {
+      "id": "za:na:parl-5870",
+      "name": "Thembisile Angel Khanyile",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5870"
+    },
+    {
+      "id": "za:na:parl-5874",
+      "name": "Makoti Sibongile Khawula",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5874"
+    },
+    {
+      "id": "za:na:parl-9198",
+      "name": "Muzi Khoza",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9198"
+    },
+    {
+      "id": "za:na:parl-5878",
+      "name": "Juliet Queen Khumalo",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5878"
+    },
+    {
+      "id": "za:na:parl-5881",
+      "name": "Damien Dominic Klopper",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5881"
+    },
+    {
+      "id": "za:na:parl-5883",
+      "name": "Malebo Patricia Kobe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "ActionSA",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5883"
+    },
+    {
+      "id": "za:na:parl-5884",
+      "name": "Dianne Kohler",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5884"
+    },
+    {
+      "id": "za:na:parl-5885",
+      "name": "Lencel Mashidika Komane",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5885"
+    },
+    {
+      "id": "za:na:parl-5887",
+      "name": "Gerhardus Willem Koornhof",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5887"
+    },
+    {
+      "id": "za:na:parl-5890",
+      "name": "Hendrik Christiaan Crafford Krüger",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5890"
+    },
+    {
+      "id": "za:na:parl-5893",
+      "name": "Mmamoloko Tryphosa Kubayi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5893"
+    },
+    {
+      "id": "za:na:parl-6127",
+      "name": "Thalente Thuthukani Sakhile Kubheka",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6127"
+    },
+    {
+      "id": "za:na:parl-9325",
+      "name": "Pumlani Kubukeli",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9325"
+    },
+    {
+      "id": "za:na:parl-5898",
+      "name": "Andisiwe Nangamso Kumbaca",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5898"
+    },
+    {
+      "id": "za:na:parl-5901",
+      "name": "Nqabayomzi Lawrence Saziso Kwankwa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "United Democratic Movement",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5901"
+    },
+    {
+      "id": "za:na:parl-5905",
+      "name": "Cathlene Labuschagne",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5905"
+    },
+    {
+      "id": "za:na:parl-5908",
+      "name": "Ronald Ozzy Lamola",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5908"
+    },
+    {
+      "id": "za:na:parl-8654",
+      "name": "Thokozani Makhosonke Langa",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8654"
+    },
+    {
+      "id": "za:na:parl-5911",
+      "name": "Molefi David Dakota Legoete",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5911"
+    },
+    {
+      "id": "za:ncop:parl-5658",
+      "name": "Tidimalo Innocentia Legwase",
+      "chamber": "ncop",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5658"
+    },
+    {
+      "id": "za:na:parl-5913",
+      "name": "Molapi Soviet Lekganyane",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5913"
+    },
+    {
+      "id": "za:na:parl-5915",
+      "name": "Molebogeng Sharon Letlape",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5915"
+    },
+    {
+      "id": "za:na:parl-5917",
+      "name": "Tebogo Kgosietsile Solomon Letlape",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "ActionSA",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5917"
+    },
+    {
+      "id": "za:na:parl-5919",
+      "name": "Walter Tebogo Letsie",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5919"
+    },
+    {
+      "id": "za:na:parl-5921",
+      "name": "Mmapaseka Steve Emily Letsike",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5921"
+    },
+    {
+      "id": "za:na:parl-5923",
+      "name": "Livhuwani Ethel Ligaraba",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5923"
+    },
+    {
+      "id": "za:na:parl-5536",
+      "name": "Patricia De Lille",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Good Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5536"
+    },
+    {
+      "id": "za:na:parl-5925",
+      "name": "Elmarie Linde",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5925"
+    },
+    {
+      "id": "za:na:parl-8979",
+      "name": "Khanyisile Litchfield-Tshabalala",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8979"
+    },
+    {
+      "id": "za:na:parl-8595",
+      "name": "Sihle Lonzi",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8595"
+    },
+    {
+      "id": "za:na:parl-5927",
+      "name": "James Robert Bourne Lorimer",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5927"
+    },
+    {
+      "id": "za:na:parl-5746",
+      "name": "Annelie Lotriet",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5746"
+    },
+    {
+      "id": "za:na:parl-5929",
+      "name": "Sedukanelo Tshepo David Louw",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5929"
+    },
+    {
+      "id": "za:na:parl-5933",
+      "name": "Bhekizizwe Nivard Luthuli",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5933"
+    },
+    {
+      "id": "za:na:parl-5934",
+      "name": "Bertha Peace Mabe",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5934"
+    },
+    {
+      "id": "za:ncop:parl-5663",
+      "name": "Baakiseng Solomon Mabebo",
+      "chamber": "ncop",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5663"
+    },
+    {
+      "id": "za:na:parl-5935",
+      "name": "Thamsanqa Bhekokwakhe Mabhena",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5935"
+    },
+    {
+      "id": "za:ncop:parl-5592",
+      "name": "Solomon Patrick Mabilo",
+      "chamber": "ncop",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5592"
+    },
+    {
+      "id": "za:na:parl-5937",
+      "name": "Busaphi Eleonor Machi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5937"
+    },
+    {
+      "id": "za:na:parl-5939",
+      "name": "Dean William Macpherson",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5939"
+    },
+    {
+      "id": "za:na:parl-5941",
+      "name": "Bonginkosi Success Madikizela",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5941"
+    },
+    {
+      "id": "za:na:parl-6076",
+      "name": "Emerald Kwenzokuhle Madlala",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6076"
+    },
+    {
+      "id": "za:na:parl-6128",
+      "name": "Khayelihle Blessing Madlala",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6128"
+    },
+    {
+      "id": "za:na:parl-5943",
+      "name": "Ntando Maduna",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5943"
+    },
+    {
+      "id": "za:na:parl-6010",
+      "name": "Sello Meshack Maeco",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6010"
+    },
+    {
+      "id": "za:na:parl-6077",
+      "name": "Mokgaetji Carol Mafagane",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6077"
+    },
+    {
+      "id": "za:na:parl-6016",
+      "name": "Thokozile Elizabeth Magagula",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6016"
+    },
+    {
+      "id": "za:na:parl-6019",
+      "name": "Thandi Mahambehlala",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6019"
+    },
+    {
+      "id": "za:na:parl-6015",
+      "name": "Sipho Mahlangu",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6015"
+    },
+    {
+      "id": "za:na:parl-6012",
+      "name": "Lehlohonolo Wonderboy Mahlatsi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "United Africans Transformation",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6012"
+    },
+    {
+      "id": "za:na:parl-6009",
+      "name": "Mikateko Golden Mahlaule",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6009"
+    },
+    {
+      "id": "za:na:parl-6007",
+      "name": "Mbangiseni David Mahlobo",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6007"
+    },
+    {
+      "id": "za:na:parl-6005",
+      "name": "Supra Obakeng Ramoeletsi Mahumapelo",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6005"
+    },
+    {
+      "id": "za:na:parl-6003",
+      "name": "Poppy Raisibe Mailola",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6003"
+    },
+    {
+      "id": "za:na:parl-6001",
+      "name": "Mmusi Aloysias Maimane",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Build One South Africa",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6001"
+    },
+    {
+      "id": "za:na:parl-5999",
+      "name": "Khomotjo Joy Maimela",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5999"
+    },
+    {
+      "id": "za:na:parl-5997",
+      "name": "Pemmy Castelina Pamela Majodina",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5997"
+    },
+    {
+      "id": "za:ncop:parl-6065",
+      "name": "Jerome Sibongiseni Majola",
+      "chamber": "ncop",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal delegation",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6065"
+    },
+    {
+      "id": "za:na:parl-5995",
+      "name": "Zandile Majozi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5995"
+    },
+    {
+      "id": "za:na:parl-5993",
+      "name": "Noluthando Makasi",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5993"
+    },
+    {
+      "id": "za:ncop:parl-5430",
+      "name": "Mandisa Makesini",
+      "chamber": "ncop",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State delegation",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5430"
+    },
+    {
+      "id": "za:na:parl-5991",
+      "name": "Moyagabo Paulina Makgato",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5991"
+    },
+    {
+      "id": "za:na:parl-5989",
+      "name": "Lusizo Sharon Makhubela",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5989"
+    },
+    {
+      "id": "za:na:parl-5987",
+      "name": "Mmoba Solomon Malatsi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5987"
+    },
+    {
+      "id": "za:na:parl-5985",
+      "name": "Julius Sello Malema",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5985"
+    },
+    {
+      "id": "za:na:parl-5983",
+      "name": "Cristopher Nakampe Malematja",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5983"
+    },
+    {
+      "id": "za:na:parl-6078",
+      "name": "Japhta Sihle Malinga",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6078"
+    },
+    {
+      "id": "za:ncop:parl-9220",
+      "name": "Makuduele Mampuru",
+      "chamber": "ncop",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng delegation",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9220"
+    },
+    {
+      "id": "za:na:parl-5981",
+      "name": "Lilian Managa",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5981"
+    },
+    {
+      "id": "za:na:parl-5979",
+      "name": "Kgwaridi Buti Manamela",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5979"
+    },
+    {
+      "id": "za:ncop:parl-5447",
+      "name": "Jane Seboletswe Mananiso",
+      "chamber": "ncop",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5447"
+    },
+    {
+      "id": "za:na:parl-5977",
+      "name": "Boyce Makhosonke Maneli",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5977"
+    },
+    {
+      "id": "za:na:parl-5975",
+      "name": "Gwede Samson Mantashe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5975"
+    },
+    {
+      "id": "za:na:parl-8204",
+      "name": "Mzwanele Manyi",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8204"
+    },
+    {
+      "id": "za:na:parl-5971",
+      "name": "Omphile Mankoba Confidence Maotwe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5971"
+    },
+    {
+      "id": "za:ncop:parl-9735",
+      "name": "Nhlakanipho Khulezweni Maphumulo",
+      "chamber": "ncop",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal delegation",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9735"
+    },
+    {
+      "id": "za:na:parl-5969",
+      "name": "Erik Johannes Marais",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5969"
+    },
+    {
+      "id": "za:na:parl-5967",
+      "name": "Paulnita Marais",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5967"
+    },
+    {
+      "id": "za:na:parl-5965",
+      "name": "Thandiswa Linnen Marawu",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African Transformation Movement",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5965"
+    },
+    {
+      "id": "za:na:parl-5963",
+      "name": "Bridget Staff Masango",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5963"
+    },
+    {
+      "id": "za:na:parl-5961",
+      "name": "Letta Matlhodi Maseko",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5961"
+    },
+    {
+      "id": "za:na:parl-5959",
+      "name": "Namane Dickson Masemola",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5959"
+    },
+    {
+      "id": "za:na:parl-5957",
+      "name": "Ngwanamakwetle Reneiloe Mashabela",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5957"
+    },
+    {
+      "id": "za:na:parl-5955",
+      "name": "Shipokoza Paulus Mashatile",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5955"
+    },
+    {
+      "id": "za:na:parl-5951",
+      "name": "Mzwandile Collen Masina",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5951"
+    },
+    {
+      "id": "za:na:parl-5949",
+      "name": "David Masondo",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5949"
+    },
+    {
+      "id": "za:ncop:parl-9328",
+      "name": "Sindiswa Masumpa",
+      "chamber": "ncop",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9328"
+    },
+    {
+      "id": "za:na:parl-5947",
+      "name": "Mkhacani Joseph Maswanganyi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5947"
+    },
+    {
+      "id": "za:na:parl-5945",
+      "name": "Chupu Stanley Mathabatha",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5945"
+    },
+    {
+      "id": "za:na:parl-5904",
+      "name": "Oscar Masarona Mathafa",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5904"
+    },
+    {
+      "id": "za:na:parl-5900",
+      "name": "Cassel Charlie Mathale",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5900"
+    },
+    {
+      "id": "za:na:parl-6085",
+      "name": "Gugulethu Mathonsi",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6085"
+    },
+    {
+      "id": "za:na:parl-5896",
+      "name": "Babalwa Mathulelwa",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5896"
+    },
+    {
+      "id": "za:na:parl-5894",
+      "name": "Leigh‐Ann Mathys",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5894"
+    },
+    {
+      "id": "za:na:parl-5891",
+      "name": "Nthako Sam Matiase",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5891"
+    },
+    {
+      "id": "za:na:parl-8734",
+      "name": "Chumani Matiwane",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8734"
+    },
+    {
+      "id": "za:ncop:parl-8741",
+      "name": "Asanda Matshobeni",
+      "chamber": "ncop",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape delegation",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8741"
+    },
+    {
+      "id": "za:na:parl-6081",
+      "name": "Mandlenkosi James Matutu",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6081"
+    },
+    {
+      "id": "za:na:parl-9723",
+      "name": "David John Maynier",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9723"
+    },
+    {
+      "id": "za:na:parl-5879",
+      "name": "Natasha Wendy Anita Mazzone",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5879"
+    },
+    {
+      "id": "za:na:parl-6083",
+      "name": "Moses Sipho Mbatha",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6083"
+    },
+    {
+      "id": "za:na:parl-6084",
+      "name": "Hazel Htombenhle Mbele",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6084"
+    },
+    {
+      "id": "za:na:parl-8440",
+      "name": "Fezeka Mbiko",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8440"
+    },
+    {
+      "id": "za:na:parl-5872",
+      "name": "Inathi Mirranda Mbiyo",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5872"
+    },
+    {
+      "id": "za:na:parl-5864",
+      "name": "Joseph Job McGluwa",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5864"
+    },
+    {
+      "id": "za:na:parl-5861",
+      "name": "Edward Senzo Mchunu",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5861"
+    },
+    {
+      "id": "za:na:parl-5859",
+      "name": "Thembeka Vuyisile Buyisile Mchunu",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5859"
+    },
+    {
+      "id": "za:na:parl-5867",
+      "name": "Gayton McKenzie",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5867"
+    },
+    {
+      "id": "za:na:parl-5853",
+      "name": "Mlondi Mveli Mdluli",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5853"
+    },
+    {
+      "id": "za:ncop:parl-5668",
+      "name": "Onica Dipuo Medupe",
+      "chamber": "ncop",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5668"
+    },
+    {
+      "id": "za:na:parl-5851",
+      "name": "Ntombovuyo Veronica Mente-Nkuna",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5851"
+    },
+    {
+      "id": "za:na:parl-5238",
+      "name": "Liezl Linda Van Der Merwe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5238"
+    },
+    {
+      "id": "za:na:parl-5847",
+      "name": "Kenneth Raselabe Joseph Meshoe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African Christian Democratic Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5847"
+    },
+    {
+      "id": "za:na:parl-5844",
+      "name": "Nomakhosazana Meth",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5844"
+    },
+    {
+      "id": "za:na:parl-5840",
+      "name": "Phumzile Sinclatia Mgcina",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5840"
+    },
+    {
+      "id": "za:na:parl-5837",
+      "name": "Teliswa Mgweba",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5837"
+    },
+    {
+      "id": "za:na:parl-5835",
+      "name": "Makgabo Reginah Mhaule",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5835"
+    },
+    {
+      "id": "za:na:parl-8651",
+      "name": "Millicent Lorato Mhlanga",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8651"
+    },
+    {
+      "id": "za:na:parl-5831",
+      "name": "Nonceba Bianca Mhlauli",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5831"
+    },
+    {
+      "id": "za:ncop:parl-9189",
+      "name": "Lungile Precious Mhlongo",
+      "chamber": "ncop",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal delegation",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9189"
+    },
+    {
+      "id": "za:na:parl-5829",
+      "name": "Nompumelelo Happiness Mhlongo",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5829"
+    },
+    {
+      "id": "za:na:parl-8735",
+      "name": "Nqobile Matilda Mhlongo",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8735"
+    },
+    {
+      "id": "za:na:parl-5826",
+      "name": "George Michalakis",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5826"
+    },
+    {
+      "id": "za:na:parl-5823",
+      "name": "Kevin John Mileham",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5823"
+    },
+    {
+      "id": "za:na:parl-8198",
+      "name": "Thembinkosi Siboniso Mjadu",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8198"
+    },
+    {
+      "id": "za:na:parl-5820",
+      "name": "Hlengiwe Octavia Mkhaliphi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5820"
+    },
+    {
+      "id": "za:na:parl-8980",
+      "name": "Philasande Mkhize",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8980"
+    },
+    {
+      "id": "za:na:parl-8978",
+      "name": "Siphetho Witness Mkhize",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8978"
+    },
+    {
+      "id": "za:na:parl-6091",
+      "name": "Siyabonga Percival Mkhize",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6091"
+    },
+    {
+      "id": "za:na:parl-5816",
+      "name": "Zwelini Lawrence Mkhize",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5816"
+    },
+    {
+      "id": "za:na:parl-9327",
+      "name": "Bongani Michael Mkongi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9327"
+    },
+    {
+      "id": "za:na:parl-5805",
+      "name": "Lufefe Mkutu",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5805"
+    },
+    {
+      "id": "za:na:parl-9742",
+      "name": "Sizwe Nicholas Mlotshwa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9742"
+    },
+    {
+      "id": "za:ncop:parl-5585",
+      "name": "Kenneth Mosimanegape Mmoiemang",
+      "chamber": "ncop",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5585"
+    },
+    {
+      "id": "za:na:parl-5803",
+      "name": "Matsholo Liesbet Mmolotsane",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5803"
+    },
+    {
+      "id": "za:na:parl-5801",
+      "name": "Mangaqa Albert Mncwango",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5801"
+    },
+    {
+      "id": "za:na:parl-6103",
+      "name": "Pinky Pearlgene Mngadi",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6103"
+    },
+    {
+      "id": "za:na:parl-6130",
+      "name": "John Andile Mngxitam",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6130"
+    },
+    {
+      "id": "za:ncop:parl-5440",
+      "name": "Mpho Gift Modise",
+      "chamber": "ncop",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5440"
+    },
+    {
+      "id": "za:na:parl-5797",
+      "name": "Moleboheng Modise-Mpya",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5797"
+    },
+    {
+      "id": "za:na:parl-5795",
+      "name": "Mogodu Samuel Moela",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5795"
+    },
+    {
+      "id": "za:na:parl-5793",
+      "name": "Masetshego Lenah Mofokeng",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5793"
+    },
+    {
+      "id": "za:na:parl-9737",
+      "name": "Irvin Serame Mogale",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9737"
+    },
+    {
+      "id": "za:na:parl-5791",
+      "name": "Thapelo Predict Mogale",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5791"
+    },
+    {
+      "id": "za:na:parl-5789",
+      "name": "Seiso Joel Mohai",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5789"
+    },
+    {
+      "id": "za:na:parl-5787",
+      "name": "Mathibe Rebecca Mohlala",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5787"
+    },
+    {
+      "id": "za:ncop:parl-5613",
+      "name": "Ofentse Jeremiah Mokae",
+      "chamber": "ncop",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5613"
+    },
+    {
+      "id": "za:na:parl-5785",
+      "name": "Julian Leseletsi Mokoena",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5785"
+    },
+    {
+      "id": "za:ncop:parl-5530",
+      "name": "Malesela Frans Mokwele",
+      "chamber": "ncop",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5530"
+    },
+    {
+      "id": "za:na:parl-8594",
+      "name": "Tebogo Josephine Mokwele",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8594"
+    },
+    {
+      "id": "za:ncop:parl-5519",
+      "name": "Kolobe Regina Molokomme",
+      "chamber": "ncop",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5519"
+    },
+    {
+      "id": "za:ncop:parl-9115",
+      "name": "Mothusi Kenneth Montwedi",
+      "chamber": "ncop",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West delegation",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9115"
+    },
+    {
+      "id": "za:na:parl-6093",
+      "name": "Shunmugam Ramsamy Moodley",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6093"
+    },
+    {
+      "id": "za:na:parl-5777",
+      "name": "Stephen James Moore",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5777"
+    },
+    {
+      "id": "za:na:parl-5775",
+      "name": "Anna Tandi Moraka",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5775"
+    },
+    {
+      "id": "za:na:parl-5773",
+      "name": "Itiseng Kenneth Morolong",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5773"
+    },
+    {
+      "id": "za:na:parl-5723",
+      "name": "Sofia Mosikatsi",
+      "chamber": "national-assembly",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5723"
+    },
+    {
+      "id": "za:na:parl-8982",
+      "name": "Gift Motaung",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8982"
+    },
+    {
+      "id": "za:na:parl-8085",
+      "name": "Nomasonto Evelyn Motaung",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8085"
+    },
+    {
+      "id": "za:na:parl-5719",
+      "name": "Matsie Angelina Motshekga",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5719"
+    },
+    {
+      "id": "za:na:parl-5715",
+      "name": "Pakishe Aaron Motsoaledi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5715"
+    },
+    {
+      "id": "za:na:parl-6097",
+      "name": "Moshome Patrick Motubatse",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6097"
+    },
+    {
+      "id": "za:na:parl-5596",
+      "name": "Dorries Eunice Mpapane",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5596"
+    },
+    {
+      "id": "za:na:parl-5713",
+      "name": "Luyolo Mphithi",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5713"
+    },
+    {
+      "id": "za:na:parl-5707",
+      "name": "Mzoleli Mrara",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5707"
+    },
+    {
+      "id": "za:na:parl-6129",
+      "name": "Mnqobi Prince Msezane",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6129"
+    },
+    {
+      "id": "za:na:parl-8084",
+      "name": "Eugene Mthethwa",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8084"
+    },
+    {
+      "id": "za:na:parl-6098",
+      "name": "Zwelakhe Elija Mthethwa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6098"
+    },
+    {
+      "id": "za:na:parl-8988",
+      "name": "Jeffrey Bhekumndeni Mtolo",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8988"
+    },
+    {
+      "id": "za:na:parl-5703",
+      "name": "Nombuso Elizabeth Mtolo",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5703"
+    },
+    {
+      "id": "za:na:parl-6099",
+      "name": "Nokwethemba Antonia Mtshweni",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6099"
+    },
+    {
+      "id": "za:ncop:parl-5569",
+      "name": "Refilwe Mtshweni-Tsipane",
+      "chamber": "ncop",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5569"
+    },
+    {
+      "id": "za:na:parl-6100",
+      "name": "Mariam Be Be Muhammad",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6100"
+    },
+    {
+      "id": "za:na:parl-5696",
+      "name": "Cornelius Petrus Mulder",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Freedom Front Plus",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5696"
+    },
+    {
+      "id": "za:na:parl-5689",
+      "name": "Tshilidzi Bethuel Munyai",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5689"
+    },
+    {
+      "id": "za:na:parl-5683",
+      "name": "Azwihangwisi Faith Muthambi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5683"
+    },
+    {
+      "id": "za:na:parl-5673",
+      "name": "Nonkosi Queenie Mvana",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5673"
+    },
+    {
+      "id": "za:na:parl-6102",
+      "name": "Sanele Greegory Mwali",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6102"
+    },
+    {
+      "id": "za:na:parl-5666",
+      "name": "Nicholas Georg Myburgh",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5666"
+    },
+    {
+      "id": "za:na:parl-5660",
+      "name": "Ronalda Schivonne Nalumango",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5660"
+    },
+    {
+      "id": "za:na:parl-8698",
+      "name": "Adil Nchabeleng",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8698"
+    },
+    {
+      "id": "za:na:parl-5653",
+      "name": "Stella Tembisa Ndabeni-Abrahams",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5653"
+    },
+    {
+      "id": "za:na:parl-5646",
+      "name": "Nanda Annah Ndalane",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5646"
+    },
+    {
+      "id": "za:na:parl-5641",
+      "name": "Pumelele Ndamase",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5641"
+    },
+    {
+      "id": "za:ncop:parl-5543",
+      "name": "Sanny Ndhlovu",
+      "chamber": "ncop",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5543"
+    },
+    {
+      "id": "za:ncop:parl-5401",
+      "name": "Mary Bernadette Ndlangisa",
+      "chamber": "ncop",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5401"
+    },
+    {
+      "id": "za:na:parl-5633",
+      "name": "Helen Elizabeth Neale-May",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5633"
+    },
+    {
+      "id": "za:na:parl-5629",
+      "name": "Andries Carl Nel",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5629"
+    },
+    {
+      "id": "za:na:parl-5626",
+      "name": "Judith Nemadzinga-Tshabalala",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5626"
+    },
+    {
+      "id": "za:na:parl-5621",
+      "name": "Siphosethu Lindinkosi Ngcobo",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5621"
+    },
+    {
+      "id": "za:na:parl-5614",
+      "name": "Lerato Mikateko Ngobeni",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "ActionSA",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5614"
+    },
+    {
+      "id": "za:na:parl-9197",
+      "name": "Alco Kufakwezwe Ngobese",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9197"
+    },
+    {
+      "id": "za:na:parl-9743",
+      "name": "Wiseman Qiniselani Ngobese",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9743"
+    },
+    {
+      "id": "za:na:parl-6105",
+      "name": "Joel Sihle Ngubane",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6105"
+    },
+    {
+      "id": "za:na:parl-5607",
+      "name": "Mlindi Advent Nhanha",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5607"
+    },
+    {
+      "id": "za:na:parl-5603",
+      "name": "Carl Gerhardus Niehaus",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5603"
+    },
+    {
+      "id": "za:na:parl-5573",
+      "name": "Nobuhle Pamela Nkabane",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5573"
+    },
+    {
+      "id": "za:na:parl-5568",
+      "name": "Ntombovuyo Silberose Nkopane",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5568"
+    },
+    {
+      "id": "za:na:parl-5566",
+      "name": "Nomgqibelo Ethel Nkosi",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5566"
+    },
+    {
+      "id": "za:na:parl-9498",
+      "name": "Sithembile Innocentia Nkosi",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9498"
+    },
+    {
+      "id": "za:na:parl-8086",
+      "name": "Vusumuzi Alfred Nkosi",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8086"
+    },
+    {
+      "id": "za:na:parl-5564",
+      "name": "Baxolile Babongile Nodada",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5564"
+    },
+    {
+      "id": "za:ncop:parl-5419",
+      "name": "Pitso Noe",
+      "chamber": "ncop",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5419"
+    },
+    {
+      "id": "za:na:parl-5562",
+      "name": "Nontando Judith Nolutshungu",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5562"
+    },
+    {
+      "id": "za:na:parl-6107",
+      "name": "Sibonelo Nomvalo",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6107"
+    },
+    {
+      "id": "za:ncop:parl-5398",
+      "name": "Mwelo Nonkonyana",
+      "chamber": "ncop",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5398"
+    },
+    {
+      "id": "za:na:parl-5555",
+      "name": "Christobel Thandiwe Nontenja",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "United Democratic Movement",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5555"
+    },
+    {
+      "id": "za:na:parl-5549",
+      "name": "Mncedisi Nontsele",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5549"
+    },
+    {
+      "id": "za:na:parl-5535",
+      "name": "Xola Nqola",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5535"
+    },
+    {
+      "id": "za:na:parl-5527",
+      "name": "Elsabe Natasha Ntlangwini",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5527"
+    },
+    {
+      "id": "za:na:parl-6108",
+      "name": "Delisile Ntshaba",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6108"
+    },
+    {
+      "id": "za:na:parl-5523",
+      "name": "Leonah Lindiwe Ntshalintshali",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5523"
+    },
+    {
+      "id": "za:na:parl-5518",
+      "name": "Khumbudzo Phophi Silence Ntshavheni",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5518"
+    },
+    {
+      "id": "za:na:parl-9256",
+      "name": "Dipuo Rosina Ntuli",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9256"
+    },
+    {
+      "id": "za:na:parl-5513",
+      "name": "Mdumiseni Ntuli",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5513"
+    },
+    {
+      "id": "za:na:parl-6110",
+      "name": "Nkosinathi Innocent Nxumalo",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6110"
+    },
+    {
+      "id": "za:ncop:parl-5575",
+      "name": "Sylvia Nxumalo",
+      "chamber": "ncop",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5575"
+    },
+    {
+      "id": "za:na:parl-5509",
+      "name": "Mzwanele Nyhontso",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Pan Africanist Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5509"
+    },
+    {
+      "id": "za:na:parl-5504",
+      "name": "Bonginkosi Emmanuel Nzimande",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5504"
+    },
+    {
+      "id": "za:ncop:parl-5466",
+      "name": "Edward Nzimande",
+      "chamber": "ncop",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng delegation",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5466"
+    },
+    {
+      "id": "za:na:parl-5499",
+      "name": "Njabulo Bheka Nzuza",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5499"
+    },
+    {
+      "id": "za:na:parl-5490",
+      "name": "Vuyani Pambo",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5490"
+    },
+    {
+      "id": "za:na:parl-8207",
+      "name": "Mogamad Nazier Paulsen",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8207"
+    },
+    {
+      "id": "za:na:parl-5484",
+      "name": "Wildri Dennis Peach",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5484"
+    },
+    {
+      "id": "za:ncop:parl-5402",
+      "name": "Mandla Matthewis Peter",
+      "chamber": "ncop",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape delegation",
+      "party": "United Democratic Movement",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5402"
+    },
+    {
+      "id": "za:na:parl-8986",
+      "name": "Sheila Peters",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8986"
+    },
+    {
+      "id": "za:na:parl-5478",
+      "name": "Mathume Joseph Phaahla",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5478"
+    },
+    {
+      "id": "za:ncop:parl-5511",
+      "name": "Phiroane Anthony Phala",
+      "chamber": "ncop",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5511"
+    },
+    {
+      "id": "za:na:parl-5460",
+      "name": "Carol Mokgadi Phiri",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5460"
+    },
+    {
+      "id": "za:na:parl-5452",
+      "name": "Maakgalake Beneilwe Pholwane",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5452"
+    },
+    {
+      "id": "za:ncop:parl-5553",
+      "name": "Nicolaas Hendrik Pienaar",
+      "chamber": "ncop",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5553"
+    },
+    {
+      "id": "za:na:parl-5445",
+      "name": "Windy Timotheus David Plaatjies",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5445"
+    },
+    {
+      "id": "za:ncop:parl-5459",
+      "name": "Nicola Susanna Du Plessis",
+      "chamber": "ncop",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5459"
+    },
+    {
+      "id": "za:na:parl-5439",
+      "name": "Conrad James Poole",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5439"
+    },
+    {
+      "id": "za:na:parl-5435",
+      "name": "Leah Ruth Potgieter",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5435"
+    },
+    {
+      "id": "za:na:parl-5431",
+      "name": "Emma Louise Powell",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5431"
+    },
+    {
+      "id": "za:na:parl-5426",
+      "name": "Dina Deliwe Pule",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5426"
+    },
+    {
+      "id": "za:ncop:parl-5423",
+      "name": "Bhekizizwe Abram Radebe",
+      "chamber": "ncop",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5423"
+    },
+    {
+      "id": "za:na:parl-9321",
+      "name": "Harriet Makhosazana Radebe",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9321"
+    },
+    {
+      "id": "za:na:parl-5413",
+      "name": "Keamotseng Stanley Ramaila",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5413"
+    },
+    {
+      "id": "za:na:parl-5403",
+      "name": "Kgosientso David Ramokgopa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5403"
+    },
+    {
+      "id": "za:na:parl-5407",
+      "name": "Maropene Lydia Ramokgopa",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5407"
+    },
+    {
+      "id": "za:na:parl-5396",
+      "name": "Kgomotso Anthea Ramolobeng",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5396"
+    },
+    {
+      "id": "za:na:parl-5394",
+      "name": "Tumelo Robert Ramongalo",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5394"
+    },
+    {
+      "id": "za:na:parl-6114",
+      "name": "Visvin Gopal Reddy",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6114"
+    },
+    {
+      "id": "za:na:parl-5392",
+      "name": "Adrian Christopher Roos",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5392"
+    },
+    {
+      "id": "za:na:parl-6122",
+      "name": "David Douglas Des Van Rooyen",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6122"
+    },
+    {
+      "id": "za:na:parl-5909",
+      "name": "Karl Willem Du Pré Le Roux",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5909"
+    },
+    {
+      "id": "za:ncop:parl-5454",
+      "name": "Dennis Richard Ryder",
+      "chamber": "ncop",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5454"
+    },
+    {
+      "id": "za:na:parl-5387",
+      "name": "Khusela Lwandlekazi Nobatembu Sangoni",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5387"
+    },
+    {
+      "id": "za:na:parl-5385",
+      "name": "Lindelwa Balungile Sapo",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5385"
+    },
+    {
+      "id": "za:na:parl-5383",
+      "name": "Ashor Nick Sarupen",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5383"
+    },
+    {
+      "id": "za:na:parl-5381",
+      "name": "Ashley !Qhoeke Sauls",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5381"
+    },
+    {
+      "id": "za:na:parl-5529",
+      "name": "Andrew Dirk De Blocq Van Scheltinga",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5529"
+    },
+    {
+      "id": "za:ncop:parl-5425",
+      "name": "Igor Scheurkogel",
+      "chamber": "ncop",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5425"
+    },
+    {
+      "id": "za:na:parl-5379",
+      "name": "Lisa‐Maré Schickerling",
+      "chamber": "national-assembly",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5379"
+    },
+    {
+      "id": "za:na:parl-5377",
+      "name": "Leon Amos Schreiber",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5377"
+    },
+    {
+      "id": "za:na:parl-5375",
+      "name": "Albert Mammoga Seabi",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5375"
+    },
+    {
+      "id": "za:na:parl-8087",
+      "name": "Makithing Olga Seate",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8087"
+    },
+    {
+      "id": "za:na:parl-8655",
+      "name": "Michael Segede",
+      "chamber": "national-assembly",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8655"
+    },
+    {
+      "id": "za:na:parl-5373",
+      "name": "Isaac Sello Seitlholo",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5373"
+    },
+    {
+      "id": "za:na:parl-5371",
+      "name": "Seaparo Charles Sekoati",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5371"
+    },
+    {
+      "id": "za:na:parl-5369",
+      "name": "Selelo Donald Selamolela",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5369"
+    },
+    {
+      "id": "za:na:parl-6116",
+      "name": "Lehlohonolo Daniel Selepe",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6116"
+    },
+    {
+      "id": "za:na:parl-5367",
+      "name": "Masello Maatlawa Senne",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5367"
+    },
+    {
+      "id": "za:na:parl-5365",
+      "name": "Fisani Lillian Shabangu",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5365"
+    },
+    {
+      "id": "za:na:parl-8976",
+      "name": "Lungisani Graduate Shangase",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8976"
+    },
+    {
+      "id": "za:na:parl-9122",
+      "name": "Nazley Khan Sharif",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9122"
+    },
+    {
+      "id": "za:na:parl-5362",
+      "name": "Maliyakhe Lymon Shelembe",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5362"
+    },
+    {
+      "id": "za:na:parl-5359",
+      "name": "Mandla Shikwambana",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5359"
+    },
+    {
+      "id": "za:na:parl-8089",
+      "name": "Crossby Vusi Shongwe",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8089"
+    },
+    {
+      "id": "za:ncop:parl-5574",
+      "name": "Mtikeni Patrick Sibande",
+      "chamber": "ncop",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5574"
+    },
+    {
+      "id": "za:na:parl-5347",
+      "name": "Ntuthuko Mbongiseni Sibiya",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5347"
+    },
+    {
+      "id": "za:na:parl-5343",
+      "name": "Thembisile Phumelele Simelane",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5343"
+    },
+    {
+      "id": "za:na:parl-5341",
+      "name": "Narend Singh",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5341"
+    },
+    {
+      "id": "za:na:parl-5339",
+      "name": "Shara Singh",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5339"
+    },
+    {
+      "id": "za:na:parl-5332",
+      "name": "Raesetja Jane Sithole",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5332"
+    },
+    {
+      "id": "za:ncop:parl-5651",
+      "name": "Sylvia Losea Sithole",
+      "chamber": "ncop",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West delegation",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5651"
+    },
+    {
+      "id": "za:na:parl-5328",
+      "name": "Rhulani Thembi Siweya",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5328"
+    },
+    {
+      "id": "za:ncop:parl-5620",
+      "name": "Annacleta Mathapelo Siwisa",
+      "chamber": "ncop",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape delegation",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5620"
+    },
+    {
+      "id": "za:na:parl-6119",
+      "name": "David Mandla Skosana",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6119"
+    },
+    {
+      "id": "za:na:parl-5325",
+      "name": "Gijimani Jim Skosana",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5325"
+    },
+    {
+      "id": "za:na:parl-5322",
+      "name": "Christiaan Frederik Beyers Smit",
+      "chamber": "national-assembly",
+      "province": "lp",
+      "provinceName": "Limpopo",
+      "constituency": "Limpopo regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5322"
+    },
+    {
+      "id": "za:na:parl-5318",
+      "name": "Ryan Smith",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5318"
+    },
+    {
+      "id": "za:na:parl-5315",
+      "name": "Thokozile Sokanyile",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5315"
+    },
+    {
+      "id": "za:na:parl-5310",
+      "name": "Mzwanele Major Sokopo",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5310"
+    },
+    {
+      "id": "za:na:parl-5308",
+      "name": "Nombiselo Suzan Sompa-Masiu",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5308"
+    },
+    {
+      "id": "za:na:parl-5304",
+      "name": "Makhotso Magdeline Sotyu",
+      "chamber": "national-assembly",
+      "province": "fs",
+      "provinceName": "Free State",
+      "constituency": "Free State regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5304"
+    },
+    {
+      "id": "za:na:parl-5301",
+      "name": "Eleanore Rochelle Jacquelene Spies",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5301"
+    },
+    {
+      "id": "za:na:parl-5234",
+      "name": "Philippus Adriaan Van Staden",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Freedom Front Plus",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5234"
+    },
+    {
+      "id": "za:na:parl-5297",
+      "name": "John Henry Steenhuisen",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5297"
+    },
+    {
+      "id": "za:na:parl-5294",
+      "name": "Shaik Imraan Subrathie",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5294"
+    },
+    {
+      "id": "za:ncop:parl-5688",
+      "name": "Paul John Swart",
+      "chamber": "ncop",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape delegation",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5688"
+    },
+    {
+      "id": "za:na:parl-5289",
+      "name": "Steven Nicholas Swart",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African Christian Democratic Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5289"
+    },
+    {
+      "id": "za:na:parl-5286",
+      "name": "Bernice Swarts",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5286"
+    },
+    {
+      "id": "za:na:parl-6131",
+      "name": "Glen Taaibosch",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6131"
+    },
+    {
+      "id": "za:na:parl-5283",
+      "name": "Noluvuyo Tafeni",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5283"
+    },
+    {
+      "id": "za:na:parl-6051",
+      "name": "Mpho Parks Franklyn Tau",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6051"
+    },
+    {
+      "id": "za:na:parl-8206",
+      "name": "Sinawo Thambo",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8206"
+    },
+    {
+      "id": "za:na:parl-6120",
+      "name": "Albert Tshepo Themba",
+      "chamber": "national-assembly",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga regional list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/6120"
+    },
+    {
+      "id": "za:na:parl-5263",
+      "name": "Suzan Sophie Thembekwayo",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5263"
+    },
+    {
+      "id": "za:na:parl-5258",
+      "name": "Wayne Maxim Thring",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African Christian Democratic Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5258"
+    },
+    {
+      "id": "za:na:parl-5254",
+      "name": "Weziwe Tikana-Gxotiwe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5254"
+    },
+    {
+      "id": "za:na:parl-5249",
+      "name": "Lorato Florence Tito",
+      "chamber": "national-assembly",
+      "province": "nc",
+      "provinceName": "Northern Cape",
+      "constituency": "Northern Cape regional list",
+      "party": "Economic Freedom Fighters",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5249"
+    },
+    {
+      "id": "za:na:parl-5246",
+      "name": "Kerileng Christina Tlhong",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5246"
+    },
+    {
+      "id": "za:na:parl-5244",
+      "name": "Nokuzola Gladys Tolashe",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5244"
+    },
+    {
+      "id": "za:na:parl-5242",
+      "name": "Roland Athol Price Trollip",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "ActionSA",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5242"
+    },
+    {
+      "id": "za:na:parl-5240",
+      "name": "Noble Tshiamo Tshotetsi",
+      "chamber": "national-assembly",
+      "province": "nw",
+      "provinceName": "North West",
+      "constituency": "North West regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5240"
+    },
+    {
+      "id": "za:na:parl-5227",
+      "name": "S’bongiseni Gerald Vilakazi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5227"
+    },
+    {
+      "id": "za:na:parl-5539",
+      "name": "Jan Naudé De Villiers",
+      "chamber": "national-assembly",
+      "province": "wc",
+      "provinceName": "Western Cape",
+      "constituency": "Western Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5539"
+    },
+    {
+      "id": "za:na:parl-5218",
+      "name": "Kingsley’s Hope Wakelin",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5218"
+    },
+    {
+      "id": "za:na:parl-5236",
+      "name": "Désirée Van Der Walt",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5236"
+    },
+    {
+      "id": "za:na:parl-5211",
+      "name": "Wouter Wynand Wessels",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Freedom Front Plus",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5211"
+    },
+    {
+      "id": "za:na:parl-8653",
+      "name": "Saintes Harry McLove Van Wyk",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "Patriotic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/8653"
+    },
+    {
+      "id": "za:na:parl-5200",
+      "name": "Phindisile Pretty Xaba-Ntshaba",
+      "chamber": "national-assembly",
+      "province": "gp",
+      "provinceName": "Gauteng",
+      "constituency": "Gauteng regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5200"
+    },
+    {
+      "id": "za:na:parl-5195",
+      "name": "Sheilla Tembalam Xego",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5195"
+    },
+    {
+      "id": "za:na:parl-5184",
+      "name": "Songezo Siphiwo Zibi",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "RISE Mzansi",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5184"
+    },
+    {
+      "id": "za:na:parl-5180",
+      "name": "Sihle Zikalala",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African National Congress",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5180"
+    },
+    {
+      "id": "za:na:parl-5177",
+      "name": "Sphesihle Zondi",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5177"
+    },
+    {
+      "id": "za:na:parl-5173",
+      "name": "Sanele Sethembeni Zondo",
+      "chamber": "national-assembly",
+      "province": "kzn",
+      "provinceName": "KwaZulu-Natal",
+      "constituency": "KwaZulu-Natal regional list",
+      "party": "Inkatha Freedom Party",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5173"
+    },
+    {
+      "id": "za:ncop:parl-5580",
+      "name": "Sifiso Advocate Zulu",
+      "chamber": "ncop",
+      "province": "mp",
+      "provinceName": "Mpumalanga",
+      "constituency": "Mpumalanga delegation",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5580"
+    },
+    {
+      "id": "za:na:parl-9326",
+      "name": "Brümelda Esserina Shoran-Reneé Zuma",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "uMkhonto weSizwe",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/9326"
+    },
+    {
+      "id": "za:na:parl-5170",
+      "name": "Vuyolwethu Zungula",
+      "chamber": "national-assembly",
+      "province": null,
+      "provinceName": null,
+      "constituency": "National list",
+      "party": "African Transformation Movement",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5170"
+    },
+    {
+      "id": "za:na:parl-5232",
+      "name": "Anna Maria Van Zyl",
+      "chamber": "national-assembly",
+      "province": "ec",
+      "provinceName": "Eastern Cape",
+      "constituency": "Eastern Cape regional list",
+      "party": "Democratic Alliance",
+      "sourceUrl": "https://www.parliament.gov.za/person-details/5232"
+    }
+  ]
+}

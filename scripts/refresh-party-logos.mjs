@@ -209,6 +209,10 @@ const PARTIES = {
     "Telugu Desam Party": "Telugu Desam Party Flag.png",
     "Communist Party of India (Marxist)": "Cpm election symbol.svg",
   },
+  za: {
+    "African National Congress": "ANC Logo.jpg",
+    "Economic Freedom Fighters": "EFF Flag HQ.jpg",
+  },
 };
 
 // observed label -> canonical label

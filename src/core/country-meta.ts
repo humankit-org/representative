@@ -107,4 +107,16 @@ export const COUNTRY_META = {
     postcodePlaceholder: "PIN code, e.g. 110001",
     postcodeHint: "Indian PIN codes are six digits, for example 110001 or 400001.",
   },
+  cn: {
+    code: "cn",
+    label: "China",
+    postcodePlaceholder: "Postal code, e.g. 100000",
+    postcodeHint: "Chinese postal codes are six digits, for example 100000 or 510000.",
+  },
+  za: {
+    code: "za",
+    label: "South Africa",
+    postcodePlaceholder: "Postal code, e.g. 2001",
+    postcodeHint: "South African postcodes are four digits, for example 2001 or 8001.",
+  },
 } as const satisfies Record<string, CountryMeta>;
