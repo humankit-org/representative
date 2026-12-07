@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Federal Chancellery ministerial list and the President's office; cabinet verified 7 December 2026",
+  "note": "The Stocker government (ÖVP, SPÖ, NEOS) took office on 3 March 2025. State secretaries are not listed.",
+  "officials": [
+    {
+      "name": "Alexander Van der Bellen",
+      "role": "Federal President",
+      "party": "Independent",
+      "sourceUrl": "https://www.bundespraesident.at/"
+    },
+    {
+      "name": "Christian Stocker",
+      "role": "Federal Chancellor",
+      "party": "Austrian People's Party",
+      "sourceUrl": "https://www.bundeskanzleramt.gv.at/"
+    },
+    {
+      "name": "Andreas Babler",
+      "role": "Vice Chancellor · Minister for Housing, Arts, Culture, Media and Sport",
+      "party": "Social Democratic Party of Austria",
+      "sourceUrl": "https://www.bundeskanzleramt.gv.at/"
+    },
+    {
+      "name": "Beate Meinl-Reisinger",
+      "role": "Minister for European and International Affairs",
+      "party": "NEOS – The New Austria",
+      "sourceUrl": "https://www.bmeia.gv.at/"
+    },
+    {
+      "name": "Wolfgang Hattmannsdorfer",
+      "role": "Minister for Economy, Energy and Tourism",
+      "party": "Austrian People's Party",
+      "sourceUrl": "https://www.bmaw.gv.at/"
+    },
+    {
+      "name": "Gerhard Karner",
+      "role": "Minister for the Interior",
+      "party": "Austrian People's Party",
+      "sourceUrl": "https://www.bmi.gv.at/"
+    },
+    {
+      "name": "Claudia Bauer",
+      "role": "Minister for Europe, Integration and Family",
+      "party": "Austrian People's Party",
+      "sourceUrl": "https://www.bundeskanzleramt.gv.at/"
+    },
+    {
+      "name": "Klaudia Tanner",
+      "role": "Minister for Defence",
+      "party": "Austrian People's Party",
+      "sourceUrl": "https://www.bmlv.gv.at/"
+    },
+    {
+      "name": "Norbert Totschnig",
+      "role": "Minister for Agriculture and Forestry, Climate and Environmental Protection, Regions and Water",
+      "party": "Austrian People's Party",
+      "sourceUrl": "https://www.bml.gv.at/"
+    },
+    {
+      "name": "Peter Hanke",
+      "role": "Minister for Innovation, Mobility and Infrastructure",
+      "party": "Social Democratic Party of Austria",
+      "sourceUrl": "https://www.bmk.gv.at/"
+    },
+    {
+      "name": "Eva-Maria Holzleitner",
+      "role": "Minister for Women, Science and Research",
+      "party": "Social Democratic Party of Austria",
+      "sourceUrl": "https://www.bmbwf.gv.at/"
+    },
+    {
+      "name": "Korinna Schumann",
+      "role": "Minister for Labour, Social Affairs, Health, Care and Consumer Protection",
+      "party": "Social Democratic Party of Austria",
+      "sourceUrl": "https://www.sozialministerium.gv.at/"
+    },
+    {
+      "name": "Anna Sporrer",
+      "role": "Minister for Justice",
+      "party": "Social Democratic Party of Austria",
+      "sourceUrl": "https://www.justiz.gv.at/"
+    },
+    {
+      "name": "Markus Marterbauer",
+      "role": "Minister for Finance",
+      "party": "Social Democratic Party of Austria",
+      "sourceUrl": "https://www.bmf.gv.at/"
+    },
+    {
+      "name": "Christoph Wiederkehr",
+      "role": "Minister for Education",
+      "party": "NEOS – The New Austria",
+      "sourceUrl": "https://www.bmbwf.gv.at/"
+    }
+  ]
+}

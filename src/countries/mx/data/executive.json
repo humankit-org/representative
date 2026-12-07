@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Presidencia de la República",
+  "note": "The federal cabinet is not listed: there is no stable machine-readable roster covering the current secretaries. Only the President is shown.",
+  "president": {
+    "id": "mx:president:claudia-sheinbaum",
+    "name": "Claudia Sheinbaum Pardo",
+    "role": "President of Mexico",
+    "party": "Morena",
+    "termStart": "2024-10-01",
+    "sourceUrl": "https://www.gob.mx/presidencia"
+  }
+}

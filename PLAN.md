@@ -465,7 +465,16 @@ why instead of shipping guessed officeholders.
   there is no national machine-readable roster for those. The government is the
   7 December 2026 snapshot; Guy Parmelin resigned and the Federal Assembly elects
   his successor on 9 December 2026.
-- [ ] 12. Mexico
+- [x] 12. Mexico
+  Done: 32,448 postcodes, 32 federal entities, 500 sitting deputies, 128
+  sitting senators, 48 national-list members shown at-large, President Claudia
+  Sheinbaum, 6 party logos, 4 panels: Chamber of Deputies → Senate → National
+  list → Presidency.
+  Sources: OpenCodice/congreso-mexicano (CC0, Popolo), which mirrors the federal
+  Sistema de Información Legislativa; GeoNames MX for postcodes. A postcode
+  resolves to its state and municipality, not its federal district, so every
+  member returned for the state is listed. State governors, state congresses and
+  municipal governments are not included. The federal cabinet is not listed.
 - [ ] 13. Austria
 - [ ] 14. India
 - [ ] 15. China

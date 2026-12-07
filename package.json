@@ -13,6 +13,7 @@
     "refresh:de": "node scripts/refresh-de.mjs",
     "refresh:eu": "node scripts/refresh-eu.mjs",
     "refresh:ch": "node scripts/refresh-ch.mjs",
+    "refresh:mx": "node scripts/refresh-mx.mjs",
     "refresh:parties": "node scripts/refresh-party-logos.mjs"
   },
   "dependencies": {

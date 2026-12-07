@@ -186,6 +186,14 @@ const PARTIES = {
     "Evangelical People's Party": "EVP Logo Deutsch 300dpi.jpg",
     "Geneva Citizens' Movement": "MCG Swiss Party.png",
   },
+  mx: {
+    Morena: "Morena logo (Mexico).svg",
+    "National Action Party": "PAN logo (Mexico).svg",
+    "Institutional Revolutionary Party": "PRI logo (Mexico).svg",
+    "Ecologist Green Party of Mexico": "Logo PVEM 1994-2009.svg",
+    "Labor Party": "Worker's Party logo (Mexico).svg",
+    "Citizens' Movement": "Logo Partido Movimiento Ciudadano (México).svg",
+  },
 };
 
 // observed label -> canonical label

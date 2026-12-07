@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Wikidata P154 via Wikimedia Commons Special:FilePath; ?width=64 thumbnails",
+  "note": "Only URLs that returned an image are included. Aliases are country-specific.",
+  "aliases": {},
+  "logos": {
+    "Morena": "https://commons.wikimedia.org/wiki/Special:FilePath/Morena%20logo%20(Mexico).svg?width=64",
+    "National Action Party": "https://commons.wikimedia.org/wiki/Special:FilePath/PAN%20logo%20(Mexico).svg?width=64",
+    "Institutional Revolutionary Party": "https://commons.wikimedia.org/wiki/Special:FilePath/PRI%20logo%20(Mexico).svg?width=64",
+    "Ecologist Green Party of Mexico": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20PVEM%201994-2009.svg?width=64",
+    "Labor Party": "https://commons.wikimedia.org/wiki/Special:FilePath/Worker's%20Party%20logo%20(Mexico).svg?width=64",
+    "Citizens' Movement": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Partido%20Movimiento%20Ciudadano%20(M%C3%A9xico).svg?width=64"
+  }
+}

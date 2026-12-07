@@ -655,6 +655,73 @@ check(direct.length > 250, `DE: expected >250 direct mandates, got ${direct.leng
 const landtagStates = new Set(landtag.members.map((m) => m.state).filter(Boolean));
 check(landtagStates.size === 16, `DE: expected Landtag members in 16 states, got ${landtagStates.size}`);
 
+// --- Mexico -----------------------------------------------------------------
+
+const MX = join(HERE, "..", "src", "countries", "mx", "data");
+const mxPostcodes = await read(MX, "postcodes.json");
+const mxMembers = await read(MX, "members.json");
+const mxExecutive = await read(MX, "executive.json");
+const mxParties = await read(MX, "parties.json");
+
+check(
+  Object.keys(mxPostcodes.postcodes).length > 32_000,
+  `MX: expected >32,000 postcodes, got ${Object.keys(mxPostcodes.postcodes).length}`,
+);
+const mxStates = new Set(
+  Object.values(mxPostcodes.postcodes).flatMap((entry) => entry.states),
+);
+check(mxStates.size === 32, `MX: expected 32 federal entities, got ${mxStates.size}`);
+check(
+  mxMembers.members.filter((member) => member.chamber === "deputies").length === 500,
+  "MX: expected 500 sitting deputies",
+);
+check(
+  mxMembers.members.filter((member) => member.chamber === "senate").length === 128,
+  "MX: expected 128 sitting senators",
+);
+check(
+  mxMembers.members.filter((member) => !member.state).length === 48,
+  "MX: expected 48 national-list members without a state",
+);
+check(Boolean(mxExecutive.president), "MX: expected a President");
+check(
+  mxExecutive.president.name === "Claudia Sheinbaum Pardo",
+  `MX: expected Claudia Sheinbaum, got ${mxExecutive.president.name}`,
+);
+check(Object.keys(mxParties.logos).length === 6, "MX: expected 6 party logos");
+check(
+  new Set(mxMembers.members.map((member) => member.id)).size === 628,
+  "MX: expected 628 unique sitting members",
+);
+check(
+  mxMembers.members.every((member) => member.sourceUrl),
+  "MX: every sitting member must carry a source URL",
+);
+check(
+  mxMembers.members.filter((member) => member.photoUrl).length >= 627,
+  "MX: expected a photo for all but at most one sitting member",
+);
+
+const mxKnown = {
+  "06000": ["cdmx", "Cuauhtémoc"],
+  "44100": ["jalisco", "Guadalajara"],
+  "64000": ["nuevo-leon", "Monterrey"],
+  "97000": ["yucatan", "Mérida"],
+};
+for (const [code, [state, municipality]] of Object.entries(mxKnown)) {
+  const entry = mxPostcodes.postcodes[code];
+  check(Boolean(entry), `MX: postcode ${code} should resolve`);
+  if (!entry) continue;
+  check(entry.states.includes(state), `MX: postcode ${code} should be in ${state}`);
+  check(
+    entry.municipalities.includes(municipality),
+    `MX: postcode ${code} should include ${municipality}`,
+  );
+}
+
+const mxStateDelegations = new Set(mxMembers.members.map((member) => member.state).filter(Boolean));
+check(mxStateDelegations.size === 32, "MX: sitting members must cover all 32 states");
+
 // --- report -------------------------------------------------------------------
 
 if (failures.length) {
@@ -677,3 +744,4 @@ console.log(`  CA: live Represent API, ${caMnas.mnas.length} Quebec MNAs + ${caM
 console.log(`  NO: ${Object.keys(noPostcodes.postcodes).length} postcodes, ${Object.keys(noMayors.mayors).length} mayors, ${Object.keys(noMayors.countyMayors).length} county mayors, ${noStorting.members.length} Storting members, ${noExecutive.ministers.length} ministers, ${Object.keys(noParties.logos).length} party logos`);
 console.log(`  SE: ${Object.keys(sePostcodes.postcodes).length} postcodes, ${seMunicipalities.size} municipalities, ${seConstituencies.size} constituencies, ${seRiksdag.members.length} Riksdag members, ${seExecutive.ministers.length} ministers, ${seMeps.meps.length} sitting MEPs, ${Object.keys(seParties.logos).length} party logos`);
 console.log(`  CH: ${Object.keys(chPostcodes.postcodes).length} postcodes, ${chCantons.size} cantons, ${chMembers.members.filter((member) => member.council === "national").length} National Council, ${chMembers.members.filter((member) => member.council === "states").length} Council of States, ${chExecutive.councillors.length} federal councillors, ${Object.keys(chParties.logos).length} party logos`);
+console.log(`  MX: ${Object.keys(mxPostcodes.postcodes).length} postcodes, ${mxStates.size} federal entities, ${mxMembers.members.filter((member) => member.chamber === "deputies").length} deputies, ${mxMembers.members.filter((member) => member.chamber === "senate").length} senators, ${mxMembers.members.filter((member) => !member.state).length} national-list, ${Object.keys(mxParties.logos).length} party logos`);
