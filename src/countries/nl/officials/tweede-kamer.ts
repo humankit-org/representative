@@ -25,8 +25,27 @@ export function allMembers(): Official[] {
       partyLogoUrl: logoFor(member.party),
       photoUrl: member.photoUrl ?? undefined,
       sourceUrl: member.sourceUrl ?? undefined,
+      votesHref: `/official/nl/${encodeURIComponent(`nl:tweedekamer:${member.id}`)}`,
       source: "Tweede Kamer Open Data",
       updatedAt: UPDATED_AT,
     }),
   );
+}
+
+export function memberById(id: string): Official | null {
+  const member = MEMBERS.find((entry) => `nl:tweedekamer:${entry.id}` === id);
+  if (!member) return null;
+  return {
+    id: `nl:tweedekamer:${member.id}`,
+    name: member.name,
+    role: "Member of the Tweede Kamer",
+    scope: "at-large",
+    party: member.party ?? undefined,
+    partyLogoUrl: logoFor(member.party),
+    photoUrl: member.photoUrl ?? undefined,
+    sourceUrl: member.sourceUrl ?? undefined,
+    votesHref: `/official/nl/${encodeURIComponent(`nl:tweedekamer:${member.id}`)}`,
+    source: "Tweede Kamer Open Data",
+    updatedAt: UPDATED_AT,
+  };
 }

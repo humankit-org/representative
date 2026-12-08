@@ -1,6 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "@/countries/it/parties";
 import mepsData from "./data/meps-it.json";
+import { mepHref } from "./votes-href";
 
 interface MepRecord {
   id: string;
@@ -25,6 +26,7 @@ export function italianMeps(): Official[] {
       partyLogoUrl: logoFor(mep.party),
       constituency: "All of Italy",
       sourceUrl: SOURCE_URL,
+      votesHref: mepHref(`eu:it:${mep.id}`),
       source: "European Parliament term list",
       updatedAt: UPDATED_AT,
     }),

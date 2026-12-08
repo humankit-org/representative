@@ -137,9 +137,9 @@ country has a separate government data source.
 - [x] Germany implemented — see [docs/germany.md](./docs/germany.md)
   - Bundestag, all 16 Landtage, state premiers, Chancellor, President, 96 MEPs
   - Local tier deliberately absent: no national dataset for ~11,000 mayors
-- [ ] US federal via Congress.gov, state via Open States
+- [x] US federal via Congress.gov, state via Open States
 - [ ] The local tier is the wall: no national API for US mayors
-- [ ] Extract shared concepts only after two countries exist
+- [x] Extract shared concepts only after two countries exist
 
 **Later**
 - Database if history or audit becomes a requirement
@@ -527,7 +527,6 @@ why instead of shipping guessed officeholders.
   CC BY open administrative-divisions dataset contains zero postal codes.
   A seven-digit postcode cannot be reliably resolved to a governorate from
   open data, so the country is cut.
-- [ ] 18. South Africa
 - [x] 18. South Africa
   Done: 3,266 postcodes, 9 provinces, 395 National Assembly members (198
   national-list at-large + 197 regional), 54 NCOP permanent delegates, 36
@@ -559,8 +558,25 @@ why instead of shipping guessed officeholders.
   is resolved from the five-digit postcode prefix. Provincial councils and
   municipal governments are not included. The Council of Ministers is not
   listed. Party logos are not included.
-- [ ] 21. Singapore
-- [ ] 22. Australia
+- [x] 21. Singapore
+  Done: 121,131 six-digit postcodes, 33 constituencies, 96 elected MPs, 2 NCMPs,
+  9 NMPs, President Tharman Shanmugaratnam, Prime Minister Lawrence Wong and two
+  Deputy Prime Ministers, 4 panels: Your constituency → NCMPs → NMPs →
+  Government.
+  Sources: OpenSanctions sg_parliament (from Parliament's current-MP list), the
+  ELD Electoral Boundary 2025 GeoJSON via data.gov.sg (Open Data Licence), and
+  GeoNames SG. Every postcode is assigned to a constituency by point-in-polygon.
+  Town councils, mayors and the rest of the cabinet are not included.
+- [x] 22. Australia
+  Done: 2,638 postcodes, 8 states/territories, 150 House members, 76 senators,
+  25 government officials (Governor-General, Prime Minister, Deputy Prime
+  Minister, Treasurer and ministers), 3 panels: House of Representatives →
+  Senate → Government.
+  Sources: Political Gadgets' parliamentary roster (APH Parliamentary Handbook)
+  and its AEC/ABS postcode-to-electorate table (CC BY 4.0); the Governor-General
+  from the official site. A postcode can span several federal divisions, so
+  every covering MP is listed. State and territory legislatures, local councils,
+  shadow ministers and presiding officers are not included.
 - [x] 23. Russia — **cut**
   The 450-member Duma roster is current (OpenSanctions, weekly), but its
   `constituency` field mixes single-mandate district descriptions with
@@ -569,7 +585,16 @@ why instead of shipping guessed officeholders.
   would require a hand-built crosswalk for 85 federal subjects with combined
   groups, which is beyond the data contract. Cut rather than shipping 450
   at-large names or a guessed region join.
-- [ ] 24. Malaysia
+- [x] 24. Malaysia
+  Done: 2,930 postcodes, 16 states/federal territories, 222 Dewan Rakyat
+  members, Yang di-Pertuan Agong Sultan Ibrahim, Prime Minister Anwar Ibrahim
+  and two Deputy Prime Ministers, 2 panels: Dewan Rakyat → Government.
+  Sources: election.my's Dewan Rakyat roster (current to 28 November 2026) and
+  data.gov.my's postcode dataset (MCMC, CC BY 4.0). A postcode resolves to its
+  state, so every MP returned for the state is listed. The Dewan Negara is not
+  included: its 70 members mix appointed senators and state-assembly delegates,
+  and the official roster was unreachable. State assemblies and local councils
+  are not included.
 - [x] 25. New Zealand — **cut**
   The 7 November 2026 election produced a hung parliament (National/ACT/NZ
   First 65, Labour/Greens/Te Pāti Māori 58, Opportunity 7) and a caretaker
@@ -684,11 +709,38 @@ why instead of shipping guessed officeholders.
   indigenous members are elected nationwide and shown for every postcode.
   City and county councils are not included. The cabinet is not listed.
 
-### Votes-on-an-official research
+### Votes-on-an-official
 
-- [ ] Research per-country machine-readable roll-call/vote data
-- [ ] Decide the UI and data model (official detail page, recent votes)
-- [ ] Prototype with the country that has the best source
+The full rollout checklist and source notes live in
+[docs/votes-rollout.md](./docs/votes-rollout.md).
+
+- [x] Research per-country machine-readable roll-call/vote data
+- [x] Country-owned provider architecture: `src/countries/<cc>/votes.ts`, a lazy
+  registry in `src/core/votes.ts`, a client-safe country list in
+  `src/core/votes-config.ts`, and `votesHref` set by each country's official
+  mapper. Adding a chamber is one country file plus two registry lines; the
+  shared UI does not change.
+- [x] Official detail page `/official/[country]/[officialId]` with recent votes,
+  Yes/No/Abstain/Obstruction/Not-recorded badges, counts, result and a source
+  link. Cards show a small **See votes** button only when the country mapper
+  sets `votesHref`.
+- [x] Live providers: GB House of Commons, BR Chamber of Deputies, SE Riksdag,
+  US House of Representatives, DK Folketing, the European Parliament (433 MEPs
+  across the eight EU country lists), FR Assemblée nationale (200 recent
+  recorded scrutins), NL Tweede Kamer and NO Storting. Recent MEP votes come
+  from HowTheyVote.eu, with totals from its weekly export.
+- [x] UN General Assembly country-level view: `/un/[country]` shows recent
+  member-state votes for 30 UN members, sourced from the UN Dag Hammarskjöld
+  Library and built by `scripts/parse-un-ga.py`. UN votes are cast by states,
+  not individual officials, so this is deliberately separate from the cards.
+  Licence: non-commercial use, with attribution.
+- [ ] Next providers: FR Assemblée nationale (batch snapshot), NL Tweede Kamer,
+  CH National Council/Council of States, NO Storting, CA House of Commons,
+  AU House/Senate, AT, ES, IT, PT, DE Bundestag, JP, KR, TW.
+- [ ] Confirm the no-feed countries in the rollout doc (PL, IN, CN, ZA, TH, SG,
+  MY, ID, PK, VN, HU) before marking their chambers unavailable.
+- Bodies without a provider keep the existing external source link. Executives,
+  cabinets, mayors and local/regional councils are N/A for roll-call votes.
 
 ## Conventions
 

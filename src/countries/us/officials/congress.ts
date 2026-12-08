@@ -41,6 +41,7 @@ const DATA = congressData as unknown as {
 
 const UPDATED_AT = DATA.generatedAt;
 
+const houseById = new Map<string, Official>();
 const byGeoid = new Map<string, Official[]>();
 for (const record of DATA.house) {
   const official: Official = {
@@ -53,9 +54,11 @@ for (const record of DATA.house) {
     constituency: record.districtLabel,
     photoUrl: record.photoUrl ?? undefined,
     sourceUrl: record.sourceUrl ?? undefined,
+    votesHref: `/official/us/${encodeURIComponent(`us:house:${record.bioguide}`)}`,
     source: "U.S. House Clerk",
     updatedAt: UPDATED_AT,
   };
+  houseById.set(official.id, official);
   const list = byGeoid.get(record.geoid);
   if (list) list.push(official);
   else byGeoid.set(record.geoid, [official]);
@@ -81,8 +84,11 @@ for (const record of DATA.senate) {
   else senatorsByState.set(record.state, [official]);
 }
 
-export function houseFor(geoids: string[]): Official[] {
-  const found = new Map<string, Official>();
+export function houseOfficialById(id: string): Official | null {
+  return houseById.get(id) ?? null;
+}
+
+export function houseFor(geoids: string[]): Official[] {  const found = new Map<string, Official>();
   for (const geoid of geoids) {
     for (const official of byGeoid.get(geoid) ?? []) found.set(official.id, official);
   }

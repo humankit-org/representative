@@ -44,9 +44,20 @@ function toOfficial(member: MemberRecord): Official {
     photoUrl: member.photoUrl,
     contact: member.email ? { email: member.email } : undefined,
     sourceUrl: member.sourceUrl,
+    votesHref:
+      member.chamber === "deputies"
+        ? `/official/br/${encodeURIComponent(member.id)}`
+        : undefined,
     source: member.chamber === "deputies" ? "Câmara dos Deputados" : "Senado Federal",
     updatedAt: DATA.generatedAt,
   };
+}
+
+export { toOfficial };
+
+export function memberById(id: string): Official | null {
+  const member = MEMBERS.find((entry) => entry.id === id);
+  return member ? toOfficial(member) : null;
 }
 
 export function membersForState(

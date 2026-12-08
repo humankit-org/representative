@@ -28,6 +28,8 @@ export interface Official {
   constituency?: string;
   photoUrl?: string;
   contact?: Contact;
+  /** Internal page with recent recorded votes, when a provider exists. */
+  votesHref?: string;
   /** Where a user can verify this person. */
   sourceUrl?: string;
   /** Human-readable provenance, e.g. "Folketinget ODA". */

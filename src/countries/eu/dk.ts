@@ -1,6 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "@/countries/dk/parties";
 import mepsData from "./data/meps-dk.json";
+import { mepHref } from "./votes-href";
 
 interface MepRecord {
   id: string;
@@ -28,6 +29,7 @@ export function danishMeps(): Official[] {
       partyLogoUrl: logoFor(mep.party),
       constituency: "All of Denmark",
       sourceUrl: SOURCE_URL,
+      votesHref: mepHref(`eu:dk:${mep.id}`),
       source: "European Parliament term list",
       updatedAt: UPDATED_AT,
     }),

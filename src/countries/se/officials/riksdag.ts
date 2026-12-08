@@ -4,6 +4,7 @@ import riksdagData from "../data/riksdag.json";
 
 export interface MemberRecord {
   id: string;
+  intressentId: string;
   name: string;
   party: string | null;
   partyShort: string | null;
@@ -42,9 +43,17 @@ function toOfficial(member: MemberRecord): Official {
     photoUrl: member.photoUrl ?? undefined,
     contact: member.email ? { email: member.email } : undefined,
     sourceUrl: member.sourceUrl ?? undefined,
+    votesHref: `/official/se/${encodeURIComponent(`se:riksdag:${member.id}`)}`,
     source: "Riksdagen",
     updatedAt: DATA.generatedAt,
   };
+}
+
+export { toOfficial };
+
+export function memberById(id: string): Official | null {
+  const member = MEMBERS.find((entry) => `se:riksdag:${entry.id}` === id);
+  return member ? toOfficial(member) : null;
 }
 
 /**

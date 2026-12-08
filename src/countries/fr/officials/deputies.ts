@@ -19,8 +19,10 @@ const UPDATED_AT = (deputiesData as unknown as { generatedAt: string }).generate
 
 export function deputyFor(circoCode: string): Official | null {
   const deputy = BY_CIRCO[circoCode];
-  if (!deputy) return null;
+  return deputy ? toOfficial(deputy) : null;
+}
 
+export function toOfficial(deputy: Deputy): Official {
   return {
     id: `fr:an:${deputy.id}`,
     name: deputy.name,
@@ -31,7 +33,13 @@ export function deputyFor(circoCode: string): Official | null {
     constituency: `${deputy.circoCode} · ${deputy.department}`,
     photoUrl: deputy.photoUrl ?? undefined,
     sourceUrl: deputy.sourceUrl ?? undefined,
+    votesHref: `/official/fr/${encodeURIComponent(`fr:an:${deputy.id}`)}`,
     source: "Assemblée nationale (17e législature)",
     updatedAt: UPDATED_AT,
   };
+}
+
+export function deputyById(id: string): Official | null {
+  const deputy = Object.values(BY_CIRCO).find((entry) => `fr:an:${entry.id}` === id);
+  return deputy ? toOfficial(deputy) : null;
 }

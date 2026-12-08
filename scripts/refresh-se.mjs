@@ -539,6 +539,7 @@ const members = people
       status.includes("statsrådsersättare") || status === "Tjänstgörande ersättare";
     return {
       id: person.hangar_guid,
+      intressentId: person.intressent_id,
       name: `${person.tilltalsnamn} ${person.efternamn}`.trim(),
       party: PARTY_NAMES[person.parti] ?? person.parti,
       partyShort: person.parti,

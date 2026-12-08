@@ -41,9 +41,17 @@ function toOfficial(member: MemberRecord): Official {
     photoUrl: member.photoUrl ?? undefined,
     contact: member.email ? { email: member.email } : undefined,
     sourceUrl: member.sourceUrl ?? undefined,
+    votesHref: `/official/no/${encodeURIComponent(`no:storting:${member.id}`)}`,
     source: "Stortinget",
     updatedAt: DATA.generatedAt,
   };
+}
+
+export { toOfficial };
+
+export function memberById(id: string): Official | null {
+  const member = MEMBERS.find((entry) => `no:storting:${entry.id}` === id);
+  return member ? toOfficial(member) : null;
 }
 
 /**

@@ -1,6 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "@/countries/de/parties";
 import mepsData from "./data/meps-de.json";
+import { mepHref } from "./votes-href";
 
 interface MepRecord {
   id: string;
@@ -27,6 +28,7 @@ export function germanMeps(): Official[] {
       partyLogoUrl: logoFor(mep.party),
       constituency: "All of Germany",
       sourceUrl: mep.sourceUrl ?? undefined,
+      votesHref: mepHref(`eu:de:${mep.id}`),
       source: "abgeordnetenwatch (CC0)",
       updatedAt: UPDATED_AT,
     }),

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import type { CountryMeta, ResolveOutcome, Suggestion } from "@/core/types";
 import { CountrySelect } from "@/components/CountrySelect";
 import { OfficialPanel } from "@/components/OfficialPanel";
@@ -146,6 +147,20 @@ export default function Home() {
           meta={meta}
           onBack={reset}
         />
+
+        {outcome.result.country !== "tw" ? (
+          <div className="un-votes-link">
+            <Link
+              className="text-link"
+              href={`/un/${encodeURIComponent(outcome.result.country)}`}
+            >
+              How{" "}
+              {countries.find((entry) => entry.code === outcome.result.country)?.label ??
+                outcome.result.country.toUpperCase()}{" "}
+              voted at the UN →
+            </Link>
+          </div>
+        ) : null}
 
         <div className="panels">
           {groups.map((group) => (

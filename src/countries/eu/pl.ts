@@ -1,6 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "@/countries/pl/parties";
 import mepsData from "./data/meps-pl.json";
+import { mepHref } from "./votes-href";
 
 interface MepRecord {
   id: string;
@@ -25,6 +26,7 @@ export function polishMeps(): Official[] {
       partyLogoUrl: logoFor(mep.party),
       constituency: "All of Poland",
       sourceUrl: SOURCE_URL,
+      votesHref: mepHref(`eu:pl:${mep.id}`),
       source: "European Parliament term list",
       updatedAt: UPDATED_AT,
     }),

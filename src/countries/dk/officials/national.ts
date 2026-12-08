@@ -35,9 +35,17 @@ function toOfficial(member: MemberRecord, role: string): Official {
     photoUrl: member.photoUrl ?? undefined,
     contact: member.email ? { email: member.email } : undefined,
     sourceUrl: member.sourceUrl ?? "https://www.ft.dk/da/medlemmer",
+    votesHref: `/official/dk/${encodeURIComponent(`dk:oda:aktor:${member.id}`)}`,
     source: "Folketinget (ODA)",
     updatedAt: FOLKETING_UPDATED_AT,
   };
+}
+
+export { toOfficial };
+
+export function memberById(id: string): Official | null {
+  const member = MEMBERS.find((entry) => `dk:oda:aktor:${entry.id}` === id);
+  return member ? toOfficial(member, "Member of the Folketing") : null;
 }
 
 export function membersForStorkreds(storkreds?: string): Official[] {

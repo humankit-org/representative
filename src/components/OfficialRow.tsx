@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Official } from "@/core/types";
 
 function initials(name: string) {
@@ -9,7 +10,7 @@ function initials(name: string) {
     .join("");
 }
 
-function Body({ official }: { official: Official }) {
+function Body({ official, votes }: { official: Official; votes?: boolean }) {
   return (
     <>
       <span className="profile-avatar" aria-hidden="true">
@@ -43,11 +44,27 @@ function Body({ official }: { official: Official }) {
       {official.constituency ? (
         <span className="profile-where">{official.constituency}</span>
       ) : null}
+
+      {votes ? <span className="profile-votes-button">See votes</span> : null}
     </>
   );
 }
 
 export function OfficialRow({ official }: { official: Official }) {
+  if (official.votesHref) {
+    return (
+      <li className="profile-item">
+        <Link
+          className="profile"
+          href={official.votesHref}
+          title={`See recent votes for ${official.name}`}
+        >
+          <Body official={official} votes />
+        </Link>
+      </li>
+    );
+  }
+
   if (official.sourceUrl) {
     return (
       <li className="profile-item">

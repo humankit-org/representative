@@ -1,6 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "@/countries/nl/parties";
 import mepsData from "./data/meps-nl.json";
+import { mepHref } from "./votes-href";
 
 interface MepRecord {
   id: string;
@@ -24,6 +25,7 @@ export function dutchMeps(): Official[] {
       partyLogoUrl: logoFor(mep.party),
       constituency: "All of the Netherlands",
       sourceUrl: SOURCE_URL,
+      votesHref: mepHref(`eu:nl:${mep.id}`),
       source: "European Parliament term list",
       updatedAt: UPDATED_AT,
     }),
