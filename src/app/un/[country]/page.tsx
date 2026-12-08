@@ -41,18 +41,13 @@ export default async function UnVotesPage({
           <div>
             <p className="official-kicker">United Nations General Assembly</p>
             <h1>UN votes: {data.name}</h1>
-            <p className="official-meta">
-              These are member-state votes. The UN does not record votes by
-              individual government officials.
-            </p>
           </div>
         </header>
 
         <section className="votes-section" aria-labelledby="un-votes">
           <h2 id="un-votes">Recent recorded votes</h2>
           <p className="votes-note">
-            How {data.name} voted on resolutions adopted by recorded vote. This is
-            separate from the individual officials shown for the country.
+            How {data.name} voted on resolutions adopted by recorded vote.
           </p>
 
           <ol className="vote-list">

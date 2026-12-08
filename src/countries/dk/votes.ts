@@ -87,6 +87,8 @@ export function toVoteRecord(row: StemmeRow, sag: SagRow | null): VoteRecord | n
 
 export const votes: VotesProvider = {
   sourceLabel: "Folketing",
+  note:
+    "Recorded votes in the Folketing, most recent first. Only divisions in which the member is recorded are shown; absences are omitted. Ministers' seats are held by substitutes, so ministers may have no recent votes.",
   findOfficial: (id) => memberById(id),
 
   async getRecentVotes(officialId, limit) {
@@ -95,7 +97,7 @@ export const votes: VotesProvider = {
     const take = Math.min(Math.max(limit, 1), 20);
 
     const data = await fetchJson<{ value: StemmeRow[] }>(
-      `${BASE}/Stemme?%24filter=aktørid%20eq%20${rawId}&%24orderby=id%20desc&%24top=${take}&%24expand=Afstemning/Sagstrin`,
+      `${BASE}/Stemme?%24filter=aktørid%20eq%20${rawId}%20and%20typeid%20ne%203&%24orderby=id%20desc&%24top=${take}&%24expand=Afstemning/Sagstrin`,
     );
 
     const sagIds = [

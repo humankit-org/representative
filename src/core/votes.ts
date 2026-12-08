@@ -4,6 +4,8 @@ import type { VoteRecord } from "./votes-config";
 export interface VotesProvider {
   /** Human-readable chamber name for the detail page. */
   sourceLabel: string;
+  /** Optional note shown above the vote list. */
+  note?: string;
   /** Resolve an official by the id used in the URL. */
   findOfficial(id: string): Promise<Official | null> | Official | null;
   /** Most recent recorded votes for that official, newest first. */
@@ -36,6 +38,11 @@ export async function getVotesProvider(
 export async function getVotesLabel(country: string): Promise<string | null> {
   const provider = await getVotesProvider(country);
   return provider?.sourceLabel ?? null;
+}
+
+export async function getVotesNote(country: string): Promise<string | null> {
+  const provider = await getVotesProvider(country);
+  return provider?.note ?? null;
 }
 
 export async function findOfficial(

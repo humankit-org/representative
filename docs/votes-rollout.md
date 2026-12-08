@@ -70,7 +70,7 @@ shared code.
 | BR | Chamber of Deputies | `dadosabertos.camara.leg.br/api/v2` | none | Recent plenary votes + `/votos`; Sim/Não/Abstenção/Obstrução. |
 | SE | Riksdag | `data.riksdagen.se/voteringlista` | none | Per-person vote rows; full list for totals. |
 | US | House of Representatives | `clerk.house.gov/evs/.../rollNNN.xml` | none | Latest roll discovered from `/Votes/MemberVotes`; bioguide ids. |
-| DK | Folketing | `oda.ft.dk/api` | none | `Stemme` expanded with `Afstemning/Sagstrin`; bill title from `Sag`. |
+| DK | Folketing | `oda.ft.dk/api` | none | `Stemme` expanded with `Afstemning/Sagstrin`; bill title from `Sag`. Only recorded positions are requested (`typeid ne 3`), so absences do not fill the list; ministers get a substitute note. |
 | EU | European Parliament | `howtheyvote.eu/api` | none | 433 MEPs in the eight EU country lists matched to EP ids; `/api/members/{id}/votes` returns positions. Vote totals come from the weekly votes CSV. |
 | FR | Assemblée nationale | `data.assemblee-nationale.fr` scrutin archive | none | 200 recent recorded scrutins; individual positions from `decompteNominatif`; 494 deputies covered in the latest window. |
 | NL | Tweede Kamer | `gegevensmagazijn.tweedekamer.nl/OData/v4/2.0` | none | `Stemming` + `Besluit`/`Agendapunt`/`Zaak`; personal votes, bill title and counts. |

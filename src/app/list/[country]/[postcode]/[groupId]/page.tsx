@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import { useParams, usePathname } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import type { ResolveOutcome, ResolveResult } from "@/core/types";
 import { OfficialPanel } from "@/components/OfficialPanel";
@@ -24,6 +24,7 @@ function decode(value: string): string {
 
 export default function ListPage() {
   const params = useParams();
+  const pathname = usePathname();
   const country = param(params.country);
   const postcode = decode(param(params.postcode));
   const groupId = param(params.groupId);
@@ -77,6 +78,21 @@ export default function ListPage() {
         a.name.localeCompare(b.name, "en"),
     );
   }, [group, sort]);
+
+  const officialsWithFrom = useMemo(
+    () =>
+      officials.map((official) =>
+        official.votesHref
+          ? {
+              ...official,
+              votesHref: `${official.votesHref}${
+                official.votesHref.includes("?") ? "&" : "?"
+              }from=${encodeURIComponent(pathname)}`,
+            }
+          : official,
+      ),
+    [officials, pathname],
+  );
 
   if (error) {
     return (
@@ -144,7 +160,7 @@ export default function ListPage() {
         <OfficialPanel
           group={group}
           variant="wide"
-          officials={officials}
+          officials={officialsWithFrom}
           action={
             group.officials.length > 1 ? (
               <div className="sort-bar">

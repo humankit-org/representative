@@ -30,6 +30,8 @@ export interface Official {
   contact?: Contact;
   /** Internal page with recent recorded votes, when a provider exists. */
   votesHref?: string;
+  /** Optional explanation shown on the votes page, e.g. a minister/substitute. */
+  votesNote?: string;
   /** Where a user can verify this person. */
   sourceUrl?: string;
   /** Human-readable provenance, e.g. "Folketinget ODA". */

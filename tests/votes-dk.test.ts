@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { positionFor, toVoteRecord, votes } from "@/countries/dk/votes";
 
 const row = {
@@ -30,6 +30,10 @@ const sag = {
 };
 
 describe("Denmark: vote mapping", () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
   it("maps the Folketing vote types", () => {
     expect(positionFor(1)).toBe("yes");
     expect(positionFor(2)).toBe("no");
@@ -56,5 +60,29 @@ describe("Denmark: vote mapping", () => {
       votesHref: "/official/dk/dk%3Aoda%3Aaktor%3A18",
     });
     expect(votes.findOfficial("dk:oda:aktor:999999")).toBeNull();
+  });
+
+  it("explains ministers' substitute seats", async () => {
+    const minister = await votes.findOfficial("dk:oda:aktor:121");
+    expect(minister?.votesNote).toContain("substitute");
+    const member = await votes.findOfficial("dk:oda:aktor:18");
+    expect(member?.votesNote).toBeUndefined();
+  });
+
+  it("asks ODA only for recorded positions", async () => {
+    const fetchMock = vi.fn(async (input: RequestInfo | URL) => {
+      const url = String(input);
+      if (url.includes("/Stemme")) {
+        expect(url).toContain("typeid%20ne%203");
+        return new Response(JSON.stringify({ value: [row] }), { status: 200 });
+      }
+      return new Response(JSON.stringify({ value: [sag] }), { status: 200 });
+    });
+    vi.stubGlobal("fetch", fetchMock);
+
+    const records = await votes.getRecentVotes("dk:oda:aktor:18", 10);
+    expect(records).toHaveLength(1);
+    expect(records[0]?.position).toBe("no");
+    expect(votes.note).toContain("Only divisions");
   });
 });

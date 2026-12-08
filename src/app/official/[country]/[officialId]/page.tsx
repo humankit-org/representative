@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AvatarImage } from "@/components/AvatarImage";
 import { findOfficial } from "@/core/official";
-import { getRecentVotes, getVotesLabel } from "@/core/votes";
+import { getRecentVotes, getVotesLabel, getVotesNote } from "@/core/votes";
 import { votesAvailable } from "@/core/votes-config";
 import type { VotePosition, VoteRecord } from "@/core/votes-config";
 
@@ -51,39 +51,56 @@ function initials(name: string): string {
 
 export default async function OfficialPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ country: string; officialId: string }>;
+  searchParams: Promise<{ from?: string | string[] }>;
 }) {
-  const { country, officialId } = await params;
+  const [{ country, officialId }, query] = await Promise.all([
+    params,
+    searchParams,
+  ]);
+  const from = Array.isArray(query.from) ? query.from[0] : query.from;
+  const backHref =
+    from && (from.startsWith("/list/") || from.startsWith("/?postcode="))
+      ? from
+      : "/";
+  const backLabel =
+    backHref === "/"
+      ? "Back to search"
+      : backHref.startsWith("/list/")
+        ? "Back to representatives"
+        : "Back to results";
   const official = await findOfficial(country, decode(officialId));
   if (!official) notFound();
 
   let votes: VoteRecord[] = [];
   let votesError: string | null = null;
   let sourceLabel: string | null = null;
+  let votesNote: string | null = null;
   if (votesAvailable(country)) {
     try {
-      [votes, sourceLabel] = await Promise.all([
+      [votes, sourceLabel, votesNote] = await Promise.all([
         getRecentVotes(country, official.id, 10),
         getVotesLabel(country),
+        getVotesNote(country),
       ]);
     } catch {
-      votesError = "Voting records are temporarily unavailable. Try again later.";
+      votesError =
+        "Voting records are temporarily unavailable. Try again later.";
     }
   }
 
   return (
     <main className="app app-official">
       <div className="official-page">
-        <Link className="text-link" href="/">
-          ← Back to search
+        <Link className="text-link" href={backHref}>
+          ← {backLabel}
         </Link>
 
         <header className="official-hero">
           <span className="official-avatar" aria-hidden="true">
-            {official.photoUrl ? (
-              <AvatarImage src={official.photoUrl} />
-            ) : null}
+            {official.photoUrl ? <AvatarImage src={official.photoUrl} /> : null}
             <span>{initials(official.name)}</span>
           </span>
 
@@ -91,7 +108,9 @@ export default async function OfficialPage({
             <p className="official-kicker">{official.role}</p>
             <h1>{official.name}</h1>
             <p className="official-meta">
-              {[official.party, official.constituency].filter(Boolean).join(" · ")}
+              {[official.party, official.constituency]
+                .filter(Boolean)
+                .join(" · ")}
             </p>
             {official.sourceUrl ? (
               <a
@@ -110,15 +129,20 @@ export default async function OfficialPage({
           <h2 id="recent-votes">Recent votes</h2>
           {votesAvailable(country) ? (
             <p className="votes-note">
-              Recorded votes in the {sourceLabel ?? "chamber"}, most recent first.
-              &ldquo;Not recorded&rdquo; means the official does not appear in the
-              yes or no lists; it is not necessarily an abstention.
+              {
+                //votesNote ??
+                `Recorded votes in the ${sourceLabel ?? "chamber"}. "Not recorded" means the official does not appear in the yes or no lists, it is not necessarily an abstention.`
+              }
             </p>
           ) : (
             <p className="votes-note">
               Voting records are not yet available for this country.
             </p>
           )}
+
+          {/* {official.votesNote ? (
+            <p className="votes-note votes-note--official">{official.votesNote}</p>
+          ) : null} */}
 
           {votesError ? <p className="votes-error">{votesError}</p> : null}
 
@@ -131,7 +155,9 @@ export default async function OfficialPage({
               {votes.map((vote) => (
                 <li className="vote-item" key={vote.id}>
                   <div>
-                    <span className={`vote-position vote-position--${vote.position}`}>
+                    <span
+                      className={`vote-position vote-position--${vote.position}`}
+                    >
                       {POSITION_LABELS[vote.position]}
                     </span>
                     <h3 className="vote-title">{vote.title}</h3>

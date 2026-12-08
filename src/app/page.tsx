@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import type { CountryMeta, ResolveOutcome, Suggestion } from "@/core/types";
+import type { CountryMeta, Official, ResolveOutcome, Suggestion } from "@/core/types";
 import { CountrySelect } from "@/components/CountrySelect";
 import { OfficialPanel } from "@/components/OfficialPanel";
 import { ResultsHeader } from "@/components/ResultsHeader";
@@ -137,6 +137,18 @@ export default function Home() {
   if (outcome?.ok) {
     const { geography, groups, meta } = outcome.result;
     const facts = [...geography.areas, ...geography.districts];
+    const from = `/?postcode=${encodeURIComponent(
+      geography.postcode,
+    )}&country=${encodeURIComponent(outcome.result.country)}`;
+    const withFrom = (official: Official): Official =>
+      official.votesHref
+        ? {
+            ...official,
+            votesHref: `${official.votesHref}${
+              official.votesHref.includes("?") ? "&" : "?"
+            }from=${encodeURIComponent(from)}`,
+          }
+        : official;
 
     return (
       <main className="app app-results">
@@ -167,6 +179,7 @@ export default function Home() {
             <OfficialPanel
               key={group.id}
               group={group}
+              officials={group.officials.map(withFrom)}
               href={`/list/${encodeURIComponent(outcome.result.country)}/${encodeURIComponent(
                 geography.postcode,
               )}/${encodeURIComponent(group.id)}`}

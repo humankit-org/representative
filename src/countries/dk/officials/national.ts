@@ -44,6 +44,9 @@ function toOfficial(member: MemberRecord, role: string): Official {
     contact: member.email ? { email: member.email } : undefined,
     sourceUrl: member.sourceUrl ?? "https://www.ft.dk/da/medlemmer",
     votesHref: `/official/dk/${encodeURIComponent(`dk:oda:aktor:${member.id}`)}`,
+    votesNote: member.minister
+      ? `Serving as ${member.minister}. While serving, the Folketing seat is held by a substitute, so recent divisions may not include them.`
+      : undefined,
     source: "Folketinget (ODA)",
     updatedAt: FOLKETING_UPDATED_AT,
   };
