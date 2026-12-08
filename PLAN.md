@@ -728,10 +728,12 @@ The full rollout checklist and source notes live in
   US House of Representatives, DK Folketing, the European Parliament (433 MEPs
   across the eight EU country lists), FR Assemblée nationale (200 recent
   recorded scrutins), NL Tweede Kamer, NO Storting, CA House of Commons
-  (federal MPs only), DE Bundestag and IT Camera dei Deputati. Recent MEP votes
-  come from HowTheyVote.eu, with totals from its weekly export; Bundestag votes
-  come from abgeordnetenwatch (CC0); Italian votes come from the Camera's
-  electronic-vote database.
+  (federal MPs only), DE Bundestag, IT Camera dei Deputati and JP House of
+  Councillors. Recent MEP votes come from HowTheyVote.eu, with totals from its
+  weekly export; Bundestag votes come from abgeordnetenwatch (CC0); Italian
+  votes come from the Camera's electronic-vote database; Japanese councillor
+  votes are a current-session snapshot of the Sangiin pages. The Japanese House
+  of Representatives mostly votes by standing, so it has no member-level feed.
 - [x] UN General Assembly country-level view: `/un/[country]` shows recent
   member-state votes for 30 UN members, sourced from the UN Dag Hammarskjöld
   Library and built by `scripts/parse-un-ga.py`. UN votes are cast by states,
@@ -742,11 +744,15 @@ The full rollout checklist and source notes live in
   (`src/countries/dk/data/photos.json`, built by
   `scripts/refresh-dk-photos.mjs`) covers 173/194 members using Wikidata `P18`
   and Wikipedia page images under CC BY-SA; the rest degrade to initials.
-- [ ] Next providers: PT Assembly, JP Diet, KR National Assembly,
-  TW Legislative Yuan, AU House/Senate, AT National Council, ES Congress, and
-  CH as a batch export.
-- [ ] Confirm the no-feed countries in the rollout doc (PL, IN, CN, ZA, TH, SG,
-  MY, ID, PK, VN, HU) before marking their chambers unavailable.
+- [x] Additional live providers: DE Bundestag (abgeordnetenwatch, CC0),
+  IT Camera dei Deputati (official electronic-vote database) and JP House of
+  Councillors (Sangiin snapshot; Representatives have no member-level record).
+- [x] Cut or deferred after source checks: PT (party-level only), AT (no
+  per-member dataset), KR (API key required), TW (official export is
+  summary-only), AU (API key required), ES (XV legislature dissolved; new
+  Cortes constitute 23 Dec 2026), CH (504s; batch export pending).
+- [x] Confirm the no-feed countries in the rollout doc (PL, IN, CN, ZA, TH, SG,
+  MY, ID, PK, VN, HU); each is documented rather than silently missing.
 - Bodies without a provider keep the existing external source link. Executives,
   cabinets, mayors and local/regional councils are N/A for roll-call votes.
 

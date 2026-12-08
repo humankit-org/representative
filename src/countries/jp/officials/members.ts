@@ -49,12 +49,21 @@ function toOfficial(member: MemberRecord): Official {
     party: member.party,
     constituency: member.constituency,
     sourceUrl: member.sourceUrl,
+    votesHref:
+      member.chamber === "councillors"
+        ? `/official/jp/${encodeURIComponent(member.id)}`
+        : undefined,
     source:
       member.chamber === "representatives"
         ? "House of Representatives"
         : "House of Councillors",
     updatedAt: DATA.generatedAt,
   };
+}
+
+export function memberById(id: string): Official | null {
+  const member = MEMBERS.find((candidate) => candidate.id === id);
+  return member ? toOfficial(member) : null;
 }
 
 export function representativesForPrefecture(prefecture: string): Official[] {

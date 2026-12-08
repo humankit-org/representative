@@ -36,21 +36,16 @@ shared code.
   - [x] Netherlands — Tweede Kamer
   - [x] Norway — Storting
   - [x] Canada — House of Commons (federal MPs only)
-  - [ ] Switzerland — National Council / Council of States
-    The `Voting?$filter=PersonNumber eq …` query works, but the endpoint is
-    intermittently very slow and has returned 504s. Revisit with a batch export
-    or a longer timeout; do not make a request-time dependency yet.
-  - [x] Norway — Storting
-  - [x] Canada — House of Commons (federal MPs only)
-  - [ ] Australia — House / Senate
-  - [ ] Austria — National Council
-  - [ ] Spain — Congress of Deputies
+  - [ ] Switzerland — blocked: endpoint returns 504; batch export pending
+  - [ ] Australia — cut: TheyVoteForYou/OpenAustralia require an API key
+  - [ ] Austria — cut: no per-member vote dataset
+  - [ ] Spain — deferred: new Cortes constitute 23 Dec 2026
   - [x] Italy — Chamber of Deputies
-  - [ ] Portugal — Assembly of the Republic
+  - [x] Portugal — cut: party-level only
   - [x] Germany — Bundestag
-  - [ ] Japan — House of Representatives / Councillors
-  - [ ] South Korea — National Assembly
-  - [ ] Taiwan — Legislative Yuan
+  - [x] Japan — House of Councillors (representatives N/A)
+  - [ ] South Korea — cut: member-level API requires a service key
+  - [ ] Taiwan — cut: official export is summary-only
   - [ ] Confirm the no-feed countries in the table below.
 - [x] **n. Investigate how to get pictures for Denmark’s officials.**
   Findings: 193 of 194 Danish members already have an official `ft.dk` photo
@@ -83,19 +78,14 @@ shared code.
 | CA | House of Commons | `api.openparliament.ca` | none | Federal MPs only: ballots by politician + vote detail; provincial MNAs are not covered. |
 | DE | Bundestag | `abgeordnetenwatch.de/api/v2` | none | `votes?mandate=` returns personal votes (`yes`/`no`/`abstain`/`no_show`); poll detail adds date and outcome. CC0. |
 | IT | Camera dei Deputati | `documenti.camera.it/apps/votazioni` | none | Official ASP vote database: search by surname-first `Nominativo`, then read the member's row from each scheda. All 391 deputies mapped by `scripts/refresh-it-vote-names.mjs`. |
+| JP | House of Councillors | `sangiin.go.jp/japanese/touhyoulist` | none | Current-session snapshot (20 divisions) built by `scripts/parse-jp-votes.mjs`; 賛成/反対/投票なし by member. The House of Representatives mostly votes by standing, so it has no member-level feed. |
 
-### Next (source verified or strongly indicated)
+### Blocked or deferred
 
-| Country | Chamber | Source | Auth | Notes |
-| --- | --- | --- | --- | --- |
-| CH | National Council / Council of States | `ws.parlament.ch/odata.svc` | none | `Voting?$filter=PersonNumber eq …` returns an MEP’s vote and `IdVote`; the endpoint is intermittently very slow/504. Revisit as a batch export. |
-| AU | House / Senate | TheyVoteForYou / OpenAustralia | maybe key | Division data; key/rate limits need checking. |
-| AT | National Council | Parliament OGD | none | Vote datasets need schema verification. |
-| ES | Congress of Deputies | Congreso open data | none | Vote datasets need schema verification. |
-| PT | Assembly of the Republic | Parliament open data | none | Vote datasets need schema verification. |
-| JP | House of Representatives / Councillors | Diet vote pages | none | Roll-call pages are published, but not yet a clean API. |
-| KR | National Assembly | open.assembly.go.kr | key | Individual vote API requires a service key. |
-| TW | Legislative Yuan | LY open data | none | Vote datasets need schema verification. |
+| Country | Chamber | Source | Status |
+| --- | --- | --- | --- |
+| CH | National Council / Council of States | `ws.parlament.ch/odata.svc` | `Voting?$filter=PersonNumber eq …` works, but the endpoint is intermittently very slow and returned 504 again on 8 Dec 2026. Revisit as a batch export; do not make it a request-time dependency. |
+| ES | Congress of Deputies | Congreso open data | XV legislature dissolved 6 Oct 2026; the new Cortes constitute 23 Dec 2026. The old votes are stale, so wait for the XVI legislature. |
 
 ### UN General Assembly (country-level, separate from officials)
 
@@ -118,6 +108,11 @@ parliamentary roll-call votes by nature and are **N/A** for this feature.
 
 | Country | Chamber | Current assessment |
 | --- | --- | --- |
+| PT | Assembly of the Republic | Party-level open data; individual positions appear only when deputies deviate in a mixed vote (1 of 200 sampled). Cut. |
+| AU | House / Senate | TheyVoteForYou and OpenAustralia require an API key; requests without one return 401. Cut until a key or bulk dump is available. |
+| AT | National Council | The Parliament open-data catalogue has 25 datasets but none with per-member votes; most divisions are by show of hands. Cut. |
+| KR | National Assembly | The Open Assembly API has member-level votes, but every endpoint requires a service key; the public `sample` key returns only 10 rows. Cut until a key is available. |
+| TW | Legislative Yuan | The official open-data export lists only vote summaries; the community v2 API has member lists but its ordering/pagination is unreliable and lags the chamber. Cut rather than ship a misleading order. |
 | PL | Sejm | JSON API exposes aggregate counts and PDF protocols; no individual JSON endpoint found. |
 | IN | Lok Sabha / Rajya Sabha | Mostly voice votes; no machine-readable individual feed identified. |
 | CN | NPC | No public individual roll-call feed. |
@@ -148,17 +143,17 @@ parliamentary roll-call votes by nature and are **N/A** for this feature.
 - [x] CA — House of Commons
 - [x] DE — Bundestag
 - [x] IT — Camera dei Deputati
+- [x] JP — House of Councillors (representatives N/A)
 - [x] UN — General Assembly country-level view
-- [ ] CH — National Council / Council of States
-- [ ] AU — House / Senate
-- [ ] AT — National Council
-- [ ] ES — Congress of Deputies
-- [ ] PT — Assembly of the Republic
-- [ ] JP — House of Representatives / Councillors
-- [ ] KR — National Assembly
-- [ ] TW — Legislative Yuan
-- [ ] PL — Sejm individual votes (or document the cut)
-- [ ] Confirm the no-feed countries above before marking them unavailable
+- [ ] CH — National Council / Council of States (blocked: 504)
+- [x] AU — House / Senate (cut: API key)
+- [x] AT — National Council (cut: no per-member dataset)
+- [ ] ES — Congress of Deputies (deferred: new Cortes 23 Dec 2026)
+- [x] PT — Assembly of the Republic (cut: party-level only)
+- [x] KR — National Assembly (cut: API key)
+- [x] TW — Legislative Yuan (cut: summary-only official export)
+- [x] PL — Sejm individual votes (cut: aggregate/PDF only)
+- [x] Confirm the no-feed countries above before marking them unavailable
 - [x] Investigate Denmark's official photos
 - [x] Add a licensed Wikidata/Wikipedia photo fallback for Denmark
 
@@ -173,6 +168,8 @@ parliamentary roll-call votes by nature and are **N/A** for this feature.
 - Germany: abgeordnetenwatch API, CC0 1.0.
 - Italy: Camera dei Deputati public electronic-vote database; names and positions
   are read from the official ASP pages.
+- Japan: House of Councillors official roll-call result pages; snapshot, with
+  source links on every vote.
 - Canada: OpenParliament; source data from the House of Commons.
 - Providers use a 15-minute fetch cache. Vote data is allowed to be fetched at
   request time; geography remains checked-in and never fetched per request.

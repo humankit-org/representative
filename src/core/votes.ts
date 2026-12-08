@@ -23,6 +23,7 @@ const PROVIDERS: Record<string, () => Promise<VotesProvider>> = {
   ca: () => import("@/countries/ca/votes").then((module) => module.votes),
   de: () => import("@/countries/de/votes").then((module) => module.votes),
   it: () => import("@/countries/it/votes").then((module) => module.votes),
+  jp: () => import("@/countries/jp/votes").then((module) => module.votes),
 };
 
 export async function getVotesProvider(
