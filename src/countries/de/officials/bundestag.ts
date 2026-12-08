@@ -39,9 +39,30 @@ function toOfficial(
     partyLogoUrl: logoFor(member.party),
     constituency,
     sourceUrl: member.sourceUrl ?? undefined,
+    votesHref: `/official/de/${encodeURIComponent(`de:abgeordnetenwatch:${member.id}`)}`,
     source: "abgeordnetenwatch (CC0)",
     updatedAt: BUNDESTAG_UPDATED_AT,
   };
+}
+
+export function memberById(id: string): Official | null {
+  const member = MEMBERS.find(
+    (candidate) => `de:abgeordnetenwatch:${candidate.id}` === id,
+  );
+  if (!member) return null;
+  return member.won === "constituency"
+    ? toOfficial(
+        member,
+        "Member of the Bundestag — directly elected",
+        member.constituencyName ?? undefined,
+        "district",
+      )
+    : toOfficial(
+        member,
+        "Member of the Bundestag — state list",
+        `${member.state ?? "state"} list`,
+        "at-large",
+      );
 }
 
 /**

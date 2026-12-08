@@ -1,6 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "../parties";
 import folketingData from "../data/folketing.json";
+import photoData from "../data/photos.json";
 
 export interface MemberRecord {
   id: string;
@@ -23,6 +24,13 @@ export const FOLKETING_SOURCE = {
   generatedAt: FOLKETING_UPDATED_AT,
 };
 
+const PHOTOS = (photoData as unknown as { photos: Record<string, string> }).photos;
+export const PHOTO_SOURCE = {
+  source: (photoData as unknown as { source: string }).source,
+  generatedAt: (photoData as unknown as { generatedAt: string }).generatedAt,
+  count: Object.keys(PHOTOS).length,
+};
+
 function toOfficial(member: MemberRecord, role: string): Official {
   return {
     id: `dk:oda:aktor:${member.id}`,
@@ -32,7 +40,7 @@ function toOfficial(member: MemberRecord, role: string): Official {
     party: member.party ?? undefined,
     partyLogoUrl: logoFor(member.party),
     constituency: member.storkreds ?? undefined,
-    photoUrl: member.photoUrl ?? undefined,
+    photoUrl: PHOTOS[member.id] ?? member.photoUrl ?? undefined,
     contact: member.email ? { email: member.email } : undefined,
     sourceUrl: member.sourceUrl ?? "https://www.ft.dk/da/medlemmer",
     votesHref: `/official/dk/${encodeURIComponent(`dk:oda:aktor:${member.id}`)}`,

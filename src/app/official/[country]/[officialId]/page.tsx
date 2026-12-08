@@ -82,7 +82,13 @@ export default async function OfficialPage({
           <span className="official-avatar" aria-hidden="true">
             {official.photoUrl ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={official.photoUrl} alt="" />
+              <img
+                src={official.photoUrl}
+                alt=""
+                onError={(event) => {
+                  event.currentTarget.style.display = "none";
+                }}
+              />
             ) : null}
             <span>{initials(official.name)}</span>
           </span>

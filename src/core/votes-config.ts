@@ -16,7 +16,7 @@ export interface VoteRecord {
  * Countries with a votes provider. Keep this list client-safe: it is imported
  * by official cards and must not pull in server-only code.
  */
-export const VOTES_COUNTRIES = new Set(["gb", "br", "se", "us", "dk", "eu", "fr", "nl", "no", "ca"]);
+export const VOTES_COUNTRIES = new Set(["gb", "br", "se", "us", "dk", "eu", "fr", "nl", "no", "ca", "de", "it"]);
 
 export function votesAvailable(country: string): boolean {
   return VOTES_COUNTRIES.has(country);

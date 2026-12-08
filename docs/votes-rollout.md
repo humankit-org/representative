@@ -40,14 +40,14 @@ shared code.
     The `Voting?$filter=PersonNumber eq …` query works, but the endpoint is
     intermittently very slow and has returned 504s. Revisit with a batch export
     or a longer timeout; do not make a request-time dependency yet.
-  - [ ] Norway — Storting
-  - [ ] Canada — House of Commons
+  - [x] Norway — Storting
+  - [x] Canada — House of Commons (federal MPs only)
   - [ ] Australia — House / Senate
   - [ ] Austria — National Council
   - [ ] Spain — Congress of Deputies
-  - [ ] Italy — Chamber of Deputies
+  - [x] Italy — Chamber of Deputies
   - [ ] Portugal — Assembly of the Republic
-  - [ ] Germany — Bundestag
+  - [x] Germany — Bundestag
   - [ ] Japan — House of Representatives / Councillors
   - [ ] South Korea — National Assembly
   - [ ] Taiwan — Legislative Yuan
@@ -59,9 +59,11 @@ shared code.
   the images disappear and the UI falls back to initials. The one member with
   no URL at all (Jette Gottlieb) has empty `pictureMiRes`/`pictureHiRes` fields
   in ODA.
-  Follow-up: use Wikidata/Wikipedia `P18`/page images under CC BY-SA with
-  attribution, or rehost the official images with permission. Do not hotlink
-  `ft.dk` directly. This needs a separate licensed fallback pass.
+  Fix: `scripts/refresh-dk-photos.mjs` builds a licensed fallback from Wikidata
+  `P18` and Wikipedia page images. The generated `src/countries/dk/data/photos.json`
+  covers 173 of 194 members; officials with a match show that photo, the rest
+  keep the official URL and degrade to initials. Attribution is recorded in the
+  data file and the DK source notes.
 
 ## Status
 
@@ -79,6 +81,8 @@ shared code.
 | NL | Tweede Kamer | `gegevensmagazijn.tweedekamer.nl/OData/v4/2.0` | none | `Stemming` + `Besluit`/`Agendapunt`/`Zaak`; personal votes, bill title and counts. |
 | NO | Storting | `data.stortinget.no/eksport` | none | 8 personal votes from the current session; larger batches hit API rate limits, so this is a checked-in snapshot. |
 | CA | House of Commons | `api.openparliament.ca` | none | Federal MPs only: ballots by politician + vote detail; provincial MNAs are not covered. |
+| DE | Bundestag | `abgeordnetenwatch.de/api/v2` | none | `votes?mandate=` returns personal votes (`yes`/`no`/`abstain`/`no_show`); poll detail adds date and outcome. CC0. |
+| IT | Camera dei Deputati | `documenti.camera.it/apps/votazioni` | none | Official ASP vote database: search by surname-first `Nominativo`, then read the member's row from each scheda. All 391 deputies mapped by `scripts/refresh-it-vote-names.mjs`. |
 
 ### Next (source verified or strongly indicated)
 
@@ -88,9 +92,7 @@ shared code.
 | AU | House / Senate | TheyVoteForYou / OpenAustralia | maybe key | Division data; key/rate limits need checking. |
 | AT | National Council | Parliament OGD | none | Vote datasets need schema verification. |
 | ES | Congress of Deputies | Congreso open data | none | Vote datasets need schema verification. |
-| IT | Chamber of Deputies | Camera open data | none | Vote datasets need schema verification. |
 | PT | Assembly of the Republic | Parliament open data | none | Vote datasets need schema verification. |
-| DE | Bundestag | Bundestag open data | none | Namentliche Abstimmungen; individual vote files need parsing. |
 | JP | House of Representatives / Councillors | Diet vote pages | none | Roll-call pages are published, but not yet a clean API. |
 | KR | National Assembly | open.assembly.go.kr | key | Individual vote API requires a service key. |
 | TW | Legislative Yuan | LY open data | none | Vote datasets need schema verification. |
@@ -144,23 +146,21 @@ parliamentary roll-call votes by nature and are **N/A** for this feature.
 - [x] NL — Tweede Kamer
 - [x] NO — Storting
 - [x] CA — House of Commons
+- [x] DE — Bundestag
+- [x] IT — Camera dei Deputati
 - [x] UN — General Assembly country-level view
 - [ ] CH — National Council / Council of States
-- [ ] NO — Storting
-- [ ] CA — House of Commons
 - [ ] AU — House / Senate
 - [ ] AT — National Council
 - [ ] ES — Congress of Deputies
-- [ ] IT — Chamber of Deputies
 - [ ] PT — Assembly of the Republic
-- [ ] DE — Bundestag
 - [ ] JP — House of Representatives / Councillors
 - [ ] KR — National Assembly
 - [ ] TW — Legislative Yuan
 - [ ] PL — Sejm individual votes (or document the cut)
 - [ ] Confirm the no-feed countries above before marking them unavailable
 - [x] Investigate Denmark's official photos
-- [ ] Add a licensed Wikidata/Wikipedia photo fallback for Denmark
+- [x] Add a licensed Wikidata/Wikipedia photo fallback for Denmark
 
 ## Data and caching
 
@@ -170,5 +170,9 @@ parliamentary roll-call votes by nature and are **N/A** for this feature.
 - Brazil: Câmara open data; check the current licence before commercial use.
 - Sweden: Riksdagen open data.
 - Denmark: ODA open data.
+- Germany: abgeordnetenwatch API, CC0 1.0.
+- Italy: Camera dei Deputati public electronic-vote database; names and positions
+  are read from the official ASP pages.
+- Canada: OpenParliament; source data from the House of Commons.
 - Providers use a 15-minute fetch cache. Vote data is allowed to be fetched at
   request time; geography remains checked-in and never fetched per request.

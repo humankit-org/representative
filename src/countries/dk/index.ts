@@ -15,6 +15,7 @@ import {
   FOLKETING_NOTE,
   FOLKETING_SOURCE,
   membersForStorkreds,
+  PHOTO_SOURCE,
 } from "./officials/national";
 
 const LEVELS: Level[] = [
@@ -106,11 +107,13 @@ export const dk: CountryModule = {
           KOMMUNE_SOURCE.source,
           MAYOR_SOURCE.source,
           FOLKETING_SOURCE.source,
+          PHOTO_SOURCE.source,
           "European Parliament term list",
         ],
         notes: [
           FOLKETING_NOTE,
           "Denmark has 179 seats. When a member becomes a minister a substitute takes the seat, so a storkreds list can include both.",
+          `Member photos: ${PHOTO_SOURCE.count} of 194 use a Wikidata/Wikipedia fallback because ft.dk blocks hotlinking; the rest show initials.`,
         ],
       },
     };

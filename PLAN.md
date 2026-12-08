@@ -727,21 +727,24 @@ The full rollout checklist and source notes live in
 - [x] Live providers: GB House of Commons, BR Chamber of Deputies, SE Riksdag,
   US House of Representatives, DK Folketing, the European Parliament (433 MEPs
   across the eight EU country lists), FR Assemblée nationale (200 recent
-  recorded scrutins), NL Tweede Kamer, NO Storting and CA House of Commons
-  (federal MPs only). Recent MEP votes come from HowTheyVote.eu, with totals
-  from its weekly export.
+  recorded scrutins), NL Tweede Kamer, NO Storting, CA House of Commons
+  (federal MPs only), DE Bundestag and IT Camera dei Deputati. Recent MEP votes
+  come from HowTheyVote.eu, with totals from its weekly export; Bundestag votes
+  come from abgeordnetenwatch (CC0); Italian votes come from the Camera's
+  electronic-vote database.
 - [x] UN General Assembly country-level view: `/un/[country]` shows recent
   member-state votes for 30 UN members, sourced from the UN Dag Hammarskjöld
   Library and built by `scripts/parse-un-ga.py`. UN votes are cast by states,
   not individual officials, so this is deliberately separate from the cards.
   Licence: non-commercial use, with attribution.
-- [x] Denmark photo investigation: 193/194 members have official `ft.dk` URLs,
-  but the WAF returns 403 to server and browser-style requests, so the UI falls
-  back to initials. The next step is a licensed Wikidata/Wikipedia fallback or
-  rehosting official images with permission.
-- [ ] Next providers: FR Assemblée nationale (batch snapshot), NL Tweede Kamer,
-  CH National Council/Council of States, NO Storting, CA House of Commons,
-  AU House/Senate, AT, ES, IT, PT, DE Bundestag, JP, KR, TW.
+- [x] Denmark photos: 193/194 members have official `ft.dk` URLs, but the WAF
+  returns 403 to server and browser-style requests. A licensed fallback
+  (`src/countries/dk/data/photos.json`, built by
+  `scripts/refresh-dk-photos.mjs`) covers 173/194 members using Wikidata `P18`
+  and Wikipedia page images under CC BY-SA; the rest degrade to initials.
+- [ ] Next providers: PT Assembly, JP Diet, KR National Assembly,
+  TW Legislative Yuan, AU House/Senate, AT National Council, ES Congress, and
+  CH as a batch export.
 - [ ] Confirm the no-feed countries in the rollout doc (PL, IN, CN, ZA, TH, SG,
   MY, ID, PK, VN, HU) before marking their chambers unavailable.
 - Bodies without a provider keep the existing external source link. Executives,
