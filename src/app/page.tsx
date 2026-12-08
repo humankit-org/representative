@@ -164,7 +164,9 @@ export default function Home() {
           <div className="un-votes-link">
             <Link
               className="text-link"
-              href={`/un/${encodeURIComponent(outcome.result.country)}`}
+              href={`/un/${encodeURIComponent(outcome.result.country)}?from=${encodeURIComponent(
+                from,
+              )}`}
             >
               How{" "}
               {countries.find((entry) => entry.code === outcome.result.country)?.label ??

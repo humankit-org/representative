@@ -23,18 +23,31 @@ function formatDate(value: string): string {
 
 export default async function UnVotesPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ country: string }>;
+  searchParams: Promise<{ from?: string | string[] }>;
 }) {
-  const { country } = await params;
+  const [{ country }, query] = await Promise.all([params, searchParams]);
+  const from = Array.isArray(query.from) ? query.from[0] : query.from;
+  const backHref =
+    from && (from.startsWith("/?postcode=") || from.startsWith("/list/"))
+      ? from
+      : "/";
+  const backLabel =
+    backHref === "/"
+      ? "Back to search"
+      : backHref.startsWith("/?postcode=")
+        ? "Back to results"
+        : "Back to representatives";
   const data = getUnVotes(country.toLowerCase());
   if (!data) notFound();
 
   return (
     <main className="app app-official">
       <div className="official-page">
-        <Link className="text-link" href="/">
-          ← Back to search
+        <Link className="text-link" href={backHref}>
+          ← {backLabel}
         </Link>
 
         <header className="official-hero">
