@@ -744,9 +744,6 @@ The full rollout checklist and source notes live in
   (`src/countries/dk/data/photos.json`, built by
   `scripts/refresh-dk-photos.mjs`) covers 173/194 members using Wikidata `P18`
   and Wikipedia page images under CC BY-SA; the rest degrade to initials.
-- [x] Additional live providers: DE Bundestag (abgeordnetenwatch, CC0),
-  IT Camera dei Deputati (official electronic-vote database) and JP House of
-  Councillors (Sangiin snapshot; Representatives have no member-level record).
 - [x] Cut or deferred after source checks: PT (party-level only), AT (no
   per-member dataset), KR (API key required), TW (official export is
   summary-only), AU (API key required), ES (XV legislature dissolved; new

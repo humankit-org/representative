@@ -27,6 +27,8 @@
     "refresh:pt": "node scripts/refresh-pt.mjs",
     "refresh:pk": "node scripts/refresh-pk.mjs",
     "refresh:jp": "node scripts/refresh-jp.mjs",
+    "refresh:jp-votes": "node scripts/parse-jp-votes.mjs",
+    "refresh:it-vote-names": "node scripts/refresh-it-vote-names.mjs",
     "refresh:kr": "node scripts/refresh-kr.mjs",
     "refresh:vn": "node scripts/refresh-vn.mjs",
     "refresh:hu": "node scripts/refresh-hu.mjs",

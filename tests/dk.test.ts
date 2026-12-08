@@ -3,6 +3,8 @@ import type { ResolveOutcome } from "@/core/types";
 import { getCountry, resolve } from "@/core/registry";
 import { danishMeps } from "@/countries/eu";
 import { logoFor } from "@/countries/dk/parties";
+import { memberById } from "@/countries/dk/officials/national";
+import photoData from "@/countries/dk/data/photos.json";
 
 async function country(code: string) {
   const module = await getCountry(code);
@@ -109,6 +111,21 @@ describe("Denmark: officials", () => {
       expect(official.updatedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       expect(official.id).toBeTruthy();
     }
+  });
+});
+
+describe("Denmark: member photos", () => {
+  it("stores a licensed fallback for most members", () => {
+    const photos = (photoData as unknown as { photos: Record<string, string> }).photos;
+    expect(Object.keys(photos).length).toBeGreaterThan(150);
+    for (const url of Object.values(photos)) {
+      expect(url.startsWith("https://")).toBe(true);
+      expect(new URL(url).host.endsWith("wikimedia.org")).toBe(true);
+    }
+  });
+
+  it("applies the fallback to a member", () => {
+    expect(memberById("dk:oda:aktor:18")?.photoUrl).toContain("commons.wikimedia.org");
   });
 });
 

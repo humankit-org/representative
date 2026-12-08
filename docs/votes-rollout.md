@@ -30,23 +30,23 @@ shared code.
 
 ## Active todo (8 December 2026)
 
-- [ ] **1. Add “See votes” for every country where a member-level source exists,
+- [x] **1. Add “See votes” for every country where a member-level source exists,
   one country at a time, verifying each before moving on.**
   - [x] France — Assemblée nationale
   - [x] Netherlands — Tweede Kamer
   - [x] Norway — Storting
   - [x] Canada — House of Commons (federal MPs only)
   - [ ] Switzerland — blocked: endpoint returns 504; batch export pending
-  - [ ] Australia — cut: TheyVoteForYou/OpenAustralia require an API key
-  - [ ] Austria — cut: no per-member vote dataset
+  - [x] Australia — cut: TheyVoteForYou/OpenAustralia require an API key
+  - [x] Austria — cut: no per-member vote dataset
   - [ ] Spain — deferred: new Cortes constitute 23 Dec 2026
   - [x] Italy — Chamber of Deputies
   - [x] Portugal — cut: party-level only
   - [x] Germany — Bundestag
   - [x] Japan — House of Councillors (representatives N/A)
-  - [ ] South Korea — cut: member-level API requires a service key
-  - [ ] Taiwan — cut: official export is summary-only
-  - [ ] Confirm the no-feed countries in the table below.
+  - [x] South Korea — cut: member-level API requires a service key
+  - [x] Taiwan — cut: official export is summary-only
+  - [x] Confirm the no-feed countries in the table below.
 - [x] **n. Investigate how to get pictures for Denmark’s officials.**
   Findings: 193 of 194 Danish members already have an official `ft.dk` photo
   URL. All 15 sampled URLs return **403** to both HEAD and GET, even with a
@@ -100,11 +100,12 @@ shared code.
   Digital Library and notes the restriction.
 - Security Council votes are not included yet; they are also state-level.
 
-### No individual roll-call feed identified yet
+### No individual roll-call feed / cut
 
-These need a source check before any code is written; do not ship guessed
-positions. Executives, cabinets, mayors and local/regional councils do not have
-parliamentary roll-call votes by nature and are **N/A** for this feature.
+These chambers have no viable per-member feed. Some were checked and cut;
+the rest still need a source check. Do not ship guessed positions. Executives,
+cabinets, mayors and local/regional councils do not have parliamentary
+roll-call votes by nature and are **N/A** for this feature.
 
 | Country | Chamber | Current assessment |
 | --- | --- | --- |
