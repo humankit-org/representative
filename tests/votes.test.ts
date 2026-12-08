@@ -74,8 +74,9 @@ describe("votes: UK provider", () => {
     vi.stubGlobal("fetch", fetchMock);
     expect(votesAvailable("gb")).toBe(true);
     expect(votesAvailable("us")).toBe(true);
-    expect(votesAvailable("ca")).toBe(false);
-    expect(await getRecentVotes("ca", "ca:house:1", 5)).toEqual([]);
+    expect(votesAvailable("ca")).toBe(true);
+    expect(votesAvailable("au")).toBe(false);
+    expect(await getRecentVotes("au", "au:house:1", 5)).toEqual([]);
     expect(fetchMock).not.toHaveBeenCalled();
   });
 

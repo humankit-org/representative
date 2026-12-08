@@ -15,6 +15,6 @@ describe("official lookup", () => {
   it("returns null for an unknown id or an unsupported body", async () => {
     expect(await findOfficial("gb", "gb:commons:999999")).toBeNull();
     expect(await findOfficial("us", "us:senate:B001323")).toBeNull();
-    expect(await findOfficial("ca", "ca:house:1")).toBeNull();
+    expect(await findOfficial("au", "au:house:1")).toBeNull();
   });
 });

@@ -727,13 +727,18 @@ The full rollout checklist and source notes live in
 - [x] Live providers: GB House of Commons, BR Chamber of Deputies, SE Riksdag,
   US House of Representatives, DK Folketing, the European Parliament (433 MEPs
   across the eight EU country lists), FR Assemblée nationale (200 recent
-  recorded scrutins), NL Tweede Kamer and NO Storting. Recent MEP votes come
-  from HowTheyVote.eu, with totals from its weekly export.
+  recorded scrutins), NL Tweede Kamer, NO Storting and CA House of Commons
+  (federal MPs only). Recent MEP votes come from HowTheyVote.eu, with totals
+  from its weekly export.
 - [x] UN General Assembly country-level view: `/un/[country]` shows recent
   member-state votes for 30 UN members, sourced from the UN Dag Hammarskjöld
   Library and built by `scripts/parse-un-ga.py`. UN votes are cast by states,
   not individual officials, so this is deliberately separate from the cards.
   Licence: non-commercial use, with attribution.
+- [x] Denmark photo investigation: 193/194 members have official `ft.dk` URLs,
+  but the WAF returns 403 to server and browser-style requests, so the UI falls
+  back to initials. The next step is a licensed Wikidata/Wikipedia fallback or
+  rehosting official images with permission.
 - [ ] Next providers: FR Assemblée nationale (batch snapshot), NL Tweede Kamer,
   CH National Council/Council of States, NO Storting, CA House of Commons,
   AU House/Senate, AT, ES, IT, PT, DE Bundestag, JP, KR, TW.

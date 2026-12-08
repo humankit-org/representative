@@ -130,8 +130,9 @@ function municipalWardFrom(postal: PostalResponse): string | null {
 }
 
 function federalFromRep(rep: ApiRep): Official {
+  const id = `ca:mp:${slug(rep.district_name)}:${slug(rep.name)}`;
   return {
-    id: `ca:mp:${slug(rep.district_name)}:${slug(rep.name)}`,
+    id,
     name: rep.name,
     role: "Member of Parliament",
     scope: "district",
@@ -140,6 +141,7 @@ function federalFromRep(rep: ApiRep): Official {
     constituency: rep.district_name,
     photoUrl: rep.photo_url || undefined,
     sourceUrl: rep.url || rep.source_url || undefined,
+    votesHref: `/official/ca/${encodeURIComponent(id)}`,
     source: "Represent (Open North)",
     updatedAt: TODAY,
   };

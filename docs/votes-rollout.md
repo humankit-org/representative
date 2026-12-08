@@ -35,6 +35,7 @@ shared code.
   - [x] France — Assemblée nationale
   - [x] Netherlands — Tweede Kamer
   - [x] Norway — Storting
+  - [x] Canada — House of Commons (federal MPs only)
   - [ ] Switzerland — National Council / Council of States
     The `Voting?$filter=PersonNumber eq …` query works, but the endpoint is
     intermittently very slow and has returned 504s. Revisit with a batch export
@@ -51,10 +52,16 @@ shared code.
   - [ ] South Korea — National Assembly
   - [ ] Taiwan — Legislative Yuan
   - [ ] Confirm the no-feed countries in the table below.
-- [ ] **n. Investigate how to get pictures for Denmark’s officials.**
-  The Danish Folketing data currently has `photoUrl` fields, but many are
-  missing or broken; find a stable, licensed source (Folketinget’s own member
-  images or ODA `Aktor` photo data) and document the coverage.
+- [x] **n. Investigate how to get pictures for Denmark’s officials.**
+  Findings: 193 of 194 Danish members already have an official `ft.dk` photo
+  URL. All 15 sampled URLs return **403** to both HEAD and GET, even with a
+  browser user-agent and referer, so the `ft.dk` WAF/hotlink protection is why
+  the images disappear and the UI falls back to initials. The one member with
+  no URL at all (Jette Gottlieb) has empty `pictureMiRes`/`pictureHiRes` fields
+  in ODA.
+  Follow-up: use Wikidata/Wikipedia `P18`/page images under CC BY-SA with
+  attribution, or rehost the official images with permission. Do not hotlink
+  `ft.dk` directly. This needs a separate licensed fallback pass.
 
 ## Status
 
@@ -71,13 +78,13 @@ shared code.
 | FR | Assemblée nationale | `data.assemblee-nationale.fr` scrutin archive | none | 200 recent recorded scrutins; individual positions from `decompteNominatif`; 494 deputies covered in the latest window. |
 | NL | Tweede Kamer | `gegevensmagazijn.tweedekamer.nl/OData/v4/2.0` | none | `Stemming` + `Besluit`/`Agendapunt`/`Zaak`; personal votes, bill title and counts. |
 | NO | Storting | `data.stortinget.no/eksport` | none | 8 personal votes from the current session; larger batches hit API rate limits, so this is a checked-in snapshot. |
+| CA | House of Commons | `api.openparliament.ca` | none | Federal MPs only: ballots by politician + vote detail; provincial MNAs are not covered. |
 
 ### Next (source verified or strongly indicated)
 
 | Country | Chamber | Source | Auth | Notes |
 | --- | --- | --- | --- | --- |
 | CH | National Council / Council of States | `ws.parlament.ch/odata.svc` | none | `Voting?$filter=PersonNumber eq …` returns an MEP’s vote and `IdVote`; the endpoint is intermittently very slow/504. Revisit as a batch export. |
-| CA | House of Commons | OpenParliament API | none | Votes/ballots endpoint; needs a member-id crosswalk from Represent data. |
 | AU | House / Senate | TheyVoteForYou / OpenAustralia | maybe key | Division data; key/rate limits need checking. |
 | AT | National Council | Parliament OGD | none | Vote datasets need schema verification. |
 | ES | Congress of Deputies | Congreso open data | none | Vote datasets need schema verification. |
@@ -136,6 +143,7 @@ parliamentary roll-call votes by nature and are **N/A** for this feature.
 - [x] FR — Assemblée nationale
 - [x] NL — Tweede Kamer
 - [x] NO — Storting
+- [x] CA — House of Commons
 - [x] UN — General Assembly country-level view
 - [ ] CH — National Council / Council of States
 - [ ] NO — Storting
@@ -151,6 +159,8 @@ parliamentary roll-call votes by nature and are **N/A** for this feature.
 - [ ] TW — Legislative Yuan
 - [ ] PL — Sejm individual votes (or document the cut)
 - [ ] Confirm the no-feed countries above before marking them unavailable
+- [x] Investigate Denmark's official photos
+- [ ] Add a licensed Wikidata/Wikipedia photo fallback for Denmark
 
 ## Data and caching
 
