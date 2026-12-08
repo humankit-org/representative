@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { toVoteRecord, votes } from "@/countries/fr/votes";
+import { getVotesNote } from "@/core/votes";
 
 const scrutin = {
   id: "fr:an:VTANR5L17V2657",
@@ -33,5 +34,15 @@ describe("France: vote mapping", () => {
     expect(recent.length).toBeGreaterThan(0);
     expect(recent[0].position).toMatch(/^(yes|no|abstain|absent)$/);
     expect(votes.findOfficial("fr:an:999999")).toBeNull();
+  });
+});
+
+describe("France: provider note", () => {
+  it("explains the coverage window", () => {
+    expect(votes.note).toContain("200 scrutins");
+  });
+
+  it("exposes the note through the core registry", async () => {
+    expect(await getVotesNote("fr")).toContain("200 scrutins");
   });
 });

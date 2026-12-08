@@ -1,7 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "@/countries/se/parties";
 import mepsData from "./data/meps-se.json";
-import { mepHref } from "./votes-href";
+import { mepHref, mepPhoto } from "./votes-href";
 
 interface MepRecord {
   id: string;
@@ -26,6 +26,7 @@ export function swedishMeps(): Official[] {
       constituency: "All of Sweden",
       sourceUrl: SOURCE_URL,
       votesHref: mepHref(`eu:se:${mep.id}`),
+      photoUrl: mepPhoto(`eu:se:${mep.id}`),
       source: "European Parliament term list",
       updatedAt: UPDATED_AT,
     }),

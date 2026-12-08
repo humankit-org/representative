@@ -40,6 +40,8 @@ export function toVoteRecord(vote: StortingVote, memberId: string): VoteRecord |
 
 export const votes: VotesProvider = {
   sourceLabel: "Storting",
+  note:
+    'Current-session snapshot of recorded Storting votes. "Not recorded" means the member is not in the yes or no lists.',
   findOfficial: (id) => memberById(id),
 
   async getRecentVotes(officialId, limit) {

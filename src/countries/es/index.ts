@@ -132,10 +132,12 @@ export const es: CountryModule = {
       }),
       meta: {
         generatedAt: GEOGRAPHY_SOURCE.generatedAt,
+        warning:
+          "The XV legislature was dissolved on 6 October 2026. These are the outgoing Congress and Senate members; the new Cortes convene on 23 December 2026.",
         sources: [
           GEOGRAPHY_SOURCE.source,
           "Congreso de los Diputados (XV legislature)",
-          "es.wikipedia.org — Senate membership",
+          "es.wikipedia.org - Senate membership",
           EXECUTIVE_SOURCE.source,
           "European Parliament term list",
         ],

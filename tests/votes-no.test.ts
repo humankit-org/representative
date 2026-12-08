@@ -35,3 +35,9 @@ describe("Norway: vote mapping", () => {
     expect(votes.findOfficial("no:storting:XXXX")).toBeNull();
   });
 });
+
+describe("Norway: provider note", () => {
+  it("explains the coverage window", () => {
+    expect(votes.note).toContain("Current-session snapshot");
+  });
+});

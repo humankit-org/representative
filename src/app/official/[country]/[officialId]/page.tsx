@@ -129,10 +129,8 @@ export default async function OfficialPage({
           <h2 id="recent-votes">Recent votes</h2>
           {votesAvailable(country) ? (
             <p className="votes-note">
-              {
-                //votesNote ??
-                `Recorded votes in the ${sourceLabel ?? "chamber"}. "Not recorded" means the official does not appear in the yes or no lists, it is not necessarily an abstention.`
-              }
+              {votesNote ??
+                `Recorded votes in the ${sourceLabel ?? "chamber"}. "Not recorded" means the official does not appear in the yes or no lists, it is not necessarily an abstention.`}
             </p>
           ) : (
             <p className="votes-note">
@@ -140,9 +138,9 @@ export default async function OfficialPage({
             </p>
           )}
 
-          {/* {official.votesNote ? (
+          {official.votesNote ? (
             <p className="votes-note votes-note--official">{official.votesNote}</p>
-          ) : null} */}
+          ) : null}
 
           {votesError ? <p className="votes-error">{votesError}</p> : null}
 

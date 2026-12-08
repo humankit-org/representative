@@ -88,6 +88,8 @@ export function toVoteRecord(
 
 export const votes: VotesProvider = {
   sourceLabel: "Chamber of Deputies",
+  note:
+    'Recent nominal plenary votes. "Not recorded" means the deputy is not in the yes or no lists; symbolic votes are not listed.',
   findOfficial(id) {
     const member = MEMBERS.find(
       (entry) => entry.id === id && entry.chamber === "deputies",

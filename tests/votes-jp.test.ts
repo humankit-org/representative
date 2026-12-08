@@ -29,3 +29,9 @@ describe("Japan: House of Councillors", () => {
     }
   });
 });
+
+describe("Japan: provider note", () => {
+  it("explains the coverage window", () => {
+    expect(votes.note).toContain("House of Councillors roll calls");
+  });
+});

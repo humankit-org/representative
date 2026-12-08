@@ -1,7 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "@/countries/pl/parties";
 import mepsData from "./data/meps-pl.json";
-import { mepHref } from "./votes-href";
+import { mepHref, mepPhoto } from "./votes-href";
 
 interface MepRecord {
   id: string;
@@ -27,6 +27,7 @@ export function polishMeps(): Official[] {
       constituency: "All of Poland",
       sourceUrl: SOURCE_URL,
       votesHref: mepHref(`eu:pl:${mep.id}`),
+      photoUrl: mepPhoto(`eu:pl:${mep.id}`),
       source: "European Parliament term list",
       updatedAt: UPDATED_AT,
     }),

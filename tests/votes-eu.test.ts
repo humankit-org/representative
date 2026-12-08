@@ -32,12 +32,14 @@ describe("European Parliament: vote mapping", () => {
     });
   });
 
-  it("finds an MEP for the detail page", () => {
-    expect(votes.findOfficial("eu:dk:christel-schaldemose")).toMatchObject({
+  it("finds an MEP for the detail page", async () => {
+    const official = await votes.findOfficial("eu:dk:christel-schaldemose");
+    expect(official).toMatchObject({
       id: "eu:dk:christel-schaldemose",
       role: "Member of the European Parliament",
       votesHref: "/official/eu/eu%3Adk%3Achristel-schaldemose",
     });
-    expect(votes.findOfficial("eu:dk:missing")).toBeNull();
+    expect(official?.photoUrl).toContain("howtheyvote.eu/files/members/");
+    expect(await votes.findOfficial("eu:dk:missing")).toBeNull();
   });
 });

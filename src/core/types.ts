@@ -80,6 +80,8 @@ export interface ResolveMeta {
   generatedAt: string;
   sources: string[];
   notes: string[];
+  /** Optional prominent warning shown above the results, e.g. a dissolved legislature. */
+  warning?: string;
 }
 
 export interface ResolveData {

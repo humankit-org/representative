@@ -1,7 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "@/countries/es/parties";
 import mepsData from "./data/meps-es.json";
-import { mepHref } from "./votes-href";
+import { mepHref, mepPhoto } from "./votes-href";
 
 interface MepRecord {
   id: string;
@@ -26,6 +26,7 @@ export function spanishMeps(): Official[] {
       constituency: "All of Spain",
       sourceUrl: SOURCE_URL,
       votesHref: mepHref(`eu:es:${mep.id}`),
+      photoUrl: mepPhoto(`eu:es:${mep.id}`),
       source: "European Parliament term list",
       updatedAt: UPDATED_AT,
     }),

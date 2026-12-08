@@ -1,6 +1,7 @@
 import type { Official } from "@/core/types";
 import { logoFor } from "../parties";
 import bundestagData from "../data/bundestag.json";
+import photoData from "../data/photos.json";
 
 export interface MemberRecord {
   id: string;
@@ -24,6 +25,13 @@ export const BUNDESTAG_SOURCE = {
 };
 export const BUNDESTAG_PERIOD = (bundestagData as unknown as { period: string }).period;
 
+const PHOTOS = (photoData as unknown as { photos: Record<string, string> }).photos;
+export const BUNDESTAG_PHOTO_SOURCE = {
+  source: (photoData as unknown as { source: string }).source,
+  generatedAt: (photoData as unknown as { generatedAt: string }).generatedAt,
+  count: Object.keys(PHOTOS).length,
+};
+
 function toOfficial(
   member: MemberRecord,
   role: string,
@@ -38,6 +46,7 @@ function toOfficial(
     party: member.party ?? undefined,
     partyLogoUrl: logoFor(member.party),
     constituency,
+    photoUrl: PHOTOS[member.id] ?? undefined,
     sourceUrl: member.sourceUrl ?? undefined,
     votesHref: `/official/de/${encodeURIComponent(`de:abgeordnetenwatch:${member.id}`)}`,
     source: "abgeordnetenwatch (CC0)",

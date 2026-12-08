@@ -40,6 +40,8 @@ export function toVoteRecord(scrutin: Scrutin, paId: string): VoteRecord | null 
 
 export const votes: VotesProvider = {
   sourceLabel: "Assemblée nationale",
+  note:
+    'Recorded votes from the checked-in Assemblée nationale snapshot (latest 200 scrutins). "Not recorded" means the deputy is not in the yes or no lists; some deputies have no vote in this window.',
   findOfficial: (id) => deputyById(id),
 
   async getRecentVotes(officialId, limit) {

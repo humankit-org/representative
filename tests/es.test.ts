@@ -92,6 +92,12 @@ describe("Spain: officials", () => {
     expect(roles).toContain("President of the Government");
   });
 
+  it("warns that the XV legislature is outgoing", async () => {
+    const result = expectOk(await resolve("28001", "es"));
+    expect(result.meta.warning).toContain("dissolved");
+    expect(result.meta.warning).toContain("23 December 2026");
+  });
+
   it("lists the 61 Spanish MEPs", () => {
     const meps = spanishMeps();
     expect(meps).toHaveLength(61);

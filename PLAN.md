@@ -752,6 +752,10 @@ The full rollout checklist and source notes live in
   MY, ID, PK, VN, HU); each is documented rather than silently missing.
 - Bodies without a provider keep the existing external source link. Executives,
   cabinets, mayors and local/regional councils are N/A for roll-call votes.
+- [x] Country audit (8 December 2026): postcode, official, photo, vote and
+  speed checks for every supported country. Global checklist in
+  [docs/country-audit.md](./docs/country-audit.md); per-country findings in
+  `src/countries/<cc>/AUDIT.md`.
 
 ## Conventions
 

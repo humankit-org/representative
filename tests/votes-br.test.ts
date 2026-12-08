@@ -50,3 +50,9 @@ describe("Brazil: vote mapping", () => {
     expect(votes.findOfficial("br:camara:999999")).toBeNull();
   });
 });
+
+describe("Brazil: provider note", () => {
+  it("explains the coverage window", () => {
+    expect(votes.note).toContain("nominal plenary");
+  });
+});

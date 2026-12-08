@@ -18,6 +18,8 @@ const SNAPSHOT = votesData as unknown as { votes: SnapshotVote[] };
 
 export const votes: VotesProvider = {
   sourceLabel: "House of Councillors",
+  note:
+    'Current-session snapshot of House of Councillors roll calls. "Not recorded" covers absence or a vote not cast.',
 
   findOfficial(id) {
     return id.startsWith("jp:hc:") ? memberById(id) : null;

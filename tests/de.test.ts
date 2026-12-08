@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { ResolveOutcome } from "@/core/types";
 import { getCountry, resolve } from "@/core/registry";
 import { germanMeps } from "@/countries/eu/de";
+import { memberById } from "@/countries/de/officials/bundestag";
 import { logoFor } from "@/countries/de/parties";
 
 async function country(code: string) {
@@ -94,6 +95,15 @@ describe("Germany: officials", () => {
     const meps = germanMeps();
     expect(meps).toHaveLength(96);
     expect(meps.every((mep) => mep.scope === "at-large")).toBe(true);
+    expect(
+      meps.every((mep) => mep.photoUrl?.startsWith("https://howtheyvote.eu/files/members/")),
+    ).toBe(true);
+  });
+
+  it("adds Bundestag portrait fallbacks where Wikidata has one", () => {
+    expect(memberById("de:abgeordnetenwatch:29094")?.photoUrl).toContain(
+      "commons.wikimedia.org",
+    );
   });
 
   it("stamps every official with provenance", async () => {

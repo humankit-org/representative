@@ -1347,3 +1347,17 @@ body {
     background-position: 0 0;
   }
 }
+
+/* --- results warning ----------------------------------------------------- */
+
+.results-warning {
+  width: min(980px, calc(100% - 48px));
+  margin: 18px auto 0;
+  padding: 12px 16px;
+  background: #fff8e6;
+  border: 1px solid #ead9a7;
+  border-radius: 10px;
+  color: #6b4c00;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}

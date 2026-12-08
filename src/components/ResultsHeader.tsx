@@ -88,6 +88,8 @@ export function ResultsHeader({
         </dl>
       </div>
 
+      {meta.warning ? <p className="results-warning">{meta.warning}</p> : null}
+
       {showInfo ? (
         <div
           className="info-popover results-info"
@@ -103,11 +105,16 @@ export function ResultsHeader({
               <li key={source}>{source}</li>
             ))}
           </ul>
-          {/* {meta.notes.map((note) => (
-            <p className="note" key={note}>
-              {note}
-            </p>
-          ))} */}
+          {meta.notes.length ? (
+            <>
+              <p>Notes:</p>
+              <ul>
+                {meta.notes.map((note) => (
+                  <li key={note}>{note}</li>
+                ))}
+              </ul>
+            </>
+          ) : null}
         </div>
       ) : null}
     </header>
