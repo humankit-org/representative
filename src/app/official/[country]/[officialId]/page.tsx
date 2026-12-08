@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AvatarImage } from "@/components/AvatarImage";
 import { findOfficial } from "@/core/official";
 import { getRecentVotes, getVotesLabel } from "@/core/votes";
 import { votesAvailable } from "@/core/votes-config";
@@ -81,14 +82,7 @@ export default async function OfficialPage({
         <header className="official-hero">
           <span className="official-avatar" aria-hidden="true">
             {official.photoUrl ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={official.photoUrl}
-                alt=""
-                onError={(event) => {
-                  event.currentTarget.style.display = "none";
-                }}
-              />
+              <AvatarImage src={official.photoUrl} />
             ) : null}
             <span>{initials(official.name)}</span>
           </span>

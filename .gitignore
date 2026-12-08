@@ -81,6 +81,10 @@ web_modules/
 .next
 out
 
+# OpenNext / Cloudflare Worker build output
+.open-next
+.wrangler
+
 # Nuxt.js build / generate output
 .nuxt
 dist

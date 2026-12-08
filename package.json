@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/strip-sourcemaps.mjs",
     "start": "next start",
     "test": "vitest run",
     "verify": "node scripts/verify.mjs",

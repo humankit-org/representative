@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Official } from "@/core/types";
+import { AvatarImage } from "./AvatarImage";
 
 function initials(name: string) {
   return name
@@ -15,15 +16,7 @@ function Body({ official, votes }: { official: Official; votes?: boolean }) {
     <>
       <span className="profile-avatar" aria-hidden="true">
         {official.photoUrl ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={official.photoUrl}
-            alt=""
-            loading="lazy"
-            onError={(event) => {
-              event.currentTarget.style.display = "none";
-            }}
-          />
+          <AvatarImage src={official.photoUrl} />
         ) : null}
         <span>{initials(official.name)}</span>
       </span>
