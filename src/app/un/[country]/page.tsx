@@ -96,7 +96,7 @@ export default async function UnVotesPage({
           </ol>
 
           <p className="votes-note">
-            Source: {UN_VOTES.source}. Non-commercial use, with attribution.
+            Source: {UN_VOTES.source}.
           </p>
         </section>
       </div>
